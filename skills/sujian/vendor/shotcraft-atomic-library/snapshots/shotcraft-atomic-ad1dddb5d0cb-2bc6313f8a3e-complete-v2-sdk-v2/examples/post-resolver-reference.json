@@ -1,0 +1,5 @@
+{
+  "note": "atomId is copied from resolver output, never authored in a storyboard",
+  "allocationPath": "allocation.allocations[0].atomId",
+  "nextStep": "compile current-run asset/geometry/timing into shotcraft-hyperframes-atomic-binding-bundle"
+}

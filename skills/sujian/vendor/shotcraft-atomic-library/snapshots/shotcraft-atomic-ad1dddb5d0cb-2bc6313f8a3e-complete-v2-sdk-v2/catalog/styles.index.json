@@ -1,0 +1,2380 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "shotcraft-style-atom-index",
+  "styles": [
+    {
+      "styleId": "ai-stream-response",
+      "atomCount": 10,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:ai-stream-response:interpolate:000",
+        "shotcraft-atom:ai-stream-response:interpolate:001",
+        "shotcraft-atom:ai-stream-response:interpolate:002",
+        "shotcraft-atom:ai-stream-response:interpolate:003",
+        "shotcraft-atom:ai-stream-response:interpolate:004",
+        "shotcraft-atom:ai-stream-response:interpolate:005",
+        "shotcraft-atom:ai-stream-response:interpolate:006",
+        "shotcraft-atom:ai-stream-response:interpolate:007",
+        "shotcraft-atom:ai-stream-response:interpolate:008",
+        "shotcraft-atom:ai-stream-response:interpolate:009"
+      ]
+    },
+    {
+      "styleId": "anime-impact",
+      "atomCount": 1,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:anime-impact:interpolate:000"
+      ]
+    },
+    {
+      "styleId": "attention-bounce",
+      "atomCount": 2,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:attention-bounce:interpolate:000",
+        "shotcraft-atom:attention-bounce:interpolate:001"
+      ]
+    },
+    {
+      "styleId": "autolayout-gap-dial",
+      "atomCount": 4,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPRING_IMPACT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:autolayout-gap-dial:interpolate:000",
+        "shotcraft-atom:autolayout-gap-dial:interpolate:001",
+        "shotcraft-atom:autolayout-gap-dial:spring:002",
+        "shotcraft-atom:autolayout-gap-dial:spring:003"
+      ]
+    },
+    {
+      "styleId": "axial-stretch",
+      "atomCount": 4,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:axial-stretch:interpolate:000",
+        "shotcraft-atom:axial-stretch:interpolate:001",
+        "shotcraft-atom:axial-stretch:interpolate:002",
+        "shotcraft-atom:axial-stretch:interpolate:003"
+      ]
+    },
+    {
+      "styleId": "axis-rescale-shock",
+      "atomCount": 7,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PATH_PROGRESS",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:axis-rescale-shock:interpolate:000",
+        "shotcraft-atom:axis-rescale-shock:interpolate:001",
+        "shotcraft-atom:axis-rescale-shock:interpolate:002",
+        "shotcraft-atom:axis-rescale-shock:interpolate:003",
+        "shotcraft-atom:axis-rescale-shock:interpolate:004",
+        "shotcraft-atom:axis-rescale-shock:interpolate:005",
+        "shotcraft-atom:axis-rescale-shock:interpolate:006"
+      ]
+    },
+    {
+      "styleId": "barn-door-split",
+      "atomCount": 2,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:barn-door-split:interpolate:000",
+        "shotcraft-atom:barn-door-split:interpolate:001"
+      ]
+    },
+    {
+      "styleId": "beat-cut-accelerando",
+      "atomCount": 1,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:beat-cut-accelerando:interpolate:000"
+      ]
+    },
+    {
+      "styleId": "beat-pump",
+      "atomCount": 1,
+      "capabilities": [
+        "FOCUS_SCALE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:beat-pump:keyframes:000"
+      ]
+    },
+    {
+      "styleId": "beat-step-list-theme-cycle",
+      "atomCount": 2,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:beat-step-list-theme-cycle:interpolate:000",
+        "shotcraft-atom:beat-step-list-theme-cycle:interpolate:001"
+      ]
+    },
+    {
+      "styleId": "before-after-slider-scrub",
+      "atomCount": 3,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:before-after-slider-scrub:interpolate:000",
+        "shotcraft-atom:before-after-slider-scrub:interpolate:001",
+        "shotcraft-atom:before-after-slider-scrub:interpolate:002"
+      ]
+    },
+    {
+      "styleId": "bento-light-up",
+      "atomCount": 6,
+      "capabilities": [
+        "OPACITY_REVEAL",
+        "PATH_PROGRESS",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:bento-light-up:interpolate:000",
+        "shotcraft-atom:bento-light-up:interpolate:001",
+        "shotcraft-atom:bento-light-up:interpolate:002",
+        "shotcraft-atom:bento-light-up:interpolate:003",
+        "shotcraft-atom:bento-light-up:interpolate:004",
+        "shotcraft-atom:bento-light-up:interpolate:005"
+      ]
+    },
+    {
+      "styleId": "blinds-slice",
+      "atomCount": 3,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:blinds-slice:interpolate:000",
+        "shotcraft-atom:blinds-slice:interpolate:001",
+        "shotcraft-atom:blinds-slice:interpolate:002"
+      ]
+    },
+    {
+      "styleId": "bottom-push-stack-wipe",
+      "atomCount": 1,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:bottom-push-stack-wipe:interpolate:000"
+      ]
+    },
+    {
+      "styleId": "brake-reticle-lock",
+      "atomCount": 6,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:brake-reticle-lock:interpolate:000",
+        "shotcraft-atom:brake-reticle-lock:interpolate:001",
+        "shotcraft-atom:brake-reticle-lock:interpolate:002",
+        "shotcraft-atom:brake-reticle-lock:interpolate:003",
+        "shotcraft-atom:brake-reticle-lock:interpolate:004",
+        "shotcraft-atom:brake-reticle-lock:interpolate:005"
+      ]
+    },
+    {
+      "styleId": "brand-frame-snap",
+      "atomCount": 4,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE",
+        "SPRING_IMPACT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:brand-frame-snap:interpolate:000",
+        "shotcraft-atom:brand-frame-snap:interpolate:001",
+        "shotcraft-atom:brand-frame-snap:interpolate:002",
+        "shotcraft-atom:brand-frame-snap:spring:003"
+      ]
+    },
+    {
+      "styleId": "brand-ink-open",
+      "atomCount": 26,
+      "capabilities": [
+        "OPACITY_REVEAL",
+        "PATH_PROGRESS",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:brand-ink-open:interpolate:000",
+        "shotcraft-atom:brand-ink-open:interpolate:001",
+        "shotcraft-atom:brand-ink-open:interpolate:002",
+        "shotcraft-atom:brand-ink-open:interpolate:003",
+        "shotcraft-atom:brand-ink-open:interpolate:004",
+        "shotcraft-atom:brand-ink-open:interpolate:005",
+        "shotcraft-atom:brand-ink-open:interpolate:006",
+        "shotcraft-atom:brand-ink-open:interpolate:007",
+        "shotcraft-atom:brand-ink-open:interpolate:008",
+        "shotcraft-atom:brand-ink-open:interpolate:009",
+        "shotcraft-atom:brand-ink-open:interpolate:010",
+        "shotcraft-atom:brand-ink-open:interpolate:011",
+        "shotcraft-atom:brand-ink-open:interpolate:012",
+        "shotcraft-atom:brand-ink-open:interpolate:013",
+        "shotcraft-atom:brand-ink-open:interpolate:014",
+        "shotcraft-atom:brand-ink-open:interpolate:015",
+        "shotcraft-atom:brand-ink-open:interpolate:016",
+        "shotcraft-atom:brand-ink-open:interpolate:017",
+        "shotcraft-atom:brand-ink-open:interpolate:018",
+        "shotcraft-atom:brand-ink-open:interpolate:019",
+        "shotcraft-atom:brand-ink-open:interpolate:020",
+        "shotcraft-atom:brand-ink-open:interpolate:021",
+        "shotcraft-atom:brand-ink-open:interpolate:022",
+        "shotcraft-atom:brand-ink-open:interpolate:023",
+        "shotcraft-atom:brand-ink-open:interpolate:024",
+        "shotcraft-atom:brand-ink-open:interpolate:025"
+      ]
+    },
+    {
+      "styleId": "bubble-swarm-takeover",
+      "atomCount": 9,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:bubble-swarm-takeover:interpolate:000",
+        "shotcraft-atom:bubble-swarm-takeover:interpolate:001",
+        "shotcraft-atom:bubble-swarm-takeover:interpolate:002",
+        "shotcraft-atom:bubble-swarm-takeover:interpolate:003",
+        "shotcraft-atom:bubble-swarm-takeover:interpolate:004",
+        "shotcraft-atom:bubble-swarm-takeover:interpolate:005",
+        "shotcraft-atom:bubble-swarm-takeover:interpolate:006",
+        "shotcraft-atom:bubble-swarm-takeover:interpolate:007",
+        "shotcraft-atom:bubble-swarm-takeover:interpolate:008"
+      ]
+    },
+    {
+      "styleId": "bullet-time-freeze-orbit",
+      "atomCount": 5,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:bullet-time-freeze-orbit:interpolate:000",
+        "shotcraft-atom:bullet-time-freeze-orbit:interpolate:001",
+        "shotcraft-atom:bullet-time-freeze-orbit:interpolate:002",
+        "shotcraft-atom:bullet-time-freeze-orbit:interpolate:003",
+        "shotcraft-atom:bullet-time-freeze-orbit:interpolate:004"
+      ]
+    },
+    {
+      "styleId": "card-flip-reveal",
+      "atomCount": 3,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:card-flip-reveal:interpolate:000",
+        "shotcraft-atom:card-flip-reveal:interpolate:001",
+        "shotcraft-atom:card-flip-reveal:interpolate:002"
+      ]
+    },
+    {
+      "styleId": "card-flock-tumble",
+      "atomCount": 7,
+      "capabilities": [
+        "FOCUS_BLUR",
+        "FOCUS_SCALE",
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:card-flock-tumble:interpolate:000",
+        "shotcraft-atom:card-flock-tumble:interpolate:001",
+        "shotcraft-atom:card-flock-tumble:interpolate:002",
+        "shotcraft-atom:card-flock-tumble:interpolate:003",
+        "shotcraft-atom:card-flock-tumble:interpolate:004",
+        "shotcraft-atom:card-flock-tumble:interpolate:005",
+        "shotcraft-atom:card-flock-tumble:interpolate:006"
+      ]
+    },
+    {
+      "styleId": "card-footage-cadence",
+      "atomCount": 5,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:card-footage-cadence:interpolate:000",
+        "shotcraft-atom:card-footage-cadence:interpolate:001",
+        "shotcraft-atom:card-footage-cadence:interpolate:002",
+        "shotcraft-atom:card-footage-cadence:interpolate:003",
+        "shotcraft-atom:card-footage-cadence:interpolate:004"
+      ]
+    },
+    {
+      "styleId": "cast-ensemble",
+      "atomCount": 6,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE",
+        "SPRING_IMPACT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:cast-ensemble:interpolate:000",
+        "shotcraft-atom:cast-ensemble:interpolate:001",
+        "shotcraft-atom:cast-ensemble:interpolate:002",
+        "shotcraft-atom:cast-ensemble:interpolate:003",
+        "shotcraft-atom:cast-ensemble:interpolate:004",
+        "shotcraft-atom:cast-ensemble:spring:005"
+      ]
+    },
+    {
+      "styleId": "cel-flash-stomp",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:cel-flash-stomp:keyframes:000",
+        "shotcraft-atom:cel-flash-stomp:typography-program"
+      ]
+    },
+    {
+      "styleId": "changelog-scroll-brake",
+      "atomCount": 2,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:changelog-scroll-brake:interpolate:000",
+        "shotcraft-atom:changelog-scroll-brake:interpolate:001"
+      ]
+    },
+    {
+      "styleId": "circle-match-iris",
+      "atomCount": 7,
+      "capabilities": [
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:circle-match-iris:interpolate:000",
+        "shotcraft-atom:circle-match-iris:interpolate:001",
+        "shotcraft-atom:circle-match-iris:interpolate:002",
+        "shotcraft-atom:circle-match-iris:interpolate:003",
+        "shotcraft-atom:circle-match-iris:interpolate:004",
+        "shotcraft-atom:circle-match-iris:interpolate:005",
+        "shotcraft-atom:circle-match-iris:interpolate:006"
+      ]
+    },
+    {
+      "styleId": "clock-wipe",
+      "atomCount": 2,
+      "capabilities": [
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:clock-wipe:interpolate:000",
+        "shotcraft-atom:clock-wipe:interpolate:001"
+      ]
+    },
+    {
+      "styleId": "cloner-depth-echo",
+      "atomCount": 3,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPRING_IMPACT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:cloner-depth-echo:interpolate:000",
+        "shotcraft-atom:cloner-depth-echo:spring:001",
+        "shotcraft-atom:cloner-depth-echo:spring:002"
+      ]
+    },
+    {
+      "styleId": "color-block-step-wipe",
+      "atomCount": 1,
+      "capabilities": [
+        "MASK_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:color-block-step-wipe:keyframes:000"
+      ]
+    },
+    {
+      "styleId": "comic-panel-split",
+      "atomCount": 7,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE",
+        "SPRING_IMPACT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:comic-panel-split:interpolate:000",
+        "shotcraft-atom:comic-panel-split:interpolate:001",
+        "shotcraft-atom:comic-panel-split:interpolate:002",
+        "shotcraft-atom:comic-panel-split:interpolate:003",
+        "shotcraft-atom:comic-panel-split:interpolate:004",
+        "shotcraft-atom:comic-panel-split:interpolate:005",
+        "shotcraft-atom:comic-panel-split:interpolate:006"
+      ]
+    },
+    {
+      "styleId": "command-palette-summon",
+      "atomCount": 9,
+      "capabilities": [
+        "FOCUS_BLUR",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:command-palette-summon:interpolate:000",
+        "shotcraft-atom:command-palette-summon:interpolate:001",
+        "shotcraft-atom:command-palette-summon:interpolate:002",
+        "shotcraft-atom:command-palette-summon:interpolate:003",
+        "shotcraft-atom:command-palette-summon:interpolate:004",
+        "shotcraft-atom:command-palette-summon:interpolate:005",
+        "shotcraft-atom:command-palette-summon:interpolate:006",
+        "shotcraft-atom:command-palette-summon:interpolate:007",
+        "shotcraft-atom:command-palette-summon:interpolate:008"
+      ]
+    },
+    {
+      "styleId": "confetti-crossfire",
+      "atomCount": 2,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:confetti-crossfire:interpolate:000",
+        "shotcraft-atom:confetti-crossfire:interpolate:001"
+      ]
+    },
+    {
+      "styleId": "contact-shadow-lift",
+      "atomCount": 7,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:contact-shadow-lift:interpolate:000",
+        "shotcraft-atom:contact-shadow-lift:interpolate:001",
+        "shotcraft-atom:contact-shadow-lift:interpolate:002",
+        "shotcraft-atom:contact-shadow-lift:interpolate:003",
+        "shotcraft-atom:contact-shadow-lift:interpolate:004",
+        "shotcraft-atom:contact-shadow-lift:interpolate:005",
+        "shotcraft-atom:contact-shadow-lift:interpolate:006"
+      ]
+    },
+    {
+      "styleId": "corner-spotlight-reveal",
+      "atomCount": 5,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:corner-spotlight-reveal:interpolate:000",
+        "shotcraft-atom:corner-spotlight-reveal:interpolate:001",
+        "shotcraft-atom:corner-spotlight-reveal:interpolate:002",
+        "shotcraft-atom:corner-spotlight-reveal:interpolate:003",
+        "shotcraft-atom:corner-spotlight-reveal:interpolate:004"
+      ]
+    },
+    {
+      "styleId": "counter-tick-sparks",
+      "atomCount": 1,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:counter-tick-sparks:interpolate:000"
+      ]
+    },
+    {
+      "styleId": "crane-rise-reveal",
+      "atomCount": 1,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:crane-rise-reveal:interpolate:000"
+      ]
+    },
+    {
+      "styleId": "crash-zoom-punch",
+      "atomCount": 3,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:crash-zoom-punch:interpolate:000",
+        "shotcraft-atom:crash-zoom-punch:interpolate:001",
+        "shotcraft-atom:crash-zoom-punch:interpolate:002"
+      ]
+    },
+    {
+      "styleId": "cube-rotate",
+      "atomCount": 1,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:cube-rotate:interpolate:000"
+      ]
+    },
+    {
+      "styleId": "cursor-performance",
+      "atomCount": 10,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:cursor-performance:interpolate:000",
+        "shotcraft-atom:cursor-performance:interpolate:001",
+        "shotcraft-atom:cursor-performance:interpolate:002",
+        "shotcraft-atom:cursor-performance:interpolate:003",
+        "shotcraft-atom:cursor-performance:interpolate:004",
+        "shotcraft-atom:cursor-performance:interpolate:005",
+        "shotcraft-atom:cursor-performance:interpolate:006",
+        "shotcraft-atom:cursor-performance:interpolate:007",
+        "shotcraft-atom:cursor-performance:interpolate:008",
+        "shotcraft-atom:cursor-performance:interpolate:009"
+      ]
+    },
+    {
+      "styleId": "dataviz-landscape-open",
+      "atomCount": 5,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:dataviz-landscape-open:interpolate:000",
+        "shotcraft-atom:dataviz-landscape-open:interpolate:001",
+        "shotcraft-atom:dataviz-landscape-open:interpolate:002",
+        "shotcraft-atom:dataviz-landscape-open:interpolate:003",
+        "shotcraft-atom:dataviz-landscape-open:interpolate:004"
+      ]
+    },
+    {
+      "styleId": "deck-deal-flyin",
+      "atomCount": 13,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:deck-deal-flyin:interpolate:000",
+        "shotcraft-atom:deck-deal-flyin:interpolate:001",
+        "shotcraft-atom:deck-deal-flyin:interpolate:002",
+        "shotcraft-atom:deck-deal-flyin:interpolate:003",
+        "shotcraft-atom:deck-deal-flyin:interpolate:004",
+        "shotcraft-atom:deck-deal-flyin:interpolate:005",
+        "shotcraft-atom:deck-deal-flyin:interpolate:006",
+        "shotcraft-atom:deck-deal-flyin:interpolate:007",
+        "shotcraft-atom:deck-deal-flyin:interpolate:008",
+        "shotcraft-atom:deck-deal-flyin:interpolate:009",
+        "shotcraft-atom:deck-deal-flyin:interpolate:010",
+        "shotcraft-atom:deck-deal-flyin:interpolate:011",
+        "shotcraft-atom:deck-deal-flyin:interpolate:012"
+      ]
+    },
+    {
+      "styleId": "diagram-cascade",
+      "atomCount": 3,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPRING_IMPACT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:diagram-cascade:interpolate:000",
+        "shotcraft-atom:diagram-cascade:interpolate:001",
+        "shotcraft-atom:diagram-cascade:spring:002"
+      ]
+    },
+    {
+      "styleId": "dialogue-duet",
+      "atomCount": 4,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:dialogue-duet:interpolate:000",
+        "shotcraft-atom:dialogue-duet:interpolate:001",
+        "shotcraft-atom:dialogue-duet:interpolate:002",
+        "shotcraft-atom:dialogue-duet:interpolate:003"
+      ]
+    },
+    {
+      "styleId": "document-typewriter-reveal",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:document-typewriter-reveal:keyframes:000",
+        "shotcraft-atom:document-typewriter-reveal:typography-program"
+      ]
+    },
+    {
+      "styleId": "dolly-zoom",
+      "atomCount": 1,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:dolly-zoom:interpolate:000"
+      ]
+    },
+    {
+      "styleId": "domino-cascade",
+      "atomCount": 2,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:domino-cascade:interpolate:000",
+        "shotcraft-atom:domino-cascade:interpolate:001"
+      ]
+    },
+    {
+      "styleId": "draw-svg-trace",
+      "atomCount": 6,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:draw-svg-trace:interpolate:000",
+        "shotcraft-atom:draw-svg-trace:interpolate:001",
+        "shotcraft-atom:draw-svg-trace:interpolate:002",
+        "shotcraft-atom:draw-svg-trace:interpolate:003",
+        "shotcraft-atom:draw-svg-trace:interpolate:004",
+        "shotcraft-atom:draw-svg-trace:interpolate:005"
+      ]
+    },
+    {
+      "styleId": "drift-assembly",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:drift-assembly:keyframes:000",
+        "shotcraft-atom:drift-assembly:typography-program"
+      ]
+    },
+    {
+      "styleId": "drone-dive-landing",
+      "atomCount": 7,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:drone-dive-landing:interpolate:000",
+        "shotcraft-atom:drone-dive-landing:interpolate:001",
+        "shotcraft-atom:drone-dive-landing:interpolate:002",
+        "shotcraft-atom:drone-dive-landing:interpolate:003",
+        "shotcraft-atom:drone-dive-landing:interpolate:004",
+        "shotcraft-atom:drone-dive-landing:interpolate:005",
+        "shotcraft-atom:drone-dive-landing:interpolate:006"
+      ]
+    },
+    {
+      "styleId": "drop-blackout-slam",
+      "atomCount": 5,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:drop-blackout-slam:interpolate:000",
+        "shotcraft-atom:drop-blackout-slam:interpolate:001",
+        "shotcraft-atom:drop-blackout-slam:interpolate:002",
+        "shotcraft-atom:drop-blackout-slam:interpolate:003",
+        "shotcraft-atom:drop-blackout-slam:interpolate:004"
+      ]
+    },
+    {
+      "styleId": "dutch-roll-to-level",
+      "atomCount": 6,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:dutch-roll-to-level:interpolate:000",
+        "shotcraft-atom:dutch-roll-to-level:interpolate:001",
+        "shotcraft-atom:dutch-roll-to-level:interpolate:002",
+        "shotcraft-atom:dutch-roll-to-level:interpolate:003",
+        "shotcraft-atom:dutch-roll-to-level:interpolate:004",
+        "shotcraft-atom:dutch-roll-to-level:interpolate:005"
+      ]
+    },
+    {
+      "styleId": "error-retype",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:error-retype:keyframes:000",
+        "shotcraft-atom:error-retype:typography-program"
+      ]
+    },
+    {
+      "styleId": "exploded-view",
+      "atomCount": 4,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:exploded-view:interpolate:000",
+        "shotcraft-atom:exploded-view:interpolate:001",
+        "shotcraft-atom:exploded-view:interpolate:002",
+        "shotcraft-atom:exploded-view:interpolate:003"
+      ]
+    },
+    {
+      "styleId": "flash-cut",
+      "atomCount": 2,
+      "capabilities": [
+        "ATTENTION_HANDOFF",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:flash-cut:interpolate:000",
+        "shotcraft-atom:flash-cut:modifier"
+      ]
+    },
+    {
+      "styleId": "flip-grid-reflow",
+      "atomCount": 5,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:flip-grid-reflow:interpolate:000",
+        "shotcraft-atom:flip-grid-reflow:interpolate:001",
+        "shotcraft-atom:flip-grid-reflow:interpolate:002",
+        "shotcraft-atom:flip-grid-reflow:interpolate:003",
+        "shotcraft-atom:flip-grid-reflow:interpolate:004"
+      ]
+    },
+    {
+      "styleId": "flyline-arc",
+      "atomCount": 4,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:flyline-arc:interpolate:000",
+        "shotcraft-atom:flyline-arc:interpolate:001",
+        "shotcraft-atom:flyline-arc:interpolate:002",
+        "shotcraft-atom:flyline-arc:interpolate:003"
+      ]
+    },
+    {
+      "styleId": "font-weight-pump",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:font-weight-pump:keyframes:000",
+        "shotcraft-atom:font-weight-pump:typography-program"
+      ]
+    },
+    {
+      "styleId": "freeze-annotate",
+      "atomCount": 4,
+      "capabilities": [
+        "OPACITY_REVEAL",
+        "PATH_PROGRESS",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:freeze-annotate:interpolate:000",
+        "shotcraft-atom:freeze-annotate:interpolate:001",
+        "shotcraft-atom:freeze-annotate:interpolate:002",
+        "shotcraft-atom:freeze-annotate:interpolate:003"
+      ]
+    },
+    {
+      "styleId": "glitch-displace",
+      "atomCount": 2,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:glitch-displace:interpolate:000",
+        "shotcraft-atom:glitch-displace:interpolate:001"
+      ]
+    },
+    {
+      "styleId": "glow-orb-ambient",
+      "atomCount": 3,
+      "capabilities": [
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:glow-orb-ambient:interpolate:000",
+        "shotcraft-atom:glow-orb-ambient:interpolate:001",
+        "shotcraft-atom:glow-orb-ambient:interpolate:002"
+      ]
+    },
+    {
+      "styleId": "glow-wake-sleep-panel",
+      "atomCount": 5,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:glow-wake-sleep-panel:interpolate:000",
+        "shotcraft-atom:glow-wake-sleep-panel:interpolate:001",
+        "shotcraft-atom:glow-wake-sleep-panel:interpolate:002",
+        "shotcraft-atom:glow-wake-sleep-panel:interpolate:003",
+        "shotcraft-atom:glow-wake-sleep-panel:interpolate:004"
+      ]
+    },
+    {
+      "styleId": "gradient-word-sweep",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:gradient-word-sweep:keyframes:000",
+        "shotcraft-atom:gradient-word-sweep:typography-program"
+      ]
+    },
+    {
+      "styleId": "graze-face-tour",
+      "atomCount": 3,
+      "capabilities": [
+        "OPACITY_REVEAL",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:graze-face-tour:interpolate:000",
+        "shotcraft-atom:graze-face-tour:interpolate:001",
+        "shotcraft-atom:graze-face-tour:interpolate:002"
+      ]
+    },
+    {
+      "styleId": "grid-flash-mosaic",
+      "atomCount": 3,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:grid-flash-mosaic:interpolate:000",
+        "shotcraft-atom:grid-flash-mosaic:interpolate:001",
+        "shotcraft-atom:grid-flash-mosaic:interpolate:002"
+      ]
+    },
+    {
+      "styleId": "grid-wave-flip",
+      "atomCount": 4,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:grid-wave-flip:interpolate:000",
+        "shotcraft-atom:grid-wave-flip:interpolate:001",
+        "shotcraft-atom:grid-wave-flip:interpolate:002",
+        "shotcraft-atom:grid-wave-flip:interpolate:003"
+      ]
+    },
+    {
+      "styleId": "halation-bloom",
+      "atomCount": 6,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:halation-bloom:interpolate:000",
+        "shotcraft-atom:halation-bloom:interpolate:001",
+        "shotcraft-atom:halation-bloom:interpolate:002",
+        "shotcraft-atom:halation-bloom:interpolate:003",
+        "shotcraft-atom:halation-bloom:interpolate:004",
+        "shotcraft-atom:halation-bloom:interpolate:005"
+      ]
+    },
+    {
+      "styleId": "hashtag-to-pill-materialize",
+      "atomCount": 5,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:hashtag-to-pill-materialize:interpolate:000",
+        "shotcraft-atom:hashtag-to-pill-materialize:interpolate:001",
+        "shotcraft-atom:hashtag-to-pill-materialize:interpolate:002",
+        "shotcraft-atom:hashtag-to-pill-materialize:interpolate:003",
+        "shotcraft-atom:hashtag-to-pill-materialize:interpolate:004"
+      ]
+    },
+    {
+      "styleId": "hit-counter",
+      "atomCount": 4,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:hit-counter:interpolate:000",
+        "shotcraft-atom:hit-counter:interpolate:001",
+        "shotcraft-atom:hit-counter:interpolate:002",
+        "shotcraft-atom:hit-counter:interpolate:003"
+      ]
+    },
+    {
+      "styleId": "icon-field-colorize",
+      "atomCount": 2,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:icon-field-colorize:interpolate:000",
+        "shotcraft-atom:icon-field-colorize:interpolate:001"
+      ]
+    },
+    {
+      "styleId": "icon-flip-bloom",
+      "atomCount": 13,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER",
+        "ROTATION_ORBIT",
+        "SPATIAL_TRANSLATE",
+        "SPRING_IMPACT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:icon-flip-bloom:interpolate:000",
+        "shotcraft-atom:icon-flip-bloom:interpolate:001",
+        "shotcraft-atom:icon-flip-bloom:interpolate:002",
+        "shotcraft-atom:icon-flip-bloom:interpolate:003",
+        "shotcraft-atom:icon-flip-bloom:interpolate:004",
+        "shotcraft-atom:icon-flip-bloom:interpolate:005",
+        "shotcraft-atom:icon-flip-bloom:interpolate:006",
+        "shotcraft-atom:icon-flip-bloom:interpolate:007",
+        "shotcraft-atom:icon-flip-bloom:interpolate:008",
+        "shotcraft-atom:icon-flip-bloom:interpolate:009",
+        "shotcraft-atom:icon-flip-bloom:interpolate:010",
+        "shotcraft-atom:icon-flip-bloom:spring:011",
+        "shotcraft-atom:icon-flip-bloom:spring:012"
+      ]
+    },
+    {
+      "styleId": "impact-burst-kit",
+      "atomCount": 7,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:impact-burst-kit:interpolate:000",
+        "shotcraft-atom:impact-burst-kit:interpolate:001",
+        "shotcraft-atom:impact-burst-kit:interpolate:002",
+        "shotcraft-atom:impact-burst-kit:interpolate:003",
+        "shotcraft-atom:impact-burst-kit:interpolate:004",
+        "shotcraft-atom:impact-burst-kit:interpolate:005",
+        "shotcraft-atom:impact-burst-kit:interpolate:006"
+      ]
+    },
+    {
+      "styleId": "ink-bleed-reveal",
+      "atomCount": 3,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:ink-bleed-reveal:interpolate:000",
+        "shotcraft-atom:ink-bleed-reveal:interpolate:001",
+        "shotcraft-atom:ink-bleed-reveal:interpolate:002"
+      ]
+    },
+    {
+      "styleId": "input-morph-assemble",
+      "atomCount": 12,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE",
+        "SPRING_IMPACT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:input-morph-assemble:interpolate:000",
+        "shotcraft-atom:input-morph-assemble:interpolate:001",
+        "shotcraft-atom:input-morph-assemble:interpolate:002",
+        "shotcraft-atom:input-morph-assemble:interpolate:003",
+        "shotcraft-atom:input-morph-assemble:interpolate:004",
+        "shotcraft-atom:input-morph-assemble:interpolate:005",
+        "shotcraft-atom:input-morph-assemble:interpolate:006",
+        "shotcraft-atom:input-morph-assemble:interpolate:007",
+        "shotcraft-atom:input-morph-assemble:interpolate:008",
+        "shotcraft-atom:input-morph-assemble:interpolate:009",
+        "shotcraft-atom:input-morph-assemble:spring:010",
+        "shotcraft-atom:input-morph-assemble:spring:011"
+      ]
+    },
+    {
+      "styleId": "integration-hub-map",
+      "atomCount": 12,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:integration-hub-map:interpolate:000",
+        "shotcraft-atom:integration-hub-map:interpolate:001",
+        "shotcraft-atom:integration-hub-map:interpolate:002",
+        "shotcraft-atom:integration-hub-map:interpolate:003",
+        "shotcraft-atom:integration-hub-map:interpolate:004",
+        "shotcraft-atom:integration-hub-map:interpolate:005",
+        "shotcraft-atom:integration-hub-map:interpolate:006",
+        "shotcraft-atom:integration-hub-map:interpolate:007",
+        "shotcraft-atom:integration-hub-map:interpolate:008",
+        "shotcraft-atom:integration-hub-map:interpolate:009",
+        "shotcraft-atom:integration-hub-map:interpolate:010",
+        "shotcraft-atom:integration-hub-map:interpolate:011"
+      ]
+    },
+    {
+      "styleId": "invisible-cut",
+      "atomCount": 3,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:invisible-cut:interpolate:000",
+        "shotcraft-atom:invisible-cut:interpolate:001",
+        "shotcraft-atom:invisible-cut:interpolate:002"
+      ]
+    },
+    {
+      "styleId": "jump-cut-punch-in",
+      "atomCount": 1,
+      "capabilities": [
+        "FOCUS_SCALE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:jump-cut-punch-in:keyframes:000"
+      ]
+    },
+    {
+      "styleId": "kanada-perspective-snap",
+      "atomCount": 14,
+      "capabilities": [
+        "FOCUS_BLUR",
+        "FOCUS_SCALE",
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER",
+        "ROTATION_ORBIT",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:kanada-perspective-snap:interpolate:000",
+        "shotcraft-atom:kanada-perspective-snap:interpolate:001",
+        "shotcraft-atom:kanada-perspective-snap:interpolate:002",
+        "shotcraft-atom:kanada-perspective-snap:interpolate:003",
+        "shotcraft-atom:kanada-perspective-snap:interpolate:004",
+        "shotcraft-atom:kanada-perspective-snap:interpolate:005",
+        "shotcraft-atom:kanada-perspective-snap:interpolate:006",
+        "shotcraft-atom:kanada-perspective-snap:interpolate:007",
+        "shotcraft-atom:kanada-perspective-snap:interpolate:008",
+        "shotcraft-atom:kanada-perspective-snap:interpolate:009",
+        "shotcraft-atom:kanada-perspective-snap:interpolate:010",
+        "shotcraft-atom:kanada-perspective-snap:interpolate:011",
+        "shotcraft-atom:kanada-perspective-snap:interpolate:012",
+        "shotcraft-atom:kanada-perspective-snap:interpolate:013"
+      ]
+    },
+    {
+      "styleId": "karaoke-fill-sync",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:karaoke-fill-sync:keyframes:000",
+        "shotcraft-atom:karaoke-fill-sync:typography-program"
+      ]
+    },
+    {
+      "styleId": "keycap-smash-cut",
+      "atomCount": 9,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:keycap-smash-cut:interpolate:000",
+        "shotcraft-atom:keycap-smash-cut:interpolate:001",
+        "shotcraft-atom:keycap-smash-cut:interpolate:002",
+        "shotcraft-atom:keycap-smash-cut:interpolate:003",
+        "shotcraft-atom:keycap-smash-cut:interpolate:004",
+        "shotcraft-atom:keycap-smash-cut:interpolate:005",
+        "shotcraft-atom:keycap-smash-cut:interpolate:006",
+        "shotcraft-atom:keycap-smash-cut:interpolate:007",
+        "shotcraft-atom:keycap-smash-cut:interpolate:008"
+      ]
+    },
+    {
+      "styleId": "letter-drop-physics",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:letter-drop-physics:keyframes:000",
+        "shotcraft-atom:letter-drop-physics:typography-program"
+      ]
+    },
+    {
+      "styleId": "letterform-zoom",
+      "atomCount": 5,
+      "capabilities": [
+        "FOCUS_BLUR",
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:letterform-zoom:interpolate:000",
+        "shotcraft-atom:letterform-zoom:interpolate:001",
+        "shotcraft-atom:letterform-zoom:interpolate:002",
+        "shotcraft-atom:letterform-zoom:interpolate:003",
+        "shotcraft-atom:letterform-zoom:interpolate:004"
+      ]
+    },
+    {
+      "styleId": "letterspace-materialize",
+      "atomCount": 2,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:letterspace-materialize:interpolate:000",
+        "shotcraft-atom:letterspace-materialize:interpolate:001"
+      ]
+    },
+    {
+      "styleId": "light-leak-burn",
+      "atomCount": 5,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:light-leak-burn:interpolate:000",
+        "shotcraft-atom:light-leak-burn:interpolate:001",
+        "shotcraft-atom:light-leak-burn:interpolate:002",
+        "shotcraft-atom:light-leak-burn:interpolate:003",
+        "shotcraft-atom:light-leak-burn:interpolate:004"
+      ]
+    },
+    {
+      "styleId": "line-boil",
+      "atomCount": 1,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:line-boil:interpolate:000"
+      ]
+    },
+    {
+      "styleId": "line-carry-transition",
+      "atomCount": 6,
+      "capabilities": [
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:line-carry-transition:interpolate:000",
+        "shotcraft-atom:line-carry-transition:interpolate:001",
+        "shotcraft-atom:line-carry-transition:interpolate:002",
+        "shotcraft-atom:line-carry-transition:interpolate:003",
+        "shotcraft-atom:line-carry-transition:interpolate:004",
+        "shotcraft-atom:line-carry-transition:interpolate:005"
+      ]
+    },
+    {
+      "styleId": "line-unfold-panel",
+      "atomCount": 7,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:line-unfold-panel:interpolate:000",
+        "shotcraft-atom:line-unfold-panel:interpolate:001",
+        "shotcraft-atom:line-unfold-panel:interpolate:002",
+        "shotcraft-atom:line-unfold-panel:interpolate:003",
+        "shotcraft-atom:line-unfold-panel:interpolate:004",
+        "shotcraft-atom:line-unfold-panel:interpolate:005",
+        "shotcraft-atom:line-unfold-panel:interpolate:006"
+      ]
+    },
+    {
+      "styleId": "list-stack-press",
+      "atomCount": 6,
+      "capabilities": [
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:list-stack-press:interpolate:000",
+        "shotcraft-atom:list-stack-press:interpolate:001",
+        "shotcraft-atom:list-stack-press:interpolate:002",
+        "shotcraft-atom:list-stack-press:interpolate:003",
+        "shotcraft-atom:list-stack-press:interpolate:004",
+        "shotcraft-atom:list-stack-press:interpolate:005"
+      ]
+    },
+    {
+      "styleId": "logo-sting-button",
+      "atomCount": 3,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:logo-sting-button:interpolate:000",
+        "shotcraft-atom:logo-sting-button:interpolate:001",
+        "shotcraft-atom:logo-sting-button:interpolate:002"
+      ]
+    },
+    {
+      "styleId": "magician-card-flourish",
+      "atomCount": 6,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:magician-card-flourish:interpolate:000",
+        "shotcraft-atom:magician-card-flourish:interpolate:001",
+        "shotcraft-atom:magician-card-flourish:interpolate:002",
+        "shotcraft-atom:magician-card-flourish:interpolate:003",
+        "shotcraft-atom:magician-card-flourish:interpolate:004",
+        "shotcraft-atom:magician-card-flourish:interpolate:005"
+      ]
+    },
+    {
+      "styleId": "marker-underline-title",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:marker-underline-title:keyframes:000",
+        "shotcraft-atom:marker-underline-title:typography-program"
+      ]
+    },
+    {
+      "styleId": "mask-wipe",
+      "atomCount": 7,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:mask-wipe:interpolate:000",
+        "shotcraft-atom:mask-wipe:interpolate:001",
+        "shotcraft-atom:mask-wipe:interpolate:002",
+        "shotcraft-atom:mask-wipe:interpolate:003",
+        "shotcraft-atom:mask-wipe:interpolate:004",
+        "shotcraft-atom:mask-wipe:interpolate:005",
+        "shotcraft-atom:mask-wipe:interpolate:006"
+      ]
+    },
+    {
+      "styleId": "masking-tape-slap",
+      "atomCount": 13,
+      "capabilities": [
+        "FOCUS_BLUR",
+        "FOCUS_SCALE",
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:masking-tape-slap:interpolate:000",
+        "shotcraft-atom:masking-tape-slap:interpolate:001",
+        "shotcraft-atom:masking-tape-slap:interpolate:002",
+        "shotcraft-atom:masking-tape-slap:interpolate:003",
+        "shotcraft-atom:masking-tape-slap:interpolate:004",
+        "shotcraft-atom:masking-tape-slap:interpolate:005",
+        "shotcraft-atom:masking-tape-slap:interpolate:006",
+        "shotcraft-atom:masking-tape-slap:interpolate:007",
+        "shotcraft-atom:masking-tape-slap:interpolate:008",
+        "shotcraft-atom:masking-tape-slap:interpolate:009",
+        "shotcraft-atom:masking-tape-slap:interpolate:010",
+        "shotcraft-atom:masking-tape-slap:interpolate:011",
+        "shotcraft-atom:masking-tape-slap:interpolate:012"
+      ]
+    },
+    {
+      "styleId": "misregistration-hit",
+      "atomCount": 1,
+      "capabilities": [
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:misregistration-hit:interpolate:000"
+      ]
+    },
+    {
+      "styleId": "morph-from-primitive",
+      "atomCount": 3,
+      "capabilities": [
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:morph-from-primitive:interpolate:000",
+        "shotcraft-atom:morph-from-primitive:interpolate:001",
+        "shotcraft-atom:morph-from-primitive:interpolate:002"
+      ]
+    },
+    {
+      "styleId": "multiplane",
+      "atomCount": 1,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:multiplane:interpolate:000"
+      ]
+    },
+    {
+      "styleId": "needle-sweep-selftest",
+      "atomCount": 5,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER",
+        "SPRING_IMPACT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:needle-sweep-selftest:interpolate:000",
+        "shotcraft-atom:needle-sweep-selftest:interpolate:001",
+        "shotcraft-atom:needle-sweep-selftest:interpolate:002",
+        "shotcraft-atom:needle-sweep-selftest:interpolate:003",
+        "shotcraft-atom:needle-sweep-selftest:interpolate:004"
+      ]
+    },
+    {
+      "styleId": "neon-frame-forerun",
+      "atomCount": 7,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:neon-frame-forerun:interpolate:000",
+        "shotcraft-atom:neon-frame-forerun:interpolate:001",
+        "shotcraft-atom:neon-frame-forerun:interpolate:002",
+        "shotcraft-atom:neon-frame-forerun:interpolate:003",
+        "shotcraft-atom:neon-frame-forerun:interpolate:004",
+        "shotcraft-atom:neon-frame-forerun:interpolate:005",
+        "shotcraft-atom:neon-frame-forerun:interpolate:006"
+      ]
+    },
+    {
+      "styleId": "neon-frame-orbit-drop",
+      "atomCount": 7,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "ROTATION_ORBIT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:neon-frame-orbit-drop:interpolate:000",
+        "shotcraft-atom:neon-frame-orbit-drop:interpolate:001",
+        "shotcraft-atom:neon-frame-orbit-drop:interpolate:002",
+        "shotcraft-atom:neon-frame-orbit-drop:interpolate:003",
+        "shotcraft-atom:neon-frame-orbit-drop:interpolate:004",
+        "shotcraft-atom:neon-frame-orbit-drop:interpolate:005",
+        "shotcraft-atom:neon-frame-orbit-drop:interpolate:006"
+      ]
+    },
+    {
+      "styleId": "neon-triple-marquee",
+      "atomCount": 1,
+      "capabilities": [
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:neon-triple-marquee:interpolate:000"
+      ]
+    },
+    {
+      "styleId": "odometer-digit-roll",
+      "atomCount": 5,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:odometer-digit-roll:interpolate:000",
+        "shotcraft-atom:odometer-digit-roll:interpolate:001",
+        "shotcraft-atom:odometer-digit-roll:interpolate:002",
+        "shotcraft-atom:odometer-digit-roll:interpolate:003",
+        "shotcraft-atom:odometer-digit-roll:interpolate:004"
+      ]
+    },
+    {
+      "styleId": "orb-flyline-relay",
+      "atomCount": 9,
+      "capabilities": [
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:orb-flyline-relay:interpolate:000",
+        "shotcraft-atom:orb-flyline-relay:interpolate:001",
+        "shotcraft-atom:orb-flyline-relay:interpolate:002",
+        "shotcraft-atom:orb-flyline-relay:interpolate:003",
+        "shotcraft-atom:orb-flyline-relay:interpolate:004",
+        "shotcraft-atom:orb-flyline-relay:interpolate:005",
+        "shotcraft-atom:orb-flyline-relay:interpolate:006",
+        "shotcraft-atom:orb-flyline-relay:interpolate:007",
+        "shotcraft-atom:orb-flyline-relay:interpolate:008"
+      ]
+    },
+    {
+      "styleId": "oscilloscope-stream",
+      "atomCount": 2,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:oscilloscope-stream:interpolate:000",
+        "shotcraft-atom:oscilloscope-stream:interpolate:001"
+      ]
+    },
+    {
+      "styleId": "outro-group-photo-launch",
+      "atomCount": 19,
+      "capabilities": [
+        "FOCUS_BLUR",
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:outro-group-photo-launch:interpolate:000",
+        "shotcraft-atom:outro-group-photo-launch:interpolate:001",
+        "shotcraft-atom:outro-group-photo-launch:interpolate:002",
+        "shotcraft-atom:outro-group-photo-launch:interpolate:003",
+        "shotcraft-atom:outro-group-photo-launch:interpolate:004",
+        "shotcraft-atom:outro-group-photo-launch:interpolate:005",
+        "shotcraft-atom:outro-group-photo-launch:interpolate:006",
+        "shotcraft-atom:outro-group-photo-launch:interpolate:007",
+        "shotcraft-atom:outro-group-photo-launch:interpolate:008",
+        "shotcraft-atom:outro-group-photo-launch:interpolate:009",
+        "shotcraft-atom:outro-group-photo-launch:interpolate:010",
+        "shotcraft-atom:outro-group-photo-launch:interpolate:011",
+        "shotcraft-atom:outro-group-photo-launch:interpolate:012",
+        "shotcraft-atom:outro-group-photo-launch:interpolate:013",
+        "shotcraft-atom:outro-group-photo-launch:interpolate:014",
+        "shotcraft-atom:outro-group-photo-launch:interpolate:015",
+        "shotcraft-atom:outro-group-photo-launch:interpolate:016",
+        "shotcraft-atom:outro-group-photo-launch:interpolate:017",
+        "shotcraft-atom:outro-group-photo-launch:interpolate:018"
+      ]
+    },
+    {
+      "styleId": "overhead-tabletop-drop",
+      "atomCount": 5,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:overhead-tabletop-drop:interpolate:000",
+        "shotcraft-atom:overhead-tabletop-drop:interpolate:001",
+        "shotcraft-atom:overhead-tabletop-drop:interpolate:002",
+        "shotcraft-atom:overhead-tabletop-drop:interpolate:003",
+        "shotcraft-atom:overhead-tabletop-drop:interpolate:004"
+      ]
+    },
+    {
+      "styleId": "page-waterfall-wall",
+      "atomCount": 1,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:page-waterfall-wall:interpolate:000"
+      ]
+    },
+    {
+      "styleId": "palette-theme-ripple",
+      "atomCount": 7,
+      "capabilities": [
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:palette-theme-ripple:interpolate:000",
+        "shotcraft-atom:palette-theme-ripple:interpolate:001",
+        "shotcraft-atom:palette-theme-ripple:interpolate:002",
+        "shotcraft-atom:palette-theme-ripple:interpolate:003",
+        "shotcraft-atom:palette-theme-ripple:interpolate:004",
+        "shotcraft-atom:palette-theme-ripple:interpolate:005",
+        "shotcraft-atom:palette-theme-ripple:interpolate:006"
+      ]
+    },
+    {
+      "styleId": "panel-to-canvas",
+      "atomCount": 7,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE",
+        "SPRING_IMPACT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:panel-to-canvas:interpolate:000",
+        "shotcraft-atom:panel-to-canvas:interpolate:001",
+        "shotcraft-atom:panel-to-canvas:interpolate:002",
+        "shotcraft-atom:panel-to-canvas:interpolate:003",
+        "shotcraft-atom:panel-to-canvas:interpolate:004",
+        "shotcraft-atom:panel-to-canvas:spring:005",
+        "shotcraft-atom:panel-to-canvas:spring:006"
+      ]
+    },
+    {
+      "styleId": "paparazzi-flash",
+      "atomCount": 3,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:paparazzi-flash:interpolate:000",
+        "shotcraft-atom:paparazzi-flash:interpolate:001",
+        "shotcraft-atom:paparazzi-flash:interpolate:002"
+      ]
+    },
+    {
+      "styleId": "paper-plane-messenger",
+      "atomCount": 10,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:paper-plane-messenger:interpolate:000",
+        "shotcraft-atom:paper-plane-messenger:interpolate:001",
+        "shotcraft-atom:paper-plane-messenger:interpolate:002",
+        "shotcraft-atom:paper-plane-messenger:interpolate:003",
+        "shotcraft-atom:paper-plane-messenger:interpolate:004",
+        "shotcraft-atom:paper-plane-messenger:interpolate:005",
+        "shotcraft-atom:paper-plane-messenger:interpolate:006",
+        "shotcraft-atom:paper-plane-messenger:interpolate:007",
+        "shotcraft-atom:paper-plane-messenger:interpolate:008",
+        "shotcraft-atom:paper-plane-messenger:interpolate:009"
+      ]
+    },
+    {
+      "styleId": "paper-title-card",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:paper-title-card:keyframes:000",
+        "shotcraft-atom:paper-title-card:typography-program"
+      ]
+    },
+    {
+      "styleId": "particle-sand-fill",
+      "atomCount": 2,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:particle-sand-fill:interpolate:000",
+        "shotcraft-atom:particle-sand-fill:interpolate:001"
+      ]
+    },
+    {
+      "styleId": "pill-slot-cycle",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:pill-slot-cycle:keyframes:000",
+        "shotcraft-atom:pill-slot-cycle:typography-program"
+      ]
+    },
+    {
+      "styleId": "pop-burst-confirm",
+      "atomCount": 7,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:pop-burst-confirm:interpolate:000",
+        "shotcraft-atom:pop-burst-confirm:interpolate:001",
+        "shotcraft-atom:pop-burst-confirm:interpolate:002",
+        "shotcraft-atom:pop-burst-confirm:interpolate:003",
+        "shotcraft-atom:pop-burst-confirm:interpolate:004",
+        "shotcraft-atom:pop-burst-confirm:interpolate:005",
+        "shotcraft-atom:pop-burst-confirm:interpolate:006"
+      ]
+    },
+    {
+      "styleId": "popup-book-rise",
+      "atomCount": 3,
+      "capabilities": [
+        "SPATIAL_TRANSLATE",
+        "SPRING_IMPACT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:popup-book-rise:interpolate:000",
+        "shotcraft-atom:popup-book-rise:interpolate:001",
+        "shotcraft-atom:popup-book-rise:spring:002"
+      ]
+    },
+    {
+      "styleId": "pull-back-isolation",
+      "atomCount": 5,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:pull-back-isolation:interpolate:000",
+        "shotcraft-atom:pull-back-isolation:interpolate:001",
+        "shotcraft-atom:pull-back-isolation:interpolate:002",
+        "shotcraft-atom:pull-back-isolation:interpolate:003",
+        "shotcraft-atom:pull-back-isolation:interpolate:004"
+      ]
+    },
+    {
+      "styleId": "reticle-lock-on",
+      "atomCount": 4,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:reticle-lock-on:interpolate:000",
+        "shotcraft-atom:reticle-lock-on:interpolate:001",
+        "shotcraft-atom:reticle-lock-on:interpolate:002",
+        "shotcraft-atom:reticle-lock-on:interpolate:003"
+      ]
+    },
+    {
+      "styleId": "row-embed",
+      "atomCount": 6,
+      "capabilities": [
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:row-embed:interpolate:000",
+        "shotcraft-atom:row-embed:interpolate:001",
+        "shotcraft-atom:row-embed:interpolate:002",
+        "shotcraft-atom:row-embed:interpolate:003",
+        "shotcraft-atom:row-embed:interpolate:004",
+        "shotcraft-atom:row-embed:interpolate:005"
+      ]
+    },
+    {
+      "styleId": "runway-ground-skim",
+      "atomCount": 5,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:runway-ground-skim:interpolate:000",
+        "shotcraft-atom:runway-ground-skim:interpolate:001",
+        "shotcraft-atom:runway-ground-skim:interpolate:002",
+        "shotcraft-atom:runway-ground-skim:interpolate:003",
+        "shotcraft-atom:runway-ground-skim:interpolate:004"
+      ]
+    },
+    {
+      "styleId": "sakuga-timing-shift",
+      "atomCount": 7,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE",
+        "SPRING_IMPACT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:sakuga-timing-shift:interpolate:000",
+        "shotcraft-atom:sakuga-timing-shift:interpolate:001",
+        "shotcraft-atom:sakuga-timing-shift:interpolate:002",
+        "shotcraft-atom:sakuga-timing-shift:interpolate:003",
+        "shotcraft-atom:sakuga-timing-shift:interpolate:004",
+        "shotcraft-atom:sakuga-timing-shift:interpolate:005",
+        "shotcraft-atom:sakuga-timing-shift:interpolate:006"
+      ]
+    },
+    {
+      "styleId": "score-slam",
+      "atomCount": 12,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:score-slam:interpolate:000",
+        "shotcraft-atom:score-slam:interpolate:001",
+        "shotcraft-atom:score-slam:interpolate:002",
+        "shotcraft-atom:score-slam:interpolate:003",
+        "shotcraft-atom:score-slam:interpolate:004",
+        "shotcraft-atom:score-slam:interpolate:005",
+        "shotcraft-atom:score-slam:interpolate:006",
+        "shotcraft-atom:score-slam:interpolate:007",
+        "shotcraft-atom:score-slam:interpolate:008",
+        "shotcraft-atom:score-slam:interpolate:009",
+        "shotcraft-atom:score-slam:interpolate:010",
+        "shotcraft-atom:score-slam:interpolate:011"
+      ]
+    },
+    {
+      "styleId": "scramble-decode",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:scramble-decode:keyframes:000",
+        "shotcraft-atom:scramble-decode:typography-program"
+      ]
+    },
+    {
+      "styleId": "segmented-thumb-hero",
+      "atomCount": 10,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE",
+        "SPRING_IMPACT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:segmented-thumb-hero:interpolate:000",
+        "shotcraft-atom:segmented-thumb-hero:interpolate:001",
+        "shotcraft-atom:segmented-thumb-hero:interpolate:002",
+        "shotcraft-atom:segmented-thumb-hero:interpolate:003",
+        "shotcraft-atom:segmented-thumb-hero:interpolate:004",
+        "shotcraft-atom:segmented-thumb-hero:interpolate:005",
+        "shotcraft-atom:segmented-thumb-hero:interpolate:006",
+        "shotcraft-atom:segmented-thumb-hero:interpolate:007",
+        "shotcraft-atom:segmented-thumb-hero:spring:008",
+        "shotcraft-atom:segmented-thumb-hero:spring:009"
+      ]
+    },
+    {
+      "styleId": "shared-element-morph",
+      "atomCount": 3,
+      "capabilities": [
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:shared-element-morph:interpolate:000",
+        "shotcraft-atom:shared-element-morph:interpolate:001",
+        "shotcraft-atom:shared-element-morph:interpolate:002"
+      ]
+    },
+    {
+      "styleId": "sheen-sweep",
+      "atomCount": 1,
+      "capabilities": [
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:sheen-sweep:interpolate:000"
+      ]
+    },
+    {
+      "styleId": "shot-transitions-4",
+      "atomCount": 1,
+      "capabilities": [
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:shot-transitions-4:interpolate:000"
+      ]
+    },
+    {
+      "styleId": "shot-transitions-5",
+      "atomCount": 1,
+      "capabilities": [
+        "FOCUS_BLUR"
+      ],
+      "atomIds": [
+        "shotcraft-atom:shot-transitions-5:interpolate:000"
+      ]
+    },
+    {
+      "styleId": "shot-transitions-6",
+      "atomCount": 1,
+      "capabilities": [
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:shot-transitions-6:interpolate:000"
+      ]
+    },
+    {
+      "styleId": "skeleton-reveal",
+      "atomCount": 7,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER",
+        "SPRING_IMPACT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:skeleton-reveal:interpolate:000",
+        "shotcraft-atom:skeleton-reveal:interpolate:001",
+        "shotcraft-atom:skeleton-reveal:interpolate:002",
+        "shotcraft-atom:skeleton-reveal:interpolate:003",
+        "shotcraft-atom:skeleton-reveal:interpolate:004",
+        "shotcraft-atom:skeleton-reveal:interpolate:005",
+        "shotcraft-atom:skeleton-reveal:spring:006"
+      ]
+    },
+    {
+      "styleId": "slide-spotlight-pan",
+      "atomCount": 2,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:slide-spotlight-pan:interpolate:000",
+        "shotcraft-atom:slide-spotlight-pan:interpolate:001"
+      ]
+    },
+    {
+      "styleId": "slow-push-in",
+      "atomCount": 3,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER",
+        "VERIFIED_FOCUS"
+      ],
+      "atomIds": [
+        "shotcraft-atom:slow-push-in:interpolate:000",
+        "shotcraft-atom:slow-push-in:interpolate:001",
+        "shotcraft-atom:slow-push-in:modifier"
+      ]
+    },
+    {
+      "styleId": "smash-cut",
+      "atomCount": 3,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:smash-cut:interpolate:000",
+        "shotcraft-atom:smash-cut:interpolate:001",
+        "shotcraft-atom:smash-cut:interpolate:002"
+      ]
+    },
+    {
+      "styleId": "smear-multiples",
+      "atomCount": 4,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:smear-multiples:interpolate:000",
+        "shotcraft-atom:smear-multiples:interpolate:001",
+        "shotcraft-atom:smear-multiples:interpolate:002",
+        "shotcraft-atom:smear-multiples:interpolate:003"
+      ]
+    },
+    {
+      "styleId": "spectrum-morph-ui",
+      "atomCount": 5,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:spectrum-morph-ui:interpolate:000",
+        "shotcraft-atom:spectrum-morph-ui:interpolate:001",
+        "shotcraft-atom:spectrum-morph-ui:interpolate:002",
+        "shotcraft-atom:spectrum-morph-ui:interpolate:003",
+        "shotcraft-atom:spectrum-morph-ui:interpolate:004"
+      ]
+    },
+    {
+      "styleId": "speed-ramp",
+      "atomCount": 1,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:speed-ramp:interpolate:000"
+      ]
+    },
+    {
+      "styleId": "split-flap-title",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:split-flap-title:keyframes:000",
+        "shotcraft-atom:split-flap-title:typography-program"
+      ]
+    },
+    {
+      "styleId": "split-text-stagger",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:split-text-stagger:keyframes:000",
+        "shotcraft-atom:split-text-stagger:typography-program"
+      ]
+    },
+    {
+      "styleId": "spotlight-hero-card",
+      "atomCount": 26,
+      "capabilities": [
+        "OPACITY_REVEAL",
+        "PATH_PROGRESS",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:spotlight-hero-card:interpolate:000",
+        "shotcraft-atom:spotlight-hero-card:interpolate:001",
+        "shotcraft-atom:spotlight-hero-card:interpolate:002",
+        "shotcraft-atom:spotlight-hero-card:interpolate:003",
+        "shotcraft-atom:spotlight-hero-card:interpolate:004",
+        "shotcraft-atom:spotlight-hero-card:interpolate:005",
+        "shotcraft-atom:spotlight-hero-card:interpolate:006",
+        "shotcraft-atom:spotlight-hero-card:interpolate:007",
+        "shotcraft-atom:spotlight-hero-card:interpolate:008",
+        "shotcraft-atom:spotlight-hero-card:interpolate:009",
+        "shotcraft-atom:spotlight-hero-card:interpolate:010",
+        "shotcraft-atom:spotlight-hero-card:interpolate:011",
+        "shotcraft-atom:spotlight-hero-card:interpolate:012",
+        "shotcraft-atom:spotlight-hero-card:interpolate:013",
+        "shotcraft-atom:spotlight-hero-card:interpolate:014",
+        "shotcraft-atom:spotlight-hero-card:interpolate:015",
+        "shotcraft-atom:spotlight-hero-card:interpolate:016",
+        "shotcraft-atom:spotlight-hero-card:interpolate:017",
+        "shotcraft-atom:spotlight-hero-card:interpolate:018",
+        "shotcraft-atom:spotlight-hero-card:interpolate:019",
+        "shotcraft-atom:spotlight-hero-card:interpolate:020",
+        "shotcraft-atom:spotlight-hero-card:interpolate:021",
+        "shotcraft-atom:spotlight-hero-card:interpolate:022",
+        "shotcraft-atom:spotlight-hero-card:interpolate:023",
+        "shotcraft-atom:spotlight-hero-card:interpolate:024",
+        "shotcraft-atom:spotlight-hero-card:interpolate:025"
+      ]
+    },
+    {
+      "styleId": "spotlight-sweep",
+      "atomCount": 2,
+      "capabilities": [
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:spotlight-sweep:interpolate:000",
+        "shotcraft-atom:spotlight-sweep:interpolate:001"
+      ]
+    },
+    {
+      "styleId": "steep-tilt-glide",
+      "atomCount": 5,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:steep-tilt-glide:interpolate:000",
+        "shotcraft-atom:steep-tilt-glide:interpolate:001",
+        "shotcraft-atom:steep-tilt-glide:interpolate:002",
+        "shotcraft-atom:steep-tilt-glide:interpolate:003",
+        "shotcraft-atom:steep-tilt-glide:interpolate:004"
+      ]
+    },
+    {
+      "styleId": "strobe-black-frames",
+      "atomCount": 2,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "RHYTHM_ACCENT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:strobe-black-frames:interpolate:000",
+        "shotcraft-atom:strobe-black-frames:modifier"
+      ]
+    },
+    {
+      "styleId": "stroke-segment-build",
+      "atomCount": 2,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:stroke-segment-build:interpolate:000",
+        "shotcraft-atom:stroke-segment-build:interpolate:001"
+      ]
+    },
+    {
+      "styleId": "tape-scroll-fixed-pointer",
+      "atomCount": 4,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:tape-scroll-fixed-pointer:interpolate:000",
+        "shotcraft-atom:tape-scroll-fixed-pointer:interpolate:001",
+        "shotcraft-atom:tape-scroll-fixed-pointer:interpolate:002",
+        "shotcraft-atom:tape-scroll-fixed-pointer:interpolate:003"
+      ]
+    },
+    {
+      "styleId": "terminal-typewriter",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:terminal-typewriter:keyframes:000",
+        "shotcraft-atom:terminal-typewriter:typography-program"
+      ]
+    },
+    {
+      "styleId": "text-as-mask",
+      "atomCount": 7,
+      "capabilities": [
+        "MASK_REVEAL",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:text-as-mask:interpolate:000",
+        "shotcraft-atom:text-as-mask:interpolate:001",
+        "shotcraft-atom:text-as-mask:interpolate:002",
+        "shotcraft-atom:text-as-mask:interpolate:003",
+        "shotcraft-atom:text-as-mask:interpolate:004",
+        "shotcraft-atom:text-as-mask:interpolate:005",
+        "shotcraft-atom:text-as-mask:interpolate:006"
+      ]
+    },
+    {
+      "styleId": "text-column-converge",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:text-column-converge:keyframes:000",
+        "shotcraft-atom:text-column-converge:typography-program"
+      ]
+    },
+    {
+      "styleId": "text-on-path",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:text-on-path:keyframes:000",
+        "shotcraft-atom:text-on-path:typography-program"
+      ]
+    },
+    {
+      "styleId": "theme-sweep-toggle",
+      "atomCount": 3,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:theme-sweep-toggle:interpolate:000",
+        "shotcraft-atom:theme-sweep-toggle:interpolate:001",
+        "shotcraft-atom:theme-sweep-toggle:interpolate:002"
+      ]
+    },
+    {
+      "styleId": "tilt-reveal",
+      "atomCount": 6,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:tilt-reveal:interpolate:000",
+        "shotcraft-atom:tilt-reveal:interpolate:001",
+        "shotcraft-atom:tilt-reveal:interpolate:002",
+        "shotcraft-atom:tilt-reveal:interpolate:003",
+        "shotcraft-atom:tilt-reveal:interpolate:004",
+        "shotcraft-atom:tilt-reveal:interpolate:005"
+      ]
+    },
+    {
+      "styleId": "timeline-travel",
+      "atomCount": 4,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER",
+        "SPRING_IMPACT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:timeline-travel:interpolate:000",
+        "shotcraft-atom:timeline-travel:interpolate:001",
+        "shotcraft-atom:timeline-travel:interpolate:002",
+        "shotcraft-atom:timeline-travel:spring:003"
+      ]
+    },
+    {
+      "styleId": "title-demote-to-label",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:title-demote-to-label:keyframes:000",
+        "shotcraft-atom:title-demote-to-label:typography-program"
+      ]
+    },
+    {
+      "styleId": "tracking-expand",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:tracking-expand:keyframes:000",
+        "shotcraft-atom:tracking-expand:typography-program"
+      ]
+    },
+    {
+      "styleId": "trailer-bumper",
+      "atomCount": 3,
+      "capabilities": [
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:trailer-bumper:interpolate:000",
+        "shotcraft-atom:trailer-bumper:interpolate:001",
+        "shotcraft-atom:trailer-bumper:interpolate:002"
+      ]
+    },
+    {
+      "styleId": "type-and-filter",
+      "atomCount": 13,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:type-and-filter:interpolate:000",
+        "shotcraft-atom:type-and-filter:interpolate:001",
+        "shotcraft-atom:type-and-filter:interpolate:002",
+        "shotcraft-atom:type-and-filter:interpolate:003",
+        "shotcraft-atom:type-and-filter:interpolate:004",
+        "shotcraft-atom:type-and-filter:interpolate:005",
+        "shotcraft-atom:type-and-filter:interpolate:006",
+        "shotcraft-atom:type-and-filter:interpolate:007",
+        "shotcraft-atom:type-and-filter:interpolate:008",
+        "shotcraft-atom:type-and-filter:interpolate:009",
+        "shotcraft-atom:type-and-filter:interpolate:010",
+        "shotcraft-atom:type-and-filter:interpolate:011",
+        "shotcraft-atom:type-and-filter:interpolate:012"
+      ]
+    },
+    {
+      "styleId": "ui-strip-away-outro",
+      "atomCount": 10,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE",
+        "SPRING_IMPACT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:ui-strip-away-outro:interpolate:000",
+        "shotcraft-atom:ui-strip-away-outro:interpolate:001",
+        "shotcraft-atom:ui-strip-away-outro:interpolate:002",
+        "shotcraft-atom:ui-strip-away-outro:interpolate:003",
+        "shotcraft-atom:ui-strip-away-outro:interpolate:004",
+        "shotcraft-atom:ui-strip-away-outro:interpolate:005",
+        "shotcraft-atom:ui-strip-away-outro:interpolate:006",
+        "shotcraft-atom:ui-strip-away-outro:interpolate:007",
+        "shotcraft-atom:ui-strip-away-outro:spring:008",
+        "shotcraft-atom:ui-strip-away-outro:spring:009"
+      ]
+    },
+    {
+      "styleId": "unit-dot-swarm-regroup",
+      "atomCount": 3,
+      "capabilities": [
+        "PROGRESS_DRIVER",
+        "SPRING_IMPACT"
+      ],
+      "atomIds": [
+        "shotcraft-atom:unit-dot-swarm-regroup:interpolate:000",
+        "shotcraft-atom:unit-dot-swarm-regroup:interpolate:001",
+        "shotcraft-atom:unit-dot-swarm-regroup:spring:002"
+      ]
+    },
+    {
+      "styleId": "versus-slam",
+      "atomCount": 4,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER",
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:versus-slam:interpolate:000",
+        "shotcraft-atom:versus-slam:interpolate:001",
+        "shotcraft-atom:versus-slam:interpolate:002",
+        "shotcraft-atom:versus-slam:interpolate:003"
+      ]
+    },
+    {
+      "styleId": "voice-waveform-live",
+      "atomCount": 6,
+      "capabilities": [
+        "FOCUS_SCALE",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:voice-waveform-live:interpolate:000",
+        "shotcraft-atom:voice-waveform-live:interpolate:001",
+        "shotcraft-atom:voice-waveform-live:interpolate:002",
+        "shotcraft-atom:voice-waveform-live:interpolate:003",
+        "shotcraft-atom:voice-waveform-live:interpolate:004",
+        "shotcraft-atom:voice-waveform-live:interpolate:005"
+      ]
+    },
+    {
+      "styleId": "whip-pan",
+      "atomCount": 1,
+      "capabilities": [
+        "SPATIAL_TRANSLATE"
+      ],
+      "atomIds": [
+        "shotcraft-atom:whip-pan:interpolate:000"
+      ]
+    },
+    {
+      "styleId": "wireframe-draw-on",
+      "atomCount": 3,
+      "capabilities": [
+        "OPACITY_REVEAL",
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:wireframe-draw-on:interpolate:000",
+        "shotcraft-atom:wireframe-draw-on:interpolate:001",
+        "shotcraft-atom:wireframe-draw-on:interpolate:002"
+      ]
+    },
+    {
+      "styleId": "word-relay-filmstrip",
+      "atomCount": 2,
+      "capabilities": [
+        "APPROVED_TEXT_PROGRAM",
+        "OPACITY_REVEAL"
+      ],
+      "atomIds": [
+        "shotcraft-atom:word-relay-filmstrip:keyframes:000",
+        "shotcraft-atom:word-relay-filmstrip:typography-program"
+      ]
+    },
+    {
+      "styleId": "wright-triple-cut",
+      "atomCount": 6,
+      "capabilities": [
+        "PROGRESS_DRIVER"
+      ],
+      "atomIds": [
+        "shotcraft-atom:wright-triple-cut:interpolate:000",
+        "shotcraft-atom:wright-triple-cut:interpolate:001",
+        "shotcraft-atom:wright-triple-cut:interpolate:002",
+        "shotcraft-atom:wright-triple-cut:interpolate:003",
+        "shotcraft-atom:wright-triple-cut:interpolate:004",
+        "shotcraft-atom:wright-triple-cut:interpolate:005"
+      ]
+    }
+  ]
+}

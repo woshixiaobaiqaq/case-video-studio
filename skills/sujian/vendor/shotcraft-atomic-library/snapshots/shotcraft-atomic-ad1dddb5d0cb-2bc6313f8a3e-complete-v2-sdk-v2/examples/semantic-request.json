@@ -1,0 +1,25 @@
+{
+  "shotId": "S001",
+  "atomBudget": 1,
+  "outputFormatProfileId": "memex-portrait-9x16-v1",
+  "selectionInput": {
+    "materialType": "image-sequence",
+    "semanticAction": "introduce",
+    "understandingTask": "summarize",
+    "timelineRole": "evidence",
+    "energy": "medium",
+    "sourceGeometryStatus": "VERIFIED",
+    "hasRealDestination": false,
+    "hasElementCutouts": false,
+    "hasRealStateChange": false
+  },
+  "needs": [
+    {
+      "capability": "OPACITY_REVEAL",
+      "targetLayer": "EVIDENCE",
+      "phase": "REVEAL",
+      "requiredGeometry": "CURRENT_ASSET",
+      "required": true
+    }
+  ]
+}
