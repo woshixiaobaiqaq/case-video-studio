@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:gradient-word-sweep:keyframes:000",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/gradient-word-sweep/deterministic-five-runs.json",
+      "sha256": "aea0499ca45ddcac3d5741b8a2418f0e438d23b011b412a925e5b7672eed0d98",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/gradient-word-sweep/frame-guard.json",
+      "sha256": "b88bf26e53c6d521a4fa7491bb88e03bb83a7ab2cce6a5818454051ebce1061d",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/gradient-word-sweep/gallery-motion-parity.json",
+      "sha256": "0ca53cd8eb5bc3adf6c0cb46041d6b478407aafe67b2b31578c0bf176984a75e",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/gradient-word-sweep/no-fake-content.json",
+      "sha256": "e70fd892c5dc72b8a2e56fdef69b790e392e8ff8e86549767a133ef0f19cbe48",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/gradient-word-sweep/production-2k.json",
+      "sha256": "e62da36dc138943c832c7bf5e5d9b874beea27fb1a297661cb34fac21b053626",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/gradient-word-sweep/production-720p.json",
+      "sha256": "47dc51e1424433ca7561037dacdbc344f9a946a311ce6204ac6bc20ec29c4317",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "1dcddc0bfffd08f990d71497b87433c20864d09df2e370b20d56049a99486f11",
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/gradient-word-sweep/GradientWordSweep.tsx",
+    "sha256": "36f6c2deadea09748bc3894c9d8e1960dfce42996fed370f8e193cc0dacc6799"
+  },
+  "status": "PASS",
+  "styleId": "gradient-word-sweep",
+  "trackSignatureSha256": "1dcddc0bfffd08f990d71497b87433c20864d09df2e370b20d56049a99486f11",
+  "proofHash": "fbabb7560c8635d98c83f045207c30086bce4dd535a593a4422c21aaff39fcd0"
+}

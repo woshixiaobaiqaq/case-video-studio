@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:text-column-converge:keyframes:000",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/text-column-converge/deterministic-five-runs.json",
+      "sha256": "8450638e7f79f37d655526d5263fbb6f6f9be7beddf9680869ba79b9997b7a85",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/text-column-converge/frame-guard.json",
+      "sha256": "0bad9314773484356de04beda6a6d60d9b88693dce5ea54d73bb0b673f4c976e",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/text-column-converge/gallery-motion-parity.json",
+      "sha256": "ebf2269ec07947c5278507b25b9e9354aaf2400b262e36c5e8ee3654d6f756e9",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/text-column-converge/no-fake-content.json",
+      "sha256": "30564630c1d7bd8e9da5f03a729dfcdb33fc4384e89113e46f368936df6d1397",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/text-column-converge/production-2k.json",
+      "sha256": "4edc6bfeb0ff3b38a1af809c624ba8e6d1a7036b319fdcc0d00c4a569797b388",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/text-column-converge/production-720p.json",
+      "sha256": "f106d6d1065b3660fc68acc275229fc191d384868269536f9e9982300c738885",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "e2c3e5de531b5ef8ce6378d517b4c4c9f2dcecd0db490d06c22c2342962968c8",
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/text-column-converge/TextColumnConverge.tsx",
+    "sha256": "786fbf0226ab8e8e4c38f2635a4e9a3368adcf04c0fe00195f54a018486fdf23"
+  },
+  "status": "PASS",
+  "styleId": "text-column-converge",
+  "trackSignatureSha256": "e2c3e5de531b5ef8ce6378d517b4c4c9f2dcecd0db490d06c22c2342962968c8",
+  "proofHash": "8bddd742c1a695057947ddef81c06e5f5f719ba45e1c000764984e1d8d67db27"
+}

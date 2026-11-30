@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:popup-book-rise:interpolate:000",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/collection-choreography/production-evidence-proof-report.json",
+      "sha256": "b05ab0b8439c6fe1a497538a23e719fa9ebcff4f4311ca2aa5aad9420c27c50e",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/collection-choreography/production-evidence-proof-report.json",
+      "sha256": "b05ab0b8439c6fe1a497538a23e719fa9ebcff4f4311ca2aa5aad9420c27c50e",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/collection-choreography/gallery-parity/popup-book-rise/parity-receipt.json",
+      "sha256": "64a4a39bac34c4ab2a8856d0f7d44621df9889a2d4e35decd1c708a695b5f7e7",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/collection-choreography/production-evidence-proof-report.json",
+      "sha256": "b05ab0b8439c6fe1a497538a23e719fa9ebcff4f4311ca2aa5aad9420c27c50e",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/collection-choreography/proofs-latest/2k/collection-choreography.mp4",
+      "sha256": "61c418d5852d8e9b68c9cbd6c0796a33802b38c4deba64842c1679fd3bf7b1b4",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/collection-choreography/proofs-latest/720p/collection-choreography.mp4",
+      "sha256": "485aef2210c5ffb569ce6d298576cb733bb85943902f808d9a8a9e670fb5c080",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "a7d0b957fcfd2b34d17af76bb49c58a1691b9bc4481cdedef4161cb4ce8aeda7",
+  "rendererAdapter": "ShotcraftCollectionAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/ui-entrance/paper-craft-moves/PopupBookRise.tsx",
+    "sha256": "f1baa230ff76c80de5a60ed52e7c667b7f24acca0ac5971c7ed90a8da3cbbf11"
+  },
+  "status": "PASS",
+  "styleId": "popup-book-rise",
+  "trackSignatureSha256": "a7d0b957fcfd2b34d17af76bb49c58a1691b9bc4481cdedef4161cb4ce8aeda7",
+  "proofHash": "3cb560c3884271e15b87964e9c3ebb0a8ba742510dffdf95b1eef008e4b7fb93"
+}

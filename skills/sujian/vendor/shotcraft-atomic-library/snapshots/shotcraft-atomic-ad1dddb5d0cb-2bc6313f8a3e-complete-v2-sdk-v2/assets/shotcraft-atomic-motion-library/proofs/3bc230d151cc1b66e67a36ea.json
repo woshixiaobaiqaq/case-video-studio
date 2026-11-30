@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:bullet-time-freeze-orbit:interpolate:004",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/camera-scroll/production-evidence-proof-report.json",
+      "sha256": "0c28613d0a912a584d5e7ec34449cf0b6064de0e0df4e76e80f4bc3b574a4749",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/camera-scroll/production-evidence-proof-report.json",
+      "sha256": "0c28613d0a912a584d5e7ec34449cf0b6064de0e0df4e76e80f4bc3b574a4749",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/camera-scroll/gallery-parity/bullet-time-freeze-orbit/parity-receipt.json",
+      "sha256": "fc6d67962558baa69281e20985118e2aacd87858c594e019391702992702d73a",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/camera-scroll/production-evidence-proof-report.json",
+      "sha256": "0c28613d0a912a584d5e7ec34449cf0b6064de0e0df4e76e80f4bc3b574a4749",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/camera-scroll/proofs-latest/2k/camera-scroll.mp4",
+      "sha256": "7a4abaa225bcb68078b7b764d73fc92421b0990838fab77a7fdd33122158285d",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/camera-scroll/proofs-latest/720p/camera-scroll.mp4",
+      "sha256": "cedf928aa285574105c011c8f1f0df1b13ad35ce1d93ffd2247ea30c0dd6ab33",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "148fbf5594570a84746e7bc7bbab2b0f2fff95208774033e88500ed6a5ea044c",
+  "rendererAdapter": "ShotcraftFullFrameCameraAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/BulletTimeFreezeOrbit.tsx",
+    "sha256": "975f02697f579905a6d83461727f7e258f285fa4738d783ac96b3e6f997413bb"
+  },
+  "status": "PASS",
+  "styleId": "bullet-time-freeze-orbit",
+  "trackSignatureSha256": "148fbf5594570a84746e7bc7bbab2b0f2fff95208774033e88500ed6a5ea044c",
+  "proofHash": "e3c01e7f686ef72e4894570d93b8b1b294a5e3c4c193bc529add654dcbab938f"
+}

@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:flyline-arc:interpolate:003",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/anchored-accent/production-evidence-proof-report.json",
+      "sha256": "79dbed79ed7356c890928a43cabe9ef6bcc531c227582356fc4689e3ac455486",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/anchored-accent/production-evidence-proof-report.json",
+      "sha256": "79dbed79ed7356c890928a43cabe9ef6bcc531c227582356fc4689e3ac455486",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/anchored-accent/gallery-parity/flyline-arc/parity-receipt.json",
+      "sha256": "6832d6310c8cd42cf8be7c4a804a6049c9a208c73690754d9391b20e1dfebb01",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/anchored-accent/production-evidence-proof-report.json",
+      "sha256": "79dbed79ed7356c890928a43cabe9ef6bcc531c227582356fc4689e3ac455486",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/anchored-accent/proofs/2k/anchored-accent.mp4",
+      "sha256": "78097c134a2a52c33420c909687c06b551e9ee395b6a5e50d8d05e56335dc847",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/anchored-accent/proofs/720p/anchored-accent.mp4",
+      "sha256": "5dc4897178d4f29fe80ee5befaac32ab0fe216c585d2ea63b5443039b1d1d3ca",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "c2b95b8cc21aaf864305947199b5a2365029f99da60487c9128542f0e7271466",
+  "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/FlylineArc.tsx",
+    "sha256": "0cfd5ed9b3c6e57734d5bd81dec3c78594ed22b44c05d2e77b83cb6693ca685b"
+  },
+  "status": "PASS",
+  "styleId": "flyline-arc",
+  "trackSignatureSha256": "c2b95b8cc21aaf864305947199b5a2365029f99da60487c9128542f0e7271466",
+  "proofHash": "d3625b2dcbe4d7251c6925216f673f2540d077f7687a644967636021f8b172aa"
+}

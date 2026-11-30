@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:spotlight-hero-card:interpolate:022",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/element-focus/production-evidence-proof-report.json",
+      "sha256": "351cd1cc3e800aa67745af74c3087dad8f20af90456c61ca45ea6489a889b80f",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/element-focus/production-evidence-proof-report.json",
+      "sha256": "351cd1cc3e800aa67745af74c3087dad8f20af90456c61ca45ea6489a889b80f",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/element-focus/gallery-parity/spotlight-hero-card/parity-receipt.json",
+      "sha256": "26da56a30a6175ae54af16228af147d265255f0a81bfad5c2dfa24b92387b687",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/element-focus/production-evidence-proof-report.json",
+      "sha256": "351cd1cc3e800aa67745af74c3087dad8f20af90456c61ca45ea6489a889b80f",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/element-focus/proofs-latest/2k/element-focus.mp4",
+      "sha256": "37231fd37a6fbfaca97a6f49122c03915450a907fe46ef57ea3d659bd851b134",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/element-focus/proofs-latest/720p/element-focus.mp4",
+      "sha256": "64f5362c5622d0af266a27ef341689289971740459b6d2e7e2f42c6b3dd7f1aa",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "5ae92f0a4b563105558233293ffa893ee335a7509e67ba55996211a4a59a4355",
+  "rendererAdapter": "ShotcraftElementFocusAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneOpen.tsx",
+    "sha256": "a627d004280debdbb73c30e885591f05445a8ba6d08d7d6b5fbfa03ab4c7a9e8"
+  },
+  "status": "PASS",
+  "styleId": "spotlight-hero-card",
+  "trackSignatureSha256": "5ae92f0a4b563105558233293ffa893ee335a7509e67ba55996211a4a59a4355",
+  "proofHash": "46d3c8e6dab1ba0383e833271b05d8da50c2a4b0bda5da15dc9235bf5560f488"
+}

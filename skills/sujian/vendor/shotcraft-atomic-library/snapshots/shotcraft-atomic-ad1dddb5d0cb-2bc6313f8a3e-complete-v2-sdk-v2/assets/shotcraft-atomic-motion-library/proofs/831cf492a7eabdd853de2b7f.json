@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:title-demote-to-label:typography-program",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/title-demote-to-label/deterministic-five-runs.json",
+      "sha256": "23195d63a1968ddf944a9a5d3d58cb7388c64db68bd5a91f26d4b4660636268b",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/title-demote-to-label/frame-guard.json",
+      "sha256": "7fdcd32f395d79fdf1332182e775f51403f9dd9825a4edb189ca2b83ec40f62f",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/title-demote-to-label/gallery-motion-parity.json",
+      "sha256": "d2da9436020fd4617f2a29815842f4e48aa3dc311b288fb67e512530eff1af7d",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/title-demote-to-label/no-fake-content.json",
+      "sha256": "5146594f37d39df0f135ca0e8664a808bf242212c009509d2e871ff586bc7f69",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/title-demote-to-label/production-2k.json",
+      "sha256": "2e8fafbc9eee6378b387901fbd9f58b23b87d507996ac2b1cc808ccd64815f56",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/title-demote-to-label/production-720p.json",
+      "sha256": "8bab6b1759349d67ffa6a2b4306d009b8f9d27ee122479f4f970f7cf7fc82d25",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "7101d7540d1387d30b912681d29368644181773c4990575aa4ef1c126ea36235",
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx",
+    "sha256": "ffcfee81a30bfef2ad6b579710824e0ea6086dd5dc644a42f760987011ea0b97"
+  },
+  "status": "PASS",
+  "styleId": "title-demote-to-label",
+  "trackSignatureSha256": "7101d7540d1387d30b912681d29368644181773c4990575aa4ef1c126ea36235",
+  "proofHash": "ad4105f79eab38fb053799d740776fb86dd79a3ef24917ac3f0977420f1b45c6"
+}

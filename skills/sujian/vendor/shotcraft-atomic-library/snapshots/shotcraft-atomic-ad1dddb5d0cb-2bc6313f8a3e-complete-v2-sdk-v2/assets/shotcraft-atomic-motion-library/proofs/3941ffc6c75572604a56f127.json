@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:axis-rescale-shock:interpolate:002",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/data-charts/production-evidence-proof-report.json",
+      "sha256": "844b709f5853bce11e89180eb275d86b1612fc2f866c3b6b48db684a499a0b42",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/data-charts/production-evidence-proof-report.json",
+      "sha256": "844b709f5853bce11e89180eb275d86b1612fc2f866c3b6b48db684a499a0b42",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/data-charts/gallery-parity/axis-rescale-shock/parity-receipt.json",
+      "sha256": "715fcdf2295bc5564e6d261b9f047b6d44b2f90913ca5b14cba36b8fed8a080d",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/data-charts/production-evidence-proof-report.json",
+      "sha256": "844b709f5853bce11e89180eb275d86b1612fc2f866c3b6b48db684a499a0b42",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/data-charts/proofs-latest/2k/data-charts.mp4",
+      "sha256": "c8c9c1549d1ab9a0f68e2b1ff0c580a6c769e33645895fa59c1dbe38f80a768d",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/data-charts/proofs-latest/720p/data-charts.mp4",
+      "sha256": "a981421fd5415906915d9aa72458f232ceca7cdaba04d3a0c6f8db24e7d6f4b7",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "d275a1468cefb3c381aafb93a12afe625e1f9ffba821b57e06a8f6030a5a1589",
+  "rendererAdapter": "ShotcraftDataChartAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+    "sha256": "13ad5232884e4ad2a3439c4949f7237136ef98d98de17efd7fd261852ebb7313"
+  },
+  "status": "PASS",
+  "styleId": "axis-rescale-shock",
+  "trackSignatureSha256": "d275a1468cefb3c381aafb93a12afe625e1f9ffba821b57e06a8f6030a5a1589",
+  "proofHash": "8515678311400e476e08536dcdc85392fdb34902872879cb8bc864d195fee5ee"
+}

@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:scramble-decode:keyframes:000",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/scramble-decode/deterministic-five-runs.json",
+      "sha256": "63e2bd270e839a0415541b0b5470aef33feca67567221c21c635753e940857c9",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/scramble-decode/frame-guard.json",
+      "sha256": "89e40790573dcbce7076f8969b15bf92681fce27d7a056fc6520ca09d0b87cd2",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/scramble-decode/gallery-motion-parity.json",
+      "sha256": "edc6bb07c95c20cb8b0044c8dddd75d80bdcd2bf2d9d62218ebd397fa602bdcf",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/scramble-decode/no-fake-content.json",
+      "sha256": "fb72dbaa885e109e897732cf3010319bd088230daa4bc5dc1cae2a810277e390",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/scramble-decode/production-2k.json",
+      "sha256": "e331994ad477d92c2a8f1355b917bc433b2f80277732cce63001abda6360310a",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/scramble-decode/production-720p.json",
+      "sha256": "73f753c2253c496ab363a9d2ce094c118b207b24d58771dc8c2daa65f87be383",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "c1f9db96fac110af4faf6593503d59261e5ab8df1d0cf7f7f8ccb03eff9056a7",
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/ScrambleDecode.tsx",
+    "sha256": "73a045306c38a5fd2b08bf505bf0226a25c3bb520bb77d5e9158d9a2c49660eb"
+  },
+  "status": "PASS",
+  "styleId": "scramble-decode",
+  "trackSignatureSha256": "c1f9db96fac110af4faf6593503d59261e5ab8df1d0cf7f7f8ccb03eff9056a7",
+  "proofHash": "784903201d73b771fd5f3ae66471b36acd82f235687675c66c7bc221b4f3b9b6"
+}

@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:whip-pan:interpolate:000",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/source-clones/production-evidence-proof-report.json",
+      "sha256": "b16dbf3703e3766609fc49e0a52452c1c6df02e15c2c10082227a1e0c0f01656",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/source-clones/production-evidence-proof-report.json",
+      "sha256": "b16dbf3703e3766609fc49e0a52452c1c6df02e15c2c10082227a1e0c0f01656",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/source-clones/gallery-parity/whip-pan/parity-receipt.json",
+      "sha256": "a8e58de4a166ab77168788f759cc273833c7281aae9ccc5c3da31aada3ed9acd",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/source-clones/production-evidence-proof-report.json",
+      "sha256": "b16dbf3703e3766609fc49e0a52452c1c6df02e15c2c10082227a1e0c0f01656",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/source-clones/proofs-latest/2k/source-clones.mp4",
+      "sha256": "a075372cb3774dfd6279920e947a35a6c99b9fc773a78e9f26f5e2d381663829",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/source-clones/proofs-latest/720p/source-clones.mp4",
+      "sha256": "af9342bd8c0a1967cc74331b80e693cf46253a920b2965edb441962c6139ebc9",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "caf9f3e77e40aa08e4f997c47db7c3a1e5bb18c7bc94bd417a3aadad74f48e62",
+  "rendererAdapter": "ShotcraftScenePairTransitionAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/transition/shot-transitions/WhipPanReal.tsx",
+    "sha256": "eda7132e8c2e142be87995b50a30e48c60c925872a9047c6bb8f54a8406be37f"
+  },
+  "status": "PASS",
+  "styleId": "whip-pan",
+  "trackSignatureSha256": "caf9f3e77e40aa08e4f997c47db7c3a1e5bb18c7bc94bd417a3aadad74f48e62",
+  "proofHash": "13dbfda40a035a88b8e3e44a494d25e063a8a73b3de37030827457e9488884b3"
+}

@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:beat-cut-accelerando:interpolate:000",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/source-clones-batch3/production-evidence-proof-report.json",
+      "sha256": "19b5da75ce2aa5f9d7ad7aa10af51ade0014af8e46e41bd7ca7bd515d8934dad",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/source-clones-batch3/production-evidence-proof-report.json",
+      "sha256": "19b5da75ce2aa5f9d7ad7aa10af51ade0014af8e46e41bd7ca7bd515d8934dad",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/source-clones-batch3/gallery-parity/beat-cut-accelerando/parity-receipt.json",
+      "sha256": "9a7112f17d51bd4429f77c582f953223f1c0f2fd6c0f19f613172533567d75ce",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/source-clones-batch3/production-evidence-proof-report.json",
+      "sha256": "19b5da75ce2aa5f9d7ad7aa10af51ade0014af8e46e41bd7ca7bd515d8934dad",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/source-clones-batch3/proofs-latest/2k/source-clones-batch3.mp4",
+      "sha256": "11170c96af64ee6bc09baf012eef535ffe70fde1b64ff6c175ce19d557f97961",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/source-clones-batch3/proofs-latest/720p/source-clones-batch3.mp4",
+      "sha256": "d5d29ac54bdee3635535a4f88c43109e5416438d863ceb49fd4307333e961d7c",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "7d427bfd4783844f44b9a4bce8502a311aa23dd78569b11568dd8817623ca5c3",
+  "rendererAdapter": "ShotcraftEditRhythmAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/rhythm/beat-cut-moves/BeatCutAccelerando.tsx",
+    "sha256": "e84aa85acb422b851c1a65182538a6e23501878a0d64f143a611174832a25b1b"
+  },
+  "status": "PASS",
+  "styleId": "beat-cut-accelerando",
+  "trackSignatureSha256": "7d427bfd4783844f44b9a4bce8502a311aa23dd78569b11568dd8817623ca5c3",
+  "proofHash": "f4d5b7729ace80b707a38110ec56ca6fbdac9c0ef6e5f2b68e1bf060ce95c95a"
+}

@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:spotlight-sweep:interpolate:000",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/anchored-accent/production-evidence-proof-report.json",
+      "sha256": "79dbed79ed7356c890928a43cabe9ef6bcc531c227582356fc4689e3ac455486",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/anchored-accent/production-evidence-proof-report.json",
+      "sha256": "79dbed79ed7356c890928a43cabe9ef6bcc531c227582356fc4689e3ac455486",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/anchored-accent/gallery-parity/spotlight-sweep/parity-receipt.json",
+      "sha256": "af91145cb025af89807fb998ef6e4a1f92c9a787b675c53031f6eab8e7fe9874",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/anchored-accent/production-evidence-proof-report.json",
+      "sha256": "79dbed79ed7356c890928a43cabe9ef6bcc531c227582356fc4689e3ac455486",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/anchored-accent/proofs/2k/anchored-accent.mp4",
+      "sha256": "78097c134a2a52c33420c909687c06b551e9ee395b6a5e50d8d05e56335dc847",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/anchored-accent/proofs/720p/anchored-accent.mp4",
+      "sha256": "5dc4897178d4f29fe80ee5befaac32ab0fe216c585d2ea63b5443039b1d1d3ca",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "8e4f6641a45661db5508e2f1dee34ec633b6022084d12bb6f6ff96b693f6620f",
+  "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/SpotlightSweepReveal.tsx",
+    "sha256": "2abd85f00e8221f6a6b67c89d0be24fea3dc661a1f00d68e3dc954567cb4b438"
+  },
+  "status": "PASS",
+  "styleId": "spotlight-sweep",
+  "trackSignatureSha256": "8e4f6641a45661db5508e2f1dee34ec633b6022084d12bb6f6ff96b693f6620f",
+  "proofHash": "8a55b5a339b7ad3f3d6e28785fea2318ffc6d4598401bf9017ecb03f50a74f54"
+}

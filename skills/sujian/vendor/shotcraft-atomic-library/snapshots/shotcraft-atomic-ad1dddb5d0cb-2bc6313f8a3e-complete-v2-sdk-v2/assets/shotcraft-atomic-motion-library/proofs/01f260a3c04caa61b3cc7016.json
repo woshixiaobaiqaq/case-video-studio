@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:steep-tilt-glide:interpolate:001",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/element-focus/production-evidence-proof-report.json",
+      "sha256": "351cd1cc3e800aa67745af74c3087dad8f20af90456c61ca45ea6489a889b80f",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/element-focus/production-evidence-proof-report.json",
+      "sha256": "351cd1cc3e800aa67745af74c3087dad8f20af90456c61ca45ea6489a889b80f",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/element-focus/gallery-parity/steep-tilt-glide/parity-receipt.json",
+      "sha256": "d6829fb5c3bc76493d7c06852568d63d3f889142fd2ac104991437f7b52b8880",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/element-focus/production-evidence-proof-report.json",
+      "sha256": "351cd1cc3e800aa67745af74c3087dad8f20af90456c61ca45ea6489a889b80f",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/element-focus/proofs-latest/2k/element-focus.mp4",
+      "sha256": "37231fd37a6fbfaca97a6f49122c03915450a907fe46ef57ea3d659bd851b134",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/element-focus/proofs-latest/720p/element-focus.mp4",
+      "sha256": "64f5362c5622d0af266a27ef341689289971740459b6d2e7e2f42c6b3dd7f1aa",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "aaaf6a88c9fe5f80f9d53f6439880eb781cb0417cad423902c151ae41fd60dc5",
+  "rendererAdapter": "ShotcraftElementFocusAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/camera/steep-tilt-glide/SteepTiltGlide.tsx",
+    "sha256": "ece059a0013c134effc1b3dbb9f8bc2d083eb40093fb3ed8164393a9d6cd0da6"
+  },
+  "status": "PASS",
+  "styleId": "steep-tilt-glide",
+  "trackSignatureSha256": "aaaf6a88c9fe5f80f9d53f6439880eb781cb0417cad423902c151ae41fd60dc5",
+  "proofHash": "e83aa109ece0bc675f5daac606104289836a670a4d837480e24815acf4330d03"
+}

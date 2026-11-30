@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:word-relay-filmstrip:keyframes:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "approved-text.opacity",
+        "column": null,
+        "driverKind": "KEYFRAMES",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx",
+        "sourceSha256": "683f51fb630b93d1dddc4918e8a9e3d694e509f420df1645936590ce8e551f5a",
+        "trackSignatureSha256": "1ff6325db51d3a131e04ef7100670c61d9c1edbd573f8803a3cf929d1318e2d0"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6a16a56651fe3906379c68c8a62e3b8d6ad2793afa7120fb2c53a8169079ab1d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "1ff6325db51d3a131e04ef7100670c61d9c1edbd573f8803a3cf929d1318e2d0",
+        "parametersJson": "{\"driver\":{\"damping\":null,\"kind\":\"KEYFRAMES\",\"mass\":null,\"stiffness\":null},\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":149,\"value\":1}],\"property\":\"opacity\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/word-relay-filmstrip.json",
+          "sha256": "db5049cb71f5d1bc043b739916a9308cf7fa34b40f6ac21f4f81d66ac3205b01"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/word-relay-filmstrip.mp4",
+          "sha256": "c61d45abbbf87db91903ee3153974f963f8e3db3ff5e371867959480ed369b3d"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/2300394c1a2ac9982692cf77.json",
+          "sha256": "b9e448e40fead42f5a22730dc5d6edc4aeed511413bae12b1f6ac9b7f9ed33ad"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "low"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx",
+          "sha256": "683f51fb630b93d1dddc4918e8a9e3d694e509f420df1645936590ce8e551f5a"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:word-relay-filmstrip:typography-program",
+      "capability": "APPROVED_TEXT_PROGRAM",
+      "codeRef": {
+        "binding": "word-relay-filmstrip",
+        "column": null,
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx",
+        "sourceSha256": "683f51fb630b93d1dddc4918e8a9e3d694e509f420df1645936590ce8e551f5a",
+        "trackSignatureSha256": "33004553eaefa4b474de417ffc53a75a0a67e9668ceb484945ce4b5bb4d8e32f"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "HOLD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "executorKind": "TEXT_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "APPROVED_TEXT_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableTextHost",
+        "programHash": "75b40ac68885046758544757b2c3d5c6c448679583eb5fd6587423f9ce505dbb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "text.program",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableTextHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "33004553eaefa4b474de417ffc53a75a0a67e9668ceb484945ce4b5bb4d8e32f",
+        "parametersJson": "{\"alternateContentField\":null,\"contentField\":\"APPROVED_TEXT\",\"kind\":\"SOURCE_LOCKED_TYPOGRAPHY_V1\",\"parameters\":[{\"name\":\"cardGap\",\"value\":105},{\"name\":\"cardHeight\",\"value\":530},{\"name\":\"cardTop\",\"value\":275},{\"name\":\"cardWidth\",\"value\":940},{\"name\":\"cardX\",\"value\":106},{\"name\":\"deterministicSeed\",\"value\":20260718},{\"name\":\"entryStartFrame\",\"value\":0},{\"name\":\"filmstripStepPx\",\"value\":635},{\"name\":\"incomingDelayFrames\",\"value\":7},{\"name\":\"motionPeakFrame\",\"value\":62},{\"name\":\"outgoingFadeFrames\",\"value\":8},{\"name\":\"proofFontSize\",\"value\":96},{\"name\":\"readableHoldFrame\",\"value\":124},{\"name\":\"requiredRelayWordCount\",\"value\":4},{\"name\":\"settleFrame\",\"value\":124},{\"name\":\"staggerFrames\",\"value\":0},{\"name\":\"switchDurationFrames\",\"value\":16},{\"name\":\"switchFramesCsv\",\"value\":\"14,62,108\"},{\"name\":\"wordRight\",\"value\":210},{\"name\":\"wordTop\",\"value\":402}],\"programId\":\"word-relay-filmstrip\",\"sourceExpressionRefs\":[{\"sha256\":\"683f51fb630b93d1dddc4918e8a9e3d694e509f420df1645936590ce8e551f5a\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx\"},{\"sha256\":\"0f278c1f157d9176360fc54c4bc772f60084c8c0d153f366b86533978af9fe95\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx#12672:12706\"},{\"sha256\":\"533067b0be72351f2cdfb08b11c67a74127d41334952e4a4f751a5f7fd2c8d08\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx#14488:14497\"},{\"sha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx#range:0\"},{\"sha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx#range:1\"},{\"sha256\":\"043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx#range:s\"},{\"sha256\":\"796ead3e9c6816377c5749368bbf1a3019bd9e5acc4cd2504909f1922e4d3ca8\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx#range:s + SW_DUR\"},{\"sha256\":\"f43a4c8cbc9baac7d197b54714e5b535c53b220ee8e20af7f2b3cc224d80ede3\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx#range:sIn\"},{\"sha256\":\"1c992ccbc322c2ae360546f8a6d65c8957f037e61a2060832284cc6857017463\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx#range:sIn + 12\"},{\"sha256\":\"13ef69113b46aa2b3bbf5af3632e54be16889346ebcaa8a8cebb7abcf4fd22f1\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx#range:sIn + 7\"},{\"sha256\":\"241d9d541db72f0f2b81fc40a35fc5c5a88fe3ce96d9efaa63278d8bbbb193e9\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx#range:sIn + SW_DUR\"},{\"sha256\":\"ec561a676a9a5d348446848ed68e364fc54012d5c312f528d4b9ac11af47eed0\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx#range:sOut\"},{\"sha256\":\"7cdf0ab8c10ba8713e20a8d6f230c927f4efb7e2e4dd9b8c74cc1bd39179fa1f\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx#range:sOut - 14\"},{\"sha256\":\"138eced04f6ca0761464a3565138ecbad7749bdfbc54d1a3d325ef1de26b8f1d\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx#range:sOut - 2\"},{\"sha256\":\"f9ad12dcc7ee260841eff7e14ab05fa8a1688ec803b70dc75a751f996bc3c54a\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx#range:sOut + 8\"}]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/word-relay-filmstrip.json",
+          "sha256": "db5049cb71f5d1bc043b739916a9308cf7fa34b40f6ac21f4f81d66ac3205b01"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/word-relay-filmstrip.mp4",
+          "sha256": "c61d45abbbf87db91903ee3153974f963f8e3db3ff5e371867959480ed369b3d"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/69fc2afb2bdf14df0f5def1b.json",
+          "sha256": "aedcdc5ba0b00fa89fde95eeac3e3aaffd0c55342511fcf8b1aff400fafe8802"
+        }
+      ],
+      "propertyDomains": [
+        "text.registered-program"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "low"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx",
+          "sha256": "683f51fb630b93d1dddc4918e8a9e3d694e509f420df1645936590ce8e551f5a"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "word-relay-filmstrip",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "word-relay-filmstrip",
+  "effectHash": "181f4d0234ac6444490a43cd6df75838c8707767cb811fe1f8248ca9254790b6"
+}

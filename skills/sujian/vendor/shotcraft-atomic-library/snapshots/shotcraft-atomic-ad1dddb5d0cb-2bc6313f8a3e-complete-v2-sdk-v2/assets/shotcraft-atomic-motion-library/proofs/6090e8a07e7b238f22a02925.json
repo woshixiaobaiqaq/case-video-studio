@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:card-flip-reveal:interpolate:001",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/source-clones-batch3/production-evidence-proof-report.json",
+      "sha256": "19b5da75ce2aa5f9d7ad7aa10af51ade0014af8e46e41bd7ca7bd515d8934dad",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/source-clones-batch3/production-evidence-proof-report.json",
+      "sha256": "19b5da75ce2aa5f9d7ad7aa10af51ade0014af8e46e41bd7ca7bd515d8934dad",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/source-clones-batch3/gallery-parity/card-flip-reveal/parity-receipt.json",
+      "sha256": "4ea8c18a1cb3c36bdb7d31cef8087d8546782caeae87d8ecf4585147533167a6",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/source-clones-batch3/production-evidence-proof-report.json",
+      "sha256": "19b5da75ce2aa5f9d7ad7aa10af51ade0014af8e46e41bd7ca7bd515d8934dad",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/source-clones-batch3/proofs-latest/2k/source-clones-batch3.mp4",
+      "sha256": "11170c96af64ee6bc09baf012eef535ffe70fde1b64ff6c175ce19d557f97961",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/source-clones-batch3/proofs-latest/720p/source-clones-batch3.mp4",
+      "sha256": "d5d29ac54bdee3635535a4f88c43109e5416438d863ceb49fd4307333e961d7c",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "8547651bb7b2ad319fd313be5f9b95d15c4fb387a9e84b9b8cc9b17a73363a62",
+  "rendererAdapter": "ShotcraftScenePairTransitionAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/transition/card-flip-reveal/CardFlipReveal.tsx",
+    "sha256": "fcce7bee9de5a7e6ce1ac74d4a122c0b2147c1c2b3da4db0f5c92103d6e084b9"
+  },
+  "status": "PASS",
+  "styleId": "card-flip-reveal",
+  "trackSignatureSha256": "8547651bb7b2ad319fd313be5f9b95d15c4fb387a9e84b9b8cc9b17a73363a62",
+  "proofHash": "cb46ba7e7970de7ba950934d7cf8ab7cfaaee5603f57846ef77ba359151a0c0a"
+}

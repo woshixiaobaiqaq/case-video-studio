@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:brand-ink-open:interpolate:000",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/brand-reveal/production-evidence-proof-report.json",
+      "sha256": "cce1a0fcf51f5a4481fb90b0fa3c7240aaff55b9c003e2ec9a41e68aab7aa602",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/brand-reveal/production-evidence-proof-report.json",
+      "sha256": "cce1a0fcf51f5a4481fb90b0fa3c7240aaff55b9c003e2ec9a41e68aab7aa602",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/brand-reveal/gallery-parity/brand-ink-open/parity-receipt.json",
+      "sha256": "659a74a01ea429d86ad10be39d9285b3296b48fbaa2d69f51a008cc33b43d25a",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/brand-reveal/production-evidence-proof-report.json",
+      "sha256": "cce1a0fcf51f5a4481fb90b0fa3c7240aaff55b9c003e2ec9a41e68aab7aa602",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/brand-reveal/proofs/2k/brand-reveal.mp4",
+      "sha256": "40856767a095adefcd6b98b192359098caac6215dbe34e97d6b7cf6ff7a82dd4",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/brand-reveal/proofs/720p/brand-reveal.mp4",
+      "sha256": "e593950d9c9d419f1318fee1303e3050ad96c8308362ae9713891ea9ed0c388c",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "e85b3d1afafe8d54fa3070128b1bad964e5a0975fef8627b09e429d4ad5d54e9",
+  "rendererAdapter": "ShotcraftBrandRevealAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneOpen.tsx",
+    "sha256": "a627d004280debdbb73c30e885591f05445a8ba6d08d7d6b5fbfa03ab4c7a9e8"
+  },
+  "status": "PASS",
+  "styleId": "brand-ink-open",
+  "trackSignatureSha256": "e85b3d1afafe8d54fa3070128b1bad964e5a0975fef8627b09e429d4ad5d54e9",
+  "proofHash": "d2041fcadaacfb05be66173413d6b7626214adeac30eddcbc36056c8a02c2463"
+}

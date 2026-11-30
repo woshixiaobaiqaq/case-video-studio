@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:text-on-path:typography-program",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/text-on-path/deterministic-five-runs.json",
+      "sha256": "ee2eee71759009fedc029a95171fa3fae70fef788aa673bda6752768303f0b60",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/text-on-path/frame-guard.json",
+      "sha256": "f67ac48f7268b4bac5237214cf845ce9e5f3733db369319e4f0b0df43d65a85a",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/text-on-path/gallery-motion-parity.json",
+      "sha256": "d2c4f8d44b12424319fc3b03680ee5dd45046049f00dd6c7e477b31ed6ed2d47",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/text-on-path/no-fake-content.json",
+      "sha256": "33fb348559b408a2f05b4116e0f12ab779144d2a02978e2d35ad840dfe82f0e0",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/text-on-path/production-2k.json",
+      "sha256": "ce998c2214b3f0d1aff21aacb62a6953d6839d2b0fb6c9706219a6998031f888",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/text-on-path/production-720p.json",
+      "sha256": "a0d50b82660d5471bce674a701b290a565cbcce1ea635e7aaa3fe84ec4c1eecd",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "b94bc70185762b461f60c763778634df105b7f7f56dddf09e3d856e36ac837aa",
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TextOnPath.tsx",
+    "sha256": "98f06f0adb9cd5a479fe2a55ac16f1f589bfae707f29163454e7da71dbc8618b"
+  },
+  "status": "PASS",
+  "styleId": "text-on-path",
+  "trackSignatureSha256": "b94bc70185762b461f60c763778634df105b7f7f56dddf09e3d856e36ac837aa",
+  "proofHash": "878a3c6f3ef594029a215be160d95f1a7496d713acd0e224c528fc0df1d97051"
+}

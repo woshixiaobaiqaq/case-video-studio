@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:tape-scroll-fixed-pointer:interpolate:000",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/numeric/production-evidence-proof-report.json",
+      "sha256": "a860e7037f93634a3b5513886b43c5456eca501ac3a02c3f468a5ec358e3edee",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/numeric/production-evidence-proof-report.json",
+      "sha256": "a860e7037f93634a3b5513886b43c5456eca501ac3a02c3f468a5ec358e3edee",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/numeric/gallery-parity/tape-scroll-fixed-pointer/parity-receipt.json",
+      "sha256": "a490611cea2ed889a9fff28ba248f3d75ef7b586d165d084374acee592caf686",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/numeric/production-evidence-proof-report.json",
+      "sha256": "a860e7037f93634a3b5513886b43c5456eca501ac3a02c3f468a5ec358e3edee",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/numeric/proofs-latest/2k/numeric.mp4",
+      "sha256": "54c8a76e84013a86444ac676ddc6d5e20c8315c193c1f4e8e7d5a81d62732bbb",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/numeric/proofs-latest/720p/numeric.mp4",
+      "sha256": "74d1ec36958148525af754a3c218cfb6bbe613e08c3054873cf5ddf8f9e4f2cf",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "12c2e1fe11aad0bf4798decbf5398a3ab55447110a748042b3be3bcf847383d8",
+  "rendererAdapter": "ShotcraftNumericEvidenceAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/data/gauge-readout-moves/TapeScrollFixedPointer.tsx",
+    "sha256": "dd9c6b97788c86fc96de6cf1711da5d9048b6e9c8ba824e18e0d92efc8d49941"
+  },
+  "status": "PASS",
+  "styleId": "tape-scroll-fixed-pointer",
+  "trackSignatureSha256": "12c2e1fe11aad0bf4798decbf5398a3ab55447110a748042b3be3bcf847383d8",
+  "proofHash": "86723202dcb917329cd0f3198b212b059df8180008605c9bb5400013e614ce71"
+}

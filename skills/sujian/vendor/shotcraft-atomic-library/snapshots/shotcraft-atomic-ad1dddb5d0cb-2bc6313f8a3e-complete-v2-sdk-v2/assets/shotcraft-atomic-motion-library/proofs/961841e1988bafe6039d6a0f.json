@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:morph-from-primitive:interpolate:000",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/materialization/production-evidence-proof-report.json",
+      "sha256": "dd158eb8144ad689ee41815eaaaf7165c0c1f7ffb167c7f840c2effed439fba0",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/materialization/production-evidence-proof-report.json",
+      "sha256": "dd158eb8144ad689ee41815eaaaf7165c0c1f7ffb167c7f840c2effed439fba0",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/materialization/gallery-parity/morph-from-primitive/parity-receipt.json",
+      "sha256": "b48bbcc06c23389c33a5bb50c5e36f66667ba426e8271c811df3f60e0f0a2da4",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/materialization/production-evidence-proof-report.json",
+      "sha256": "dd158eb8144ad689ee41815eaaaf7165c0c1f7ffb167c7f840c2effed439fba0",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/materialization/proofs-latest/2k/materialization.mp4",
+      "sha256": "b64cb75cc0864dce3a08cbce8c2b0eaec5f3bfd00a126cb114a6258d8069111b",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/materialization/proofs-latest/720p/materialization.mp4",
+      "sha256": "72723c054893cab4d6be85428f91f64ba08909c99ce0d37c663c793506945e90",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "c81ac47ee9d28f01e95c902bb7a2ad1942a1d3cc48ef1dd45522c4a074d32d2a",
+  "rendererAdapter": "ShotcraftElementMaterializationAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/ui-entrance/morph-from-primitive/MorphFromPrimitive.tsx",
+    "sha256": "f18d82ce6675be5c0b097969285a973c122633f2844fd1c4a81cc1c6a97a0d5e"
+  },
+  "status": "PASS",
+  "styleId": "morph-from-primitive",
+  "trackSignatureSha256": "c81ac47ee9d28f01e95c902bb7a2ad1942a1d3cc48ef1dd45522c4a074d32d2a",
+  "proofHash": "56e9e103785a892576136a01728d37b5a29d73977fc8a377a495738ac8fd5b0a"
+}

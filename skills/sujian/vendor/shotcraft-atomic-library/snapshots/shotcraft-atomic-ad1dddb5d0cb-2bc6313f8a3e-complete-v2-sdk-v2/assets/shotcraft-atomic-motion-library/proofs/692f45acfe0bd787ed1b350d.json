@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:dolly-zoom:interpolate:000",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/source-clones-batch4/production-evidence-proof-report.json",
+      "sha256": "40cd909bdd4a8bc29945bba767ef31cb58f36073880605b9a93b34dee1ea91ee",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/source-clones-batch4/production-evidence-proof-report.json",
+      "sha256": "40cd909bdd4a8bc29945bba767ef31cb58f36073880605b9a93b34dee1ea91ee",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/source-clones-batch4/gallery-parity/dolly-zoom/parity-receipt.json",
+      "sha256": "45d2cf28a4e4c1961ef73b33864143453d01c6fe7cdf566709abfe570ba3eb25",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/source-clones-batch4/production-evidence-proof-report.json",
+      "sha256": "40cd909bdd4a8bc29945bba767ef31cb58f36073880605b9a93b34dee1ea91ee",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/source-clones-batch4/proofs-latest/2k/source-clones-batch4.mp4",
+      "sha256": "d6103bb5d45f2459355785ea45eff702709e5bd3a12ff971895d776ce93edf52",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/source-clones-batch4/proofs-latest/720p/source-clones-batch4.mp4",
+      "sha256": "707da9315e7bd9b0d3b5279b37c241e48ded6aa6b45bb834af5053d332e892ef",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "be08426d516772d42e0ed36c790fa281b45d08aee686c695c517ac7e1f7cd4ec",
+  "rendererAdapter": "ShotcraftLayeredMediaAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/camera/depth-layer-moves/DollyZoomReal.tsx",
+    "sha256": "47d44cad258e8a3c7b7bfd7c5e5b3535360b486f21621e6fb25d210c7e4797b0"
+  },
+  "status": "PASS",
+  "styleId": "dolly-zoom",
+  "trackSignatureSha256": "be08426d516772d42e0ed36c790fa281b45d08aee686c695c517ac7e1f7cd4ec",
+  "proofHash": "c1a4fcb01352265365d412a21ca55c7e1ceb426b12a01926efb40b79fae0a226"
+}

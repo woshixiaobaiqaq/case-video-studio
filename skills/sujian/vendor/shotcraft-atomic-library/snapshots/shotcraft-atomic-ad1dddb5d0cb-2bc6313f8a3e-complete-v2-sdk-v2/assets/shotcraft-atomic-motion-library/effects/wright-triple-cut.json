@@ -1,0 +1,619 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:wright-triple-cut:interpolate:000",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "p",
+        "column": 15,
+        "driverKind": "INTERPOLATE",
+        "line": 44,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx",
+        "sourceSha256": "ed71ad7e2081a78876b043601a14b793c0b2637ff33cc1034e2ba93f820a76cf",
+        "trackSignatureSha256": "a9038a1c595ef819176e07d437b493fe8d3b8cb197bf2e7e7ced63ef7c8a6c4b"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "d762c0c2e2b9a9a5ff8e9aab0231c43cf565461ac36394c75198e462030c6edc",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "t",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "a9038a1c595ef819176e07d437b493fe8d3b8cb197bf2e7e7ced63ef7c8a6c4b",
+        "parametersJson": "{\"binding\":\"p\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"t\",\"inputRange\":[4,7],\"inputRangeExpressions\":[{\"expression\":\"4\",\"sourceSpanSha256\":\"4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a\"},{\"expression\":\"7\",\"sourceSpanSha256\":\"7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451\"}],\"location\":{\"column\":15,\"line\":44},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/wright-triple-cut.json",
+          "sha256": "0c18bcb580427d321a7d134bf96ad9907e24cbdfaf925b1bed994105a9f17b73"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/wright-triple-cut.mp4",
+          "sha256": "74a0bbc5f11cf276a52e2d0a74707c9b3daed86fd3769d98bb639816666fff1d"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/ade9bd39f9e260f75eac5604.json",
+          "sha256": "6488c72fe4626ac73eea5bbb5ad3cb573ceaf3241fa3c15898f30b78d0bcdf92"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.p"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx",
+          "sha256": "ed71ad7e2081a78876b043601a14b793c0b2637ff33cc1034e2ba93f820a76cf"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:wright-triple-cut:interpolate:001",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "p",
+        "column": 15,
+        "driverKind": "INTERPOLATE",
+        "line": 77,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx",
+        "sourceSha256": "ed71ad7e2081a78876b043601a14b793c0b2637ff33cc1034e2ba93f820a76cf",
+        "trackSignatureSha256": "8fa217e3631e9721137d8f4f0e60cf0c4412aee2bbcae757bb1e94602fd47a5f"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "d762c0c2e2b9a9a5ff8e9aab0231c43cf565461ac36394c75198e462030c6edc",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "t",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "8fa217e3631e9721137d8f4f0e60cf0c4412aee2bbcae757bb1e94602fd47a5f",
+        "parametersJson": "{\"binding\":\"p\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"t\",\"inputRange\":[4,7],\"inputRangeExpressions\":[{\"expression\":\"4\",\"sourceSpanSha256\":\"4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a\"},{\"expression\":\"7\",\"sourceSpanSha256\":\"7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451\"}],\"location\":{\"column\":15,\"line\":77},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/wright-triple-cut.json",
+          "sha256": "0c18bcb580427d321a7d134bf96ad9907e24cbdfaf925b1bed994105a9f17b73"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/wright-triple-cut.mp4",
+          "sha256": "74a0bbc5f11cf276a52e2d0a74707c9b3daed86fd3769d98bb639816666fff1d"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/0d621a2c7e99c8ed5e6f7bd1.json",
+          "sha256": "057e82b3ce3938e7ea7a27e3664b28dd57792ce8c7058c5b6728f74c1af9afaf"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.p"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx",
+          "sha256": "ed71ad7e2081a78876b043601a14b793c0b2637ff33cc1034e2ba93f820a76cf"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:wright-triple-cut:interpolate:002",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "p",
+        "column": 15,
+        "driverKind": "INTERPOLATE",
+        "line": 102,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx",
+        "sourceSha256": "ed71ad7e2081a78876b043601a14b793c0b2637ff33cc1034e2ba93f820a76cf",
+        "trackSignatureSha256": "e05074d1e8db2cd5bb074d4f84df1c4bc187a21daefc8163a35040b242292126"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "d762c0c2e2b9a9a5ff8e9aab0231c43cf565461ac36394c75198e462030c6edc",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "t",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "e05074d1e8db2cd5bb074d4f84df1c4bc187a21daefc8163a35040b242292126",
+        "parametersJson": "{\"binding\":\"p\",\"easingExpression\":\"Easing.inOut(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"t\",\"inputRange\":[4,7],\"inputRangeExpressions\":[{\"expression\":\"4\",\"sourceSpanSha256\":\"4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a\"},{\"expression\":\"7\",\"sourceSpanSha256\":\"7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451\"}],\"location\":{\"column\":15,\"line\":102},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/wright-triple-cut.json",
+          "sha256": "0c18bcb580427d321a7d134bf96ad9907e24cbdfaf925b1bed994105a9f17b73"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/wright-triple-cut.mp4",
+          "sha256": "74a0bbc5f11cf276a52e2d0a74707c9b3daed86fd3769d98bb639816666fff1d"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/e8eb8c53c9a5718d3ba20b08.json",
+          "sha256": "3b68ec483a69a1d9b55cc34111c6f4955a445bee0516cb9681a1b25c8e194b7e"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.p"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx",
+          "sha256": "ed71ad7e2081a78876b043601a14b793c0b2637ff33cc1034e2ba93f820a76cf"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:wright-triple-cut:interpolate:003",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 30,
+        "driverKind": "INTERPOLATE",
+        "line": 132,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx",
+        "sourceSha256": "ed71ad7e2081a78876b043601a14b793c0b2637ff33cc1034e2ba93f820a76cf",
+        "trackSignatureSha256": "f611b53b95c93adb07e9752a7bb63361366754c2aca5bb1d5731afe459199900"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "d762c0c2e2b9a9a5ff8e9aab0231c43cf565461ac36394c75198e462030c6edc",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "t",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "f611b53b95c93adb07e9752a7bb63361366754c2aca5bb1d5731afe459199900",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":\"Easing.out(Easing.poly(5))\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"t\",\"inputRange\":[0,6],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"6\",\"sourceSpanSha256\":\"e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683\"}],\"location\":{\"column\":30,\"line\":132},\"outputRange\":[900,0],\"outputRangeExpressions\":[{\"expression\":\"900\",\"sourceSpanSha256\":\"bdc5d8a48c23897906b09a9a3680bd2e9c8b3121edbda36f949800f0959c8d55\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/wright-triple-cut.json",
+          "sha256": "0c18bcb580427d321a7d134bf96ad9907e24cbdfaf925b1bed994105a9f17b73"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/wright-triple-cut.mp4",
+          "sha256": "74a0bbc5f11cf276a52e2d0a74707c9b3daed86fd3769d98bb639816666fff1d"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/48754b3ea7199a0fed67fb4e.json",
+          "sha256": "1ce0de595e1734b0234a366dcd79c3ca5ef5648feeb79668a7f23206379c5696"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx",
+          "sha256": "ed71ad7e2081a78876b043601a14b793c0b2637ff33cc1034e2ba93f820a76cf"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:wright-triple-cut:interpolate:004",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "glow",
+        "column": 16,
+        "driverKind": "INTERPOLATE",
+        "line": 138,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx",
+        "sourceSha256": "ed71ad7e2081a78876b043601a14b793c0b2637ff33cc1034e2ba93f820a76cf",
+        "trackSignatureSha256": "626af7459ba8e76e816af14669ae59a2e70a44532189ed2b6fab1f51a78db194"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "bab43e37849e4ad72dadb1e80103d0a88f15bbbbfaa13f8e9af37ff2cfbe3e21",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "626af7459ba8e76e816af14669ae59a2e70a44532189ed2b6fab1f51a78db194",
+        "parametersJson": "{\"binding\":\"glow\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"f\",\"inputRange\":[57,84],\"inputRangeExpressions\":[{\"expression\":\"57\",\"sourceSpanSha256\":\"c837649cce43f2729138e72cc315207057ac82599a59be72765a477f22d14a54\"},{\"expression\":\"84\",\"sourceSpanSha256\":\"44c8031cb036a7350d8b9b8603af662a4b9cdbd2f96e8d5de5af435c9c35da69\"}],\"location\":{\"column\":16,\"line\":138},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/wright-triple-cut.json",
+          "sha256": "0c18bcb580427d321a7d134bf96ad9907e24cbdfaf925b1bed994105a9f17b73"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/wright-triple-cut.mp4",
+          "sha256": "74a0bbc5f11cf276a52e2d0a74707c9b3daed86fd3769d98bb639816666fff1d"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/642564e2e62417f6c016e63b.json",
+          "sha256": "9613fe55536318750fb1a21d57943fd0f6c63322cde45b543eb7a69aecfac2d0"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.glow"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx",
+          "sha256": "ed71ad7e2081a78876b043601a14b793c0b2637ff33cc1034e2ba93f820a76cf"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:wright-triple-cut:interpolate:005",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 29,
+        "driverKind": "INTERPOLATE",
+        "line": 139,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx",
+        "sourceSha256": "ed71ad7e2081a78876b043601a14b793c0b2637ff33cc1034e2ba93f820a76cf",
+        "trackSignatureSha256": "d8056802dba39f8e8a5122c3c647f258cb25c9322558c43a955e9903cb3ba3c0"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "bab43e37849e4ad72dadb1e80103d0a88f15bbbbfaa13f8e9af37ff2cfbe3e21",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "d8056802dba39f8e8a5122c3c647f258cb25c9322558c43a955e9903cb3ba3c0",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"f\",\"inputRange\":[57,60,64],\"inputRangeExpressions\":[{\"expression\":\"57\",\"sourceSpanSha256\":\"c837649cce43f2729138e72cc315207057ac82599a59be72765a477f22d14a54\"},{\"expression\":\"60\",\"sourceSpanSha256\":\"39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9\"},{\"expression\":\"64\",\"sourceSpanSha256\":\"a68b412c4282555f15546cf6e1fc42893b7e07f271557ceb021821098dd66c1b\"}],\"location\":{\"column\":29,\"line\":139},\"outputRange\":[1,1.07,1],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"1.07\",\"sourceSpanSha256\":\"1fedb9c592f8dc6e7c5316ba43da17271a42fa78ad4ddb63bd8dda326464f948\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/wright-triple-cut.json",
+          "sha256": "0c18bcb580427d321a7d134bf96ad9907e24cbdfaf925b1bed994105a9f17b73"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/wright-triple-cut.mp4",
+          "sha256": "74a0bbc5f11cf276a52e2d0a74707c9b3daed86fd3769d98bb639816666fff1d"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/7b1b5c9b0eadfb3b079849a8.json",
+          "sha256": "1681bc46fc465d9336360fae9060bbd21c6393bed489d8522cfd75d19d410531"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx",
+          "sha256": "ed71ad7e2081a78876b043601a14b793c0b2637ff33cc1034e2ba93f820a76cf"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "montage-rhythm-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftCollectionAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "wright-triple-cut",
+  "effectHash": "c67d65965c03010d172dba90e63e423e033765a203e912ba5a8bde31a0b95523"
+}

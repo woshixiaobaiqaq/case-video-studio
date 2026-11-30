@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": true,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:strobe-black-frames:modifier",
+  "executionScope": "LAYER_COMPOSABLE",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/source-clones-batch3/production-evidence-proof-report.json",
+      "sha256": "19b5da75ce2aa5f9d7ad7aa10af51ade0014af8e46e41bd7ca7bd515d8934dad",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/source-clones-batch3/production-evidence-proof-report.json",
+      "sha256": "19b5da75ce2aa5f9d7ad7aa10af51ade0014af8e46e41bd7ca7bd515d8934dad",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/source-clones-batch3/gallery-parity/strobe-black-frames/parity-receipt.json",
+      "sha256": "950427f5ed96bcbbce19d2f7fba17717a04ff8d57b031efe9f08a244c64419c0",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/source-clones-batch3/production-evidence-proof-report.json",
+      "sha256": "19b5da75ce2aa5f9d7ad7aa10af51ade0014af8e46e41bd7ca7bd515d8934dad",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/source-clones-batch3/proofs-latest/2k/source-clones-batch3.mp4",
+      "sha256": "11170c96af64ee6bc09baf012eef535ffe70fde1b64ff6c175ce19d557f97961",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/source-clones-batch3/proofs-latest/720p/source-clones-batch3.mp4",
+      "sha256": "d5d29ac54bdee3635535a4f88c43109e5416438d863ceb49fd4307333e961d7c",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute as a registered cross-effect layer program.",
+  "programParametersHash": "bbdee588940db79bd3e9c5d36e88c92b218b58c4e921cf7525c7d48ddf6ed89b",
+  "rendererAdapter": "ShotcraftEditRhythmAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/rhythm/rhythm-interrupt-moves/StrobeBlackFrames.tsx",
+    "sha256": "0b8da8214c0c3741cfd5a848cfc264e47d71c6a1d62e8ff7bc3b559c58f01f85"
+  },
+  "status": "PASS",
+  "styleId": "strobe-black-frames",
+  "trackSignatureSha256": "bbdee588940db79bd3e9c5d36e88c92b218b58c4e921cf7525c7d48ddf6ed89b",
+  "proofHash": "bed40fdf78cd057c9ee5a2d68d8d7e25401db0b083805009a2e27404ba723469"
+}

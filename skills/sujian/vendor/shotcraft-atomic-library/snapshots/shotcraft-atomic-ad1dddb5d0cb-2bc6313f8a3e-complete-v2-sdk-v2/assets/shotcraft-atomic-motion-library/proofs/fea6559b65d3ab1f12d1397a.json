@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:particle-sand-fill:interpolate:001",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/data-charts/production-evidence-proof-report.json",
+      "sha256": "844b709f5853bce11e89180eb275d86b1612fc2f866c3b6b48db684a499a0b42",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/data-charts/production-evidence-proof-report.json",
+      "sha256": "844b709f5853bce11e89180eb275d86b1612fc2f866c3b6b48db684a499a0b42",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/data-charts/gallery-parity/particle-sand-fill/parity-receipt.json",
+      "sha256": "7195031339a83c618db1c09eb8b0bffff729f8c889f8afd1145bbe8a1397a5dc",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/data-charts/production-evidence-proof-report.json",
+      "sha256": "844b709f5853bce11e89180eb275d86b1612fc2f866c3b6b48db684a499a0b42",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/data-charts/proofs-latest/2k/data-charts.mp4",
+      "sha256": "c8c9c1549d1ab9a0f68e2b1ff0c580a6c769e33645895fa59c1dbe38f80a768d",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/data-charts/proofs-latest/720p/data-charts.mp4",
+      "sha256": "a981421fd5415906915d9aa72458f232ceca7cdaba04d3a0c6f8db24e7d6f4b7",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "a963ec449dd9f8a53b10fbd9caf7ac64d0810782177c35887a82e66d14140c2c",
+  "rendererAdapter": "ShotcraftDataChartAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/data/particle-sand-fill/ParticleSandFill.tsx",
+    "sha256": "f0094421646b5c68af5a57592d4e7f554daeb94d8892aa4bbf40bf381ca97617"
+  },
+  "status": "PASS",
+  "styleId": "particle-sand-fill",
+  "trackSignatureSha256": "a963ec449dd9f8a53b10fbd9caf7ac64d0810782177c35887a82e66d14140c2c",
+  "proofHash": "c01d4723b01cc8996da324438f43ac4326b9c61cd2bfa0e94a98f1884853b30e"
+}

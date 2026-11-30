@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:word-relay-filmstrip:typography-program",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/word-relay-filmstrip/deterministic-five-runs.json",
+      "sha256": "39dbbb9cade08594a994f74188a19c9fbf47b27db47d561f759322ce9a16ecd7",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/word-relay-filmstrip/frame-guard.json",
+      "sha256": "b731f08d3cd6dbf71338c2e8e45920c00c0b1f958aa6b77adb1711c2f5fa300e",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/word-relay-filmstrip/gallery-motion-parity.json",
+      "sha256": "cde2934de0c4e376cb4c13a9263427a350a5b60cc94bb0a9cbaf2545e0daf416",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/word-relay-filmstrip/no-fake-content.json",
+      "sha256": "4dda54b08c383c6e1bd9c2240f5d1e0c5696b2dae41790df70bce88d38d3ccbd",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/word-relay-filmstrip/production-2k.json",
+      "sha256": "a1e33b5fe3a4a71b87d1ec7bc474ba788d5db3a5c97872040172c78b685547a5",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/word-relay-filmstrip/production-720p.json",
+      "sha256": "7f567e98097c31fe014814c96cae57fb60172ddf6f32d19adabbe01a4d2fcfbc",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "33004553eaefa4b474de417ffc53a75a0a67e9668ceb484945ce4b5bb4d8e32f",
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/word-relay-filmstrip/WordRelayFilmstrip.tsx",
+    "sha256": "683f51fb630b93d1dddc4918e8a9e3d694e509f420df1645936590ce8e551f5a"
+  },
+  "status": "PASS",
+  "styleId": "word-relay-filmstrip",
+  "trackSignatureSha256": "33004553eaefa4b474de417ffc53a75a0a67e9668ceb484945ce4b5bb4d8e32f",
+  "proofHash": "57852c0a95a26348b08d4c525da25d9534a576e907937e2cfadcc597d2bbb3f1"
+}

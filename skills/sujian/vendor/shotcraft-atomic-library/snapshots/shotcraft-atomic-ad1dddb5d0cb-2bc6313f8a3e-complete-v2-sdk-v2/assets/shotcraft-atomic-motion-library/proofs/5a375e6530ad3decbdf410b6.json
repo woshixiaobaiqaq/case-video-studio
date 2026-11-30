@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:paparazzi-flash:interpolate:002",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/source-clones-batch8/production-evidence-proof-report.json",
+      "sha256": "a64fc971ff634241a0abb61a2b14fbee57914ad4962781de7837aa037a905e09",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/source-clones-batch8/production-evidence-proof-report.json",
+      "sha256": "a64fc971ff634241a0abb61a2b14fbee57914ad4962781de7837aa037a905e09",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/source-clones-batch8/gallery-parity/paparazzi-flash/parity-receipt.json",
+      "sha256": "91a9983540e35f8d28634a081705abc25da26ee6f8f56b79cbbfcdaeefdc2b79",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/source-clones-batch8/production-evidence-proof-report.json",
+      "sha256": "a64fc971ff634241a0abb61a2b14fbee57914ad4962781de7837aa037a905e09",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/source-clones-batch8/proofs-final-v1/2k/source-clones-batch8.mp4",
+      "sha256": "348f8d8f1f6edc24e30821bf3d6cafb6be945fa3c0351318a24d08b4c553840b",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/source-clones-batch8/proofs-final-v1/720p/source-clones-batch8.mp4",
+      "sha256": "5b2a0b5da806e7035aff8650299ffcda8a22fd3180dc226d335286a69516b27c",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "7326e5173b58861764f356228fb1a1da09301551959ff13a6c114057d3d06c01",
+  "rendererAdapter": "ShotcraftEditRhythmAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/rhythm/beat-cut-moves/PaparazziFlash.tsx",
+    "sha256": "a3f622be9af943c752f7ac2ae293a7fac762c51a29d6e9812e8896cd706888f3"
+  },
+  "status": "PASS",
+  "styleId": "paparazzi-flash",
+  "trackSignatureSha256": "7326e5173b58861764f356228fb1a1da09301551959ff13a6c114057d3d06c01",
+  "proofHash": "a72022755754d267c4d67e3563f6aecd98ef20cf01a5f932644391ac74fd4b7e"
+}

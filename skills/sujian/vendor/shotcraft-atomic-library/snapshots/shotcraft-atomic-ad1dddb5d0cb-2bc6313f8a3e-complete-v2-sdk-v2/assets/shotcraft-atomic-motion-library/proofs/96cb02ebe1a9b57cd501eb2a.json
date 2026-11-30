@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:draw-svg-trace:interpolate:002",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/data-signal/production-evidence-proof-report.json",
+      "sha256": "9a0d7b44201c7f0851980fb2eaaeb9e3de776b924a9b15228ecda4719014c9b5",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/data-signal/production-evidence-proof-report.json",
+      "sha256": "9a0d7b44201c7f0851980fb2eaaeb9e3de776b924a9b15228ecda4719014c9b5",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/data-signal/gallery-parity/draw-svg-trace/parity-receipt.json",
+      "sha256": "9695ebda1a46984773fe462eb071345027f6ef3c9723e943b42ebeaabb6ae43d",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/data-signal/production-evidence-proof-report.json",
+      "sha256": "9a0d7b44201c7f0851980fb2eaaeb9e3de776b924a9b15228ecda4719014c9b5",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/data-signal/proofs/2k/data-signal.mp4",
+      "sha256": "701a0e98438ffb0005f405e807b7e1be274b425702179487387b91300b46f236",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/data-signal/proofs/720p/data-signal.mp4",
+      "sha256": "cc4dd5e6d3cc5df4b04b2992a56b678b8f6b04d859490e6bb45b4bd3a6d12f07",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "40edecb2b98446c9fda991015d663664e0e80a9e030f5ee35b25680c5256ee6e",
+  "rendererAdapter": "ShotcraftVectorPathAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+    "sha256": "654e26eef7357c64a828a6cbbd790331f9865e0e9c18768de15de46c281aacf5"
+  },
+  "status": "PASS",
+  "styleId": "draw-svg-trace",
+  "trackSignatureSha256": "40edecb2b98446c9fda991015d663664e0e80a9e030f5ee35b25680c5256ee6e",
+  "proofHash": "d9d5f433437e61615cb60f6ca2cb846e6d247f00e15c73dab91f09471a09f619"
+}

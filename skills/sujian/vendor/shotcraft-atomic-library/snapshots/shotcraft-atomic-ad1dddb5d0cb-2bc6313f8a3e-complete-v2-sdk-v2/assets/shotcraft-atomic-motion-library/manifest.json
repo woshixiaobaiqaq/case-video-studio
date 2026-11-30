@@ -1,0 +1,834 @@
+{
+  "effectRefs": [
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/ai-stream-response.json",
+      "sha256": "ba553e8f704fdcb8434b565580d802ce0b607ba295bf049294fe6a4b7ab6ca18",
+      "styleId": "ai-stream-response"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/anime-impact.json",
+      "sha256": "83e60466a359a5945b0e05251620aeda946df2af04ff3b4fa80f735045b29ab0",
+      "styleId": "anime-impact"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/attention-bounce.json",
+      "sha256": "42b7c1d5b95d61e90fa96b97bb33c88865f0872845e896d6135b962f158ce5f5",
+      "styleId": "attention-bounce"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/autolayout-gap-dial.json",
+      "sha256": "bb05b1a44d83cd6598bfc7acc658a9e0f1a78a25b3daa08af123abd2a4a171e8",
+      "styleId": "autolayout-gap-dial"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/axial-stretch.json",
+      "sha256": "fd5c33d3d60b813fa002dec6a5f015b53dc3452bbd0abd2e9bb33913b19f8186",
+      "styleId": "axial-stretch"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/axis-rescale-shock.json",
+      "sha256": "2c085229a80fd2cd5fd8223150669580469d801122096e2184a48b857314743c",
+      "styleId": "axis-rescale-shock"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/barn-door-split.json",
+      "sha256": "c02c614cc676840592084c859acaa34c591794ff88e7931314eec10c8a8abe5e",
+      "styleId": "barn-door-split"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/beat-cut-accelerando.json",
+      "sha256": "40ee54f1a91f368f34a349430d1dfb9200b34a724b19e63c276055280bd5a80f",
+      "styleId": "beat-cut-accelerando"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/beat-pump.json",
+      "sha256": "b7ca99f0cebca9ab010d2d7ff58a0a038a83bbd5e422abd9031e3720d80cae22",
+      "styleId": "beat-pump"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/beat-step-list-theme-cycle.json",
+      "sha256": "5dc14d378e1600a84dd15079f334a3238a2bbaf9df45c7c33a237fab562e6978",
+      "styleId": "beat-step-list-theme-cycle"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/before-after-slider-scrub.json",
+      "sha256": "514cfb2ccd02adf46c0d3dea0f87ea17ea4936047e6bcdd7cd8869696f8adb5d",
+      "styleId": "before-after-slider-scrub"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/bento-light-up.json",
+      "sha256": "61cf5e337fcacf0b0c83c7ebb7de471d086097a9ce8c47d5350a9a1ea2a1f213",
+      "styleId": "bento-light-up"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/blinds-slice.json",
+      "sha256": "cdfcadafcf2e3f4af5b8683d7d17f7dedfe4843e9d0291d79118307ccaf3491f",
+      "styleId": "blinds-slice"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/bottom-push-stack-wipe.json",
+      "sha256": "a4713fe438c5d7c17648da4493dd8f1d53312c631baad9cf379a934d9e763639",
+      "styleId": "bottom-push-stack-wipe"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/brake-reticle-lock.json",
+      "sha256": "bdcd141c5928f4d65fb47087de5b18af54a3f58377b764ac4c3e1006211ed560",
+      "styleId": "brake-reticle-lock"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/brand-frame-snap.json",
+      "sha256": "96aa599ba1c850036dae3dce4d451b7080bbed96e6bd09272c7f4b889067bec2",
+      "styleId": "brand-frame-snap"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/brand-ink-open.json",
+      "sha256": "8e325f8fed97e5a75170401d1451d9a192168f0e1e70c9f4f6787314477d86aa",
+      "styleId": "brand-ink-open"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/bubble-swarm-takeover.json",
+      "sha256": "5e6fad7853d5d261fb5dd93e79e556a3062cd6665200be51ad71ca81b0a5ecdc",
+      "styleId": "bubble-swarm-takeover"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/bullet-time-freeze-orbit.json",
+      "sha256": "0c31b3cc6bc7d1922a052e8d42c80acd0b84bcecda717ea2a9c2cfac0f7bede7",
+      "styleId": "bullet-time-freeze-orbit"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/card-flip-reveal.json",
+      "sha256": "e8ac044fbed86134e4b2c4dd8facdc6b19b865eec7a400aa19fa8ca387a46212",
+      "styleId": "card-flip-reveal"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/card-flock-tumble.json",
+      "sha256": "bc7bf6001942ed58c8726b70cee7bef5503a790dc923e61e89f97def80921f4c",
+      "styleId": "card-flock-tumble"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/card-footage-cadence.json",
+      "sha256": "3abd2a7078518bf23706a5b903bb862decb09522cca43d43fa32f35c2e77a106",
+      "styleId": "card-footage-cadence"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/cast-ensemble.json",
+      "sha256": "33227c98dcea0485eac9db1390ec5efb4aaef72d0a8a22acbcb051aba43cdac1",
+      "styleId": "cast-ensemble"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/cel-flash-stomp.json",
+      "sha256": "583953a43b620f10be4e29b53090521f5678d978c8a6dddb45733e30f28be9c7",
+      "styleId": "cel-flash-stomp"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/changelog-scroll-brake.json",
+      "sha256": "7740329647f732ef44a41a2f62eb410c848cc6dbe6484af0fdf4df63b066ee19",
+      "styleId": "changelog-scroll-brake"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/circle-match-iris.json",
+      "sha256": "f8a51c5127974bf1f8e609708c9520a8eba5f527935a44a0360a7d57e96bf2b2",
+      "styleId": "circle-match-iris"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/clock-wipe.json",
+      "sha256": "ed1f0b9ea8e3a72bc325f88d92bb2160212c87245263bd82bfaa62e137ebe661",
+      "styleId": "clock-wipe"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/cloner-depth-echo.json",
+      "sha256": "444bc6023126eea3fd8bc3ed99a509c0c138f608b394f6babe9f59ea7851c7df",
+      "styleId": "cloner-depth-echo"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/color-block-step-wipe.json",
+      "sha256": "491e61695ff3b3b4a0137d1b51b8a125af42bf5634a38bec2b3ee1cfd911d1f0",
+      "styleId": "color-block-step-wipe"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/comic-panel-split.json",
+      "sha256": "4957860c8b57e59b1a301670631cdcccdee18170312cdaed4bd0155a6a4969c6",
+      "styleId": "comic-panel-split"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/command-palette-summon.json",
+      "sha256": "5d66e77ee24ccc5c0cfd13928fc4a912c2d6c465c9e0821efaa7ff505096b97f",
+      "styleId": "command-palette-summon"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/confetti-crossfire.json",
+      "sha256": "e3d5757559afda850dc0f1b9962c1b119c4736faea4dad5c22436f172489fb31",
+      "styleId": "confetti-crossfire"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/contact-shadow-lift.json",
+      "sha256": "a0dee48541a3912b3e446e8807bba6ec8c5ada9804c021c318386745ab479875",
+      "styleId": "contact-shadow-lift"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/corner-spotlight-reveal.json",
+      "sha256": "31254b5c8b86269d76a10e6f201daf60b33df74873e46bff44b2a7369833b35a",
+      "styleId": "corner-spotlight-reveal"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/counter-tick-sparks.json",
+      "sha256": "b572c28515f4d96c274268b121ae87155647fb25bec67ff12d923bf35f54a95b",
+      "styleId": "counter-tick-sparks"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/crane-rise-reveal.json",
+      "sha256": "531f31c3a904017d67ffccafa74d77a9a86f7ffa20a709e02302afc09ac03404",
+      "styleId": "crane-rise-reveal"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/crash-zoom-punch.json",
+      "sha256": "0cb9304a6427d237cd4d04474f4ca1e14e0ae5354024e13cb0e9701c6064142b",
+      "styleId": "crash-zoom-punch"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/cube-rotate.json",
+      "sha256": "82dfc8ff1bb21005cd1bcbba0061f4d5bdf85fe8e7caab0509402824dea6d8e5",
+      "styleId": "cube-rotate"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/cursor-performance.json",
+      "sha256": "6d81cae66d7284ae59662d6299b3b77eeeb3ace2430ee1fd5d39b5fdb2968107",
+      "styleId": "cursor-performance"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/dataviz-landscape-open.json",
+      "sha256": "a78ae6927941c8363e9e03b8300616439c10bdaafe348a3c10d420b591027d54",
+      "styleId": "dataviz-landscape-open"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/deck-deal-flyin.json",
+      "sha256": "b31ab05d31b68c4202bd527fe9da7bcb6b9eb4ea1dc4fe8a8489be5ba5683cce",
+      "styleId": "deck-deal-flyin"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/diagram-cascade.json",
+      "sha256": "3b6a6daf93bef32085b9d8fe2b18636aa8d568d6a1401ebb5bc99b87a62667c3",
+      "styleId": "diagram-cascade"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/dialogue-duet.json",
+      "sha256": "8beb00c0476b565bc27b4456b980c82c6bfcbfd1cc6973be5bcd9508acaa1e1b",
+      "styleId": "dialogue-duet"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/document-typewriter-reveal.json",
+      "sha256": "9cba63458c9a35d60ede482bbfbe4afa14ed061b5642ef96757c561c492364ab",
+      "styleId": "document-typewriter-reveal"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/dolly-zoom.json",
+      "sha256": "987b0350012ef14d2bff7bd6b443d9659e3d580e5b6c977a5157df507971c7f8",
+      "styleId": "dolly-zoom"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/domino-cascade.json",
+      "sha256": "bd38771283ce08236cdf441f107f6c5b6e1bf758680c0842501d55b66121d66f",
+      "styleId": "domino-cascade"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/draw-svg-trace.json",
+      "sha256": "db10712b2909cd462fd007fa91d101605432b81e2f559ee8b4d4a6f3d1f01208",
+      "styleId": "draw-svg-trace"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/drift-assembly.json",
+      "sha256": "75032e1782254c17bebe1e93e5e5fcfb95bb088a2a2a6d8d1658148acd171ec2",
+      "styleId": "drift-assembly"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/drone-dive-landing.json",
+      "sha256": "2e3cd72dc2f2fad7e00e8f2886863c4b0c8df637f21c78c84e50c1850c1f168e",
+      "styleId": "drone-dive-landing"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/drop-blackout-slam.json",
+      "sha256": "ed0f8dc6432030b4b66690a5a2ade2171216216372822d1fc1e2592183f64712",
+      "styleId": "drop-blackout-slam"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/dutch-roll-to-level.json",
+      "sha256": "eacf9878c2d5165059f4691b95c4746643d31f886f4c38c4c9991c7eb8d2481b",
+      "styleId": "dutch-roll-to-level"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/error-retype.json",
+      "sha256": "6017ad3fab79155c25f79005db9390ea3a810c9095714ee9085d135e3e9f96a7",
+      "styleId": "error-retype"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/exploded-view.json",
+      "sha256": "40f5a92c26271f565b81b0f01a730ef4ca1d9dc7a88a7076798a135fbdbf328d",
+      "styleId": "exploded-view"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/flash-cut.json",
+      "sha256": "fbad0113fcc2a0763379e31237766633891cf97ffacd4ae54af4d9b902aab1f5",
+      "styleId": "flash-cut"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/flip-grid-reflow.json",
+      "sha256": "5005461e08e18e5b338e034b83e2733173086fe35c113338990e8c4cde961f56",
+      "styleId": "flip-grid-reflow"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/flyline-arc.json",
+      "sha256": "8bbea601fcf1b96384c9514abfe04b81977114b61c0ec0a49f11b09e131d9478",
+      "styleId": "flyline-arc"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/font-weight-pump.json",
+      "sha256": "f8afe5cf2df5394647d3597165386bbb85a140e90c744b3e9e8f580be887ad00",
+      "styleId": "font-weight-pump"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/freeze-annotate.json",
+      "sha256": "8c9e5c842bda7c785023ea58b2f0b3cbce236ec13ae91aaa0c5167bc1014c30a",
+      "styleId": "freeze-annotate"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/glitch-displace.json",
+      "sha256": "5af5da927793b10c387ff413be7ad5014e0711827bc73290f8bd2f8b1fed88fd",
+      "styleId": "glitch-displace"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/glow-orb-ambient.json",
+      "sha256": "f59723f0dc8d2a3dd3b01ecbc7b8b88a53f821f83cd25aa40566c0735177d99c",
+      "styleId": "glow-orb-ambient"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/glow-wake-sleep-panel.json",
+      "sha256": "184f6505e3999363cc33497e6b3e860292aefa343e195ddfd8eeeb0342ae56f8",
+      "styleId": "glow-wake-sleep-panel"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/gradient-word-sweep.json",
+      "sha256": "5b918b481371e6b6c359d59e61c67843fb3e91eda915b4943c97840ef944da92",
+      "styleId": "gradient-word-sweep"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/graze-face-tour.json",
+      "sha256": "ef7d200869a60b1f3e9db1103fa49904d230905721131ce09f136f03cdb91f2f",
+      "styleId": "graze-face-tour"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/grid-flash-mosaic.json",
+      "sha256": "e7b6b8ce8b5e302dbbfa2e6e8f93f679c422861d1027b4cab1af9177d548802d",
+      "styleId": "grid-flash-mosaic"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/grid-wave-flip.json",
+      "sha256": "f2ca7bf4b4a741da343af5cafe301c5b4ccadb3ef1617aa011f9bc5896a69dab",
+      "styleId": "grid-wave-flip"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/halation-bloom.json",
+      "sha256": "d5d4d40ee372dfbd18ed35ca92060cb82491887bc3570d7ab3326d1cc311aa72",
+      "styleId": "halation-bloom"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/hashtag-to-pill-materialize.json",
+      "sha256": "b54f6d35a1338cb66b95d70842f4885685c03ab1dd7e5f3b28e7e82958f10d89",
+      "styleId": "hashtag-to-pill-materialize"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/hit-counter.json",
+      "sha256": "c42ae1f657fcaf393c0ff7a0a19b716f6c01502e71fe7e2b4cf0b35a0800da7c",
+      "styleId": "hit-counter"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/icon-field-colorize.json",
+      "sha256": "3b16caadd685180b97b8b7d7991f3088f0aba1eb34d5187bab654abab9fe1c30",
+      "styleId": "icon-field-colorize"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/icon-flip-bloom.json",
+      "sha256": "fe9f919ce33223e74d1ba44fc839ca1934cc064774e268f70acf3930795c5e12",
+      "styleId": "icon-flip-bloom"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/impact-burst-kit.json",
+      "sha256": "d3a3ff7bb2cde2b438de60d4c0374a3d72e182b47f7e1f08202dfbedb7f4500c",
+      "styleId": "impact-burst-kit"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/ink-bleed-reveal.json",
+      "sha256": "7554b330eb0e1f20bb335738ab76b7d583a1a721d0c0df4559fc45977128d786",
+      "styleId": "ink-bleed-reveal"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/input-morph-assemble.json",
+      "sha256": "42e5c2f602d3f47f0007b3326f6cdd40909b145e8fdc1179c2422571bb2f64a9",
+      "styleId": "input-morph-assemble"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/integration-hub-map.json",
+      "sha256": "c05bd09edf18d03ba54e8de33cc71c7e8483b62bfdc6dc0c6c3f741273518819",
+      "styleId": "integration-hub-map"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/invisible-cut.json",
+      "sha256": "63085400bb5f3a97833cc88d5e7412bcfdb2ce468307444b5ba143fe8e5649ec",
+      "styleId": "invisible-cut"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/jump-cut-punch-in.json",
+      "sha256": "cb7a199e57b15b61309e80c5c430bdf58dbc724af2ed8f4828dbc82cd38485f6",
+      "styleId": "jump-cut-punch-in"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/kanada-perspective-snap.json",
+      "sha256": "ad014f9d0839af75eb8a4f26863638a7dd920bbfbe4e2c3ca0b6c34506940fb6",
+      "styleId": "kanada-perspective-snap"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/karaoke-fill-sync.json",
+      "sha256": "62708b92d3c36670ddf80446942ac688730f68b51bc1f061ad6e4d8061808330",
+      "styleId": "karaoke-fill-sync"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/keycap-smash-cut.json",
+      "sha256": "6b844bd604fda2b97bc13497c1b43b954857f97499b58dcda0b6128a2710b2a9",
+      "styleId": "keycap-smash-cut"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/letter-drop-physics.json",
+      "sha256": "fc329a8731ea4b9e2bdd98c6cd3a91078edae6a361a6360562f6062cff59daa2",
+      "styleId": "letter-drop-physics"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/letterform-zoom.json",
+      "sha256": "333a3e3cb78e54a4c87b53d3e957a5b3ad4c528bf1a40ffab0996b9d3ef64376",
+      "styleId": "letterform-zoom"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/letterspace-materialize.json",
+      "sha256": "8f20dd661ae5bf0bdc90065a40505932e44711944c17aa2d92de004c15561257",
+      "styleId": "letterspace-materialize"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/light-leak-burn.json",
+      "sha256": "dbcfc3f369145e3462e2e6b45588041c8260276ed8481732b075bad5d4345827",
+      "styleId": "light-leak-burn"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/line-boil.json",
+      "sha256": "f33432d34017d4ce2ed1a46868bb19bcb8d2586abeee5e2aeecaf498a962f9ee",
+      "styleId": "line-boil"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/line-carry-transition.json",
+      "sha256": "aa76862fef4342e9e4e5b6cc194fe428445c39290d8d825f5262b4ec56670af7",
+      "styleId": "line-carry-transition"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/line-unfold-panel.json",
+      "sha256": "ecd130cff06702e6d94a8925b7905e1094c3ad20163a99d52923036f3350a3a7",
+      "styleId": "line-unfold-panel"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/list-stack-press.json",
+      "sha256": "4ba4b22cc1efb5450e0bb2849511771c81bc19fd027e5717bad9cdb50d7d8c08",
+      "styleId": "list-stack-press"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/logo-sting-button.json",
+      "sha256": "10222db1b91fd14ad9a099df6f5d1ef152dc0660e0e6dc3ffc36e5ca3d077227",
+      "styleId": "logo-sting-button"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/magician-card-flourish.json",
+      "sha256": "73d3614e855763237030031e1e5cc5a324d10992e04aeaecf0ac0d5ad29e4ec4",
+      "styleId": "magician-card-flourish"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/marker-underline-title.json",
+      "sha256": "cfd264f5c8a4a3a51610bb02f83cb4fe802f40b726dd0bbdb88fe636dcb972f9",
+      "styleId": "marker-underline-title"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/mask-wipe.json",
+      "sha256": "bd78f2a510815f6b6005a0b123951f491d6681fc389393956e3e0c75968fc6b6",
+      "styleId": "mask-wipe"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/masking-tape-slap.json",
+      "sha256": "2a4f40f578bbbb677ea3b86216112bcda703f1df358119aa8be7934451c7d836",
+      "styleId": "masking-tape-slap"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/misregistration-hit.json",
+      "sha256": "cdb272e0a40e2b096788cbf0148ff659f32772d9fc1a802d1b9749999bfcd54b",
+      "styleId": "misregistration-hit"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/morph-from-primitive.json",
+      "sha256": "87077c364908892fb4d4bb68df36c5b6d33e31d68f15d63d62b2de1dea239d59",
+      "styleId": "morph-from-primitive"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/multiplane.json",
+      "sha256": "a9e66a82d5144e776f500809cab85c6116499e550df3e9dc2acf1a5d6d8a7ec5",
+      "styleId": "multiplane"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/needle-sweep-selftest.json",
+      "sha256": "f05157494ee60c4df6a8b1bbb674b551862e444c050deb2a20622f94c8797e1f",
+      "styleId": "needle-sweep-selftest"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/neon-frame-forerun.json",
+      "sha256": "c8ed7b789417c0dda9391612f5e592026fb336066ae7f4eeabd48301e610cee0",
+      "styleId": "neon-frame-forerun"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/neon-frame-orbit-drop.json",
+      "sha256": "ca00aa3d7f0e7cfba803a839af2a8f4a61b14e7bde4a79bfeeff776cc0740838",
+      "styleId": "neon-frame-orbit-drop"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/neon-triple-marquee.json",
+      "sha256": "999269cdd9fb7fbcd75398eab84dcbf8851334c971f1025c17dc4c9780e7f31e",
+      "styleId": "neon-triple-marquee"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/odometer-digit-roll.json",
+      "sha256": "d6cbb6b4f012aeb14c0129f229bac886252b0cfb91a261b40e9f8ef2ddf3f07f",
+      "styleId": "odometer-digit-roll"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/orb-flyline-relay.json",
+      "sha256": "138ef18d6c7360b996d12db6100512bbc9dd195f8889b2b9308536f924485e5d",
+      "styleId": "orb-flyline-relay"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/oscilloscope-stream.json",
+      "sha256": "0f1d71bf49507ea11e8b90f4af7829de1a1e773cccdca155f2b90a0a1b68ccb3",
+      "styleId": "oscilloscope-stream"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/outro-group-photo-launch.json",
+      "sha256": "62784c61433ac44d5652f7328e26bdddfada8b8fd0d71c8da1261e15b272393d",
+      "styleId": "outro-group-photo-launch"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/overhead-tabletop-drop.json",
+      "sha256": "eb1b9862d955f49a319fa9e49e3b9cb17278e9c4fefb09bce9c9c1cf5b4599af",
+      "styleId": "overhead-tabletop-drop"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/page-waterfall-wall.json",
+      "sha256": "c9efc66adb85a17daa6d444e3e1a22ea79dc9f9236ebe00ed2bbdd456b10b986",
+      "styleId": "page-waterfall-wall"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/palette-theme-ripple.json",
+      "sha256": "dd9e166fc1ac147d6e8d9e5177c3800b9000e43b237e60e972a0b673b8dc5a61",
+      "styleId": "palette-theme-ripple"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/panel-to-canvas.json",
+      "sha256": "c65f70e6b8acd759831a9a5d744fb3ba2c34346671349a9eb247b0f6d75e9554",
+      "styleId": "panel-to-canvas"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/paparazzi-flash.json",
+      "sha256": "60914ade5470d9afc738846a70f48f10621dfda9cf51ebb9ddea6491a126551d",
+      "styleId": "paparazzi-flash"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/paper-plane-messenger.json",
+      "sha256": "92f8d43b15f86ccfe6c634c38bf0cbbf807cdc29b9fa99141c4eb67074e45963",
+      "styleId": "paper-plane-messenger"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/paper-title-card.json",
+      "sha256": "bfbb0532387295a69f8172fbc1420ef139a42ae004356560264607a2492c754f",
+      "styleId": "paper-title-card"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/particle-sand-fill.json",
+      "sha256": "53dcfe64db442c2623559085f6f5fa1584aa3412c79022cd33da9f62d2a2b3a9",
+      "styleId": "particle-sand-fill"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/pill-slot-cycle.json",
+      "sha256": "9b7ddcfa893b0b8afdf97690d7a726f72b51edb71e60220666014d0c26b7cffe",
+      "styleId": "pill-slot-cycle"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/pop-burst-confirm.json",
+      "sha256": "df668f16a1335750de41d9feb357ca61ad091a4dd13b9ad492d35a90b16bcc49",
+      "styleId": "pop-burst-confirm"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/popup-book-rise.json",
+      "sha256": "e7320feaa747a6e226e790588bb01a56d7ad6ef92aae8d17b7e1065523abb6d0",
+      "styleId": "popup-book-rise"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/pull-back-isolation.json",
+      "sha256": "51685188c35f6c11fe9ddd24cfbe78b5d4a65be38c03d88eb58c7890f1e5f4ac",
+      "styleId": "pull-back-isolation"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/reticle-lock-on.json",
+      "sha256": "7945ccfb8a874848755f97e4ec26dc20c2b294e6fad4f3219565e78d5ed13fea",
+      "styleId": "reticle-lock-on"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/row-embed.json",
+      "sha256": "e900df52b78c400cb3ff211e64e94cc95bc2e44b1bcdc0b3597f3cfeca99988a",
+      "styleId": "row-embed"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/runway-ground-skim.json",
+      "sha256": "d61c0a9d7aa2dc7500a653d3eee899ac20b681e89952d7961a6c38485c96f99f",
+      "styleId": "runway-ground-skim"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/sakuga-timing-shift.json",
+      "sha256": "8ff790011bd036368934d5d3fc7d7622d8464b55f51585328642aa2b75ceb1be",
+      "styleId": "sakuga-timing-shift"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/score-slam.json",
+      "sha256": "92fea76a5aa82d6ffad29319ec6294b8b81deb4df7803c8499521a255ca0c311",
+      "styleId": "score-slam"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/scramble-decode.json",
+      "sha256": "1a09a81581ba9a7b6a1f392653c0f69a1a40053cdb6b40ccdddd1e689a83fa94",
+      "styleId": "scramble-decode"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/segmented-thumb-hero.json",
+      "sha256": "462a08ecc44895e4d9c058494d439d0caa9d7b5871bb93555ada7d691055ec29",
+      "styleId": "segmented-thumb-hero"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/shared-element-morph.json",
+      "sha256": "f956532525b67206189001dc0ed0724afd0fa5926857a3104d3f537b025442e8",
+      "styleId": "shared-element-morph"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/sheen-sweep.json",
+      "sha256": "dc2984c7833826f83400457a487ef07aa92cf6378b44ffe7beb445c3e5542fb4",
+      "styleId": "sheen-sweep"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/shot-transitions-4.json",
+      "sha256": "f4c56ac48430964376e8d6ada313b5bd8d259d4f6184ce6b69bfefc992f913da",
+      "styleId": "shot-transitions-4"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/shot-transitions-5.json",
+      "sha256": "78cd549a6a827990f38b470f66d8ef4eccaef3a24ba0f057aa627f69a22d9705",
+      "styleId": "shot-transitions-5"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/shot-transitions-6.json",
+      "sha256": "cecea4401b81552a28bdaf007f5ff213ea02c560f432b2542bda663e0de3f5dd",
+      "styleId": "shot-transitions-6"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/skeleton-reveal.json",
+      "sha256": "7e2b5f9038d57813cda81e45598ded9ad0aa6512ecc3b86f8ac031b7b4719746",
+      "styleId": "skeleton-reveal"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/slide-spotlight-pan.json",
+      "sha256": "3ff06ca9c8f421f164174c77f7617ff30b17d537eaab0f13484790861b455b3b",
+      "styleId": "slide-spotlight-pan"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/slow-push-in.json",
+      "sha256": "46ce76c5b2fe2bc45e0c33f9c73a2e2184a502390504ee1818b101ae373f109b",
+      "styleId": "slow-push-in"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/smash-cut.json",
+      "sha256": "96b45b710b473dfa541264ed67d1a2e973f81ba84c749d8885daabbb837637ff",
+      "styleId": "smash-cut"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/smear-multiples.json",
+      "sha256": "6e836ce7ae41f071b3f4af80900c47730a218c7d3fcad78b2ea14548677678b4",
+      "styleId": "smear-multiples"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/spectrum-morph-ui.json",
+      "sha256": "a07014bed671f2aa028b86269618f839b9e486268d67dcdeebeae847611d538a",
+      "styleId": "spectrum-morph-ui"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/speed-ramp.json",
+      "sha256": "19a09e8e32f7db6f9f02bf2428f1f7d254ad2e19353586eb1fd7172a7772d181",
+      "styleId": "speed-ramp"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/split-flap-title.json",
+      "sha256": "201eedcc8e3aef9ae8951518c61ae8d033e86263884363849b48de4940a4d371",
+      "styleId": "split-flap-title"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/split-text-stagger.json",
+      "sha256": "80e75d2f35dfc79d4eddb9095545b99f7e8a4be9b11341317909322f90d763c0",
+      "styleId": "split-text-stagger"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/spotlight-hero-card.json",
+      "sha256": "165b189d2119288629e7594e8364650728c9bdec48e0d274028206ce1edcad4b",
+      "styleId": "spotlight-hero-card"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/spotlight-sweep.json",
+      "sha256": "6000fecf539b89c2ab290b1a695a8fc52be0ecada600b585ad745c77621cd4a0",
+      "styleId": "spotlight-sweep"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/steep-tilt-glide.json",
+      "sha256": "b0a301f0698f6fadd9afde93489e4ad6e7091bce1c65c6dd0d87a77ca7c8e12d",
+      "styleId": "steep-tilt-glide"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/strobe-black-frames.json",
+      "sha256": "777f2b91ca52bd9dcceb2cf7cb9b35e6c38a308cece5df0408f8cbd8d0b9e26c",
+      "styleId": "strobe-black-frames"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/stroke-segment-build.json",
+      "sha256": "3f3aedd302797eb7a8c1b6021305b99689fbee32f78d244e989da5c9a2870835",
+      "styleId": "stroke-segment-build"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/tape-scroll-fixed-pointer.json",
+      "sha256": "0c4bc75cea74d494f1201cb618112c699ed952de3574349f3b7fc01ad8acdf28",
+      "styleId": "tape-scroll-fixed-pointer"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/terminal-typewriter.json",
+      "sha256": "a83fa1e543007a55207e783a7189fe0f28efcf30941c51575a63a63fa3c21c9b",
+      "styleId": "terminal-typewriter"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/text-as-mask.json",
+      "sha256": "48a6e78ff7fc3075589cfa362c25d4ca716aba0dad29550be5a68316b7e25a9f",
+      "styleId": "text-as-mask"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/text-column-converge.json",
+      "sha256": "88742a3ae8852b13591bdd304ae7fe2b999179dffc803f3ab37042d784603446",
+      "styleId": "text-column-converge"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/text-on-path.json",
+      "sha256": "c6a2922587ffe5d7631a18ff3396446f108b76b423d8d34efab69f7f3f8136f0",
+      "styleId": "text-on-path"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/theme-sweep-toggle.json",
+      "sha256": "1836fe4a2f53977747d3cb2fe6f58c585c3059a8f20be2d1425d0f7c88883fcf",
+      "styleId": "theme-sweep-toggle"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/tilt-reveal.json",
+      "sha256": "81ccd4ce16eaab86d6204c9cd75b055d0fefa5823cb371fc666b752bc67080fd",
+      "styleId": "tilt-reveal"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/timeline-travel.json",
+      "sha256": "542ef3f912ea5dc57bdc4d005486f32268546d199337604040fa2c7dfb85e075",
+      "styleId": "timeline-travel"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/title-demote-to-label.json",
+      "sha256": "276ef73c6395804254b4b72fda19efa55552cfe6e11a796d700b7457b77b3284",
+      "styleId": "title-demote-to-label"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/tracking-expand.json",
+      "sha256": "016ac5a90cbcda26a309ed26589cc3ea45456e53fb18bfcfcf0c9425c6ca90e1",
+      "styleId": "tracking-expand"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/trailer-bumper.json",
+      "sha256": "ef3937e73ab956758a48ce4b1683371d320a84ac7fa927bd4ee3503f62d34f11",
+      "styleId": "trailer-bumper"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/type-and-filter.json",
+      "sha256": "dff047b42598d1814ee2676dab8715630f44cee9c3b0549a5f0eda76e15fcb2d",
+      "styleId": "type-and-filter"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/ui-strip-away-outro.json",
+      "sha256": "8d6de0f406da26fc84caa7bd642f61289f4397edb22696fc17e5c0521b7cd0fe",
+      "styleId": "ui-strip-away-outro"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/unit-dot-swarm-regroup.json",
+      "sha256": "7b34f999004bc5dbee519f3caee8b5e920037572721d9677373d160e6b4d62a8",
+      "styleId": "unit-dot-swarm-regroup"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/versus-slam.json",
+      "sha256": "cab53ceefb23752a7c532c31d28c47310e44c5231b7127f1d0b3fd4c332441bd",
+      "styleId": "versus-slam"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/voice-waveform-live.json",
+      "sha256": "018c43689932d7d57c1ba89a40ba959fcae1f736fbd0551db47d74aba2a4032c",
+      "styleId": "voice-waveform-live"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/whip-pan.json",
+      "sha256": "06993248fb564e093c27a1953132e6abacc3bbd33d0dee942c2aecbfc9d8824d",
+      "styleId": "whip-pan"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/wireframe-draw-on.json",
+      "sha256": "8bb268ab8dc0bdf7fa0b86f07013def582601d2e48addea823b1e76568b94f01",
+      "styleId": "wireframe-draw-on"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/word-relay-filmstrip.json",
+      "sha256": "3879e2061b8bb830fc7c670321ed4ec30f5460ccc6608a1266a6f780dc340095",
+      "styleId": "word-relay-filmstrip"
+    },
+    {
+      "path": "assets/shotcraft-atomic-motion-library/effects/wright-triple-cut.json",
+      "sha256": "2c98e3ee3520ee56fecc35d15704fa248b96c58139164cc2dfca675a41a25557",
+      "styleId": "wright-triple-cut"
+    }
+  ],
+  "indexRef": {
+    "indexHash": "d5931da8fea2c2d311f6615707ff49d5add3454008508175407ebdc37f0f96b1",
+    "path": "assets/shotcraft-atomic-motion-library/index.json",
+    "sha256": "d7da3aefdbdadfa6a61ceccad9207b8a143c96d111de9ce359d1e9cb2234195a"
+  },
+  "kind": "shotcraft-atomic-motion-library",
+  "libraryId": "shotcraft-atomic-motion-library-v1",
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "schemaVersion": "4.3.0-alpha.1",
+  "stats": {
+    "independentlyCallableAtomCount": 758,
+    "layerComposableAtomCount": 3,
+    "portableHostBoundAtomCount": 755,
+    "productionReadyAtomCount": 758,
+    "productionReadyStyleCount": 161,
+    "reviewRequiredAtomCount": 0,
+    "reviewRequiredStyleCount": 0,
+    "sourceAdapterScopedAtomCount": 0,
+    "styleCount": 161,
+    "totalAtomCount": 758
+  },
+  "libraryHash": "2bc6313f8a3e27105bd3dc0378c9eb513a180ab14860436e1916788f6fd9d65a"
+}

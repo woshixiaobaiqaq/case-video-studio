@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:dutch-roll-to-level:interpolate:005",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/source-clones/production-evidence-proof-report.json",
+      "sha256": "b16dbf3703e3766609fc49e0a52452c1c6df02e15c2c10082227a1e0c0f01656",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/source-clones/production-evidence-proof-report.json",
+      "sha256": "b16dbf3703e3766609fc49e0a52452c1c6df02e15c2c10082227a1e0c0f01656",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/source-clones/gallery-parity/dutch-roll-to-level/parity-receipt.json",
+      "sha256": "0ad846159b8cddd6bf030f746976e306e1046e5aa96c545d16adcac017bc3242",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/source-clones/production-evidence-proof-report.json",
+      "sha256": "b16dbf3703e3766609fc49e0a52452c1c6df02e15c2c10082227a1e0c0f01656",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/source-clones/proofs-latest/2k/source-clones.mp4",
+      "sha256": "a075372cb3774dfd6279920e947a35a6c99b9fc773a78e9f26f5e2d381663829",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/source-clones/proofs-latest/720p/source-clones.mp4",
+      "sha256": "af9342bd8c0a1967cc74331b80e693cf46253a920b2965edb441962c6139ebc9",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "3c22547a2251e172813d04015b84b285cd7df12747b6417ea7b05028ca8e51e8",
+  "rendererAdapter": "ShotcraftFullFrameCameraAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/DutchRollToLevel.tsx",
+    "sha256": "de3f0848a382c77d5f1d7824041fce6a371cef804be592845fba981dd83564d0"
+  },
+  "status": "PASS",
+  "styleId": "dutch-roll-to-level",
+  "trackSignatureSha256": "3c22547a2251e172813d04015b84b285cd7df12747b6417ea7b05028ca8e51e8",
+  "proofHash": "665764beb9be9714f266891f319817e148668f05b98fb96ceeb6e350a03a426d"
+}

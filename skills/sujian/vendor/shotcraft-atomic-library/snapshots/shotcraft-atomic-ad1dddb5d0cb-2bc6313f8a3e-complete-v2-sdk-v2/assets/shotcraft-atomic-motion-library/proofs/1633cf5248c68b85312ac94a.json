@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:marker-underline-title:typography-program",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/marker-underline-title/deterministic-five-runs.json",
+      "sha256": "2f9258c25574c05bae4e8e819770eb6b12548e7569687f817334aa92cb9b2141",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/marker-underline-title/frame-guard.json",
+      "sha256": "fb7cdbbb506c83653223b7dd9bf8f64b5dd1cae4111ec1fe35feb975f17acd56",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/marker-underline-title/gallery-motion-parity.json",
+      "sha256": "b303b41ed984fe1ab766decf75d9cd8ef8e1963adc53e5b4962c357b0fd9a92b",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/marker-underline-title/no-fake-content.json",
+      "sha256": "714ad2289fe4ef8ee3f88c077171967f090e1aa5dc7b4823187b00ca47b27925",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/marker-underline-title/production-2k.json",
+      "sha256": "f0eab6cb2a66ed4e61e2b26405255898375106e565f22ce736cfb2df8eb8c7cf",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/marker-underline-title/production-720p.json",
+      "sha256": "dc8e86a2da8af727ecd2cbbdc57e686dc5b7a2cb29abd4ee71a55bcec18682aa",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "321c0b1743b5da3b3868c26f8b9e49b8b4f73e42ce8f6e1e2bbe784a421ead9f",
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx",
+    "sha256": "84a7d49531511ec07d14fcc05887a672d8b449f9e9fdae5d1845e2f444248212"
+  },
+  "status": "PASS",
+  "styleId": "marker-underline-title",
+  "trackSignatureSha256": "321c0b1743b5da3b3868c26f8b9e49b8b4f73e42ce8f6e1e2bbe784a421ead9f",
+  "proofHash": "82ca0a210d21d22dbb823d6128c9ed428a05c513358790109c6ee53eb065f867"
+}

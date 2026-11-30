@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:before-after-slider-scrub:interpolate:002",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/fixtures/binding-receipts.json",
+      "sha256": "c6f9ce01171c9ca039a1ff33f28f238786022c5a0dd47d09c5732368660a5382",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/visual-regression-report.json",
+      "sha256": "6e3d9b41fcf80336425a54e4dfc08c78f409416e139c81df47f2dca397860b86",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/motion-parity-report.json",
+      "sha256": "fe3b34d769c69bbce62db369d631120202c11ae89c8b6c9d2b2fbbb116d3a612",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/visual-regression-report.json",
+      "sha256": "6e3d9b41fcf80336425a54e4dfc08c78f409416e139c81df47f2dca397860b86",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/proofs/2k/render-receipt.json",
+      "sha256": "e35b53f4158b1df4f8d513cffc656d1bc211290320173c9255a06481a787baca",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/proofs/720p/render-receipt.json",
+      "sha256": "2f4653d3cce3b49f2ba340646aff6f1d431bbcc2197e2e96d33d2ff6c31d9bfc",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "6f1d08e1b416f9e6d37fc3b495f3a84b586521f0b8749eb7e2f5fbf4dda6c297",
+  "rendererAdapter": "ShotcraftBeforeAfterSlider",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/data/before-after-slider-scrub/BeforeAfterSliderScrub.tsx",
+    "sha256": "69096e8839be16b7818d3ac375ad170828cb08fa7fcd4fd826d4cc1b4cdf7f69"
+  },
+  "status": "PASS",
+  "styleId": "before-after-slider-scrub",
+  "trackSignatureSha256": "6f1d08e1b416f9e6d37fc3b495f3a84b586521f0b8749eb7e2f5fbf4dda6c297",
+  "proofHash": "db5f07696e84c5c51def5e40c557a35c497f6dbfc559bed34cbe27d36c171186"
+}

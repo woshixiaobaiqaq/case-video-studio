@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:drop-blackout-slam:interpolate:000",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/collection-choreography/production-evidence-proof-report.json",
+      "sha256": "b05ab0b8439c6fe1a497538a23e719fa9ebcff4f4311ca2aa5aad9420c27c50e",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/collection-choreography/production-evidence-proof-report.json",
+      "sha256": "b05ab0b8439c6fe1a497538a23e719fa9ebcff4f4311ca2aa5aad9420c27c50e",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/collection-choreography/gallery-parity/drop-blackout-slam/parity-receipt.json",
+      "sha256": "d8f673f527e433cd5e2491c479d934fd3c830c03c0c3bd320b76ae925267aca6",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/collection-choreography/production-evidence-proof-report.json",
+      "sha256": "b05ab0b8439c6fe1a497538a23e719fa9ebcff4f4311ca2aa5aad9420c27c50e",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/collection-choreography/proofs-latest/2k/collection-choreography.mp4",
+      "sha256": "61c418d5852d8e9b68c9cbd6c0796a33802b38c4deba64842c1679fd3bf7b1b4",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/collection-choreography/proofs-latest/720p/collection-choreography.mp4",
+      "sha256": "485aef2210c5ffb569ce6d298576cb733bb85943902f808d9a8a9e670fb5c080",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "cdde0fe41338c6491ff8fba1534495db609bcaebb1f547ba83114b3f2955da06",
+  "rendererAdapter": "ShotcraftCollectionAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx",
+    "sha256": "da2f4b7a3ed1767525e33ca44551e2ca7ad02dc5104fae14f6fb2eba51ec8529"
+  },
+  "status": "PASS",
+  "styleId": "drop-blackout-slam",
+  "trackSignatureSha256": "cdde0fe41338c6491ff8fba1534495db609bcaebb1f547ba83114b3f2955da06",
+  "proofHash": "6f235764f3ebcfd1a7bbca29d043ce3e1ed540ec47a835a7c5b99c55b297b283"
+}

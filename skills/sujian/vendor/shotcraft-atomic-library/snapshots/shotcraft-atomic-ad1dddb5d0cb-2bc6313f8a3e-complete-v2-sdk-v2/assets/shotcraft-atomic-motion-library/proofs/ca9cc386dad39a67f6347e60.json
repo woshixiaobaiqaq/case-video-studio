@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:deck-deal-flyin:interpolate:007",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/collection-choreography/production-evidence-proof-report.json",
+      "sha256": "b05ab0b8439c6fe1a497538a23e719fa9ebcff4f4311ca2aa5aad9420c27c50e",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/collection-choreography/production-evidence-proof-report.json",
+      "sha256": "b05ab0b8439c6fe1a497538a23e719fa9ebcff4f4311ca2aa5aad9420c27c50e",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/collection-choreography/gallery-parity/deck-deal-flyin/parity-receipt.json",
+      "sha256": "7b8db9fca5290a4f5c57b2e1cfb72410c813e099317d514966b172a2f50dc14a",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/collection-choreography/production-evidence-proof-report.json",
+      "sha256": "b05ab0b8439c6fe1a497538a23e719fa9ebcff4f4311ca2aa5aad9420c27c50e",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/collection-choreography/proofs-latest/2k/collection-choreography.mp4",
+      "sha256": "61c418d5852d8e9b68c9cbd6c0796a33802b38c4deba64842c1679fd3bf7b1b4",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/collection-choreography/proofs-latest/720p/collection-choreography.mp4",
+      "sha256": "485aef2210c5ffb569ce6d298576cb733bb85943902f808d9a8a9e670fb5c080",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "b604b29b0595895803ec3eae97962cf24deae20c8494d03251f088c61989f90b",
+  "rendererAdapter": "ShotcraftCollectionAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+    "sha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6"
+  },
+  "status": "PASS",
+  "styleId": "deck-deal-flyin",
+  "trackSignatureSha256": "b604b29b0595895803ec3eae97962cf24deae20c8494d03251f088c61989f90b",
+  "proofHash": "a17aacb8fc0d4e8cf7480c0d39ac3a3a9603763707383d4abe27b5154ff66209"
+}

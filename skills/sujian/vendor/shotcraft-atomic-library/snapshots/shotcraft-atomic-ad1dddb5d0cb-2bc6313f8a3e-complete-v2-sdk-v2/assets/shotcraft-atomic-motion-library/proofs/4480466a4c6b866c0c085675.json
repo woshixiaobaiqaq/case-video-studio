@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:overhead-tabletop-drop:interpolate:001",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/camera-scroll/production-evidence-proof-report.json",
+      "sha256": "0c28613d0a912a584d5e7ec34449cf0b6064de0e0df4e76e80f4bc3b574a4749",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/camera-scroll/production-evidence-proof-report.json",
+      "sha256": "0c28613d0a912a584d5e7ec34449cf0b6064de0e0df4e76e80f4bc3b574a4749",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/camera-scroll/gallery-parity/overhead-tabletop-drop/parity-receipt.json",
+      "sha256": "f5e10d6f378e3ad4331b64a501ec0c735e335df7231d778a77bd9c0c46a7f0f9",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/camera-scroll/production-evidence-proof-report.json",
+      "sha256": "0c28613d0a912a584d5e7ec34449cf0b6064de0e0df4e76e80f4bc3b574a4749",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/camera-scroll/proofs-latest/2k/camera-scroll.mp4",
+      "sha256": "7a4abaa225bcb68078b7b764d73fc92421b0990838fab77a7fdd33122158285d",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/camera-scroll/proofs-latest/720p/camera-scroll.mp4",
+      "sha256": "cedf928aa285574105c011c8f1f0df1b13ad35ce1d93ffd2247ea30c0dd6ab33",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "e7df6be89bf794d76812555e600ba3f18af9ae2a802860aad7e936cf8a9a4613",
+  "rendererAdapter": "ShotcraftFullFrameCameraAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/camera/overhead-camera-moves/OverheadTabletopDrop.tsx",
+    "sha256": "a73f96609940cef8a5436126310af3487c685dde9833ae3ffbedc2a48785a29e"
+  },
+  "status": "PASS",
+  "styleId": "overhead-tabletop-drop",
+  "trackSignatureSha256": "e7df6be89bf794d76812555e600ba3f18af9ae2a802860aad7e936cf8a9a4613",
+  "proofHash": "f0f11960e2cfbb2269780585b55c0fb66487e45bd4155d764fd1c8f11ad08a95"
+}

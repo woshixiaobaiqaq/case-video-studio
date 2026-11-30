@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:split-flap-title:typography-program",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/split-flap-title/deterministic-five-runs.json",
+      "sha256": "f648bad46656d2de741568c712ac4daeccbd66f517c4fecfefc4787427afc89a",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/split-flap-title/frame-guard.json",
+      "sha256": "9412e9bfbf56a753de47c4dfe8a9e7822a725fa8208fe836797ead9dc0826c6c",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/split-flap-title/gallery-motion-parity.json",
+      "sha256": "50a14373ee2d3406412e1419a40b5624a18e955f1a2884dc547d3e15da519f31",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/split-flap-title/no-fake-content.json",
+      "sha256": "c29dbf4c2683cd0ba0f5a9a440142aee433434bff90c178b54b6318df7a8aa83",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/split-flap-title/production-2k.json",
+      "sha256": "b82c462018c0288acb52fbc4b25ca60335bbbb21e0d7174ebe25b2e7900c651e",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/split-flap-title/production-720p.json",
+      "sha256": "3f8320edcecfafd013f146baeccd065e5fe65b614cb8897aa6a73f9b799d443b",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "a7396d5993679610e88a1246353acf7462f89aebc719f62b8e82a0eca294487f",
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/split-flap-title/SplitFlapFlip.tsx",
+    "sha256": "bbd82fe1d80cffa5a79a1018ac160a240cca38fe242cfbc8c950ab7e3470fa05"
+  },
+  "status": "PASS",
+  "styleId": "split-flap-title",
+  "trackSignatureSha256": "a7396d5993679610e88a1246353acf7462f89aebc719f62b8e82a0eca294487f",
+  "proofHash": "d8daf2ec236bf2f82871e56e254fbdbfe1c25fa5834273b7f4d31a9c481b9d8c"
+}

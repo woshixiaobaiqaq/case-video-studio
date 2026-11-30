@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:karaoke-fill-sync:keyframes:000",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/karaoke-fill-sync/deterministic-five-runs.json",
+      "sha256": "aadd4f3fee06cc39b378d10c44dfb2c42823e5ce024ffd17aeaebb4674ca0fe1",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/karaoke-fill-sync/frame-guard.json",
+      "sha256": "b23ecda310ba1d5d8f0ebbf6f0b7b62ee8020ac80dee18fcbb7e8f4a7b5a8487",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/karaoke-fill-sync/gallery-motion-parity.json",
+      "sha256": "ea7f9b176c248a65b8482f5b9bcf9cf34f11fa32cdca265e4db615ee8d4efe06",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/karaoke-fill-sync/no-fake-content.json",
+      "sha256": "94f8caebeb2b95b0f50c359e2125f38d0c7a6f5a518716b576fb0ecd695e7f53",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/karaoke-fill-sync/production-2k.json",
+      "sha256": "9f4eab540ec7d686b6293b67e47e83701a74da67333a5ecfe36c8014f8f88ee4",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/karaoke-fill-sync/production-720p.json",
+      "sha256": "f65d6b30114f28b3fecae8f11dfe7328fd8f7d2a1aa6dc932ce22d5684fae118",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "1ff6325db51d3a131e04ef7100670c61d9c1edbd573f8803a3cf929d1318e2d0",
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/type-rhythm-sync/KaraokeFillSync.tsx",
+    "sha256": "eddd5a37905bbc7be54066a349dec2c48ebc1e856b30b9f6de906b6c6a374579"
+  },
+  "status": "PASS",
+  "styleId": "karaoke-fill-sync",
+  "trackSignatureSha256": "1ff6325db51d3a131e04ef7100670c61d9c1edbd573f8803a3cf929d1318e2d0",
+  "proofHash": "0c5e1c17b00a10fead895f4bb50f58e914cfc5b1ca3ca9e83521df3c4a0a97b5"
+}

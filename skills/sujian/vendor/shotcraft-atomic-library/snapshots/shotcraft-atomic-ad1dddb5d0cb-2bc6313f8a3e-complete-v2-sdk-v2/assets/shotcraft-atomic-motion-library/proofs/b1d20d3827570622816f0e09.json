@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:changelog-scroll-brake:interpolate:000",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/camera-scroll/production-evidence-proof-report.json",
+      "sha256": "0c28613d0a912a584d5e7ec34449cf0b6064de0e0df4e76e80f4bc3b574a4749",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/camera-scroll/production-evidence-proof-report.json",
+      "sha256": "0c28613d0a912a584d5e7ec34449cf0b6064de0e0df4e76e80f4bc3b574a4749",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/camera-scroll/gallery-parity/changelog-scroll-brake/parity-receipt.json",
+      "sha256": "a368d11de0a7e5962203c1eb8ab44c048ddcc33c97cb839fd01566d491befbcb",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/camera-scroll/production-evidence-proof-report.json",
+      "sha256": "0c28613d0a912a584d5e7ec34449cf0b6064de0e0df4e76e80f4bc3b574a4749",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/camera-scroll/proofs-latest/2k/camera-scroll.mp4",
+      "sha256": "7a4abaa225bcb68078b7b764d73fc92421b0990838fab77a7fdd33122158285d",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/camera-scroll/proofs-latest/720p/camera-scroll.mp4",
+      "sha256": "cedf928aa285574105c011c8f1f0df1b13ad35ce1d93ffd2247ea30c0dd6ab33",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "28e8e247d0c4bc74ccb3685d41d538c59a6fdd880abe4f6f4d713667b2a3f9aa",
+  "rendererAdapter": "ShotcraftScrollTimelineAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/ChangelogScrollBrake.tsx",
+    "sha256": "d7a6d95511cde7b5d39fbcce7b4b75c1acd118da1ca0020b8bb33bc9c72f528e"
+  },
+  "status": "PASS",
+  "styleId": "changelog-scroll-brake",
+  "trackSignatureSha256": "28e8e247d0c4bc74ccb3685d41d538c59a6fdd880abe4f6f4d713667b2a3f9aa",
+  "proofHash": "4a886cf6a69d3f142c1ed50989e02b1702ec5a62e19d23340cfd6b9c0e3535bb"
+}

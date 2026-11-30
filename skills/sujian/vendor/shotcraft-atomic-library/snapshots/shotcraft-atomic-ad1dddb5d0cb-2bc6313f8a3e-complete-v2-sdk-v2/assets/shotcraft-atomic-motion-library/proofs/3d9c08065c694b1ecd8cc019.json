@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:shot-transitions-6:whole-program-audit",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/clean-room-transitions/machine-checks/shot-transitions-6.json",
+      "sha256": "f0d6262e5946d203a84c67f5624a9985e4dc915627a86b656b75a9930997e131",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/clean-room-transitions/machine-checks/shot-transitions-6.json",
+      "sha256": "f0d6262e5946d203a84c67f5624a9985e4dc915627a86b656b75a9930997e131",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/clean-room-transitions/gallery-parity/shot-transitions-6/parity-receipt.json",
+      "sha256": "dcd0e218286b1ac8048042194df1ba561987837bdff739a4e5be7d7e4889ad9a",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/clean-room-transitions/machine-checks/shot-transitions-6.json",
+      "sha256": "f0d6262e5946d203a84c67f5624a9985e4dc915627a86b656b75a9930997e131",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/clean-room-transitions/proofs/2k/clean-room-transitions.mp4",
+      "sha256": "ed4d3cd0e6f10a9ef78aaa835ec2cf039d957d441116ca511d4245828b9b0b90",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/clean-room-transitions/proofs/720p/clean-room-transitions.mp4",
+      "sha256": "4deb74ec77d944caf4870e529ddcbf83c6c0b5f408b2fb5a9855e5aeea0a6253",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "5811a5b2042c670a9fe183f82829bb6adae3be5478b27eda4af4b3412b4315bf",
+  "rendererAdapter": "ShotcraftBlackTitleCardTransition",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "apps/remotion-runtime-renderer/src/components/shotcraft/CleanRoomTransitions.tsx",
+    "sha256": "e7277ec11eda96f0a863375ec6fb43ce3c900b67e7d7adef18bfbe8a11abb513"
+  },
+  "status": "PASS",
+  "styleId": "shot-transitions-6",
+  "trackSignatureSha256": "96d01c424309328b8a65251bd16f207abbc18775cf88f2f141b049dc1e0f0d1d",
+  "proofHash": "b1182ff6b9461a6a67c2f0ae562aa99e1f76e3c92fe85f61654a4222e0e335b5"
+}

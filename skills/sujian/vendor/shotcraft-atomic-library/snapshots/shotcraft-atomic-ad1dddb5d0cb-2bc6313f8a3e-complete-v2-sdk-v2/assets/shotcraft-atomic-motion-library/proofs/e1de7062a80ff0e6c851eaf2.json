@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:segmented-thumb-hero:spring:009",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/element-focus/production-evidence-proof-report.json",
+      "sha256": "351cd1cc3e800aa67745af74c3087dad8f20af90456c61ca45ea6489a889b80f",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/element-focus/production-evidence-proof-report.json",
+      "sha256": "351cd1cc3e800aa67745af74c3087dad8f20af90456c61ca45ea6489a889b80f",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/element-focus/gallery-parity/segmented-thumb-hero/parity-receipt.json",
+      "sha256": "8ccb01fcb0d9180dc65ffe6e103acb12ca567f601f5502d20baf5a15c5f4f431",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/element-focus/production-evidence-proof-report.json",
+      "sha256": "351cd1cc3e800aa67745af74c3087dad8f20af90456c61ca45ea6489a889b80f",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/element-focus/proofs-latest/2k/element-focus.mp4",
+      "sha256": "37231fd37a6fbfaca97a6f49122c03915450a907fe46ef57ea3d659bd851b134",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/element-focus/proofs-latest/720p/element-focus.mp4",
+      "sha256": "64f5362c5622d0af266a27ef341689289971740459b6d2e7e2f42c6b3dd7f1aa",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "740b2ed6782806a0c624464f26bb4bcd38797140b3c0ee3bb7c8dc09f9534471",
+  "rendererAdapter": "ShotcraftElementFocusAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+    "sha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41"
+  },
+  "status": "PASS",
+  "styleId": "segmented-thumb-hero",
+  "trackSignatureSha256": "740b2ed6782806a0c624464f26bb4bcd38797140b3c0ee3bb7c8dc09f9534471",
+  "proofHash": "e03c09dc50eb409daab4c371ab0cbb9326b2ac2e408efac906afa12be7c90e20"
+}

@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:crash-zoom-punch:interpolate:000",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/source-clones/production-evidence-proof-report.json",
+      "sha256": "b16dbf3703e3766609fc49e0a52452c1c6df02e15c2c10082227a1e0c0f01656",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/source-clones/production-evidence-proof-report.json",
+      "sha256": "b16dbf3703e3766609fc49e0a52452c1c6df02e15c2c10082227a1e0c0f01656",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/source-clones/gallery-parity/crash-zoom-punch/parity-receipt.json",
+      "sha256": "d8a59c8b06674d521802fcea54ff52250facd9a7477de956a99fb91fb71b8bb5",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/source-clones/production-evidence-proof-report.json",
+      "sha256": "b16dbf3703e3766609fc49e0a52452c1c6df02e15c2c10082227a1e0c0f01656",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/source-clones/proofs-latest/2k/source-clones.mp4",
+      "sha256": "a075372cb3774dfd6279920e947a35a6c99b9fc773a78e9f26f5e2d381663829",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/source-clones/proofs-latest/720p/source-clones.mp4",
+      "sha256": "af9342bd8c0a1967cc74331b80e693cf46253a920b2965edb441962c6139ebc9",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "5a67594cb88d78c148084b3884ae9f87a05508937a7c8df215c9131bcbb2e658",
+  "rendererAdapter": "ShotcraftElementFocusAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/camera/crash-zoom-punch/CrashZoomReal.tsx",
+    "sha256": "495a5afc91a4c93424d15edf35c8767d1ff90f4d9515bb9194f68d7f355a181f"
+  },
+  "status": "PASS",
+  "styleId": "crash-zoom-punch",
+  "trackSignatureSha256": "5a67594cb88d78c148084b3884ae9f87a05508937a7c8df215c9131bcbb2e658",
+  "proofHash": "544cca8d248943ba305a804574e0e15b6ee883a192ab371e538488c193d24f83"
+}

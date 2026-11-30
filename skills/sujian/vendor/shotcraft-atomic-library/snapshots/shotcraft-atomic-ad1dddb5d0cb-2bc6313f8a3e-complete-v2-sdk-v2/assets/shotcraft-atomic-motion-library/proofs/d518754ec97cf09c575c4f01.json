@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:paper-title-card:keyframes:000",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/paper-title-card/deterministic-five-runs.json",
+      "sha256": "b1a32834b7cf51da4c76ca65bc50dd8de72bf73c7b70ba27ca4505f1bcc95b9e",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/paper-title-card/frame-guard.json",
+      "sha256": "cf0583fd5e5ebf979cdaa0ea0d7ee15ad7496faa7e3a8029e1fdcb4434d9ccda",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/paper-title-card/gallery-motion-parity.json",
+      "sha256": "221e91606215f6f6501aaee8ef00a2ce264e1d9075afbea30c1a992c705813f7",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/paper-title-card/no-fake-content.json",
+      "sha256": "d5951b98dc398dbdf15f4a06d4625fe2b0c30a653c44f86d13a30e12978c6b97",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/paper-title-card/production-2k.json",
+      "sha256": "da6bad339f0a905db075713d1497e54a1532a69c6923831aadb7c21023fc98ca",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/paper-title-card/production-720p.json",
+      "sha256": "477bbbb54ce9d7ba3fe77ceb6d0e7d05056709c8d92f57cbe960fe57aed0db67",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "baa3ad0632c17b72dc992f3fb2517e165df334e7d42f84686dfacc81d8948ef3",
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx",
+    "sha256": "3de80a3a0fff738084dae6101e3e5299d9137dcfe2b6dc64297c9e990c1ad7f7"
+  },
+  "status": "PASS",
+  "styleId": "paper-title-card",
+  "trackSignatureSha256": "baa3ad0632c17b72dc992f3fb2517e165df334e7d42f84686dfacc81d8948ef3",
+  "proofHash": "ff82904526949255a04574b027d11ae09e5349dd6416a8936478943b14dec9f8"
+}

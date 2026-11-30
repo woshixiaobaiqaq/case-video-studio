@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:font-weight-pump:typography-program",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/font-weight-pump/deterministic-five-runs.json",
+      "sha256": "6a1ad23a51ae44955d1e24d0310e6ae6d0a42d3cecac1983eabff842416ced3f",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/font-weight-pump/frame-guard.json",
+      "sha256": "193ff8f5f87e1fce2622c1062a1c85bf42097b3d59b9e9ee0ca1ce3be5a8890a",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/font-weight-pump/gallery-motion-parity.json",
+      "sha256": "5c00527f97de0840e3a2d235411847816f7adfcab7404ed34aeb1a76428380c4",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/font-weight-pump/no-fake-content.json",
+      "sha256": "6ae5f04a3fa358d6e6b6e29d6edd55e2ba1cbcbaed217172d0ce0918e0854de2",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/font-weight-pump/production-2k.json",
+      "sha256": "db6593dd6c9a38722807e685f0ef01b9f3fb31f23e26e752f8611cdda88e6c92",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/font-weight-pump/production-720p.json",
+      "sha256": "2b58f3cdadef29b30cd9bc830a6f6334d4298f82cb3eb4d3cfed103ea46ab0f0",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "bc0b89f14273d459a0b48b5389525f6902fd39f640e9f95d169fadf7b12fd1c0",
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/type-rhythm-sync/FontWeightPump.tsx",
+    "sha256": "a79557ac62b13fce83f2477ba15dadebb641006acd1d20f1b2d941f465e7671c"
+  },
+  "status": "PASS",
+  "styleId": "font-weight-pump",
+  "trackSignatureSha256": "bc0b89f14273d459a0b48b5389525f6902fd39f640e9f95d169fadf7b12fd1c0",
+  "proofHash": "8f58e716850fac4cef18ac352037f30d7326d33ec59704c90f5fabb2807b96f7"
+}

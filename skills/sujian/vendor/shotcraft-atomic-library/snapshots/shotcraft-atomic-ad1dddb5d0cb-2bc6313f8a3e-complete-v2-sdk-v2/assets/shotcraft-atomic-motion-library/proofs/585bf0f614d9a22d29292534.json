@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:hashtag-to-pill-materialize:interpolate:001",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/materialization/production-evidence-proof-report.json",
+      "sha256": "dd158eb8144ad689ee41815eaaaf7165c0c1f7ffb167c7f840c2effed439fba0",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/materialization/production-evidence-proof-report.json",
+      "sha256": "dd158eb8144ad689ee41815eaaaf7165c0c1f7ffb167c7f840c2effed439fba0",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/materialization/gallery-parity/hashtag-to-pill-materialize/parity-receipt.json",
+      "sha256": "e1de2ab221b14af00f5a5937b619abb7a8d3b41302b4f0bdcae6e8a2f61d267a",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/materialization/production-evidence-proof-report.json",
+      "sha256": "dd158eb8144ad689ee41815eaaaf7165c0c1f7ffb167c7f840c2effed439fba0",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/materialization/proofs-latest/2k/materialization.mp4",
+      "sha256": "b64cb75cc0864dce3a08cbce8c2b0eaec5f3bfd00a126cb114a6258d8069111b",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/materialization/proofs-latest/720p/materialization.mp4",
+      "sha256": "72723c054893cab4d6be85428f91f64ba08909c99ce0d37c663c793506945e90",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "68cdc1359b3acfbd8816e0ed03e937573e2fcdc0fc6006d72ae5425d85491059",
+  "rendererAdapter": "ShotcraftElementMaterializationAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/interaction/hashtag-to-pill-materialize/HashtagToPillMaterialize.tsx",
+    "sha256": "e94a48600e18d53f41e2c3caee1ebfb3456a39e5e2681eb63e51ad71df1ddc46"
+  },
+  "status": "PASS",
+  "styleId": "hashtag-to-pill-materialize",
+  "trackSignatureSha256": "68cdc1359b3acfbd8816e0ed03e937573e2fcdc0fc6006d72ae5425d85491059",
+  "proofHash": "075eea0b2e08b9c9b08903f8eb500da68becffd900f1ce4b30d019637bcbf1d9"
+}

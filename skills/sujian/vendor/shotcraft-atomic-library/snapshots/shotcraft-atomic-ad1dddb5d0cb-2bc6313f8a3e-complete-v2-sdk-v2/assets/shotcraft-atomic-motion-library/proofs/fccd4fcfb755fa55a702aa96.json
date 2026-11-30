@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:pill-slot-cycle:typography-program",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/pill-slot-cycle/deterministic-five-runs.json",
+      "sha256": "9575e49ac47ccf30a485f1acf4615e52ae8489852239a1c7663d8f807bad11af",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/pill-slot-cycle/frame-guard.json",
+      "sha256": "33590c893a1b976fd2f23bf98e6ce616b929fb4b2080905aa11c1ac979ed4363",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/pill-slot-cycle/gallery-motion-parity.json",
+      "sha256": "a3ff714868b9786d525f356136fe3d4d62fe912c670ede78e847a831002af201",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/pill-slot-cycle/no-fake-content.json",
+      "sha256": "fb6fdb390f12ebdf98d56ef3bbfec1037e50452d01793997aa6ee18f38d62c7a",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/pill-slot-cycle/production-2k.json",
+      "sha256": "13991f59e2cd73ee907fddcc03744b616cf01f2d75e10dc15816fbb53e62f643",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/pill-slot-cycle/production-720p.json",
+      "sha256": "37743bb22ef2f532c2f97badbaeb73efcc4011d513083389762ff09ac3ccdcaf",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "7d1cc7f16505c1c73fafa9eb64919ab08d7e7ddcbe8161972fe733b1500b3593",
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx",
+    "sha256": "a8db19162d267d107904fd8e46573e9b74854bcbf871dd604fac56ff58b87f2f"
+  },
+  "status": "PASS",
+  "styleId": "pill-slot-cycle",
+  "trackSignatureSha256": "7d1cc7f16505c1c73fafa9eb64919ab08d7e7ddcbe8161972fe733b1500b3593",
+  "proofHash": "75dca08f487eb3387946ae2c76400d6d00d5b2c414d2e8eba9bcd8c3e03ccfa2"
+}

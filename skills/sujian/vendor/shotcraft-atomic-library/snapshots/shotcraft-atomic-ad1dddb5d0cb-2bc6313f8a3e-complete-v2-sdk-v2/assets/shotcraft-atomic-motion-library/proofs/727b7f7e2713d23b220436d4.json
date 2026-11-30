@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:freeze-annotate:interpolate:003",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/data-signal/production-evidence-proof-report.json",
+      "sha256": "9a0d7b44201c7f0851980fb2eaaeb9e3de776b924a9b15228ecda4719014c9b5",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/data-signal/production-evidence-proof-report.json",
+      "sha256": "9a0d7b44201c7f0851980fb2eaaeb9e3de776b924a9b15228ecda4719014c9b5",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/data-signal/gallery-parity/freeze-annotate/parity-receipt.json",
+      "sha256": "3b0af1e5706401f445410657a1c34daf2c3e08ad1e19b8ad7f7ceb190b38fd99",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/data-signal/production-evidence-proof-report.json",
+      "sha256": "9a0d7b44201c7f0851980fb2eaaeb9e3de776b924a9b15228ecda4719014c9b5",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/data-signal/proofs/2k/data-signal.mp4",
+      "sha256": "701a0e98438ffb0005f405e807b7e1be274b425702179487387b91300b46f236",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/data-signal/proofs/720p/data-signal.mp4",
+      "sha256": "cc4dd5e6d3cc5df4b04b2992a56b678b8f6b04d859490e6bb45b4bd3a6d12f07",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "6469abbf6619965f6a01ed4e9c79bd7597620509f5dd078d137a253a3481c9f7",
+  "rendererAdapter": "ShotcraftVideoAnnotationAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/rhythm/speed-ramp-freeze/FreezeAnnotateReal.tsx",
+    "sha256": "d656033ae7b3f1d159a8bde2db181f1d09daaed91a4cc3b297c2a865c5534f89"
+  },
+  "status": "PASS",
+  "styleId": "freeze-annotate",
+  "trackSignatureSha256": "6469abbf6619965f6a01ed4e9c79bd7597620509f5dd078d137a253a3481c9f7",
+  "proofHash": "620ec939c741d90aad2c6b48d9232161d7223d250528adf7bdeac37e484563ef"
+}

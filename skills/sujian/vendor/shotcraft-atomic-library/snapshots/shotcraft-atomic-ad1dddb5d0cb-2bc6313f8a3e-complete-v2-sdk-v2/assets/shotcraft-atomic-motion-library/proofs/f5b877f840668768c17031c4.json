@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:drone-dive-landing:interpolate:000",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-production-v1/source-clones/production-evidence-proof-report.json",
+      "sha256": "b16dbf3703e3766609fc49e0a52452c1c6df02e15c2c10082227a1e0c0f01656",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-production-v1/source-clones/production-evidence-proof-report.json",
+      "sha256": "b16dbf3703e3766609fc49e0a52452c1c6df02e15c2c10082227a1e0c0f01656",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-production-v1/source-clones/gallery-parity/drone-dive-landing/parity-receipt.json",
+      "sha256": "5adc1e3f2a2aa42d038be308672196014522bc54e062c16c63bd6c16028a88fe",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-production-v1/source-clones/production-evidence-proof-report.json",
+      "sha256": "b16dbf3703e3766609fc49e0a52452c1c6df02e15c2c10082227a1e0c0f01656",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-production-v1/source-clones/proofs-latest/2k/source-clones.mp4",
+      "sha256": "a075372cb3774dfd6279920e947a35a6c99b9fc773a78e9f26f5e2d381663829",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-production-v1/source-clones/proofs-latest/720p/source-clones.mp4",
+      "sha256": "af9342bd8c0a1967cc74331b80e693cf46253a920b2965edb441962c6139ebc9",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "493d99f303acbe2cc24171e631bcbbd6e535c3fadf78a050d26c573e77d9c0c2",
+  "rendererAdapter": "ShotcraftLayeredMediaAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/camera/space-camera-moves/DroneDiveLanding.tsx",
+    "sha256": "531389b779782c6b8bb4728d11ca1fead05ce98f1ef7d5259061ebde28c95597"
+  },
+  "status": "PASS",
+  "styleId": "drone-dive-landing",
+  "trackSignatureSha256": "493d99f303acbe2cc24171e631bcbbd6e535c3fadf78a050d26c573e77d9c0c2",
+  "proofHash": "b15ad049aa00b6726e5bf0db4af1b200f1695ee6ef91b63f552330bc673350b8"
+}

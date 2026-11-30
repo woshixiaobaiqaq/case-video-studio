@@ -1,0 +1,70 @@
+{
+  "assertions": {
+    "deterministicFiveRunsVerified": true,
+    "fixtureImportsExcluded": true,
+    "frameGuardVerified": true,
+    "galleryMotionParityVerified": true,
+    "independentlyLoadableVerified": true,
+    "isolatedCrossEffectCompositionVerified": false,
+    "noFakeContentVerified": true,
+    "portableAbiVerified": true,
+    "realEvidence2kVerified": true,
+    "realEvidence720pVerified": true,
+    "sourceBytesVerified": true,
+    "templateImportsExcluded": true,
+    "trackProgramHashVerified": true
+  },
+  "atomId": "shotcraft-atom:letter-drop-physics:keyframes:000",
+  "executionScope": "PORTABLE_HOST_BOUND",
+  "inheritedEffectProofs": [
+    {
+      "check": "deterministicFiveRuns",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/letter-drop-physics/deterministic-five-runs.json",
+      "sha256": "657caabb58884a63ab49075020d4befd6066adc7d31a4d3b5506d8b69f41f70c",
+      "status": "PASS"
+    },
+    {
+      "check": "frameGuard",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/letter-drop-physics/frame-guard.json",
+      "sha256": "dbfbb36cf492a97208f228d5c73b14b66193e149fb0090f6b65b497d1dfee07e",
+      "status": "PASS"
+    },
+    {
+      "check": "motionParity",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/letter-drop-physics/gallery-motion-parity.json",
+      "sha256": "760cab6f67a74ad5a3775789ef5890329746908a9c3cf0fa4b5e9419add743cd",
+      "status": "PASS"
+    },
+    {
+      "check": "noFakeContent",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/letter-drop-physics/no-fake-content.json",
+      "sha256": "febed8aaa44df23a72ca359b3dec6fb5f92a483638bf1a4f1a3bfc88789ad94e",
+      "status": "PASS"
+    },
+    {
+      "check": "production2k",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/letter-drop-physics/production-2k.json",
+      "sha256": "828fa52ff6f24693906555ad12dc58577e87e9dc68bd6cef352d6a85924cefc6",
+      "status": "PASS"
+    },
+    {
+      "check": "production720p",
+      "path": "validation/shotcraft-motion-grammar-typography/checks/letter-drop-physics/production-720p.json",
+      "sha256": "ad34898f820cc35803894bf4b7dbbf6b56cb5a7208206f27a533dba035788ac6",
+      "status": "PASS"
+    }
+  ],
+  "kind": "shotcraft-atomic-motion-proof",
+  "productionUse": "May execute independently through the portable host ABI when all current-run host, geometry, channel and variable bindings are supplied; it does not import the source style template.",
+  "programParametersHash": "1ff6325db51d3a131e04ef7100670c61d9c1edbd573f8803a3cf929d1318e2d0",
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceRef": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/LetterDropPhysics.tsx",
+    "sha256": "1aefaaba267e4b7084b094c18c35a818da2ba91d4260412ed9ee0e8197e9b442"
+  },
+  "status": "PASS",
+  "styleId": "letter-drop-physics",
+  "trackSignatureSha256": "1ff6325db51d3a131e04ef7100670c61d9c1edbd573f8803a3cf929d1318e2d0",
+  "proofHash": "992a878bde5790450380634310753f61ccfde82a62e2771a5d72505698b4726d"
+}
