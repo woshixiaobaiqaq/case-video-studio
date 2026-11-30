@@ -1,0 +1,102 @@
+{
+  "project_id": "demo-real-material-project",
+  "version": "2026-08-12-r01",
+  "template_registry_version": "0.3.0",
+  "script_source": "/ABSOLUTE/PATH/script.txt",
+  "voice_or_srt_source": "/ABSOLUTE/PATH/voice.srt",
+  "shots": [
+    {
+      "shot_id": "S001",
+      "transcript": "官方原文明确写出了这个限制。",
+      "time_range": "00:00:00.000-00:00:02.600",
+      "semantic_task": "EVIDENCE",
+      "audience_takeaway": "观众能在同一张真实来源画面中读到限制条件。",
+      "visual_decision": "packaging",
+      "production_route": "EVIDENCE_BINDING",
+      "template_id": "T12",
+      "template_confidence": 0.96,
+      "modifiers": [],
+      "evidence_bindings": [
+        {
+          "path": "/ABSOLUTE/PATH/evidence-956x998.png",
+          "source": "官方文档",
+          "locator": "page 4, paragraph 2",
+          "sha256": null,
+          "privacy_mask": null
+        }
+      ],
+      "material_candidates": [],
+      "material_bindings": [],
+      "missing_materials": [],
+      "text_layers": [
+        {
+          "content": "官方原文",
+          "level": "label",
+          "renderer": "codex_overlay",
+          "entry_time": 0.4
+        }
+      ],
+      "layout": "L1 真实来源直立铺满内容区；L3 确定性标签；保持字幕安全区。",
+      "element_timeline": "先建立来源全貌，再揭示定位区域，保留可读停留。",
+      "camera_curve": "C0_LOCK",
+      "parallax": "none",
+      "texture": "source_background",
+      "h3_prompt": null,
+      "codex_overlay_plan": "只绑定真实来源和确定性标签，不重画原文。",
+      "negative_constraints": [
+        "no_generated_document",
+        "no_tilted_evidence_cards",
+        "no_black_void_with_tiny_center_image",
+        "no_caption_zone_occlusion"
+      ],
+      "status": "needs_prompt_review"
+    },
+    {
+      "shot_id": "S002",
+      "transcript": "真实场景先帮观众建立使用情境。",
+      "time_range": "00:00:02.600-00:00:05.200",
+      "semantic_task": "NARRATIVE",
+      "audience_takeaway": "观众看到经过授权的真实辅助素材，但不会把它误认成事实证据。",
+      "visual_decision": "source_broll",
+      "production_route": null,
+      "template_id": null,
+      "template_confidence": 1.0,
+      "modifiers": [],
+      "evidence_bindings": [],
+      "material_candidates": [],
+      "material_bindings": [
+        {
+          "asset_id": "asset_1111111111111111",
+          "local_path": "/ABSOLUTE/PATH/broll-956x998.mp4",
+          "sha256": "1111111111111111111111111111111111111111111111111111111111111111",
+          "source_url": "https://example.com/authorized-broll",
+          "source_site": "example.com",
+          "creator": null,
+          "published_at": null,
+          "role": "narrative_broll",
+          "evidence_level": "D",
+          "license_status": "verified_asset_license",
+          "license_url": "https://example.com/license",
+          "query": "真实使用场景",
+          "retrieved_at": "2026-08-12T00:00:00Z",
+          "risk_note": null
+        }
+      ],
+      "missing_materials": [],
+      "text_layers": [],
+      "layout": "真实 B-roll 在内容区内保持原生运动，外壳与字幕系统固定。",
+      "element_timeline": "建立素材身份，轻量揭示，保持源视频运动，交接到下一镜。",
+      "camera_curve": "C0_LOCK",
+      "parallax": "none",
+      "texture": "source_background",
+      "h3_prompt": null,
+      "codex_overlay_plan": "不增加生成元素；只使用固定包装与字幕。",
+      "negative_constraints": [
+        "no_unlicensed_third_party_broll",
+        "no_continuous_rotation",
+        "no_caption_zone_occlusion"
+      ],
+      "status": "needs_prompt_review"
+    }
+  ]
+}

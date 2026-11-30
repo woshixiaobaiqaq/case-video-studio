@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.4.0",
+  "profile_id": "window-956x998-locked-v1",
+  "locked": true,
+  "source_contract": {
+    "authority_id": "hyperframes-base-r15-real-source",
+    "receipt": "assets/base-r15-runtime-receipt.json",
+    "reference": "references/base-r15-hyperframes-authority.md",
+    "reference_source": "assets/base-r15-reference-source",
+    "validation": "scripts/validate_base_r15_authority.py",
+    "read_before_every_run": true
+  },
+  "publisher_shell_contract": {
+    "authority_id": "account-r15-publisher-shell-v1",
+    "contract": "assets/fixed-shell.contract.json",
+    "source_root": "assets/fixed-shell",
+    "scaffold": "scripts/scaffold_fixed_shell.py",
+    "validation": "scripts/validate_fixed_shell_project.py",
+    "project_receipt": "fixed-shell.json",
+    "project_frame_spec": "frame.md",
+    "required_on_every_composition": true,
+    "allow_project_style_override": false
+  },
+  "template_policy": {
+    "exclusive": true,
+    "sole_template": "assets/base-r15-reference-source",
+    "fallback_template": null,
+    "forbid_alternate_visual_systems": true
+  },
+  "publisher_canvas": {
+    "width": 1080,
+    "height": 1920,
+    "background": "#090b0a",
+    "grid_accent": "rgba(0,245,154,0.12)"
+  },
+  "window_shell": {
+    "x": 43,
+    "y": 215,
+    "width": 992,
+    "height": 1380,
+    "background": "#f2f0e9",
+    "ink": "#0b0d0c",
+    "border_width": 4,
+    "titlebar_height": 109
+  },
+  "window_controls": {
+    "red": "#ff4d4d",
+    "yellow": "#ffd43b",
+    "green": "#00f59a"
+  },
+  "content_master": {
+    "x": 61,
+    "y": 324,
+    "relative_x": 18,
+    "relative_y": 109,
+    "source_declared_box_includes_border": true,
+    "consumer_browser_bbox_compensation": {
+      "relative_x": 14,
+      "relative_y": 105,
+      "reason": "Preserve the approved global browser bbox at 61,324,956,998 when the shell and element borders are present."
+    },
+    "width": 956,
+    "height": 998,
+    "aspect_ratio": "478:499",
+    "coordinate_space": "CONTENT_MASTER_PIXELS",
+    "fit_policy": "offline_semantic_reframe_full_bleed",
+    "background": "#0b0d0c",
+    "accent": "#00f59a",
+    "paper": "#f2f0e9"
+  },
+  "topic_panel": {
+    "relative_x": 18,
+    "relative_y": 1107,
+    "consumer_browser_bbox_compensation": {
+      "relative_x": 14,
+      "relative_y": 1103
+    },
+    "width": 956,
+    "height": 255,
+    "background": "#f2f0e9",
+    "note_background": "#b8ff38",
+    "text": "#0b0d0c"
+  },
+  "title_note": {
+    "placement": "topic_panel_bottom_left",
+    "static": true,
+    "background": "#b8ff38",
+    "avoid_platform_top_and_right": true,
+    "repeat_per_shot_animation": false,
+    "content_headline_may_repeat_title": false,
+    "multiline_headline_line_spacing": "open_no_collision",
+    "width": 600,
+    "height": 184,
+    "headline_font_size": 62,
+    "headline_font_weight": 900,
+    "subtitle_font_size": 34,
+    "subtitle_font_weight": 800,
+    "rotation_degrees": -1.1
+  },
+  "caption": {
+    "position": "bottom_center_inside_content_master",
+    "left": 28,
+    "right": 28,
+    "bottom": 16,
+    "height": 96,
+    "max_visible_lines": 1,
+    "font_family": "Source Han Tech",
+    "font_file": "assets/base-r15-reference-source/fonts/SourceHanSansCN-Heavy.otf",
+    "font_size": 46,
+    "font_weight": 900,
+    "line_height": 1.08,
+    "letter_spacing_em": -0.04,
+    "fill": "#ffffff",
+    "stroke": "#0b0d0c",
+    "stroke_width": 6,
+    "text_shadow": "0 4px 0 #0b0d0c",
+    "background": "none",
+    "time_base": "final_voice_track",
+    "overflow_policy": "next_caption_at_spoken_semantic_boundary",
+    "shrink_to_fit": false,
+    "indivisible_units": [
+      "product_name",
+      "amount_with_unit",
+      "paired_quotes",
+      "sentence_final_punctuation",
+      "proper_noun",
+      "fixed_phrase"
+    ]
+  },
+  "evidence_display": {
+    "sequence": ["SOURCE_IDENTITY", "CONTINUOUS_PUSH", "HUD_LOCK", "VISUAL_CENTER_HOLD"],
+    "hud_media_camera_same_group": true,
+    "endpoint_clamped_to_content_master": true,
+    "source_text_readable": true
+  },
+  "background_broll": {
+    "full_bleed": true,
+    "preferred_when_real_object_exists": true,
+    "required_for_low_information_density_when_semantic_asset_exists": true,
+    "medium_large_empty_card_requires_broll_review": true,
+    "centered_headline_allowed": true,
+    "centered_headline_line_height_min": 1.08,
+    "chinese_primary_information_required": true,
+    "shotcraft_required": false,
+    "extra_animation_required": false
+  },
+  "audio": {
+    "voice": "刘飞 2.0",
+    "voice_speed": 1.0,
+    "narration_reverb": "none_obvious",
+    "technology_bgm_gain_db": -20,
+    "narration_sidechain": "disabled",
+    "music_may_change_video_duration": false,
+    "sfx_policy": "semantic_key_nodes_only",
+    "full_minute_min_sfx": 6,
+    "tail_sfx_count_le_30_seconds": 2,
+    "tail_sfx_count_gt_30_seconds": 3,
+    "opening_sfx_required_before_seconds": 1.0,
+    "short_prompt_preferred": true,
+    "short_prompt_max_duration_seconds": 1.5,
+    "long_sfx_requires_exception_reason": true
+  },
+  "motion": {
+    "shell_locked": true,
+    "content_only": true,
+    "single_paused_seek_safe_timeline": true
+  },
+  "paid_generation_tasks": 0
+}

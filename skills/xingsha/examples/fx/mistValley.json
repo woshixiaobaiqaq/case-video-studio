@@ -1,0 +1,63 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：mistValley（中性内容，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 195,
+ "preview_frames": [
+  12,
+  60,
+  130,
+  186
+ ],
+ "captions": [
+  {
+   "f0": 0,
+   "f1": 195,
+   "text": "往前看，路都藏在雾里"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "f0": 0,
+   "f1": 195,
+   "bg": "dots",
+   "capY": 968,
+   "media": []
+  }
+ ],
+ "elements": [
+  {
+   "type": "mistValley",
+   "f0": 0,
+   "f1": 195,
+   "x": 260,
+   "y": 30,
+   "w": 1400,
+   "h": 900,
+   "layers": 7,
+   "seed": 11,
+   "ridgeAmp": 0.16,
+   "top": 0.34,
+   "bottom": 0.86,
+   "sun": {
+    "x": 0.64,
+    "r": 70
+   },
+   "push": 0.22,
+   "fogBand": {
+    "drift": 0.2,
+    "op": 0.75
+   },
+   "text": "看不清的机会",
+   "chipAt": 30,
+   "rise": [
+    150,
+    190
+   ]
+  }
+ ]
+}

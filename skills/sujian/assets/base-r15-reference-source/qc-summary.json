@@ -1,0 +1,44 @@
+{
+  "version": "2026-08-13-r15",
+  "scope": "final-audio-revision",
+  "final": true,
+  "source_video": "r13/renders/reference-r13-final.mp4",
+  "video_stream_reencoded": false,
+  "render": "renders/reference-r15-final.mp4",
+  "render_sha256": "a2fdeda3da33d6ef496494a106bccfd96ee93cad5ca1e86c3f33ca58e1847051",
+  "duration_seconds": 136.233333,
+  "video": {
+    "codec": "h264",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "frames": 4087,
+    "full_decode_errors": 0,
+    "black_segments_detected": 0
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "integrated_lufs": -14.8,
+    "loudness_range_lu": 2.9,
+    "true_peak_dbfs": -1.0,
+    "tail_silence_over_200ms": false,
+    "master_wav": "assets/audio/final-mix-r15.wav",
+    "master_sha256": "014d9c3d0457454ac71455e7ecb8ad0e9ba79221cc743592be48448cbe96747c",
+    "voice": "default voice profile at 1.2x",
+    "music": "licensed technology BGM (not distributed)",
+    "music_source_duration_seconds": 341.32,
+    "music_base_gain_db": -20,
+    "music_loop_required": false,
+    "voice_sidechain_ducking": false,
+    "pause_lift": false,
+    "sfx_events": 19
+  },
+  "generation": {
+    "paid_generation_tasks": 0,
+    "effect_library_used": false,
+    "visual_changes_from_r13": 0
+  },
+  "license_note": "The original BGM was licensed separately by the original project owner and is not distributed with this package."
+}

@@ -1,0 +1,26 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：speedCompare（新旧速度对比，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 200,
+ "preview_frames": [6, 30, 46, 130],
+ "captions": [{"f0": 0, "f1": 200, "text": "以前剪一条要六个小时，交给AI以后四十分钟就出片"}],
+ "scenes": [{"id": "S01", "f0": 0, "f1": 200, "bg": "dots", "capY": 968, "media": []}],
+ "elements": [
+  {
+   "type": "speedCompare",
+   "f0": 0,
+   "f1": 200,
+   "x": 100,
+   "y": 60,
+   "w": 1720,
+   "h": 860,
+   "old": {"label": "自己剪", "time": "6 小时"},
+   "new": {"label": "交给 AI", "time": "40 分钟"},
+   "ratio": 9
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：variantWall（中性内容，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 210,
+ "preview_frames": [10, 62, 110, 190],
+ "captions": [
+  { "f0": 0, "f1": 210, "text": "她只上传了一张产品图，剩下的投放素材全交给 AI（示意）" }
+ ],
+ "scenes": [
+  { "id": "S01", "f0": 0, "f1": 210, "bg": "dots", "capY": 968, "media": [] }
+ ],
+ "elements": [
+  {
+   "type": "variantWall",
+   "f0": 0,
+   "f1": 210,
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 930,
+   "num": 126,
+   "unit": "张投放图 · 6 种尺寸"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "review_sheet_version": "2026-08-12-r01",
+  "scope": "preview",
+  "approved_shots": ["S001", "S002"],
+  "rejected_shots": [],
+  "notes": {
+    "global": "批准旧 Schema 中的真实素材展示方案；固定包装、956x998 内容区和字幕样式不得改变。"
+  },
+  "design_approval": {
+    "design_foundation_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "memory_receipt_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "design_spine": "approved",
+    "hook_0_10": "approved",
+    "per_shot_design": "approved",
+    "preview_scope": "approved",
+    "approved_shots": ["S001", "S002"]
+  }
+}

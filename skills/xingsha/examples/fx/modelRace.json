@@ -1,0 +1,35 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：modelRace（中性内容，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 210,
+ "preview_frames": [22, 88, 124, 196],
+ "captions": [
+  {"f0": 0, "f1": 120, "text": "同一个问题，他同时丢给了三个模型"},
+  {"f0": 120, "f1": 210, "text": "最后他只信了答得最细的那一个"}
+ ],
+ "scenes": [
+  {"id": "S01", "f0": 0, "f1": 210, "bg": "dots", "capY": 968, "media": []}
+ ],
+ "elements": [
+  {
+   "type": "modelRace",
+   "f0": 0,
+   "f1": 210,
+   "x": 160,
+   "y": 30,
+   "w": 1600,
+   "h": 900,
+   "question": "下个季度在美国站卖什么最赚钱？",
+   "models": [
+    {"name": "模型甲", "answer": ["露营折叠灯", "只给了品类，没有数据"], "score": 64},
+    {"name": "模型乙", "answer": ["宠物自动喂食器", "月销预估 1.2 万单 · 附 3 家货源"], "score": 91},
+    {"name": "模型丙", "answer": ["车载手机支架", "竞争太挤，利润不到一成"], "score": 72}
+   ],
+   "pick": 140
+  }
+ ]
+}

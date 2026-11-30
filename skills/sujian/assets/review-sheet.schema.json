@@ -1,0 +1,211 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "review-sheet.schema.json",
+  "title": "Direct Video Packaging Legacy Review Sheet",
+  "description": "The single review-sheet authority. Execution-only packaging, geometry, Shotcraft and HyperFrames fields are compiled after approval and do not belong in this schema.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "project_id",
+    "version",
+    "template_registry_version",
+    "script_source",
+    "voice_or_srt_source",
+    "shots"
+  ],
+  "properties": {
+    "project_id": {"type": "string", "minLength": 1},
+    "version": {"type": "string", "minLength": 1},
+    "template_registry_version": {"const": "0.3.0"},
+    "script_source": {"type": ["string", "null"]},
+    "voice_or_srt_source": {"type": ["string", "null"]},
+    "shots": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/shot"}
+    }
+  },
+  "$defs": {
+    "evidenceBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "source", "locator", "sha256", "privacy_mask"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "source": {"type": "string", "minLength": 1},
+        "locator": {"type": "string", "minLength": 1},
+        "sha256": {"type": ["string", "null"], "pattern": "^[a-f0-9]{64}$"},
+        "privacy_mask": {"type": ["string", "null"]}
+      }
+    },
+    "materialBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "asset_id",
+        "local_path",
+        "sha256",
+        "source_url",
+        "source_site",
+        "role",
+        "evidence_level",
+        "license_status",
+        "query",
+        "retrieved_at"
+      ],
+      "properties": {
+        "asset_id": {"type": "string", "pattern": "^asset_[a-f0-9]{16}$"},
+        "local_path": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "source_url": {"type": "string", "pattern": "^https://"},
+        "source_site": {"type": "string", "minLength": 1},
+        "creator": {"type": ["string", "null"]},
+        "published_at": {"type": ["string", "null"]},
+        "role": {
+          "enum": [
+            "generic_context",
+            "narrative_broll",
+            "texture",
+            "motion_plate",
+            "character_plate",
+            "environment_plate",
+            "mg_support"
+          ]
+        },
+        "evidence_level": {"const": "D"},
+        "license_status": {
+          "enum": ["verified_asset_license", "verified_site_terms", "unverified", "restricted"]
+        },
+        "license_url": {"type": ["string", "null"]},
+        "query": {"type": "string", "minLength": 1},
+        "retrieved_at": {"type": "string", "minLength": 1},
+        "risk_note": {"type": ["string", "null"]}
+      }
+    },
+    "materialCandidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "candidate_id",
+        "title",
+        "query",
+        "source_url",
+        "source_site",
+        "role",
+        "evidence_level",
+        "rights_status"
+      ],
+      "properties": {
+        "candidate_id": {"type": "string", "pattern": "^candidate_[a-f0-9]{16}$"},
+        "title": {"type": "string", "minLength": 1},
+        "query": {"type": "string", "minLength": 1},
+        "source_url": {"type": "string", "pattern": "^https://"},
+        "source_site": {"type": "string", "minLength": 1},
+        "creator": {"type": ["string", "null"]},
+        "published_at": {"type": ["string", "null"]},
+        "role": {
+          "enum": [
+            "generic_context",
+            "narrative_broll",
+            "texture",
+            "motion_plate",
+            "character_plate",
+            "environment_plate",
+            "mg_support"
+          ]
+        },
+        "evidence_level": {"const": "D"},
+        "rights_status": {"enum": ["unverified", "permission_requested", "authorized", "rejected"]},
+        "rights_note": {"type": ["string", "null"]}
+      }
+    },
+    "textLayer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["content", "level", "renderer", "entry_time"],
+      "properties": {
+        "content": {"type": "string"},
+        "level": {"enum": ["concept", "label", "source_text", "caption"]},
+        "renderer": {"enum": ["codex_overlay", "source_locked"]},
+        "entry_time": {"type": "number", "minimum": 0}
+      }
+    },
+    "shot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "shot_id",
+        "transcript",
+        "time_range",
+        "semantic_task",
+        "audience_takeaway",
+        "visual_decision",
+        "production_route",
+        "template_id",
+        "template_confidence",
+        "modifiers",
+        "evidence_bindings",
+        "material_candidates",
+        "material_bindings",
+        "missing_materials",
+        "text_layers",
+        "layout",
+        "element_timeline",
+        "camera_curve",
+        "parallax",
+        "texture",
+        "h3_prompt",
+        "codex_overlay_plan",
+        "negative_constraints",
+        "status"
+      ],
+      "properties": {
+        "shot_id": {"type": "string", "pattern": "^S[0-9]{3,}$"},
+        "transcript": {"type": "string"},
+        "time_range": {"type": "string", "minLength": 1},
+        "semantic_task": {
+          "enum": ["CLAIM", "EVIDENCE", "COMPARE", "NUMBER", "PROCESS", "DIALOGUE", "NARRATIVE", "TRANSITION", "BREATH"]
+        },
+        "audience_takeaway": {"type": "string", "minLength": 1},
+        "visual_decision": {"enum": ["packaging", "source_broll", "talking_head", "no_visual"]},
+        "production_route": {
+          "type": ["string", "null"],
+          "enum": ["EVIDENCE_BINDING", "EDITORIAL_MG", "GENERATIVE_NARRATIVE", null]
+        },
+        "template_id": {
+          "type": ["string", "null"],
+          "pattern": "^T(0[1-9]|1[0-9]|2[01])$"
+        },
+        "template_confidence": {"type": "number", "minimum": 0, "maximum": 1},
+        "modifiers": {"type": "array", "maxItems": 2, "items": {"type": "string"}},
+        "evidence_bindings": {"type": "array", "items": {"$ref": "#/$defs/evidenceBinding"}},
+        "material_candidates": {"type": "array", "items": {"$ref": "#/$defs/materialCandidate"}},
+        "material_bindings": {"type": "array", "items": {"$ref": "#/$defs/materialBinding"}},
+        "missing_materials": {"type": "array", "items": {"type": "string"}},
+        "text_layers": {"type": "array", "items": {"$ref": "#/$defs/textLayer"}},
+        "layout": {"type": "string"},
+        "element_timeline": {"type": "string"},
+        "camera_curve": {"enum": ["C0_LOCK", "C1_SETTLE_PUSH", "C2_EVIDENCE_PUNCH", "C3_OCCLUSION_REVEAL", "N/A"]},
+        "parallax": {"type": "string"},
+        "texture": {"enum": ["B1_TECH_GRID", "B2_EDITORIAL_PAPER", "B3_STAGE_SPOTLIGHT", "source_background", "N/A"]},
+        "h3_prompt": {"type": ["string", "null"]},
+        "codex_overlay_plan": {"type": "string"},
+        "negative_constraints": {"type": "array", "items": {"type": "string"}},
+        "status": {
+          "enum": [
+            "draft",
+            "blocked_missing_material",
+            "blocked_unverified_rights",
+            "needs_prompt_review",
+            "approved_for_preview",
+            "preview_generated",
+            "changes_requested",
+            "approved_for_final",
+            "final_generated",
+            "qc_passed"
+          ]
+        }
+      }
+    }
+  }
+}

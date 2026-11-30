@@ -1,0 +1,91 @@
+{
+  "kind": "direct-video-packaging-base-r15-runtime-authority",
+  "schema_version": "1.0.0",
+  "authority_id": "hyperframes-base-r15-real-source",
+  "reference_source_only": true,
+  "active_authority": true,
+  "source_project": {
+    "meta_id": "hyperframes-base-r15",
+    "hyperframes_version": "0.7.107",
+    "source_files": 32,
+    "compositions": 21,
+    "source_tree_sha256": "e6fac21ee05d31c7f231604e5f27693e5e4a471a2bb35d07117415b23cbc77ed",
+    "source_hash_manifest": "assets/base-r15-reference-source.sha256",
+    "composition_set_sha256": "323fc49733b6dd8dab951e8d3d1247317bd244f22eb75d67386e2f2ffd84928d"
+  },
+  "source_hashes": {
+    "index.html": "0c4d010512e2862434169ebdfc00b5e94078282bdb1cf13f539df1b018971123",
+    "frame.md": "b7686e862b93630a44091990b8806e291aa335626d16913889df7589d42a9edd",
+    "BRIEF.md": "ef108a26053660e2f3dc0b5f26d1e3edde6b69c18a52ec3c66a02978fada9453",
+    "STORYBOARD.md": "39e66b23b6e7f72dcbab5af84ea680de9ce31fa238c4b2835242502292d16c06",
+    "hyperframes.json": "ad5dadeef78a520800a9e5cdd27a92ff5ac37f11b6a07f611b6b52b9f8c79a17",
+    "meta.json": "c67a44c731b63c569c8a9808b63c494471fa1863c48fbe48f0b5323a3a2e9814",
+    "package.json": "23e3938854997b9abfd0a6b48223ec648924ca48147afb2ccf98e904e01ed537",
+    "qc-summary.json": "041e74e24491dd479073a633fd8935071c8967c1af1c618c2d0044390f60087b",
+    "compositions/S001.html": "9b66a0aec1928851cda009262b4ccb1f1df07d02464692680611f56bdc50705d",
+    "compositions/S021.html": "ada508e677dbbb0912de877ae0c47881181452b784b7acef2e43dacb5e501e63",
+    "fonts/SourceHanSansCN-Regular.otf": "14ec9d09dad83098938370be17170a747d63084022b05710e3d34b4ddb359091",
+    "fonts/SourceHanSansCN-Heavy.otf": "f178cae1188a31e7f5bdb268da9253b32c893aec56e0977118371aaf4cfc90f6",
+    "fonts/LICENSE-SourceHanSans.txt": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2"
+  },
+  "effective_runtime": {
+    "publisher_canvas": [
+      1080,
+      1920
+    ],
+    "fps": 30,
+    "window_shell": [
+      43,
+      215,
+      992,
+      1380
+    ],
+    "content_master": [
+      61,
+      324,
+      956,
+      998
+    ],
+    "caption_zone": {
+      "left": 28,
+      "right": 28,
+      "bottom": 16,
+      "height": 96
+    },
+    "caption": {
+      "font_family": "Source Han Tech",
+      "font_file": "SourceHanSansCN-Heavy.otf",
+      "font_size": 46,
+      "font_weight": 900,
+      "line_height": 1.08,
+      "letter_spacing_em": -0.04,
+      "fill": "#ffffff",
+      "stroke": "#0b0d0c",
+      "stroke_width": 6,
+      "text_shadow": "0 4px 0 #0b0d0c",
+      "background": "none",
+      "max_visible_lines": 1
+    },
+    "caption_nodes": 74,
+    "title_note": {
+      "width": 600,
+      "height": 184,
+      "headline_size": 62,
+      "subtitle_size": 34
+    }
+  },
+  "encoded_qc": {
+    "render_sha256": "a2fdeda3da33d6ef496494a106bccfd96ee93cad5ca1e86c3f33ca58e1847051",
+    "duration_seconds": 136.233333,
+    "frames": 4087,
+    "full_decode_errors": 0,
+    "black_segments_detected": 0
+  },
+  "excluded_from_transfer": [
+    "original evidence media, product videos and screenshots",
+    "project audio and final render",
+    "project approvals and renderer authority",
+    "original case copy (replaced with same-length placeholders in the share edition)"
+  ],
+  "paid_generation_tasks": 0
+}

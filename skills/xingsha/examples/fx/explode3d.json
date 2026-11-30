@@ -1,0 +1,71 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：explode3d（中性内容）",
+ "fps": 30,
+ "frames": 180,
+ "sources": {},
+ "images": {},
+ "captions": [
+  {
+   "f0": 0,
+   "f1": 180,
+   "text": "效果库示例 · explode3d"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "f0": 0,
+   "f1": 180,
+   "bg": "dots",
+   "capY": 968,
+   "media": []
+  }
+ ],
+ "elements": [
+  {
+   "type": "explode3d",
+   "f0": 0,
+   "f1": 180,
+   "x": 260,
+   "y": 30,
+   "w": 1400,
+   "h": 900,
+   "layers": [
+    {
+     "text": "选题"
+    },
+    {
+     "text": "脚本"
+    },
+    {
+     "text": "剪辑"
+    },
+    {
+     "text": "发布"
+    }
+   ],
+   "explode": [
+    14,
+    40
+   ],
+   "focus": [
+    [
+     78,
+     2
+    ],
+    [
+     130,
+     3
+    ]
+   ]
+  }
+ ],
+ "preview_frames": [
+  20,
+  60,
+  100,
+  150
+ ]
+}

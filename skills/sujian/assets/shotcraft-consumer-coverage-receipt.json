@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "kind": "shotcraft-hyperframes-consumer-coverage-receipt",
+  "standaloneLibraryRef": {
+    "id": "shotcraft-atomic-ad1dddb5d0cb-2bc6313f8a3e-complete-v2-sdk-v2",
+    "sha256": "367f0ba2f9717501d5d9173159b079b05e9595987d5db935eb4e7fe34399122a"
+  },
+  "runtimeAssetSha256": "cf7e2f86cda3df36e436ea44c9fa0f4dc4d77ef9784a5b139d94a8603afb0380",
+  "atomsTotal": 758,
+  "atomsCovered": 758,
+  "programsCompiled": 758,
+  "channels": {
+    "color.progress": 28,
+    "data.progress": 34,
+    "filter.blur": 12,
+    "mask.progress": 4,
+    "media.progress": 248,
+    "numeric.value": 1,
+    "opacity": 74,
+    "path.progress": 15,
+    "scene.handoff": 1,
+    "scene.progress": 24,
+    "scene.rhythm": 1,
+    "text.program": 20,
+    "text.progress": 100,
+    "transform.rotation": 9,
+    "transform.scale": 95,
+    "transform.translate": 80,
+    "transform.x": 6,
+    "transform.y": 6
+  },
+  "executors": {
+    "LAYER_HOST_PROGRAM": 3,
+    "SCALAR_CHANNEL": 735,
+    "TEXT_HOST_PROGRAM": 20
+  },
+  "drivers": {
+    "FLASH_CUT": 1,
+    "INTERPOLATE": 691,
+    "KEYFRAMES": 23,
+    "SLOW_PUSH_IN": 1,
+    "SOURCE_LOCKED_TYPOGRAPHY_V1": 20,
+    "SPRING": 21,
+    "STROBE_BLACK_FRAMES": 1
+  },
+  "adapterClasses": {
+    "CAMERA": 20,
+    "DATA_PATH": 50,
+    "GEOMETRY_MASK": 4,
+    "MEDIA": 248,
+    "TRANSFORM": 176,
+    "TRANSITION": 26,
+    "TYPOGRAPHY": 120,
+    "VISIBILITY_FILTER": 114
+  },
+  "textProgramsCovered": 20,
+  "layerProgramsCovered": 3,
+  "status": "READY",
+  "blockers": [],
+  "receiptHash": "6de6116e13ca95ef22d4bb1a51eaee5bf0ea030ef2fe1960164b902076b33a14"
+}

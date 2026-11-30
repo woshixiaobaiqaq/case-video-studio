@@ -1,0 +1,36 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：deckGen（中性内容，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 210,
+ "preview_frames": [20, 76, 152, 204],
+ "captions": [
+  { "f0": 0, "f1": 210, "text": "一句话丢进去，先出大纲，再一口气出整套页面（示意）" }
+ ],
+ "scenes": [
+  { "id": "S01", "f0": 0, "f1": 210, "bg": "dots", "capY": 968, "media": [] }
+ ],
+ "elements": [
+  {
+   "type": "deckGen",
+   "f0": 0,
+   "f1": 210,
+   "x": 100,
+   "y": 30,
+   "w": 1720,
+   "h": 900,
+   "topic": "宠物头像订阅站，给投资人的路演稿",
+   "outline": [
+    { "title": "养猫人想要独一无二的头像", "slide": "宠物头像订阅站", "kind": "cover", "sub": "种子轮路演" },
+    { "title": "海外宠物市场每年都在涨", "slide": "市场", "kind": "bars", "value": "+18%" },
+    { "title": "上传照片，三十秒出图", "slide": "产品", "kind": "photo" },
+    { "title": "订阅制，月付九块九美元", "slide": "收入", "kind": "number", "value": "30万", "unit": "美元 / 年" },
+    { "title": "接下来半年怎么做", "slide": "计划", "kind": "steps", "points": ["上线", "投放", "出海"] }
+   ],
+   "focus": 3
+  }
+ ]
+}

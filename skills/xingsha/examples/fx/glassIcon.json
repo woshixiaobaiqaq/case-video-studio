@@ -1,0 +1,64 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：glassIcon（中性图标，产品名为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 180,
+ "preview_frames": [
+  6,
+  22,
+  44,
+  120
+ ],
+ "captions": [
+  {
+   "f0": 0,
+   "f1": 180,
+   "text": "今天要讲的这个工具，叫灵感助手"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "f0": 0,
+   "f1": 180,
+   "bg": "dots",
+   "capY": 968,
+   "media": []
+  }
+ ],
+ "elements": [
+  {
+   "type": "glassIcon",
+   "f0": 0,
+   "f1": 180,
+   "x": 260,
+   "y": 30,
+   "w": 1400,
+   "h": 900,
+   "size": [
+    170,
+    300
+   ],
+   "morph": [
+    6,
+    32
+   ],
+   "ior": [
+    1.8,
+    1.0
+   ],
+   "iorFade": [
+    26,
+    50
+   ],
+   "ripple": 48,
+   "label": {
+    "text": "灵感助手",
+    "f": 54
+   }
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "portrait",
+ "note": "效果库示例：terrainFly（中性内容，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 195,
+ "preview_frames": [
+  10,
+  50,
+  95,
+  170
+ ],
+ "captions": [
+  {
+   "f0": 0,
+   "f1": 195,
+   "text": "新赛道就像一片没人走过的山地"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "f0": 0,
+   "f1": 195,
+   "bg": "dots",
+   "capY": 1500,
+   "media": []
+  }
+ ],
+ "elements": [
+  {
+   "type": "terrainFly",
+   "f0": 0,
+   "f1": 195,
+   "x": 0,
+   "y": 260,
+   "w": 1080,
+   "h": 1200,
+   "style": "contour",
+   "size": 22,
+   "depth": 30,
+   "segX": 150,
+   "segZ": 200,
+   "seed": 3,
+   "freq": 0.12,
+   "strength": 2.4,
+   "speed": 2.2,
+   "step": 0.12,
+   "cam": {
+    "pitch": -22,
+    "fov": 50
+   },
+   "peakTag": {
+    "f": 80,
+    "text": "最高点",
+    "en": "PEAK",
+    "color": "#b3363a",
+    "at": 0.4
+   }
+  }
+ ]
+}

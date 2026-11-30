@@ -1,0 +1,63 @@
+{
+  "registry_id": "direct-video-packaging-semantic-visual-decision-v2",
+  "schema_version": "2.1.0",
+  "ownership": {
+    "memory_layer": "Only stable cross-project preferences and prohibitions.",
+    "semantic_visual_strategy_layer": "One strategy for the whole video; every shot selects one to three compatible capabilities.",
+    "template_atom_execution_layer": "Compile approved capability IDs into templates, material slots, atoms and implementation receipts.",
+    "review_qc_layer": "Reject capability drift and failed semantic-camera drift probes."
+  },
+  "strategy": {
+    "id": "SVS01_SEMANTIC_VISUAL_DECISION",
+    "name": "语义视觉决策策略",
+    "rule": "同一条视频共享这一套策略；逐镜调用一至三种兼容能力，整条视频可以包含全部六种能力。"
+  },
+  "validated_expression_recipe_registry": "assets/validated-expression-recipes.registry.json",
+  "capabilities": [
+    {
+      "id": "SVC01_REAL_MATERIAL_FULL_BLEED", "name": "真实素材主视觉",
+      "allowed_routes": ["source_broll", "BACKGROUND_BROLL"], "allowed_material_roles": ["display_object", "background_broll"],
+      "production_recipe": "不同源真实素材离线绑定为原生956x998并铺满内容母版；标签只作次级解释。",
+      "required_execution_receipts": ["layout", "material", "readability"]
+    },
+    {
+      "id": "SVC02_TEXT_EVIDENCE_SEMANTIC_CAMERA", "name": "静态文字资料语义相机",
+      "allowed_routes": ["EVIDENCE_BINDING"], "allowed_material_roles": ["real_evidence"],
+      "allowed_material_kinds": ["web_screenshot", "pdf_render", "report_page", "article_page", "table_render", "slide_render"],
+      "forbidden_material_kinds": ["video", "animated_gif", "animated_webp", "screen_recording"],
+      "production_recipe": "只处理静态带文字资料；按semantic-camera-contract编译核验矩形、同页pan、换页切换并通过防漂移探针。人物来源、知识/文档页和品牌B-roll默认camera-only；只有必须指认已核验界面控件或局部数据时才启用HUD同组锁定。",
+      "required_execution_receipts": ["layout", "material", "camera", "camera_geometry", "drift_probe", "readability"]
+    },
+    {
+      "id": "SVC03_SEMANTIC_BROLL_CARDS", "name": "语义B-roll卡片",
+      "allowed_routes": ["source_broll", "BACKGROUND_BROLL", "EDITORIAL_MG"], "allowed_material_roles": ["display_object", "background_broll", "abstract_concept"],
+      "production_recipe": "每个信息卡绑定不同源SHA的语义B-roll；文字只保留2至12字标签，卡片共同填满956x998。",
+      "required_execution_receipts": ["layout", "material", "source_uniqueness", "readability"]
+    },
+    {
+      "id": "SVC04_MULTI_CARD_FULL_MASTER", "name": "多卡满幅展示",
+      "allowed_routes": ["source_broll", "EVIDENCE_BINDING", "EDITORIAL_MG"], "allowed_material_roles": ["display_object", "real_evidence", "abstract_concept"],
+      "production_recipe": "2至4个内容卡共同占满956x998；有正文的页面按口播顺序切换或推近。",
+      "required_execution_receipts": ["layout", "material", "readability"]
+    },
+    {
+      "id": "SVC05_COGNITIVE_ACTION_LAYOUT", "name": "认知动作布局",
+      "allowed_routes": ["EDITORIAL_MG"], "allowed_material_roles": ["abstract_concept"],
+      "production_recipe": "按比较、过程、因果、选择等认知动作从T01至T21和758原子库解析结构。",
+      "required_execution_receipts": ["layout", "motion", "readability"]
+    },
+    {
+      "id": "SVC06_INTENTIONAL_NO_VISUAL", "name": "主动留白",
+      "allowed_routes": ["no_visual"], "allowed_material_roles": ["none"], "exclusive_within_shot": true,
+      "production_recipe": "仅在明确呼吸或转场意图时保留静止外壳与字幕，并记录节奏作用。",
+      "required_execution_receipts": ["timeline", "readability"]
+    }
+  ],
+  "modifiers": [
+    {"id": "SVM01_KEYWORD_AS_MATERIAL_INDEX", "allowed_capabilities": ["SVC01_REAL_MATERIAL_FULL_BLEED", "SVC02_TEXT_EVIDENCE_SEMANTIC_CAMERA", "SVC03_SEMANTIC_BROLL_CARDS", "SVC04_MULTI_CARD_FULL_MASTER"], "required_execution_receipts": ["readability"]},
+    {"id": "SVM02_FIRST_SHOT_SUBJECT_PROOF", "allowed_capabilities": ["SVC01_REAL_MATERIAL_FULL_BLEED", "SVC02_TEXT_EVIDENCE_SEMANTIC_CAMERA", "SVC03_SEMANTIC_BROLL_CARDS", "SVC04_MULTI_CARD_FULL_MASTER", "SVC05_COGNITIVE_ACTION_LAYOUT"], "first_shot_only": true, "required_execution_receipts": ["subject_proof"]},
+    {"id": "SVM03_DENSITY_SIZED_COMPONENTS", "allowed_capabilities": ["SVC01_REAL_MATERIAL_FULL_BLEED", "SVC03_SEMANTIC_BROLL_CARDS", "SVC04_MULTI_CARD_FULL_MASTER", "SVC05_COGNITIVE_ACTION_LAYOUT"], "required_execution_receipts": ["layout", "readability"]},
+    {"id": "SVM04_SEMANTIC_NODE_SFX", "allowed_capabilities": ["SVC01_REAL_MATERIAL_FULL_BLEED", "SVC02_TEXT_EVIDENCE_SEMANTIC_CAMERA", "SVC03_SEMANTIC_BROLL_CARDS", "SVC04_MULTI_CARD_FULL_MASTER", "SVC05_COGNITIVE_ACTION_LAYOUT"], "production_recipe": "音效只绑定切换、锁定、揭示、卡片进入和结论等语义节点；每个完整60秒至少6个，首秒必须有opening音效，默认优先不超过1.5秒的短提示音。", "required_execution_receipts": ["audio", "audio_density"]}
+  ],
+  "global_qc_gates": ["fixed_r15_authority", "native_956x998_content_master", "caption_46px_900_no_backplate", "review_overlay_isolation", "original_source_sha_uniqueness", "forbidden_radial_neon_pattern", "no_empty_grid_label_wall", "chinese_readable_evidence", "semantic_camera_drift_probe", "semantic_sfx_density_6_per_full_minute", "opening_sfx_first_second", "short_prompt_sfx_priority"]
+}

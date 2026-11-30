@@ -1,0 +1,77 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：inkbloom（两张都是中性测试图，为了看得出墨渍边界，示例里把图 A 去色；真实素材不用开 gradeA）",
+ "fps": 30,
+ "sources": {},
+ "images": {
+  "before": "@testsrc:480x720",
+  "after": "@testsrc:1920x1080"
+ },
+ "frames": 195,
+ "preview_frames": [
+  10,
+  46,
+  84,
+  170
+ ],
+ "captions": [
+  {
+   "f0": 0,
+   "f1": 195,
+   "text": "一滴墨洇开，改造前后差别一眼就看得出"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "f0": 0,
+   "f1": 195,
+   "bg": "dots",
+   "capY": 968,
+   "media": []
+  }
+ ],
+ "elements": [
+  {
+   "type": "inkbloom",
+   "f0": 0,
+   "f1": 195,
+   "x": 260,
+   "y": 30,
+   "w": 1400,
+   "h": 900,
+   "mode": "reveal",
+   "imgA": "before",
+   "imgB": "after",
+   "seed": 3,
+   "res": 0.5,
+   "rim": 0.4,
+   "drops": [
+    {
+     "f": 16,
+     "x": 0.4,
+     "y": 0.36,
+     "r": 0.3
+    },
+    {
+     "f": 34,
+     "x": 0.64,
+     "y": 0.58,
+     "r": 0.26
+    },
+    {
+     "f": 52,
+     "x": 0.36,
+     "y": 0.74,
+     "r": 0.24
+    }
+   ],
+   "cover": [
+    96,
+    140
+   ],
+   "gradeA": "gray"
+  }
+ ]
+}

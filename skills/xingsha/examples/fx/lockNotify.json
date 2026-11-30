@@ -1,0 +1,37 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：lockNotify（锁屏通知一条条落下堆叠 + 到账累计；文案和数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 210,
+ "preview_frames": [8, 45, 104, 200],
+ "captions": [
+  {"f0": 0, "f1": 100, "text": "他睡觉的时候，AI 还在替他接单"},
+  {"f0": 100, "f1": 210, "text": "一觉醒来，锁屏上全是收款提醒"}
+ ],
+ "scenes": [
+  {"id": "S01", "f0": 0, "f1": 210, "bg": "dots", "capY": 968, "media": []}
+ ],
+ "elements": [
+  {
+   "type": "lockNotify",
+   "f0": 0,
+   "f1": 210,
+   "x": 160,
+   "y": 20,
+   "w": 1600,
+   "h": 920,
+   "clock": "02:14",
+   "notes": [
+    {"text": "新订阅 · 月付", "amount": "$19"},
+    {"text": "年度会员", "amount": "$149"},
+    {"text": "新订阅 · 月付", "amount": "$19"},
+    {"text": "团队版 · 5 席", "amount": "$95"},
+    {"text": "年度会员", "amount": "$149"}
+   ],
+   "total": {"label": "今晚到账", "value": "$2,486"}
+  }
+ ]
+}

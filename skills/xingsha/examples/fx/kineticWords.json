@@ -1,0 +1,25 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：kineticWords（关键词逐组换色，文案为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 210,
+ "preview_frames": [22, 72, 126, 190],
+ "captions": [{"f0": 0, "f1": 210, "text": "一个人、零代码，三个月做到月入两万美元"}],
+ "scenes": [{"id": "S01", "f0": 0, "f1": 210, "bg": "dots", "capY": 968, "media": []}],
+ "elements": [
+  {
+   "type": "kineticWords",
+   "f0": 0,
+   "f1": 210,
+   "x": 0,
+   "y": 20,
+   "w": 1920,
+   "h": 900,
+   "words": ["一个人", "零代码", "三个月", "月入两万"],
+   "stress": [1, 1, 1, 1.22]
+  }
+ ]
+}

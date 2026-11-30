@@ -1,0 +1,51 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：lightSweepTitle（扫光揭开产品名，产品名和数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 180,
+ "preview_frames": [
+  10,
+  38,
+  74,
+  132
+ ],
+ "captions": [
+  {
+   "f0": 0,
+   "f1": 180,
+   "text": "十二月初，他们把第二代产品正式推了出来"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "f0": 0,
+   "f1": 180,
+   "bg": "dots",
+   "capY": 968,
+   "media": []
+  }
+ ],
+ "elements": [
+  {
+   "type": "lightSweepTitle",
+   "f0": 0,
+   "f1": 180,
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 920,
+   "name": "灵犀 2",
+   "date": "2026 年 12 月 3 日 上线",
+   "sub": "上线首周 付费用户 1.2 万",
+   "sweep": [
+    18,
+    58
+   ],
+   "glint": 118
+  }
+ ]
+}

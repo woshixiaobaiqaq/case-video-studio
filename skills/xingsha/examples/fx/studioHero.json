@@ -1,0 +1,69 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：studioHero（中性示意徽标，不是任何真实品牌；产品名为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 200,
+ "preview_frames": [
+  8,
+  39,
+  100,
+  148
+ ],
+ "captions": [
+  {
+   "f0": 0,
+   "f1": 200,
+   "text": "今天的主角，是这个叫灵感助手的工具"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "f0": 0,
+   "f1": 200,
+   "bg": "dots",
+   "capY": 968,
+   "media": []
+  }
+ ],
+ "elements": [
+  {
+   "type": "studioHero",
+   "f0": 0,
+   "f1": 200,
+   "x": 260,
+   "y": 30,
+   "w": 1400,
+   "h": 900,
+   "subject": {
+    "kind": "svg",
+    "size": 2.9,
+    "depth": 0.34,
+    "bevel": 0.06
+   },
+   "yaw": -0.75,
+   "spin": 0.008,
+   "intro": [
+    0,
+    18
+   ],
+   "sweep": [
+    [
+     24,
+     54
+    ],
+    [
+     130,
+     166
+    ]
+   ],
+   "label": {
+    "text": "灵感助手",
+    "f": 40
+   }
+  }
+ ]
+}

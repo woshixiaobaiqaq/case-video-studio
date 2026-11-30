@@ -1,0 +1,14 @@
+{
+  "name": "case-video-studio",
+  "description": "案例口播剪辑工作室",
+  "owner": {
+    "name": "woshixiaobaiqaq"
+  },
+  "plugins": [
+    {
+      "name": "case-video-studio",
+      "source": "./",
+      "description": "案例口播视频剪辑：风格包、配音、字幕、混音、QC、交付"
+    }
+  ]
+}

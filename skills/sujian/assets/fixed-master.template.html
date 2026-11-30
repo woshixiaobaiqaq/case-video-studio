@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-resolution="portrait">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1080,height=1920">
+  <title>White Editorial · r15 publisher shell</title>
+  <style>
+    @font-face{font-family:"Source Han Tech";src:url("base-r15-reference-source/fonts/SourceHanSansCN-Regular.otf") format("opentype");font-weight:400;font-style:normal;font-display:block}
+    @font-face{font-family:"Source Han Tech";src:url("base-r15-reference-source/fonts/SourceHanSansCN-Heavy.otf") format("opentype");font-weight:600 900;font-style:normal;font-display:block}
+    *{box-sizing:border-box}
+    html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0b0d0c}
+    #root{position:absolute;inset:0;width:1080px;height:1920px;overflow:hidden;background:#090b0a;color:#0b0d0c;font-family:"Source Han Tech",sans-serif}
+    .scene-bg{position:absolute;inset:0;background:#090b0a;background-image:linear-gradient(rgba(184,255,56,.07) 2px,transparent 2px),linear-gradient(90deg,rgba(184,255,56,.07) 2px,transparent 2px);background-size:48px 48px}
+    .window-shell{position:absolute;left:43px;top:215px;width:992px;height:1380px;background:#f2f0e9;border:4px solid #0b0d0c;box-shadow:14px 14px 0 rgba(0,245,154,.18);overflow:hidden}
+    .window-titlebar{position:absolute;left:0;top:0;width:100%;height:109px;border-bottom:4px solid #0b0d0c;display:flex;align-items:center;padding:0 28px;background:#f2f0e9;color:#0b0d0c;font:900 24px/1 "JetBrains Mono",monospace;letter-spacing:.06em}
+    .window-controls{display:flex;gap:14px;margin-right:24px}.window-controls i{display:block;width:22px;height:22px;border:3px solid #0b0d0c;border-radius:50%}.window-controls i:nth-child(1){background:#ff4d4d}.window-controls i:nth-child(2){background:#ffd43b}.window-controls i:nth-child(3){background:#00f59a}.window-titlebar .shot{margin-left:auto;font-size:18px;color:#535a56}
+    /* The r15 source declares 18/109; this consumer master compensates the two borders so the browser bbox stays 61/324/956/998. */
+    .content-master{position:absolute;left:14px;top:105px;width:956px;height:998px;background:#0b0d0c;color:#f2f0e9;overflow:hidden;border:0;isolation:isolate}
+    .content-master:after{content:"";position:absolute;inset:0;border:3px solid rgba(242,240,233,.22);pointer-events:none;z-index:30}
+    .current-run-content-host{position:absolute;inset:0;overflow:hidden}
+    .content-packaging-overlay{position:absolute;inset:0;z-index:17;overflow:hidden;pointer-events:none}
+    .shot-headline{position:absolute;z-index:18;left:36px;right:36px;top:34px;max-width:884px;color:#f2f0e9;font-size:64px;line-height:1.02;font-weight:900;letter-spacing:-.045em;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.shot-headline:after{content:"";display:block;width:132px;height:10px;margin-top:20px;background:#00f59a}
+    .key-sticker{position:absolute;z-index:19;left:48px;top:116px;max-width:820px;padding:13px 22px 15px;background:#b8ff38;color:#0b0d0c;border:4px solid #0b0d0c;box-shadow:10px 10px 0 rgba(0,245,154,.30);font-size:35px;line-height:1.08;font-weight:900;letter-spacing:-.025em;transform:rotate(-1deg);transform-origin:left center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:auto}.shot-headline:empty,.key-sticker:empty{display:none}
+    .caption-zone{position:absolute;z-index:40;left:28px;right:28px;top:auto;bottom:16px;height:96px;border:0;padding:0;display:grid;place-items:center;pointer-events:none}
+    .caption{position:absolute;left:0;right:0;text-align:center;white-space:nowrap;font-size:46px;line-height:1.08;font-weight:900;letter-spacing:-.04em;color:#fff;-webkit-text-stroke:6px #0b0d0c;paint-order:stroke fill;text-shadow:0 4px 0 #0b0d0c;background:none}
+    .topic-panel{position:absolute;left:14px;top:1103px;width:956px;height:255px;padding:34px 38px 28px;background:#f2f0e9;color:#0b0d0c;border-top:4px solid #0b0d0c;display:grid;grid-template-columns:1fr 250px;align-items:end;gap:30px}
+    .title-sticky{position:relative;width:100%;height:184px;padding:38px 32px 22px;background:#b8ff38;border:4px solid #0b0d0c;box-shadow:10px 10px 0 rgba(11,13,12,.26);transform:rotate(-1.1deg);transform-origin:50% 50%}
+    .title-sticky:after{content:"";position:absolute;right:-4px;bottom:-4px;width:38px;height:38px;background:#f2f0e9;border-left:4px solid #0b0d0c;border-top:4px solid #0b0d0c;clip-path:polygon(100% 0,100% 100%,0 100%)}
+    .note-tape{position:absolute;left:50%;top:-17px;width:132px;height:32px;background:rgba(242,240,233,.88);border:3px solid #0b0d0c;transform:translateX(-50%) rotate(1.8deg)}
+    .note-code{position:absolute;right:18px;top:14px;color:#0b0d0c;font:900 15px/1 "JetBrains Mono",monospace;letter-spacing:.08em}
+    .topic-title{margin:0;color:#0b0d0c;font-size:62px;line-height:1;font-weight:900;letter-spacing:-.04em}.topic-subtitle{margin:14px 0 0;color:#0b0d0c;font-size:34px;line-height:1.18;font-weight:800}
+    .topic-meta{align-self:stretch;border-left:3px solid #0b0d0c;padding-left:24px;display:flex;flex-direction:column;justify-content:space-between;font:800 18px/1.25 "JetBrains Mono",monospace}.topic-meta b{color:#008d5b;font-size:25px}
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-fps="30" data-fixed-shell-authority="account-r15-publisher-shell-v2" data-shotcraft-profile="window-956x998-locked-v1">
+    <div class="scene-bg"></div>
+    <main class="window-shell" data-fixed-shell-part="window" data-shotcraft-window-shell="window-956x998-locked-v1">
+      <header class="window-titlebar" data-fixed-shell-part="titlebar"><span class="window-controls"><i></i><i></i><i></i></span><span data-fixed-shell-slot="window-title"><!-- current project window title --></span><span class="shot" data-fixed-shell-slot="shot-code"><!-- shot / template --></span></header>
+      <section class="content-master" data-fixed-shell-part="content-aperture" data-shotcraft-content-master="window-956x998-locked-v1">
+        <div class="current-run-content-host" data-current-run-content-host="956x998"></div>
+        <div class="content-packaging-overlay" data-fixed-shell-part="content-overlay"><div class="shot-headline" data-fixed-shell-slot="shot-title"><!-- current shot title --></div><div class="key-sticker" data-fixed-shell-slot="keyline"><!-- current segment keyline --></div><div class="caption-zone" data-fixed-shell-part="caption-zone" data-fixed-shell-slot="caption" data-layout-allow-caption-zone><div class="caption"><!-- current approved caption cues --></div></div></div>
+      </section>
+      <footer class="topic-panel" data-fixed-shell-part="topic-panel"><div class="title-sticky"><div class="note-tape"></div><span class="note-code" data-fixed-shell-slot="column-code"><!-- current column code --></span><h1 class="topic-title" data-fixed-shell-slot="topic-title"><!-- current project topic --></h1><p class="topic-subtitle" data-fixed-shell-slot="topic-subtitle"><!-- current project subtitle --></p></div><div class="topic-meta"><span data-fixed-shell-slot="category"><!-- current category --></span><b data-fixed-shell-slot="conclusion"><!-- current conclusion --></b></div></footer>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：horizonText（开场金句三句换字，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 240,
+ "preview_frames": [14, 50, 76, 200],
+ "captions": [
+  {"f0": 0, "f1": 120, "text": "他手里什么都没有"},
+  {"f0": 120, "f1": 240, "text": "做出来的小工具，现在每个月都在进账"}
+ ],
+ "scenes": [
+  {"id": "S01", "f0": 0, "f1": 240, "bg": "dots", "capY": 968, "media": []}
+ ],
+ "elements": [
+  {
+   "type": "horizonText",
+   "f0": 0,
+   "f1": 240,
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 1080,
+   "lines": ["没有团队，没有融资", "一个人，一个周末", "做到月入十万美元"],
+   "focus": 2
+  }
+ ]
+}

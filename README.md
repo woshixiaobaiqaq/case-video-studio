@@ -1,0 +1,98 @@
+# 案例口播剪辑工作室 case-video-studio
+
+给 Claude Code（也能接进 Codex）用的插件：拿一份定稿口播稿和真实素材，按一套固定流程做出横屏案例口播视频和双平台发布文案。
+
+```
+定稿口播稿 ─▶ 建案例 ─▶ 素材清单 ─▶ 风格选择卡 + 设计卡 ─▶【负责人批准】─▶ 下载裁切
+          ─▶ 配音（你的音色）─▶ 字幕对齐 ─▶ 背景音乐混音 ─▶ 包装渲染 ─▶ QC 三层
+          ─▶ 审片包 ─▶【负责人确认】─▶ 交付
+```
+
+## 里面有什么
+
+| Skill | 作用 |
+|---|---|
+| `case-explainer` | 主流程：建案例、风格选择、设计卡、批准闸门、配音、字幕对齐、混音、QC、交付 |
+| `xingsha` | 星砂（现行）：黑点阵底 + 80 个 3D/动效叠在真实素材上，代码直出 MP4 |
+| `sujian` | 素笺（现行）：暖灰底、奶白纸面、细线窗口，竖版，HyperFrames 编译 |
+| `yinghuo` | 萤火（候选，需验证）：单一强调物在画面里移动交接 |
+| `doodle-broll` | 手绘画面：把讲故事、讲流程、打比方的句子画成一笔一笔的手绘 B-roll |
+| `setup` | 首次安装：自动装依赖、建配置、引导填 Key 和音色 |
+
+## 安装
+
+**方式一：Claude Code 插件市场（推荐）**
+
+在 Claude Code 里输入：
+
+```
+/plugin marketplace add woshixiaobaiqaq/case-video-studio
+/plugin install case-video-studio@case-video-studio
+```
+
+安装时会弹出配置表单：填**配音 API Key**（火山引擎豆包语音合成 2.0，存进系统钥匙串）和**音色 ID**，其余都有默认值，可以直接跳过。之后随时用 `/plugin configure case-video-studio` 修改。
+
+**方式二：只在本次会话试用**
+
+```
+git clone https://github.com/woshixiaobaiqaq/case-video-studio.git
+claude --plugin-dir ./case-video-studio
+```
+
+**方式三：Codex**
+
+```
+git clone https://github.com/woshixiaobaiqaq/case-video-studio.git
+python3 case-video-studio/install_codex.py
+```
+
+## 第一次用
+
+在 Claude Code 里说“初始化 case-video-studio”或运行 `/case-video-studio:setup`。AI 会自己：
+
+1. 跑 `lib/bootstrap.py`，把依赖装进 `~/.case-video-studio/`（HyperFrames CLI、Playwright + Chromium、faster-whisper 等，合计约 1GB）。
+2. 按你电脑的用户目录建好配置和文件夹（默认 `~/CaseVideos/cases`、`~/CaseVideos/delivery`）。
+3. 跑自检，告诉你还缺什么。
+
+系统前提要你自己有：**Node.js ≥ 22、Python ≥ 3.9、ffmpeg**（macOS：`brew install node ffmpeg`）。
+
+然后说：“用 case-explainer 把这篇稿子做成视频”，把稿子和素材链接给它。
+
+## 个人配置
+
+都在 `~/.case-video-studio/config.json`，插件升级不会覆盖。查看：`python3 lib/studio_config.py show`；修改：`python3 lib/studio_config.py set <项> <值>`。
+
+| 项 | 默认 | 说明 |
+|---|---|---|
+| `tts_speaker_id` | `zh_male_liufei_uranus_bigtts` | 配音音色 |
+| `tts_speech_rate` / `tts_loudness_rate` / `tts_pitch` | 28 / 28 / 0 | 语速、音量、音调 |
+| `tts_instruction` | 中文口播、自然清楚… | 语音指令 |
+| `tts_playback_speed` | 1 | 合成后整体倍速，默认原速 |
+| `cases_root` / `output_dir` | `~/CaseVideos/...` | 案例目录、交付目录 |
+| `bgm_dir` | 空 | 你的纯音乐库 |
+| `whisper_model` | `small` | 字幕对齐用的本地模型 |
+| `bgm_base_db` / `bgm_pause_db` | −24.5 / −20.5 | 背景音乐在人声段 / 停顿处的电平 |
+| `target_lufs` | −15 | 成片响度 |
+
+API Key 不进配置文件：存在系统钥匙串（插件表单）或 `~/.case-video-studio/secrets.env`（权限 600，`python3 lib/studio_config.py set-key` 写入，不回显）。也可以用环境变量 `VOLCENGINE_TTS_API_KEY`。
+
+## 付费与安全
+
+- 配音按字符计费。脚本先记账再请求，结果不确定时不自动重试；同一份稿子合成过会拒绝重复合成。
+- 没有负责人登记的批准原话，构建、渲染、交付命令不会执行（`case_state.py gate`）。
+- 插件不代发任何平台。
+
+## 目录
+
+```
+.claude-plugin/   插件清单、市场清单、图标
+hooks/            会话启动时同步你的配置（不打印任何密钥）
+lib/              studio_config.py（配置）、bootstrap.py（装依赖）
+skills/           6 个 Skill
+package.json      Node 依赖（Claude Code 安装时按 lockfile 自动装）
+requirements.txt  Python 依赖
+install_codex.py  接入 Codex
+THIRD_PARTY_NOTICES.md  第三方许可
+```
+
+版本 1.0.0。版权所有，保留所有权利，使用范围见 [LICENSE](LICENSE)。第三方组件的许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

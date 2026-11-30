@@ -1,0 +1,5 @@
+# Python 依赖（bootstrap 会装进 ~/.case-video-studio/venv）
+faster-whisper==1.2.1
+numpy>=1.24
+Pillow>=10.0
+websockets>=12.0

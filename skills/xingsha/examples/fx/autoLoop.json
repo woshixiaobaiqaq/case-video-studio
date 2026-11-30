@@ -1,0 +1,30 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：autoLoop（中性内容，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 210,
+ "preview_frames": [18, 84, 112, 168],
+ "captions": [
+  {"f0": 0, "f1": 136, "text": "客户一下单，AI就自己把后面的事全跑完"},
+  {"f0": 136, "f1": 210, "text": "这一圈刚跑完，下一单已经接着进来了"}
+ ],
+ "scenes": [
+  {"id": "S01", "f0": 0, "f1": 210, "bg": "dots", "capY": 968, "media": []}
+ ],
+ "elements": [
+  {
+   "type": "autoLoop",
+   "f0": 0,
+   "f1": 210,
+   "x": 120,
+   "y": 30,
+   "w": 1680,
+   "h": 900,
+   "steps": ["收到订单", "核对库存", "自动发货", "回访评价"],
+   "center": {"num": "1,200", "unit": "单 / 天"}
+  }
+ ]
+}

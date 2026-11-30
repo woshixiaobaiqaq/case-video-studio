@@ -1,0 +1,136 @@
+{
+  "registry_id": "direct-video-packaging-validated-expression-recipes-v1",
+  "schema_version": "1.0.0",
+  "strategy_id": "SVS01_SEMANTIC_VISUAL_DECISION",
+  "source_policy": "reuse structure and motion method only; never reuse project copy, facts, brands, materials or approval",
+  "recipes": [
+    {
+      "id": "ER01_STATIC_FEATURE_TOUR",
+      "name": "静态界面特征巡检",
+      "capability_ids": [
+        "SVC02_TEXT_EVIDENCE_SEMANTIC_CAMERA"
+      ],
+      "compatible_routes": [
+        "EVIDENCE_BINDING"
+      ],
+      "material_kinds": [
+        "web_screenshot",
+        "pdf_render",
+        "report_page",
+        "article_page",
+        "table_render",
+        "slide_render"
+      ],
+      "source_shot": "S002",
+      "source_path": "assets/validated-expression-reference-source/S002.html",
+      "source_sha256": "266fb6c8a2b2ee011eba18238f9525c90e98912855b97eb1ce30307c6a803f9d",
+      "runtime_function": "DVPValidatedRecipes.featureTour",
+      "required_receipts": [
+        "camera_geometry",
+        "drift_probe",
+        "readability"
+      ],
+      "negative": [
+        "manual_camera_guess",
+        "video_material",
+        "hud_outside_camera_group",
+        "review_overlay_leak"
+      ]
+    },
+    {
+      "id": "ER02_MULTI_SOURCE_ANATOMY_COMPARE",
+      "name": "多来源同构比较相机",
+      "capability_ids": [
+        "SVC02_TEXT_EVIDENCE_SEMANTIC_CAMERA",
+        "SVC04_MULTI_CARD_FULL_MASTER"
+      ],
+      "compatible_routes": [
+        "EVIDENCE_BINDING"
+      ],
+      "material_kinds": [
+        "web_screenshot",
+        "pdf_render",
+        "report_page",
+        "article_page",
+        "slide_render"
+      ],
+      "source_shot": "S003",
+      "source_path": "assets/validated-expression-reference-source/S003.html",
+      "source_sha256": "a667796f8b5a25867bceebc7a371f837932ffe7656064e569662d5f677cfdde2",
+      "runtime_function": "DVPValidatedRecipes.collectionCamera",
+      "required_receipts": [
+        "material",
+        "camera_geometry",
+        "source_uniqueness",
+        "readability"
+      ],
+      "negative": [
+        "fake_sample",
+        "duplicate_source_sha",
+        "unreadable_full_page_thumbnail",
+        "review_overlay_leak"
+      ]
+    },
+    {
+      "id": "ER03_DUAL_BROLL_CONTRAST",
+      "name": "双B-roll对比卡",
+      "capability_ids": [
+        "SVC01_REAL_MATERIAL_FULL_BLEED",
+        "SVC03_SEMANTIC_BROLL_CARDS",
+        "SVC04_MULTI_CARD_FULL_MASTER"
+      ],
+      "compatible_routes": [
+        "source_broll"
+      ],
+      "material_kinds": [
+        "video"
+      ],
+      "source_shot": "S040",
+      "source_path": "assets/validated-expression-reference-source/S040.html",
+      "source_sha256": "29df8ff5be4a1685232256a50cef8bd045e8965ff9a7f21fe8b65741326cc341",
+      "runtime_function": "DVPValidatedRecipes.dualBrollContrast",
+      "required_receipts": [
+        "layout",
+        "material",
+        "source_uniqueness",
+        "readability"
+      ],
+      "negative": [
+        "same_source_twice",
+        "tiny_inner_video",
+        "center_ring",
+        "second_caption"
+      ]
+    },
+    {
+      "id": "ER04_MULTI_BROLL_SEMANTIC_MATRIX",
+      "name": "多B-roll语义矩阵",
+      "capability_ids": [
+        "SVC03_SEMANTIC_BROLL_CARDS",
+        "SVC04_MULTI_CARD_FULL_MASTER"
+      ],
+      "compatible_routes": [
+        "source_broll"
+      ],
+      "material_kinds": [
+        "video"
+      ],
+      "source_shot": "S042",
+      "source_path": "assets/validated-expression-reference-source/S042.html",
+      "source_sha256": "8df0b67d99f34ef3473d0fcd7e9aa89901fb962c981399c6474a5623c95cf0d6",
+      "runtime_function": "DVPValidatedRecipes.multiBrollMatrix",
+      "required_receipts": [
+        "layout",
+        "material",
+        "source_uniqueness",
+        "readability"
+      ],
+      "negative": [
+        "duplicate_source_sha",
+        "empty_center",
+        "floating_pill_wall",
+        "radial_six_node_layout"
+      ]
+    }
+  ]
+}

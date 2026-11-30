@@ -1,0 +1,73 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "portrait",
+ "note": "效果库示例：gears3d（中性内容，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 200,
+ "preview_frames": [
+  14,
+  50,
+  120,
+  190
+ ],
+ "captions": [
+  {
+   "f0": 0,
+   "f1": 200,
+   "text": "用户、内容、收入，一环带动一环"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "f0": 0,
+   "f1": 200,
+   "bg": "dots",
+   "capY": 1520,
+   "media": []
+  }
+ ],
+ "elements": [
+  {
+   "type": "gears3d",
+   "f0": 0,
+   "f1": 200,
+   "x": 0,
+   "y": 250,
+   "w": 1080,
+   "h": 1220,
+   "gears": [
+    {
+     "z": 30,
+     "label": "用户",
+     "en": "USERS",
+     "color": "#b3363a"
+    },
+    {
+     "z": 18,
+     "label": "内容",
+     "en": "CONTENT",
+     "color": "#2f8f5b"
+    },
+    {
+     "z": 24,
+     "label": "收入",
+     "en": "REVENUE",
+     "color": "#2d5a9e"
+    },
+    {
+     "z": 14,
+     "label": "投入",
+     "en": "INVEST",
+     "color": "#a8742a"
+    }
+   ],
+   "layout": "zigzag",
+   "spin": 30,
+   "wmax": 1.4,
+   "tau": 1.2
+  }
+ ]
+}

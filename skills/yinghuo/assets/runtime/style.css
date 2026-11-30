@@ -1,0 +1,47 @@
+/* 萤火 yinghuo 0.1.0：一种强调色（#FFD43B）、无描边、无金属渐变、无英文副标；阴影只用大半径低不透明度；不用 will-change（会缓存栅格，导致缩放后发虚、正反 seek 不一致） */
+@font-face{font-family:Heavy;src:url('../fonts/SourceHanSansCN-Heavy.otf')}
+@font-face{font-family:Medium;src:url('../fonts/SourceHanSansCN-Medium.otf')}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#070707}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Medium,sans-serif;color:#F4F4F2}
+.layer{position:absolute;inset:0}
+#bg{position:absolute;inset:0;background-color:#070707;background-image:radial-gradient(circle at center,#343434 0,#343434 1.1px,transparent 1.5px);background-size:22px 20.5px}
+.media{position:absolute;overflow:hidden;background:#000}
+.media.framed{border:1px solid rgba(255,255,255,.14);box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.media .inner{position:absolute;left:0;top:0;transform-origin:0 0}
+.media img.v{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover;display:block}
+#shade{position:absolute;left:0;width:1080px;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.55) 55%,rgba(0,0,0,.86))}
+#cap{position:absolute;left:40px;width:1000px;text-align:center;font-family:Heavy,sans-serif;font-size:54px;line-height:76px;letter-spacing:.01em;color:#F4F4F2;white-space:nowrap;
+  text-shadow:0 2px 3px rgba(0,0,0,.55),0 4px 22px rgba(0,0,0,.75);z-index:40}
+#els{z-index:20}
+.el{position:absolute;transform-origin:0 0}
+.mask{overflow:hidden;padding:.1em .04em .16em;line-height:1;white-space:nowrap}
+.mask .ch{display:inline-block}
+.tag{font-family:Medium;font-size:20px;color:rgba(255,255,255,.84);background:rgba(0,0,0,.55);padding:5px 11px;border-radius:8px;white-space:nowrap;letter-spacing:.02em}
+/* 对比表 */
+.tbl{background:rgba(17,17,19,.84);border:1px solid rgba(255,255,255,.08);border-radius:24px}
+.tbl .th{position:absolute;transform:translateX(-50%);font-family:Medium;font-size:26px;color:rgba(244,244,242,.5);white-space:nowrap}
+.tbl .hair{position:absolute;left:24px;right:24px;height:1px;background:rgba(255,255,255,.08)}
+.tbl .row{position:absolute;left:0;width:100%;height:104px}
+.tbl .lab{position:absolute;left:32px;top:50%;transform:translateY(-50%);font-family:Heavy;font-size:40px;white-space:nowrap}
+.tbl .cell{position:absolute;top:50%;transform:translate(-50%,-50%);white-space:nowrap}
+.tbl .hand{font-family:Medium;font-size:30px;color:rgba(244,244,242,.72)}
+.tbl .hours{font-family:Heavy;font-size:36px}
+.tbl .ai{font-family:Heavy;font-size:34px}
+.tbl .dash{width:24px;height:2px;background:rgba(255,255,255,.22)}
+.tbl .sec{font-family:Heavy;font-size:60px;color:#FFD43B}
+.tbl .trail{position:absolute;height:3px;background:#FFD43B;border-radius:2px}
+/* 分段选择器 */
+.segc{background:rgba(10,10,12,.86);border:1px solid rgba(255,255,255,.14);border-radius:52px;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+/* 人物卡 */
+.card{background:#111214;border:1px solid rgba(255,255,255,.10);border-radius:22px;text-align:center}
+.card .nm{position:absolute;left:0;right:0;top:78px;font-family:Heavy;font-size:66px;line-height:1}
+.card .rl{position:absolute;left:0;right:0;top:172px;font-family:Medium;font-size:34px;line-height:1}
+.card .rl.mute{color:rgba(244,244,242,.56)}
+.card .rl.hot{color:#FFD43B}
+.ind{border:3px solid #FFD43B;background:transparent}
+/* 原文标记（图片坐标系内） */
+.hlx{position:absolute;background:rgba(255,212,59,.26);border-bottom:2.5px solid #FFD43B;border-radius:3px 3px 0 0}
+.trace{position:absolute;background:#FFD43B}
+.icon{width:60px;height:60px;border-radius:14px;overflow:hidden;border:1px solid rgba(255,255,255,.14)}
+.icon img{width:100%;height:100%;display:block}

@@ -1,0 +1,196 @@
+/* 星砂 xingsha 1.0.0：源自基准案例 v04（审片反馈“紫色不好看”后的去紫恢复版）。数值卡/芯片/收费行/矩阵墨绿青，斜切底暗红。1.0.0 去掉 v11 的 will-change（缓存栅格导致弹入元素正反 seek 不一致，画面差异肉眼不可见）。 */
+@font-face{font-family:Title;src:url('../assets/YouSheBiaoTiHei.ttf')}
+@font-face{font-family:Sans;src:url('../assets/SourceHanSansCN-Medium.otf')}
+@font-face{font-family:Heavy;src:url('../assets/SourceHanSansCN-Heavy.otf')}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:var(--W,1080px);height:var(--H,1920px);overflow:hidden;background:#060606}
+#root{position:relative;width:var(--W,1080px);height:var(--H,1920px);overflow:hidden;font-family:Sans,sans-serif;color:#fff}
+.layer{position:absolute;inset:0}
+#bg{position:absolute;inset:0;background:#060606}
+#bg.dots{background-color:#070707;background-image:radial-gradient(circle at center,#3a3a3a 0,#3a3a3a 1.1px,transparent 1.5px);background-size:22px 20.5px}
+#bg.black{background:#000}
+#bg.magenta{background:linear-gradient(160deg,#121212 0%,#121212 30%,#a3192b 30.2%,#a3192b 52%,#121212 52.2%,#121212 74%,#a3192b 74.2%,#a3192b 100%)}
+#bg.cream{background:#efe6d2}
+#bg.bars{background:linear-gradient(90deg,#f3f300 0 14.3%,#00f3f3 14.3% 28.6%,#00f300 28.6% 42.9%,#f300f3 42.9% 57.2%,#f30000 57.2% 71.5%,#0000f3 71.5% 85.8%,#111 85.8%)}
+.media{position:absolute;overflow:hidden}
+.media.bordered{border:5px solid rgba(255,255,255,.92);box-shadow:0 18px 40px rgba(0,0,0,.55)}
+.media img{position:absolute;left:0;top:0;display:block}
+.media .hl{position:absolute;border-radius:6px}
+.hl.marker{background:rgba(255,214,0,.42);mix-blend-mode:multiply}
+.hl.marker_dark{background:rgba(255,214,0,.30);border-bottom:4px solid #ffd400}
+.hl.box{border:5px solid #ffd400;box-shadow:0 0 18px rgba(255,212,0,.6)}
+#shade{position:absolute;left:0;top:1000px;width:var(--W,1080px);height:600px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.72) 70%,#000);pointer-events:none}
+#cap{position:absolute;left:30px;width:calc(var(--W,1080px) - 60px);text-align:center;font-family:Heavy,sans-serif;font-size:58px;line-height:80px;color:#fff;white-space:nowrap;
+  -webkit-text-stroke:9px #000;paint-order:stroke fill;text-shadow:0 4px 10px rgba(0,0,0,.6);z-index:40}
+.el{position:absolute;transform-origin:center center}
+.chrome{text-align:center;white-space:nowrap;z-index:20}
+.chrome .zh{font-family:Title,sans-serif;font-style:italic;line-height:1.05;letter-spacing:.02em;
+  background-image:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.95) 50%,transparent 58%),linear-gradient(180deg,#ffffff 0%,#eef1f5 28%,#9aa3ae 50%,#5d6570 53%,#e8ecf0 70%,#ffffff 100%);
+  background-size:300% 100%,100% 100%;background-repeat:no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent;
+  -webkit-text-stroke:2px rgba(255,255,255,.55);filter:drop-shadow(0 5px 0 #23272d) drop-shadow(0 14px 22px rgba(0,0,0,.75))}
+.chrome .en{font-family:Heavy,sans-serif;font-size:30px;letter-spacing:.42em;color:#d2d7de;margin-top:10px;text-shadow:0 2px 6px #000}
+.spark{position:absolute;width:90px;height:90px}
+.chapter{left:0;top:0;width:var(--W,1080px);height:var(--H,1920px);z-index:25}
+.chapter .tone{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(255,255,255,.10) 0 1.6px,transparent 2px);background-size:9px 9px}
+.chapter .ring{position:absolute;left:140px;top:560px;width:800px;height:800px}
+.chapter .ttl{position:absolute;left:0;top:820px;width:var(--W,1080px)}
+.bubble{border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;border:3px solid rgba(255,255,255,.38);
+  box-shadow:inset 0 0 40px rgba(255,255,255,.22),inset 0 -20px 40px rgba(0,0,0,.35),0 16px 36px rgba(0,0,0,.55);z-index:18}
+.bubble .zh{font-family:Title;font-size:78px;line-height:1;color:#fff;text-shadow:0 3px 8px rgba(0,0,0,.5)}
+.bubble .en{font-family:Heavy;font-size:20px;letter-spacing:.3em;color:rgba(255,255,255,.75);margin-top:10px}
+.chip{display:flex;align-items:center;gap:18px;padding:16px 34px;border-radius:18px;border:2px solid rgba(255,255,255,.3);box-shadow:0 12px 30px rgba(0,0,0,.5);white-space:nowrap;z-index:18}
+.chip .zh{font-family:Title;font-size:56px;line-height:1}
+.chip .en{font-family:Heavy;font-size:20px;letter-spacing:.28em;opacity:.75}
+.numcard{border-radius:22px;background:#15171b;border:3px solid #3b3f46;box-shadow:0 16px 40px rgba(0,0,0,.6);padding:16px;z-index:18;text-align:center}
+.numcard .t{font-family:Title;font-size:40px;color:#f2f2f2;line-height:1.1}
+.numcard .en{font-family:Heavy;font-size:16px;letter-spacing:.3em;color:#8d939b;margin:4px 0 10px}
+.numcard .panel{border-radius:14px;background:linear-gradient(180deg,#1d5c55,#0e2f2c);border:2px solid #2f8f86;display:flex;align-items:center;justify-content:center}
+.numcard .v{font-family:Heavy;color:#fff;line-height:1;text-shadow:0 3px 0 #062220}
+.numcard .note{font-family:Sans;font-size:20px;color:#9aa0a8;margin-top:8px}
+.bar{border-radius:24px;background:linear-gradient(180deg,rgba(38,42,48,.93),rgba(16,18,22,.95));border:2px solid rgba(255,255,255,.2);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 18px 40px rgba(0,0,0,.6);padding:12px 18px 16px;z-index:22}
+.bar .hdr{display:flex;padding-left:236px;height:52px;align-items:center}
+.bar .hdr div{flex:1;text-align:center;font-family:Title;font-size:36px;color:#e9e9e9}
+.bar .row{display:flex;align-items:center;height:118px;border-radius:16px;margin-top:8px;background:rgba(255,255,255,.04);overflow:hidden}
+.bar .lab{width:220px;height:100%;display:flex;flex-direction:column;justify-content:center;padding-left:24px;margin-right:16px;border-radius:16px 0 0 16px}
+.bar .lab .zh{font-family:Title;font-size:46px;line-height:1.05}
+.bar .lab .en{font-family:Heavy;font-size:15px;letter-spacing:.25em;opacity:.7;margin-top:4px}
+.bar .cells{flex:1;display:flex;align-items:center;justify-content:space-around;position:relative;height:100%}
+.bar .cell{width:76px;height:76px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:Heavy;font-size:34px;color:#fff;border:3px dashed rgba(255,255,255,.22)}
+.bar .cell.chip{width:auto;min-width:130px;padding:0 22px;border-radius:18px;font-size:36px}
+.bar .cell.on{border:3px solid rgba(255,255,255,.55);box-shadow:inset 0 -6px 0 rgba(0,0,0,.25),0 0 22px rgba(255,255,255,.18)}
+.bar .pill{position:absolute;right:14px;top:50%;margin-top:-26px;line-height:44px;padding:4px 18px;border-radius:30px;font-family:Heavy;font-size:30px;color:#fff;box-shadow:0 4px 12px rgba(0,0,0,.5);white-space:nowrap}
+.vcard{position:absolute;border-radius:18px;border:3px solid rgba(255,255,255,.18);box-shadow:0 14px 34px rgba(0,0,0,.6);text-align:center;padding-top:26px;overflow:hidden}
+.vcard .zh{font-family:Title;font-size:58px;line-height:1}
+.vcard .en{font-family:Heavy;font-size:18px;letter-spacing:.3em;margin-top:8px;opacity:.7}
+.vcard .ic{font-family:Heavy;font-size:84px;line-height:1;margin-top:34px;opacity:.85}
+.vcard .role{font-family:Title;font-size:40px;margin-top:22px}
+.vcard.dim{background:linear-gradient(180deg,#24272c,#16181b);color:#6d7279;filter:saturate(0)}
+.vcard.on{background:linear-gradient(180deg,#1f3b40,#0f2125);color:#e8f2f0}
+.vcard.lit{background:linear-gradient(180deg,#f6f39a,#d9d460);color:#1d1d12;border-color:#fffbc0;box-shadow:0 0 40px rgba(246,243,154,.45),0 14px 34px rgba(0,0,0,.6)}
+.poster{border-radius:12px;background:#b8262b;background-image:repeating-linear-gradient(0deg,rgba(0,0,0,.06) 0 2px,transparent 2px 5px);border:4px solid #f4d9c6;box-shadow:0 18px 40px rgba(0,0,0,.6);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;transform-origin:center;z-index:19}
+.poster .en{font-family:Heavy;font-size:18px;letter-spacing:.25em;color:#f6dccb}
+.poster .zh{font-family:Title;font-size:84px;color:#fff;line-height:1.1;text-shadow:0 4px 0 #6d0f12}
+.stamp{font-family:Title;font-size:96px;color:#e0262d;border:8px solid #e0262d;border-radius:16px;padding:6px 30px;white-space:nowrap;background:rgba(255,255,255,.08);z-index:30;text-shadow:none}
+/* 2.4.2（2026-11-24 审片反馈：“这个白色的底板不要，文字的透明度降低一些”）：来源角标去底板，半透明白字 + 轻阴影 */
+.tag{background:none;color:rgba(255,255,255,.58);font-family:Sans;font-size:22px;letter-spacing:.04em;padding:6px 14px;white-space:nowrap;z-index:21;text-shadow:0 1px 6px rgba(0,0,0,.55)}
+.pip{border-radius:50%;overflow:hidden;border:7px solid #fff;box-shadow:0 10px 26px rgba(0,0,0,.6);z-index:24;background:#000}
+.pip img{width:100%;height:100%;display:block}
+.strike{font-family:Title;font-size:96px;color:#d8d8d8;padding:10px 40px;background:rgba(20,20,20,.82);border-radius:18px;white-space:nowrap;z-index:20}
+.strike .line{position:absolute;left:20px;top:50%;height:12px;background:#e0262d;border-radius:6px;transform:rotate(-6deg)}
+.tline{z-index:20}
+.tline .axis{position:absolute;left:0;top:60px;height:6px;background:#ffd400;border-radius:3px}
+.tline .node{position:absolute;top:0;text-align:center;width:360px;margin-left:-180px}
+.tline .dot{width:36px;height:36px;border-radius:50%;background:#ffd400;border:6px solid #111;margin:44px auto 0}
+.tline .date{font-family:Heavy;font-size:44px;color:#ffd400;margin-top:12px}
+.tline .txt{font-family:Title;font-size:52px;color:#fff;margin-top:4px}
+.p12{left:0;top:0;width:1080px;height:1600px;z-index:5;overflow:hidden}
+.p12 .tone{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(160,20,30,.22) 0 3px,transparent 3.5px);background-size:16px 16px}
+.p12 .burst{position:absolute;left:90px;top:300px;width:900px;height:900px}
+.p12 .num{position:absolute;left:0;top:330px;width:1080px;text-align:center;font-family:Title;font-style:italic;font-size:600px;line-height:1;color:#d7262e;text-shadow:12px 12px 0 #2a0a0a}
+.p12 .unit{position:absolute;left:0;top:930px;width:1080px;text-align:center;font-family:Title;font-size:120px;color:#1a1a1a}
+.p12 .en{position:absolute;left:0;top:200px;width:1080px;text-align:center;font-family:Heavy;font-size:40px;letter-spacing:.35em;color:#c9252c}
+.p12 .x{position:absolute;left:770px;top:330px;width:150px;height:150px;border-radius:50%;background:#111;color:#fff;font-family:Heavy;font-size:100px;line-height:150px;text-align:center}
+.matrix{z-index:20;perspective:1600px}
+.matrix .plate{transform:rotateY(-16deg) rotateX(8deg);transform-origin:left center;border-radius:26px;background:linear-gradient(180deg,rgba(40,44,50,.96),rgba(14,16,20,.97));
+  border:2px solid rgba(255,255,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),30px 30px 60px rgba(0,0,0,.7);padding:18px}
+.matrix .hdr{display:flex;height:70px;align-items:center}
+.matrix .hdr div{font-family:Title;font-size:40px;color:#e6e6e6;text-align:center}
+.matrix .row{display:flex;align-items:center;height:150px;margin-top:12px;border-radius:18px;background:rgba(255,255,255,.05);overflow:hidden}
+.matrix .who{width:270px;text-align:center;line-height:1.1;padding:0 10px;height:100%;display:flex;align-items:center;justify-content:center;font-family:Title;font-size:50px;color:#fff}
+.matrix .step,.matrix .ans{flex:1;display:flex;align-items:center;justify-content:center}
+.matrix .q{width:96px;height:96px;border-radius:50%;border:4px dashed rgba(255,255,255,.4);font-family:Heavy;font-size:54px;color:rgba(255,255,255,.85);display:flex;align-items:center;justify-content:center}
+.matrix .val{white-space:nowrap;font-family:Title;font-size:44px;padding:12px 26px;border-radius:16px;color:#fff;background:#2f8f5b;border:3px solid rgba(255,255,255,.5)}
+.matrix .val.red{background:#b3363a}
+.btn{z-index:22;text-align:center}
+.btn .face{display:inline-block;font-family:Title;font-size:110px;color:#fff;padding:40px 80px 50px;border-radius:60px;background:linear-gradient(180deg,#ff6a6f 0%,#e12a33 45%,#b3141d 100%);
+  border:4px solid rgba(255,255,255,.55);text-shadow:0 4px 0 #6d0a0f;white-space:nowrap}
+.btn .glow{position:absolute;left:50%;top:50%;border-radius:50%;border:6px solid rgba(255,120,120,.8)}
+.bars-shift{position:absolute;inset:0;mix-blend-mode:difference}
+
+/* 真实素材上的浅色同屏包装。位置和尺寸取元素本身，不绑定画布中的某一角。 */
+.fx-pastel-overlay {
+  --fx-ink: linear-gradient(103deg, #2d5688 2%, #2a705c 98%);
+  background: transparent;
+  border-color: transparent;
+  box-shadow: none;
+}
+.fx-pastel-overlay .x3val,
+.fx-pastel-overlay .x3chip {
+  background: transparent !important;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+}
+.fx-pastel-overlay .x3val .panel {
+  background: transparent !important;
+  border: 0 !important;
+  padding: 0;
+}
+.fx-pastel-overlay .gcTxt {
+  align-items: center;
+  padding: 0 5%;
+  text-align: center;
+}
+.fx-pastel-overlay .gcTxt .bar { display: none; }
+.fx-pastel-overlay .gcTxt .t {
+  font-family: Heavy, sans-serif;
+  font-size: calc(47px * var(--fx-overlay-scale));
+  margin-top: 0;
+}
+.fx-pastel-overlay .gcTxt .v,
+.fx-pastel-overlay .x3val .v {
+  font-size: calc(42px * var(--fx-overlay-scale));
+}
+.fx-pastel-overlay .x3val .t {
+  font-family: Heavy, sans-serif;
+  font-size: calc(28px * var(--fx-overlay-scale));
+}
+.fx-pastel-overlay .x3val .en,
+.fx-pastel-overlay .gcTxt .en,
+.fx-pastel-overlay .gcTxt .nt {
+  font-size: calc(22px * var(--fx-overlay-scale));
+  margin: 0;
+}
+.fx-pastel-overlay .x3lab {
+  font-size: calc(32px * var(--fx-overlay-scale));
+  white-space: pre;
+  text-align: center;
+  line-height: 1.18;
+}
+.fx-pastel-overlay :is(.gcTxt, .x3val) :is(.t, .v, .en, .nt),
+.fx-pastel-overlay .x3lab,
+.fx-pastel-overlay .x3chip :is(.zh, .en) {
+  background-image: var(--fx-ink);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: none;
+}
+.fx-pastel-overlay.fx-ribbon3d > canvas {
+  transform: translateX(-12.5%);
+}
+.fx-pastel-overlay.fx-ribbon3d .x3val {
+  left: 79.5% !important;
+  top: 52% !important;
+  transform: translate(-50%, -50%) !important;
+}
+.fx-pastel-overlay.fx-bar-readout-pair .x3lab {
+  left: 19.6% !important;
+  top: 29.8% !important;
+}
+.fx-pastel-overlay.fx-bar-readout-pair .x3lab + .x3lab {
+  left: 79.6% !important;
+}
+
+/* 2.0.0 横版画布（#root.land）：只改跟画布尺寸绑定的位置，元素本身的样子不变。 */
+#root.land #shade{top:auto;bottom:0;height:300px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.6) 70%,rgba(0,0,0,.86))}
+#root.land .chapter .ring{left:calc(50% - 400px);top:calc(50% - 400px)}
+#root.land .chapter .ttl{top:calc(50% - 130px)}
+#root.land .p12{width:100%;height:100%}
+#root.land .p12 .burst{left:calc(50% - 450px);top:90px}
+#root.land .p12 .num{width:100%;top:150px;font-size:520px}
+#root.land .p12 .unit{width:100%;top:700px}
+#root.land .p12 .en{width:100%;top:60px}
+#root.land .p12 .x{left:calc(50% + 250px);top:150px}

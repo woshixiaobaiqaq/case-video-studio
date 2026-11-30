@@ -1,0 +1,65 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "portrait",
+ "note": "效果库示例：glassCard（中性内容，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 195,
+ "preview_frames": [
+  8,
+  22,
+  48,
+  150
+ ],
+ "captions": [
+  {
+   "f0": 0,
+   "f1": 195,
+   "text": "一条结论，让它浮在玻璃上"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "f0": 0,
+   "f1": 195,
+   "bg": "dots",
+   "capY": 1500,
+   "media": []
+  }
+ ],
+ "elements": [
+  {
+   "type": "glassCard",
+   "f0": 0,
+   "f1": 195,
+   "x": 0,
+   "y": 300,
+   "w": 1080,
+   "h": 1150,
+   "card": {
+    "w": 900,
+    "h": 620
+   },
+   "radius": 54,
+   "bezel": 40,
+   "thickness": 95,
+   "ior": 1.5,
+   "dispersion": 0.025,
+   "tint": 0.1,
+   "grow": [
+    2,
+    28
+   ],
+   "sweep": [
+    30,
+    70
+   ],
+   "en": "KEY TAKEAWAY",
+   "title": "用AI做选题，一周省下",
+   "value": "12 小时",
+   "note": "示意数据 · 按每天 2 条内容估算"
+  }
+ ]
+}

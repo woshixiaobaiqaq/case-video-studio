@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/lib/studio_config.py\" sync-from-plugin >/dev/null 2>&1 || true"
+          }
+        ]
+      }
+    ]
+  }
+}

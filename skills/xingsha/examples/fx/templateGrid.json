@@ -1,0 +1,30 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：templateGrid（中性内容，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 210,
+ "preview_frames": [24, 50, 112, 180],
+ "captions": [
+  { "f0": 0, "f1": 210, "text": "他没从零写，挑了个现成模板，一句话改成自己的生意（示意）" }
+ ],
+ "scenes": [
+  { "id": "S01", "f0": 0, "f1": 210, "bg": "dots", "capY": 968, "media": [] }
+ ],
+ "elements": [
+  {
+   "type": "templateGrid",
+   "f0": 0,
+   "f1": 210,
+   "x": 260,
+   "y": 30,
+   "w": 1400,
+   "h": 900,
+   "from": { "title": "瑜伽小班约课", "sub": "线上小班 · 每周三节", "items": ["直播小班", "课表预约", "会员月卡"] },
+   "to": { "title": "宠物头像订阅", "sub": "上传照片 · 一分钟出图", "items": ["九种画风", "批量出图", "按月订阅"] },
+   "focus": 8
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local/direct-video-packaging/semantic-camera-plan.schema.json",
+  "title": "Direct Video Packaging Semantic Camera Plan",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["kind", "schema_version", "shot_id", "viewport", "pages"],
+  "properties": {
+    "kind": {"const": "direct-video-packaging-semantic-camera-plan"},
+    "schema_version": {"const": "1.0.0"},
+    "shot_id": {"type": "string", "pattern": "^S[0-9]{3}$"},
+    "viewport": {
+      "type": "object", "additionalProperties": false,
+      "required": ["width", "height", "safe_insets", "max_zoom"],
+      "properties": {
+        "width": {"type": "number", "exclusiveMinimum": 0},
+        "height": {"type": "number", "exclusiveMinimum": 0},
+        "safe_insets": {
+          "type": "object", "additionalProperties": false,
+          "required": ["left", "right", "top", "bottom"],
+          "properties": {
+            "left": {"type": "number", "minimum": 0}, "right": {"type": "number", "minimum": 0},
+            "top": {"type": "number", "minimum": 0}, "bottom": {"type": "number", "minimum": 0}
+          }
+        },
+        "max_zoom": {"type": "number", "minimum": 1, "maximum": 3}
+      }
+    },
+    "pages": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["page_id", "source_path", "source_sha256", "source_kind", "source_width", "source_height", "at", "transition", "focuses"],
+        "properties": {
+          "page_id": {"type": "string", "minLength": 1},
+          "source_path": {"type": "string", "minLength": 1},
+          "source_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "source_kind": {"enum": ["web_screenshot", "pdf_render", "report_page", "article_page", "table_render", "slide_render"]},
+          "source_width": {"const": 956}, "source_height": {"const": 998},
+          "at": {"type": "number", "minimum": 0},
+          "transition": {"enum": ["cut", "slide-left", "slide-up", "zoom"]},
+          "focuses": {
+            "type": "array",
+            "items": {
+              "type": "object", "additionalProperties": false,
+              "required": ["focus_id", "meaning", "cue_start", "cue_end", "camera_start", "camera_duration", "hud_in_at", "hud_out_at", "movement_to_here", "source_rect", "frame_padding", "locator", "hud_policy"],
+              "properties": {
+                "focus_id": {"type": "string", "minLength": 1}, "meaning": {"type": "string", "minLength": 1},
+                "cue_start": {"type": "number", "minimum": 0}, "cue_end": {"type": "number", "minimum": 0},
+                "camera_start": {"type": "number", "minimum": 0}, "camera_duration": {"type": "number", "minimum": 0.4, "maximum": 1.5},
+                "hud_in_at": {"type": "number", "minimum": 0}, "hud_out_at": {"type": "number", "minimum": 0},
+                "movement_to_here": {"enum": ["push", "pan", "pan_zoom"]},
+                "source_rect": {"$ref": "#/$defs/rect"},
+                "frame_padding": {
+                  "type": "object", "additionalProperties": false, "required": ["x", "y"],
+                  "properties": {"x": {"type": "number", "minimum": 0, "maximum": 120}, "y": {"type": "number", "minimum": 0, "maximum": 120}}
+                },
+                "locator": {
+                  "type": "object", "additionalProperties": false,
+                  "required": ["kind", "value", "verified", "verification_artifact"],
+                  "properties": {
+                    "kind": {"enum": ["dom_range", "pdf_bbox", "ocr_text", "manual_verified"]},
+                    "value": {"type": "string", "minLength": 1},
+                    "verified": {"const": true},
+                    "verification_artifact": {"type": "string", "minLength": 1}
+                  }
+                },
+                "hud_policy": {"enum": ["exact_rect", "none"]}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "rect": {
+      "type": "object", "additionalProperties": false,
+      "required": ["x", "y", "width", "height"],
+      "properties": {
+        "x": {"type": "number", "minimum": 0}, "y": {"type": "number", "minimum": 0},
+        "width": {"type": "number", "exclusiveMinimum": 0}, "height": {"type": "number", "exclusiveMinimum": 0}
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+ "id": "review_flow",
+ "frames": 240,
+ "motion": "v2",
+ "beats": [
+  { "f0": 0, "f1": 70, "text": "两个人各写一份材料交上去", "props": [
+    { "prop": "person", "slot": "L", "her": false, "paper": true, "label": null },
+    { "prop": "person", "slot": "R", "her": true, "paper": true, "label": null } ], "arrows": false },
+  { "f0": 70, "f1": 150, "text": "吉祥物看完材料给出评判", "props": [
+    { "prop": "judge", "wig": false, "benchLabel": "评审" } ], "arrows": true },
+  { "f0": 150, "f1": 240, "text": "最后给出结果和建议", "props": [
+    { "prop": "cards", "labels": ["结果", "建议"] } ], "arrows": false }
+ ]
+}

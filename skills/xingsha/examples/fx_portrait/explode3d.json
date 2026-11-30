@@ -1,0 +1,79 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "portrait",
+ "note": "效果库示例：explode3d（中性内容）",
+ "fps": 30,
+ "frames": 180,
+ "sources": {},
+ "images": {},
+ "captions": [
+  {
+   "f0": 0,
+   "f1": 180,
+   "text": "效果库示例 · explode3d"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "f0": 0,
+   "f1": 180,
+   "bg": "dots",
+   "capY": 1330,
+   "media": []
+  }
+ ],
+ "elements": [
+  {
+   "type": "explode3d",
+   "f0": 0,
+   "f1": 180,
+   "x": 0,
+   "y": 300,
+   "w": 1080,
+   "h": 960,
+   "layers": [
+    {
+     "text": "选题",
+     "en": "TOPIC",
+     "color": "#2d5a9e"
+    },
+    {
+     "text": "脚本",
+     "en": "SCRIPT",
+     "color": "#2f8f5b"
+    },
+    {
+     "text": "剪辑",
+     "en": "EDIT",
+     "color": "#b3363a"
+    },
+    {
+     "text": "发布",
+     "en": "PUBLISH",
+     "color": "#a8742a"
+    }
+   ],
+   "explode": [
+    14,
+    40
+   ],
+   "focus": [
+    [
+     78,
+     2
+    ],
+    [
+     130,
+     3
+    ]
+   ]
+  }
+ ],
+ "preview_frames": [
+  20,
+  60,
+  100,
+  150
+ ]
+}

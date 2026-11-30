@@ -1,0 +1,4 @@
+interface:
+  display_name: "素笺"
+  short_description: "素笺竖版剪辑：固定版式、花字转场与真实素材，含完整流程和质检，不含选题"
+  default_prompt: "使用 $sujian 按素笺剪辑我提供的文案、配音、字幕和素材。"

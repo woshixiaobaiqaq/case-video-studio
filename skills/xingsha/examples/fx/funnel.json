@@ -1,0 +1,30 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：funnel（转化漏斗，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 210,
+ "preview_frames": [12, 48, 84, 170],
+ "captions": [{"f0": 0, "f1": 210, "text": "一百二十万人刷到广告，最后掏钱的只有三千六百人"}],
+ "scenes": [{"id": "S01", "f0": 0, "f1": 210, "bg": "dots", "capY": 968, "media": []}],
+ "elements": [
+  {
+   "type": "funnel",
+   "f0": 0,
+   "f1": 210,
+   "x": 200,
+   "y": 20,
+   "w": 1520,
+   "h": 900,
+   "layers": [
+    {"label": "刷到广告", "value": 1200000, "text": "120万"},
+    {"label": "点进官网", "value": 86000, "text": "8.6万"},
+    {"label": "免费试用", "value": 21000, "text": "2.1万"},
+    {"label": "付费订阅", "value": 3600}
+   ],
+   "focus": 3
+  }
+ ]
+}

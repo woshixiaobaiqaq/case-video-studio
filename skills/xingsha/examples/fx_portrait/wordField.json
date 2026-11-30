@@ -1,0 +1,68 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "portrait",
+ "note": "效果库示例：wordField（中性内容）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 190,
+ "preview_frames": [
+  16,
+  56,
+  80,
+  180
+ ],
+ "captions": [
+  {
+   "f0": 0,
+   "f1": 50,
+   "text": "做账号，每天都有一堆新名词"
+  },
+  {
+   "f0": 50,
+   "f1": 190,
+   "text": "真正决定利润的，其实只有两个字"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "f0": 0,
+   "f1": 190,
+   "bg": "dots",
+   "capY": 1520,
+   "media": []
+  }
+ ],
+ "elements": [
+  {
+   "type": "wordField",
+   "f0": 0,
+   "f1": 190,
+   "x": 0,
+   "y": 200,
+   "w": 1080,
+   "h": 1300,
+   "cols": 12,
+   "rows": 18,
+   "seed": 7,
+   "reveal": 50,
+   "pitch": 18,
+   "yaw": 8,
+   "words": [
+    {
+     "text": "复购",
+     "col": 5,
+     "row": 8,
+     "vertical": true,
+     "color": "#ffd400",
+     "chip": {
+      "text": "利润来源",
+      "en": "PROFIT",
+      "color": "#b3363a"
+     }
+    }
+   ]
+  }
+ ]
+}

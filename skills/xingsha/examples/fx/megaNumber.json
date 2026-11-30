@@ -1,0 +1,46 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：megaNumber（超大数字，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 210,
+ "preview_frames": [
+  8,
+  52,
+  104,
+  170
+ ],
+ "captions": [
+  {
+   "f0": 0,
+   "f1": 210,
+   "text": "三个人做的AI头像App，上线第一年就赚了一千二百万美元"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "f0": 0,
+   "f1": 210,
+   "bg": "dots",
+   "capY": 968,
+   "media": []
+  }
+ ],
+ "elements": [
+  {
+   "type": "megaNumber",
+   "f0": 0,
+   "f1": 210,
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 1080,
+   "value": 1200,
+   "prefix": "$",
+   "suffix": "万"
+  }
+ ]
+}

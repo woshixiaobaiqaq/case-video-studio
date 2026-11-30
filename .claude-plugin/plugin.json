@@ -1,0 +1,87 @@
+{
+  "name": "case-video-studio",
+  "displayName": "案例口播剪辑工作室",
+  "version": "1.0.0",
+  "description": "从定稿口播稿和真实素材做出横屏案例视频：风格选择、设计卡、批准闸门、配音、字幕对齐、混音、三种包装风格渲染、手绘画面、三层 QC、交付。",
+  "author": {
+    "name": "woshixiaobaiqaq",
+    "url": "https://github.com/woshixiaobaiqaq"
+  },
+  "license": "LicenseRef-AllRightsReserved",
+  "keywords": [
+    "video",
+    "editing",
+    "hyperframes",
+    "tts",
+    "subtitles",
+    "chinese"
+  ],
+  "engines": {
+    "claude-code": ">=2.1.0"
+  },
+  "userConfig": {
+    "tts_api_key": {
+      "type": "string",
+      "title": "配音 API Key（火山引擎豆包语音）",
+      "description": "火山引擎豆包语音合成 2.0 的 X-Api-Key。存进系统钥匙串，不写进任何文件或日志。不配音可以先不填。",
+      "sensitive": true,
+      "required": false
+    },
+    "tts_speaker_id": {
+      "type": "string",
+      "title": "配音音色 ID",
+      "description": "你在火山控制台开通的音色，例如 zh_male_liufei_uranus_bigtts（刘飞 2.0）。",
+      "default": "zh_male_liufei_uranus_bigtts"
+    },
+    "tts_speech_rate": {
+      "type": "number",
+      "title": "语速",
+      "description": "-50 到 100，默认 28",
+      "default": 28,
+      "min": -50,
+      "max": 100
+    },
+    "tts_loudness_rate": {
+      "type": "number",
+      "title": "音量",
+      "description": "-50 到 100，默认 28",
+      "default": 28,
+      "min": -50,
+      "max": 100
+    },
+    "tts_pitch": {
+      "type": "number",
+      "title": "音调",
+      "description": "-12 到 12，默认 0",
+      "default": 0,
+      "min": -12,
+      "max": 12
+    },
+    "tts_instruction": {
+      "type": "string",
+      "title": "语音指令",
+      "description": "告诉配音怎么读，例如语气、节奏、重读。",
+      "default": "中文口播；自然清楚、节奏明快；像给朋友讲一个新功能，具体动作讲清楚；英文产品名读顺，数字和关键词稍重读，结尾干净收束。"
+    },
+    "cases_root": {
+      "type": "directory",
+      "title": "案例目录",
+      "description": "每个案例一个子目录建在这里；不填就用 ~/CaseVideos/cases",
+      "required": false
+    },
+    "output_dir": {
+      "type": "directory",
+      "title": "交付目录",
+      "description": "成片和发布文案交到这里；不填就用 ~/CaseVideos/delivery",
+      "required": false
+    },
+    "bgm_dir": {
+      "type": "directory",
+      "title": "背景音乐库",
+      "description": "你的纯音乐文件夹（可选）",
+      "required": false
+    }
+  },
+  "homepage": "https://github.com/woshixiaobaiqaq/case-video-studio",
+  "repository": "https://github.com/woshixiaobaiqaq/case-video-studio"
+}

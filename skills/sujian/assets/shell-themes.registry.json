@@ -1,0 +1,28 @@
+{
+  "kind": "direct-video-packaging-shell-themes",
+  "version": "1.0.0",
+  "default_theme_id": "white-fashion-editorial",
+  "themes": {
+    "white-fashion-editorial": {
+      "version": "1.0.0",
+      "layout_id": "window-956x998-locked-v1",
+      "caption_profile_id": "r15-caption-v1",
+      "name_zh": "素笺底板",
+      "css_source": "assets/shell-themes/white-fashion-editorial.css",
+      "css_sha256": "8f4a7d91cfeaa48066e45d919409bfa43b45307158207224f560bc1e8183364b",
+      "reference": {
+        "note": "原始设计参考文档为内部资料，未随分享版分发；下列 hash 仅作追溯。",
+        "parameter_sha256": "85759761eb3dc6be4ba2120f55c3529d082ae7f73fb6f7c57feeac3fd8e0ad35",
+        "css_sha256": "880ab3954e6fc437c5e35ee5482f698c2c1212c4154615094f300fede45d60ba"
+      }
+    },
+    "base-r15-legacy": {
+      "version": "1.0.0",
+      "layout_id": "window-956x998-locked-v1",
+      "caption_profile_id": "r15-caption-v1",
+      "name_zh": "r15 历史复现",
+      "css_source": "assets/fixed-shell/account-shell.css",
+      "css_sha256": "8b0fae9a5738579595249e9be3939a6b7153126b4438cb67a5e36f0510a0dcef"
+    }
+  }
+}

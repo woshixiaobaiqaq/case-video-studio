@@ -1,0 +1,13 @@
+{
+ "id": "app_subscription",
+ "frames": 210,
+ "motion": "v2",
+ "beats": [
+  { "f0": 0, "f1": 70, "text": "做了一个小工具 App", "props": [
+    { "prop": "phone", "slot": "L", "label": "小工具" } ] },
+  { "f0": 70, "f1": 140, "text": "用户越来越多", "props": [
+    { "prop": "crowd", "label": "用户", "n": 15 } ] },
+  { "f0": 140, "f1": 210, "text": "靠订阅赚钱", "props": [
+    { "prop": "coins", "slot": "R", "label": "订阅" } ] }
+ ]
+}

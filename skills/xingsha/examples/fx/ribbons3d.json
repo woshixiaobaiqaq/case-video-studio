@@ -1,0 +1,57 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：ribbons3d（中性内容，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 195,
+ "preview_frames": [
+  15,
+  70,
+  140,
+  190
+ ],
+ "captions": [
+  {
+   "f0": 0,
+   "f1": 195,
+   "text": "几百条线索，最后汇成一股"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "f0": 0,
+   "f1": 195,
+   "bg": "dots",
+   "capY": 968,
+   "media": []
+  }
+ ],
+ "elements": [
+  {
+   "type": "ribbons3d",
+   "f0": 0,
+   "f1": 195,
+   "x": 260,
+   "y": 30,
+   "w": 1400,
+   "h": 900,
+   "count": 340,
+   "seed": 5,
+   "converge": {
+    "f": 110,
+    "to": [
+     0,
+     0,
+     0
+    ],
+    "k": 0.85,
+    "text": "汇成一股",
+    "labelAfter": 45,
+    "dy": 300
+   }
+  }
+ ]
+}

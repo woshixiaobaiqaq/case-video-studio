@@ -1,0 +1,11 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：readout（中性内容）",
+ "fps": 30, "frames": 120,
+ "sources": {}, "images": {"ui": "@testsrc:1920x1080"},
+ "captions": [{"f0": 0, "f1": 120, "text": "效果库示例 · readout"}],
+ "scenes": [{"id": "S01", "f0": 0, "f1": 120, "bg": "black", "capY": 968, "media": [{"kind": "image", "asset": "ui", "box": [0, 0, 1920, 1080], "camera": [[0, [0, 0, 1920, 1080]]], "filter": "brightness(.55) saturate(.6)"}]}],
+ "elements": [{"type": "readout", "f0": 0, "f1": 120, "x": 1240, "y": 150, "w": 560, "h": 330, "value": "25", "unit": "个示例", "anchor": [900, 720], "at": 8}],
+ "preview_frames": [14, 30, 90]
+}

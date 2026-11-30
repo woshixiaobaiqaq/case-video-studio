@@ -1,0 +1,76 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：galaxy3d（中性内容，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 195,
+ "preview_frames": [
+  25,
+  80,
+  135,
+  185
+ ],
+ "captions": [
+  {
+   "f0": 0,
+   "f1": 195,
+   "text": "几百万创作者，围着一个平台转"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "f0": 0,
+   "f1": 195,
+   "bg": "dots",
+   "capY": 968,
+   "media": []
+  }
+ ],
+ "elements": [
+  {
+   "type": "galaxy3d",
+   "f0": 0,
+   "f1": 195,
+   "x": 260,
+   "y": 30,
+   "w": 1400,
+   "h": 900,
+   "count": 26000,
+   "seed": 11,
+   "arms": 4,
+   "spin": 0.35,
+   "tilt": [
+    [
+     0,
+     24
+    ],
+    [
+     110,
+     40
+    ]
+   ],
+   "reveal": [
+    0,
+    45
+   ],
+   "share": 0.03,
+   "hotF": 60,
+   "hotText": "你能分到的 3%",
+   "consume": [
+    [
+     115,
+     0
+    ],
+    [
+     185,
+     0.85
+    ]
+   ],
+   "coreText": "头部平台",
+   "coreF": 122
+  }
+ ]
+}

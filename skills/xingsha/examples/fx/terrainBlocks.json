@@ -1,0 +1,74 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：terrainBlocks（中性内容，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 195,
+ "preview_frames": [
+  10,
+  40,
+  90,
+  175
+ ],
+ "captions": [
+  {
+   "f0": 0,
+   "f1": 195,
+   "text": "同一片市场，高低差得很远"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "f0": 0,
+   "f1": 195,
+   "bg": "dots",
+   "capY": 968,
+   "media": []
+  }
+ ],
+ "elements": [
+  {
+   "type": "terrainBlocks",
+   "f0": 0,
+   "f1": 195,
+   "x": 260,
+   "y": 30,
+   "w": 1400,
+   "h": 900,
+   "cols": 64,
+   "rows": 40,
+   "hScale": 10,
+   "gap": 0.1,
+   "seed": 9,
+   "rise": {
+    "start": 8,
+    "dur": 40,
+    "each": 14
+   },
+   "yaw": -0.55,
+   "spin": 0.0015,
+   "pins": [
+    {
+     "at": "peak",
+     "text": "高地",
+     "f": 75,
+     "dx": 170,
+     "dy": -150
+    },
+    {
+     "at": "low",
+     "text": "洼地",
+     "f": 90,
+     "dx": 280,
+     "dy": 185,
+     "small": true
+    }
+   ],
+   "tilt": 1.0,
+   "zoom": 0.94
+  }
+ ]
+}

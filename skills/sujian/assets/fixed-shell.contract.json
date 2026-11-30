@@ -1,0 +1,96 @@
+{
+  "schema_version": "2.1.0",
+  "authority_id": "account-r15-publisher-shell-v2",
+  "source_basis": "hyperframes-base-r15-real-source",
+  "scope": "publisher shell plus fixed title, keyline and caption overlay; the underlying current-run 956x998 material host is project-owned and excluded from fixed-template design",
+  "immutable": true,
+  "geometry": {
+    "canvas": {"x": 0, "y": 0, "width": 1080, "height": 1920},
+    "window_shell": {"x": 43, "y": 215, "width": 992, "height": 1380},
+    "content_master": {"x": 61, "y": 324, "width": 956, "height": 998},
+    "caption_zone": {"x": 89, "y": 1210, "width": 900, "height": 96},
+    "topic_panel": {"x": 61, "y": 1322, "width": 956, "height": 255},
+    "outer_top_reserved": {"x": 0, "y": 0, "width": 1080, "height": 215},
+    "outer_bottom_reserved": {"x": 0, "y": 1595, "width": 1080, "height": 325}
+  },
+  "fixed_parts": [
+    "scene-bg",
+    "window-shell",
+    "window-titlebar",
+    "window-controls",
+    "content-aperture",
+    "content-overlay",
+    "caption-zone",
+    "topic-panel",
+    "title-sticky",
+    "note-tape",
+    "topic-meta"
+  ],
+  "slots": {
+    "window-title": {"location": "titlebar_after_controls", "required": true, "max_chars": 24, "purpose": "current project or account window label"},
+    "shot-code": {"location": "titlebar_top_right", "required": true, "max_chars": 20, "purpose": "current shot and approved template or recipe code"},
+    "shot-title": {"location": "fixed_overlay_inside_content_top_left", "required": false, "max_chars": 24, "purpose": "r15-style shot navigation headline; fixed packaging overlay, not material content"},
+    "keyline": {"location": "fixed_overlay_below_shot_title", "required": false, "max_chars": 42, "purpose": "r15-style segment or sentence takeaway; fixed packaging overlay, not material content"},
+    "caption": {"location": "fixed_overlay_content_bottom_center", "required": false, "max_lines": 1, "purpose": "one current spoken semantic unit using the locked caption profile"},
+    "column-code": {"location": "sticky_note_top_right", "required": true, "max_chars": 24, "purpose": "stable account column code"},
+    "topic-title": {"location": "topic_panel_bottom_left_sticky", "required": true, "max_chars": 14, "purpose": "current project topic, not repeated inside content"},
+    "topic-subtitle": {"location": "topic_panel_bottom_left_sticky", "required": true, "max_chars": 22, "purpose": "one-line project framing or promise"},
+    "category": {"location": "topic_panel_right_top", "required": true, "max_chars": 30, "purpose": "category and taxonomy"},
+    "conclusion": {"location": "topic_panel_right_bottom", "required": true, "max_chars": 22, "purpose": "short account-level conclusion or stance"}
+  },
+  "current_run_content_contract": {
+    "fixed_template_part": false,
+    "ownership": "current project and current shot",
+    "host_selector": "[data-current-run-content-host=\"956x998\"]",
+    "host_geometry": {"x": 61, "y": 324, "width": 956, "height": 998},
+    "scaffold_state": "empty",
+    "customization": "unrestricted visual composition inside the host, subject to evidence, safety, caption and approval rules",
+    "shell_must_not_preload": ["material", "HUD", "BOTTOM_FACT_LABEL_GROUP", "motion", "template layout"],
+    "fixed_overlay_above_host": ["shot-title", "keyline", "caption"],
+    "caption_responsibility": "fixed packaging overlay DOM and style; project supplies current approved caption cues"
+  },
+  "empty_regions": {
+    "outer_top_reserved": "grid only; no readable text, title, logo or evidence",
+    "outer_left_right_reserved": "grid and fixed window shadow only",
+    "outer_bottom_reserved": "grid only; no captions or project metadata",
+    "content_caption_safe_band": "critical proof and content overlays must not rely on the bottom 112px"
+  },
+  "runtime_injected_elements": {
+    "semantic_camera": {
+      "present_in_shell_template": false,
+      "trigger": "approved SVC02_TEXT_EVIDENCE_SEMANTIC_CAMERA only",
+      "authority": "references/semantic-camera-contract.md and a READY compiled semantic-camera plan",
+      "hud": "generated from a verified source_rect after camera compilation; never drawn in the reference shell",
+      "grouping": "evidence media, camera and HUD share one transform group",
+      "forbidden_shell_placeholders": ["OFFICIAL SOURCE", "SOURCE", "FULL PAGE", "FROZEN SOURCE", "VERIFIED", "semantic-hud"]
+    }
+  },
+  "optional_motion_groups": {
+    "BOTTOM_FACT_LABEL_GROUP": {
+      "present_in_shell_template": false,
+      "default_state": "off",
+      "trigger": "approved first-layer semantic need for one to three parallel facts, metrics, steps or comparison results derived from the current visual",
+      "allocation": "Resolver after shot approval; storyboard, template and model must not invent atomId or styleId",
+      "max_items": 3,
+      "region": "content lower third, entirely above the bottom 112px caption safe band",
+      "z_order": {"visual": 1, "motion_group": 12, "keyline": 19, "caption": 40},
+      "may_coexist_with_keyline": true,
+      "must_not_repeat": ["shot-title", "keyline", "caption", "topic-title"],
+      "semantic_camera_rule": "when the motion group would cover the active focus rectangle, change its active time or exit it before camera focus; never move the HUD to accommodate the group"
+    }
+  },
+  "caption": {
+    "font_family": "Source Han Tech",
+    "font_size": 46,
+    "font_weight": 900,
+    "line_height": 1.08,
+    "stroke": "6px #0b0d0c",
+    "shadow": "0 4px 0 #0b0d0c",
+    "background": "none"
+  },
+  "source_files": {
+    "css": "assets/fixed-shell/account-shell.css",
+    "composition_template": "assets/fixed-shell/composition.template.html",
+    "frame_template": "assets/fixed-shell/frame.template.md"
+  }
+}

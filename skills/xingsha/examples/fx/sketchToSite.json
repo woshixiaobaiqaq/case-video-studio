@@ -1,0 +1,35 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：sketchToSite（中性内容，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 210,
+ "preview_frames": [22, 80, 128, 200],
+ "captions": [
+  {"f0": 0, "f1": 100, "text": "他在纸上随手画了个页面，拍照发给 AI"},
+  {"f0": 100, "f1": 210, "text": "AI 照着草图一块块搭出来，当天就上线收钱"}
+ ],
+ "scenes": [
+  {"id": "S01", "f0": 0, "f1": 210, "bg": "dots", "capY": 968, "media": []}
+ ],
+ "elements": [
+  {
+   "type": "sketchToSite",
+   "f0": 0,
+   "f1": 210,
+   "x": 100,
+   "y": 30,
+   "w": 1720,
+   "h": 880,
+   "blocks": [
+    {"kind": "nav", "text": ["头像工坊", "免费试用"]},
+    {"kind": "hero", "text": ["一张自拍", "生成整套职业照", "立即生成"]},
+    {"kind": "cards", "text": ["40 种风格", "2 分钟出图", "可商用"]},
+    {"kind": "price", "text": ["29 美元", "一次 100 张", "9 美元", "试用 10 张"]}
+   ],
+   "focus": 1
+  }
+ ]
+}

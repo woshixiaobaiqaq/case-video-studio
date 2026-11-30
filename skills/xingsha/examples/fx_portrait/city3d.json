@@ -1,0 +1,86 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "portrait",
+ "note": "效果库示例：city3d（程序化城市，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 200,
+ "preview_frames": [
+  24,
+  62,
+  110,
+  175
+ ],
+ "captions": [
+  {
+   "f0": 0,
+   "f1": 110,
+   "text": "一家店开成一千家，就是这样铺开的"
+  },
+  {
+   "f0": 110,
+   "f1": 200,
+   "text": "最亮的那栋，是它的旗舰店"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "f0": 0,
+   "f1": 200,
+   "bg": "dots",
+   "capY": 1520,
+   "media": []
+  }
+ ],
+ "elements": [
+  {
+   "type": "city3d",
+   "f0": 0,
+   "f1": 200,
+   "x": 0,
+   "y": 300,
+   "w": 1080,
+   "h": 1180,
+   "seed": 94,
+   "blocks": [
+    4,
+    4
+   ],
+   "lots": [
+    3,
+    3
+   ],
+   "grow": [
+    6,
+    72
+   ],
+   "lit": [
+    44,
+    130
+   ],
+   "litMax": 0.62,
+   "hero": {
+    "text": "旗舰店",
+    "en": "FLAGSHIP",
+    "color": "#b3363a",
+    "f": 118
+   },
+   "stat": {
+    "title": "门店数",
+    "en": "STORES",
+    "from": 1,
+    "to": 1280,
+    "f": [
+     8,
+     80
+    ],
+    "x": 60,
+    "y": 10
+   },
+   "dolly": 1.18,
+   "yaw": -0.62
+  }
+ ]
+}

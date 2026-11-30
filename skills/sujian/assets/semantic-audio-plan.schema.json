@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local/direct-video-packaging/semantic-audio-plan.schema.json",
+  "title": "Direct Video Packaging Semantic Audio Plan",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["kind", "schema_version", "duration_seconds", "policy", "events"],
+  "properties": {
+    "kind": {"const": "direct-video-packaging-semantic-audio-plan"},
+    "schema_version": {"const": "1.0.0"},
+    "duration_seconds": {"type": "number", "exclusiveMinimum": 0},
+    "policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "full_minute_min_events",
+        "tail_le_30_seconds_exact_events",
+        "tail_gt_30_seconds_exact_events",
+        "opening_window_seconds",
+        "short_prompt_preferred",
+        "short_prompt_max_duration_seconds",
+        "long_sfx_requires_exception_reason"
+      ],
+      "properties": {
+        "full_minute_min_events": {"const": 6},
+        "tail_le_30_seconds_exact_events": {"const": 2},
+        "tail_gt_30_seconds_exact_events": {"const": 3},
+        "opening_window_seconds": {"const": 1.0},
+        "short_prompt_preferred": {"const": true},
+        "short_prompt_max_duration_seconds": {"const": 1.5},
+        "long_sfx_requires_exception_reason": {"const": true}
+      }
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "time",
+          "duration_seconds",
+          "semantic_event_id",
+          "semantic_role",
+          "asset_id",
+          "asset_sha256"
+        ],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "time": {"type": "number", "minimum": 0},
+          "duration_seconds": {"type": "number", "exclusiveMinimum": 0},
+          "semantic_event_id": {"type": "string", "minLength": 1},
+          "semantic_role": {
+            "enum": ["opening", "transition", "hud_lock", "evidence_enter", "card_enter", "reveal", "conclusion", "other"]
+          },
+          "asset_id": {"type": "string", "minLength": 1},
+          "asset_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+          "short_prompt_exception_reason": {"type": "string", "minLength": 1}
+        }
+      }
+    }
+  }
+}

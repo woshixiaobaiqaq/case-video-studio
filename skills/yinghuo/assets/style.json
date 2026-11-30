@@ -1,0 +1,35 @@
+{
+  "style_id": "yinghuo",
+  "name_zh": "萤火",
+  "style_version": "0.1.0",
+  "status": "TECHNICAL_CANDIDATE",
+  "layout_id": "yinghuo-1080x1920-v0.1",
+  "caption_profile_id": "yinghuo-caption-v0.1",
+  "canvas": {"width": 1080, "height": 1920, "fps": 30},
+  "tokens": {
+    "duration_frames": {"fast": 6, "med": 12, "slow": 24},
+    "easing": {
+      "out": "expo-out 1-2^(-10p)",
+      "in": "expo-in 2^(10(p-1))",
+      "move": "cubic in-out",
+      "spring": "damped spring zeta=0.7 omega=9",
+      "linear": "linear (camera drift only)"
+    },
+    "color": {"bg": "#070707", "ink": "#F4F4F2", "mute": "rgba(244,244,242,.56)", "accent": "#FFD43B"}
+  },
+  "background": {"type": "dotgrid", "dot": "#343434", "pitch_px": [22, 20.5], "drift_px_per_s": -26.4},
+  "type": {
+    "heavy": "fonts/SourceHanSansCN-Heavy.otf",
+    "medium": "fonts/SourceHanSansCN-Medium.otf",
+    "caption": {"font": "Heavy", "size_px": 54, "line_height_px": 76, "y_default": 1238, "stroke": "none", "shadow": "0 2px 3px rgba(0,0,0,.55), 0 4px 22px rgba(0,0,0,.75)"}
+  },
+  "layout_defaults": {
+    "fullbleed_media_box": [0, 0, 1080, 1584],
+    "panel_pair_boxes": [[64, 250, 450, 930], [566, 250, 450, 930]],
+    "doc_card_box": [48, 316, 984, 480],
+    "chapter_label": {"x": 88, "y": 236, "scale": 0.3}
+  },
+  "forbidden": ["text stroke", "metallic gradient", "glass bubble", "starburst", "outer glow", "english subtitle under chinese title", "heavy offset shadow", "css will-change", "css transition/animation", "second accent color"],
+  "source": "一次 A/B 样片中的第二版，经人审认可为可作新风格的候选；完整案例人审通过前不算生产风格",
+  "share_version": "1.0.0"
+}

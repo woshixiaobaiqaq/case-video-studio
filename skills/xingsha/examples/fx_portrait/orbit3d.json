@@ -1,0 +1,95 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "portrait",
+ "note": "效果库示例：orbit3d（中性内容，数据为示意）",
+ "fps": 30,
+ "sources": {},
+ "images": {},
+ "frames": 200,
+ "preview_frames": [
+  30,
+  90,
+  125,
+  190
+ ],
+ "captions": [
+  {
+   "f0": 0,
+   "f1": 200,
+   "text": "一个IP，外面转着四种赚钱方式"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "f0": 0,
+   "f1": 200,
+   "bg": "dots",
+   "capY": 1500,
+   "media": []
+  }
+ ],
+ "elements": [
+  {
+   "type": "orbit3d",
+   "f0": 0,
+   "f1": 200,
+   "x": 0,
+   "y": 300,
+   "w": 1080,
+   "h": 1150,
+   "tilt": 38,
+   "seed": 4,
+   "omega": 0.035,
+   "core": {
+    "text": "个人IP",
+    "en": "CORE",
+    "color": "#b3363a"
+   },
+   "rings": [
+    {
+     "a": 1.5,
+     "e": 0.05,
+     "text": "知识付费",
+     "en": "COURSE",
+     "color": "#2d5a9e",
+     "f": 14
+    },
+    {
+     "a": 2.3,
+     "e": 0.08,
+     "text": "广告",
+     "en": "ADS",
+     "color": "#1f6f6a",
+     "f": 22
+    },
+    {
+     "a": 3.1,
+     "e": 0.06,
+     "text": "带货",
+     "en": "SALES",
+     "color": "#a8742a",
+     "f": 30
+    },
+    {
+     "a": 3.9,
+     "e": 0.1,
+     "text": "社群",
+     "en": "CLUB",
+     "color": "#2f8f5b",
+     "f": 38
+    }
+   ],
+   "focus": [
+    [
+     100,
+     0
+    ],
+    [
+     140,
+     2
+    ]
+   ]
+  }
+ ]
+}

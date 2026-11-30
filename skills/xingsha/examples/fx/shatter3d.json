@@ -1,0 +1,66 @@
+{
+ "schema": "xingsha-input/1",
+ "canvas": "landscape",
+ "note": "效果库示例：shatter3d（整屏转场：素材玻璃碎开，露出后面的新说法；测试图为中性彩条）",
+ "fps": 30,
+ "sources": {},
+ "images": {
+  "shotA": "@testsrc:1920x1080"
+ },
+ "frames": 180,
+ "preview_frames": [
+  10,
+  40,
+  50,
+  62,
+  150
+ ],
+ "captions": [
+  {
+   "f0": 0,
+   "f1": 46,
+   "text": "过去大家都这么做"
+  },
+  {
+   "f0": 46,
+   "f1": 180,
+   "text": "但这套打法，已经不灵了"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "S01",
+   "f0": 0,
+   "f1": 180,
+   "bg": "dots",
+   "capY": 968,
+   "media": []
+  }
+ ],
+ "elements": [
+  {
+   "type": "shatter3d",
+   "f0": 0,
+   "f1": 180,
+   "x": 0,
+   "y": 0,
+   "w": 1920,
+   "h": 1080,
+   "img": "shotA",
+   "text": "",
+   "pieces": 42,
+   "impact": [
+    0.12,
+    0.1
+   ],
+   "crack": 26,
+   "hit": 44,
+   "spread": 1.0,
+   "seed": 11,
+   "reveal": {
+    "text": "新玩法",
+    "f": 54
+   }
+  }
+ ]
+}
