@@ -1,0 +1,192 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/cloner-depth-echo.mp4",
+      "sha256": "ccbf140eecb0097cea49b1bcfe898318a92a9ac472ccabe10c9bdffd24ed6aa5"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/ui-entrance/cloner-depth-echo.md",
+      "sha256": "370a3add4d937dbf3d91e9a677f35843b16bade3b0ee3cbbaad9b4e4d892cd10"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/cloner-depth-echo/ClonerDepthEcho.tsx",
+        "sha256": "de76c070fe29cff792e4b49602d4934fcc3ac55f8ec0786713311a26b407a3cb"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5.333333,
+    "fps": 30,
+    "frameCount": 160
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame >= HOLD_END + MERGE_DUR",
+          "location": {
+            "column": 21,
+            "line": 35
+          }
+        },
+        {
+          "expression": "op <= 0.005",
+          "location": {
+            "column": 17,
+            "line": 68
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "40f5e3458adbfcc89b33d0753d0316faf77338ff3ca7db90d9c9dd317db3e2d3",
+          "location": {
+            "column": 12,
+            "line": 54
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/cloner-depth-echo/ClonerDepthEcho.tsx#1777:2812"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 19
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "merge",
+          "easingExpression": "Easing.in(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            55,
+            65
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "HOLD_END",
+              "sourceSpanSha256": "b25e5d3f68cc9b2a3662472034d4b4b8d00ecbdb9f8512aa20366321e2feb25c"
+            },
+            {
+              "expression": "HOLD_END + MERGE_DUR",
+              "sourceSpanSha256": "75a7c7621b027a1cd279fda34579a4e6148393b698d585cf89628cc0b2bbbfec"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 22
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 15,
+            "line": 70
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate3d(${dx.toFixed(2)}px, ${dy.toFixed(2)}px, ${z.toFixed(2)}px)`",
+              "property": "transform"
+            },
+            {
+              "expression": "op",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/cloner-depth-echo/ClonerDepthEcho.tsx#2449"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 83
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateZ(0px) scale(${heroScale.toFixed(4)})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/cloner-depth-echo/ClonerDepthEcho.tsx#2845"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/cloner-depth-echo/ClonerDepthEcho.tsx",
+        "sha256": "de76c070fe29cff792e4b49602d4934fcc3ac55f8ec0786713311a26b407a3cb"
+      },
+      "springTracks": [
+        {
+          "binding": "popS",
+          "config": {
+            "damping": 11,
+            "mass": 0.7,
+            "stiffness": 200
+          },
+          "durationInFrames": 18,
+          "fpsExpression": "FPS",
+          "frameExpression": "frame - (HOLD_END + MERGE_DUR)",
+          "implicitDefaults": [],
+          "location": {
+            "column": 16,
+            "line": 29
+          }
+        },
+        {
+          "binding": "spread",
+          "config": {
+            "damping": 14,
+            "mass": 0.8,
+            "stiffness": 160
+          },
+          "durationInFrames": 16,
+          "fpsExpression": "FPS",
+          "frameExpression": "frame - SPREAD_START - (idx - 1) * 1.6",
+          "implicitDefaults": [],
+          "location": {
+            "column": 28,
+            "line": 56
+          }
+        }
+      ]
+    }
+  ],
+  "styleId": "cloner-depth-echo",
+  "extractionHash": "662563a6508d3ffe3c26657fb08e9f19f4cfce653d275e3176b97285d9c4368b"
+}

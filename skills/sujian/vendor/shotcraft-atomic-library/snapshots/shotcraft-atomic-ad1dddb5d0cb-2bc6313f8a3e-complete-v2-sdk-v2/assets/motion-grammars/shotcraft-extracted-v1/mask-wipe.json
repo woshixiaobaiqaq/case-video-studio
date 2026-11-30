@@ -1,0 +1,408 @@
+{
+  "adapterFamilyId": "SCENE_PAIR_TRANSITION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/mask-wipe.mp4",
+      "sha256": "e380b490ef75955965ccc58be6cb5e3935158fb692f3d532fc8a1bad1d692b98"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/transition/shot-transitions.md",
+      "sha256": "c4e6093997ead518d22ecefab1983e4b66a9c09b27959fb87fc347d2739b2a5a"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/transition/shot-transitions/MaskWipeReal.tsx",
+        "sha256": "92eb6e2a34f4f075b286e03fa4ee000fda8369ff5f3b2bd3a02964e2efff3713"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4,
+    "fps": 30,
+    "frameCount": 120
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "t > 0 && t < 1",
+          "location": {
+            "column": 22,
+            "line": 39
+          }
+        },
+        {
+          "expression": "t > 0",
+          "location": {
+            "column": 22,
+            "line": 39
+          }
+        }
+      ],
+      "dynamicContentBindings": [],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 13
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "t",
+          "easingExpression": "Easing.bezier(0.5, 0, 0.2, 1)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            40,
+            85
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "40",
+              "sourceSpanSha256": "d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103"
+            },
+            {
+              "expression": "85",
+              "sourceSpanSha256": "b4944c6ff08dc6f43da2e9c824669b7d927dd1fa976fadc7b456881f51bf5ccc"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 14
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "x",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 20
+          },
+          "outputRange": null,
+          "outputRangeExpressions": [
+            {
+              "expression": "g0.x",
+              "sourceSpanSha256": "eabf4863be9344fac4ce76d359991f7e75794d38688d8b21df70cc3183a01b64"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "y",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 21
+          },
+          "outputRange": null,
+          "outputRangeExpressions": [
+            {
+              "expression": "g0.y",
+              "sourceSpanSha256": "e98cb819b546024c9977e530c03dc3e68d98e9b419899fe420c93f934411c6de"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "w",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 22
+          },
+          "outputRange": null,
+          "outputRangeExpressions": [
+            {
+              "expression": "g0.w",
+              "sourceSpanSha256": "8ce4e08bc7e07c433b44bb86beea063217571b61559d26683574ea068d9ee5ef"
+            },
+            {
+              "expression": "1920",
+              "sourceSpanSha256": "6b5f40c09215713a1fa83ea2de2adcae17e605b8958a2d7379e15b561687ee8f"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "h",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 23
+          },
+          "outputRange": null,
+          "outputRangeExpressions": [
+            {
+              "expression": "g0.h",
+              "sourceSpanSha256": "e0b64740e77228fa83165ddfa699020784d9e4d174114901c94bf8e2fb5ef839"
+            },
+            {
+              "expression": "1080",
+              "sourceSpanSha256": "32eb1a8dafeb0873c8d00b0e9058c8c77ff6c6d9235b3236989c50ef63d8f9ba"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "r",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 24
+          },
+          "outputRange": [
+            12,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "g0.r",
+              "sourceSpanSha256": "917941afd9914c20f1c744f95ea1483102c2d5debe9b8a86703c0c642285e3c9"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "innerScale",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 22,
+            "line": 26
+          },
+          "outputRange": [
+            0.42,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.42",
+              "sourceSpanSha256": "16ad1c0bd6e26646912d571c740893247f61468655d52878989e9d858710655b"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 35
+          },
+          "motionProperties": [
+            {
+              "expression": "x",
+              "property": "left"
+            },
+            {
+              "expression": "y",
+              "property": "top"
+            },
+            {
+              "expression": "w",
+              "property": "width"
+            },
+            {
+              "expression": "h",
+              "property": "height"
+            },
+            {
+              "expression": "r",
+              "property": "borderRadius"
+            },
+            {
+              "expression": "t > 0 && t < 1 ? '0 16px 56px rgba(31,28,23,0.25)' : 'none'",
+              "property": "boxShadow"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/shot-transitions/MaskWipeReal.tsx#1430"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 43
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(-50%, -50%) scale(${innerScale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/shot-transitions/MaskWipeReal.tsx#1730"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 57
+          },
+          "motionProperties": [
+            {
+              "expression": "Math.max(0, 1 - t * 2.2)",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/shot-transitions/MaskWipeReal.tsx#2223"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/transition/shot-transitions/MaskWipeReal.tsx",
+        "sha256": "92eb6e2a34f4f075b286e03fa4ee000fda8369ff5f3b2bd3a02964e2efff3713"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "mask-wipe",
+  "extractionHash": "4107fdcb3d9cf0dc8f555a29d5cbc97666f0ef2260749f2b86f5bc509665583f"
+}

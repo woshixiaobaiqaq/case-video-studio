@@ -1,0 +1,733 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/score-slam.mp4",
+      "sha256": "78610e195f049d2d26a37e3086d8593c1f669aae370ac4b43ea8118a1aaf6435"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/effects/slam-entrance-moves.md",
+      "sha256": "69ae6548395c30d1fe45266da594af8e241655914f7395a361c73772a5092cb7"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ScoreSlam.tsx",
+        "sha256": "e2ce99bd4e387e0ff03ffc22948d787fc1e7696f72ffe482f50daabd9336e878"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.5,
+    "fps": 30,
+    "frameCount": 135
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame < IMPACT",
+          "location": {
+            "column": 5,
+            "line": 30
+          }
+        },
+        {
+          "expression": "frame >= IMPACT && frame < IMPACT + 5",
+          "location": {
+            "column": 7,
+            "line": 59
+          }
+        },
+        {
+          "expression": "frame >= IMPACT",
+          "location": {
+            "column": 7,
+            "line": 59
+          }
+        },
+        {
+          "expression": "frame >= IMPACT",
+          "location": {
+            "column": 18,
+            "line": 79
+          }
+        },
+        {
+          "expression": "frame >= IMPACT",
+          "location": {
+            "column": 18,
+            "line": 91
+          }
+        },
+        {
+          "expression": "dustOn",
+          "location": {
+            "column": 10,
+            "line": 130
+          }
+        },
+        {
+          "expression": "ringOn",
+          "location": {
+            "column": 10,
+            "line": 158
+          }
+        },
+        {
+          "expression": "frame >= 8",
+          "location": {
+            "column": 10,
+            "line": 175
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "c301de38cbbf197377340eda579fa725c1bdef3f5e6c3b7f53d5c7d8f70026f4",
+          "location": {
+            "column": 10,
+            "line": 130
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ScoreSlam.tsx#3918:4909"
+        },
+        {
+          "expressionSha256": "03cf9ce3c3d2d89a1954cbd1ff15f15d7627d6b9e27c2a2673bea33f06d5fb5b",
+          "location": {
+            "column": 10,
+            "line": 158
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ScoreSlam.tsx#4945:5343"
+        },
+        {
+          "expressionSha256": "575061ee3a637d82206e70fc6ac9d3230093ff43191c75734bdd0dd220164945",
+          "location": {
+            "column": 10,
+            "line": 175
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ScoreSlam.tsx#5379:6794"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 26
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.in(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            8,
+            14
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "8",
+              "sourceSpanSha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+            },
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            }
+          ],
+          "location": {
+            "column": 9,
+            "line": 31
+          },
+          "outputRange": [
+            2.5,
+            0.97
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "2.5",
+              "sourceSpanSha256": "b8736b999909049671d0ea075a42b308a5fbe2df1854899123fe09eb0ee9de61"
+            },
+            {
+              "expression": "0.97",
+              "sourceSpanSha256": "bee67f046e2fb9ad07976528ff025df841b3c449ddb82732b7ba871ae4abeb10"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            14,
+            22
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            },
+            {
+              "expression": "22",
+              "sourceSpanSha256": "785f3ec7eb32f30b90cd0fcf3657d388b5ff4297f2f9716ff66e9b69c05ddd09"
+            }
+          ],
+          "location": {
+            "column": 9,
+            "line": 36
+          },
+          "outputRange": [
+            0.97,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.97",
+              "sourceSpanSha256": "bee67f046e2fb9ad07976528ff025df841b3c449ddb82732b7ba871ae4abeb10"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "slamRot",
+          "easingExpression": "Easing.in(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            8,
+            14
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "8",
+              "sourceSpanSha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+            },
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 41
+          },
+          "outputRange": [
+            5,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "5",
+              "sourceSpanSha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "slamY",
+          "easingExpression": "Easing.in(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            8,
+            14
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "8",
+              "sourceSpanSha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+            },
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 46
+          },
+          "outputRange": [
+            -80,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "-80",
+              "sourceSpanSha256": "4b35f70cb9a561c1a7436f35e6927810129b7751181050d4da7413e290f20be8"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "cardOp",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            8,
+            11
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "8",
+              "sourceSpanSha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+            },
+            {
+              "expression": "11",
+              "sourceSpanSha256": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 51
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "ringT",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            14,
+            28
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            },
+            {
+              "expression": "IMPACT + 14",
+              "sourceSpanSha256": "b3f2017e0fe8c82e2403da3857847aba210824958c74341457d56055da8fada2"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 67
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "ringD",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "ringT",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 72
+          },
+          "outputRange": [
+            60,
+            860
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "60",
+              "sourceSpanSha256": "39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9"
+            },
+            {
+              "expression": "860",
+              "sourceSpanSha256": "02f99d2002c703f1669e358989f1663e1e38e96297dcb3bb70fb67b0d74fb877"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "ringTLin",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            14,
+            28
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            },
+            {
+              "expression": "IMPACT + 14",
+              "sourceSpanSha256": "b3f2017e0fe8c82e2403da3857847aba210824958c74341457d56055da8fada2"
+            }
+          ],
+          "location": {
+            "column": 20,
+            "line": 74
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "ringOp",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "ringTLin",
+          "inputRange": [
+            0,
+            0.65,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "0.65",
+              "sourceSpanSha256": "4942870d7312d707982f792e63180e31f72925b998dec46f7ce23db6f16e2d3b"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 78
+          },
+          "outputRange": [
+            0.75,
+            0.55,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.75",
+              "sourceSpanSha256": "ce5d3aa79ae56155078af52e8fac68eb2d0a78489f82bc26c1e1bbc667ba9fde"
+            },
+            {
+              "expression": "0.55",
+              "sourceSpanSha256": "a2cffa866c48b997372a62104161ba89e68fb439c418fc2559e2a32c44987ce8"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "dustT",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            14,
+            30
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            },
+            {
+              "expression": "IMPACT + 16",
+              "sourceSpanSha256": "718b07aa5cd7e69aa790f13166349bd90ea36f6ddcc6b73f7d145c133a250b3b"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 82
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "dustTLin",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            14,
+            30
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            },
+            {
+              "expression": "IMPACT + 16",
+              "sourceSpanSha256": "718b07aa5cd7e69aa790f13166349bd90ea36f6ddcc6b73f7d145c133a250b3b"
+            }
+          ],
+          "location": {
+            "column": 20,
+            "line": 87
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "op",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "dustTLin",
+          "inputRange": [
+            0,
+            0.75,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "0.75",
+              "sourceSpanSha256": "ce5d3aa79ae56155078af52e8fac68eb2d0a78489f82bc26c1e1bbc667ba9fde"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 24,
+            "line": 139
+          },
+          "outputRange": [
+            0.9,
+            0.7,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.9",
+              "sourceSpanSha256": "8139b33952401b3ee0e2ca84651cb9a1d7f66d442bf908f9cf1f53ea746e5801"
+            },
+            {
+              "expression": "0.7",
+              "sourceSpanSha256": "973b372a514f91db8219fef585cdf81b09196afd7948f5fb1e29c2016dd995a0"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 11,
+            "line": 14
+          },
+          "name": "h",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ScoreSlam.tsx#568:660",
+          "sourceSpanSha256": "ccc86d56608ac205e0d69f073538c774fceb6d63b7c3d25f1d2e9c716a029b6c"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 15,
+            "line": 141
+          },
+          "motionProperties": [
+            {
+              "expression": "CX + dx - s / 2",
+              "property": "left"
+            },
+            {
+              "expression": "CY + CARD_H / 2 - 20 + dy - s / 2",
+              "property": "top"
+            },
+            {
+              "expression": "s",
+              "property": "width"
+            },
+            {
+              "expression": "s",
+              "property": "height"
+            },
+            {
+              "expression": "op",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ScoreSlam.tsx#4493"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 159
+          },
+          "motionProperties": [
+            {
+              "expression": "CX - ringD / 2",
+              "property": "left"
+            },
+            {
+              "expression": "CY - ringD / 2",
+              "property": "top"
+            },
+            {
+              "expression": "ringD",
+              "property": "width"
+            },
+            {
+              "expression": "ringD",
+              "property": "height"
+            },
+            {
+              "expression": "ringOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ScoreSlam.tsx#4967"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 176
+          },
+          "motionProperties": [
+            {
+              "expression": "cardOp",
+              "property": "opacity"
+            },
+            {
+              "expression": "`translateY(${slamY}px) rotate(${slamRot}deg) scale(${slamScale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ScoreSlam.tsx#5405"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ScoreSlam.tsx",
+        "sha256": "e2ce99bd4e387e0ff03ffc22948d787fc1e7696f72ffe482f50daabd9336e878"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "score-slam",
+  "extractionHash": "c1eb20bda8c87b04978c1a18b5b8255bf094ebe6f125cd08dfbf053c138dd687"
+}

@@ -1,0 +1,263 @@
+{
+  "adapterFamilyId": "ELEMENT_MATERIALIZATION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/morph-from-primitive.mp4",
+      "sha256": "c71072b2fa2dfcbe416d74f398142633e19ca52f1b6de58a08052241dca04f30"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/ui-entrance/morph-from-primitive.md",
+      "sha256": "c338f6d3639b65bea1edff3c5749e530daa9a6ce70c8f44e6bbffbcfe86a6456"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/morph-from-primitive/MorphFromPrimitive.tsx",
+        "sha256": "f18d82ce6675be5c0b097969285a973c122633f2844fd1c4a81cc1c6a97a0d5e"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [],
+      "dynamicContentBindings": [],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 130
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "breath",
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            10,
+            20,
+            30
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "10",
+              "sourceSpanSha256": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+            },
+            {
+              "expression": "20",
+              "sourceSpanSha256": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b"
+            },
+            {
+              "expression": "30",
+              "sourceSpanSha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 132
+          },
+          "outputRange": [
+            1,
+            1.12,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.12",
+              "sourceSpanSha256": "d72c6e9cf20da8c31ac4f040ef135702d47c889b5a520bd14a54e911d13607c4"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "t",
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            30,
+            54
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "30",
+              "sourceSpanSha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4"
+            },
+            {
+              "expression": "54",
+              "sourceSpanSha256": "2fca346db656187102ce806ac732e06a62df0dbb2829e511a770556d398e1a6e"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 138
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "contentOpacity",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            56,
+            68
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "56",
+              "sourceSpanSha256": "7688b6ef52555962d008fff894223582c484517cea7da49ee67800adc7fc8866"
+            },
+            {
+              "expression": "68",
+              "sourceSpanSha256": "a21855da08cb102d1d217c53dc5824a3a795c1c1a44e971bf01ab9da3a2acbbf"
+            }
+          ],
+          "location": {
+            "column": 26,
+            "line": 144
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 14,
+            "line": 108
+          },
+          "name": "lerp",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/morph-from-primitive/MorphFromPrimitive.tsx#3043:3095",
+          "sourceSpanSha256": "e03c38d8ee67cb3854ae72caf2a206f419cae3fe37ffa16b739bcea7dcc1f307"
+        },
+        {
+          "location": {
+            "column": 12,
+            "line": 109
+          },
+          "name": "f2",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/morph-from-primitive/MorphFromPrimitive.tsx#3108:3135",
+          "sourceSpanSha256": "4fc0dd4359b4223a6cf6f7ec2d74283a03e89c75f975c7a898d833aceeec5bea"
+        },
+        {
+          "location": {
+            "column": 19,
+            "line": 111
+          },
+          "name": "morphPath",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/morph-from-primitive/MorphFromPrimitive.tsx#3156:3650",
+          "sourceSpanSha256": "edae75443a3a1dee72fb1e421be91b708cad6c96c7ccd5420d5b40cddff6cf91"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 165
+          },
+          "motionProperties": [
+            {
+              "expression": "contentOpacity",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/morph-from-primitive/MorphFromPrimitive.tsx#4877"
+        },
+        {
+          "jsxTag": "g",
+          "location": {
+            "column": 9,
+            "line": 160
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(${CX} ${CY}) scale(${breath}) translate(${-CX} ${-CY})`",
+              "property": "attribute:transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/morph-from-primitive/MorphFromPrimitive.tsx#4646"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 11,
+            "line": 161
+          },
+          "motionProperties": [
+            {
+              "expression": "d",
+              "property": "attribute:d"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/morph-from-primitive/MorphFromPrimitive.tsx#4739"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/morph-from-primitive/MorphFromPrimitive.tsx",
+        "sha256": "f18d82ce6675be5c0b097969285a973c122633f2844fd1c4a81cc1c6a97a0d5e"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "morph-from-primitive",
+  "extractionHash": "c98cd672a57c42d8f2d40c474245aba852f856792f8616bb2e9ca29ab78a3ba9"
+}

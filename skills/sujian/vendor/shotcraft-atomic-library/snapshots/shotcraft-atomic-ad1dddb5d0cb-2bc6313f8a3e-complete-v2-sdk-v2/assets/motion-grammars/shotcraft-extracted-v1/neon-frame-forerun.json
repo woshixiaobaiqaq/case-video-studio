@@ -1,0 +1,593 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/neon-frame-forerun.mp4",
+      "sha256": "196d40740900de84117522a1d240a8aad41c652ce74da9f0f70fc099c1118300"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/ui-entrance/neon-frame-forerun.md",
+      "sha256": "a504f1a81137042a939ed1a50352023e9fa24f235398086d56132aee32013e71"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx",
+        "sha256": "4309853bd3b1768a37df059b544c635837d95806553b3736fd3db788ed1d5e6f"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.4,
+    "fps": 30,
+    "frameCount": 132
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "trace > 0.55",
+          "location": {
+            "column": 34,
+            "line": 218
+          }
+        },
+        {
+          "expression": "trace < 1",
+          "location": {
+            "column": 18,
+            "line": 265
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "455c7bd8a0027f0a261a5647d74d0f54a1e56f5f81c82f0307f8cad739344644",
+          "location": {
+            "column": 10,
+            "line": 197
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx#8443:9058"
+        },
+        {
+          "expressionSha256": "d82f529f05383489fce1067966afd5040164fb6fe0fbd0ff222b389b2cc363ab",
+          "location": {
+            "column": 14,
+            "line": 250
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx#11257:12489"
+        },
+        {
+          "expressionSha256": "16a1e962007708e16bfe296554d8fdd22ba28ad068b96d0b6f0c46ac7f9a448a",
+          "location": {
+            "column": 18,
+            "line": 265
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx#12082:12454"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 150
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "trace",
+          "easingExpression": "Easing.bezier(0.3, 0.1, 0.3, 1)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            2,
+            28
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "2",
+              "sourceSpanSha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+            },
+            {
+              "expression": "28",
+              "sourceSpanSha256": "59e19706d51d39f66711c2653cd7eb1291c94d9b55eb14bda74ce4dc636d015a"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 152
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "lit",
+          "easingExpression": "Easing.bezier(0.35, 0, 0.3, 1)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            24,
+            46,
+            78
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "24",
+              "sourceSpanSha256": "c2356069e9d1e79ca924378153cfbbfb4d4416b1f99d41a2940bfdb66c5319db"
+            },
+            {
+              "expression": "46",
+              "sourceSpanSha256": "25fc0e7096fc653718202dc30b0c580b8ab87eac11a700cba03a7c021bc35b0c"
+            },
+            {
+              "expression": "78",
+              "sourceSpanSha256": "349c41201b62db851192665c504b350ff98c6b45fb62a8a2161f78b6534d8de9"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 157
+          },
+          "outputRange": [
+            0,
+            0.3,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.0",
+              "sourceSpanSha256": "8aed642bf5118b9d3c859bd4be35ecac75b6e873cce34e7b6f554b06f75550d7"
+            },
+            {
+              "expression": "0.3",
+              "sourceSpanSha256": "221764976efe04132774d96b0253cc31434c5261737469324f222621baf34b20"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "frameLine",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            50,
+            90
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "50",
+              "sourceSpanSha256": "1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb"
+            },
+            {
+              "expression": "90",
+              "sourceSpanSha256": "69f59c273b6e669ac32a6dd5e1b2cb63333d8b004f9696447aee2d422ce63763"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 162
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "rimGlow",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            28,
+            60,
+            108,
+            132
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "28",
+              "sourceSpanSha256": "59e19706d51d39f66711c2653cd7eb1291c94d9b55eb14bda74ce4dc636d015a"
+            },
+            {
+              "expression": "60",
+              "sourceSpanSha256": "39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9"
+            },
+            {
+              "expression": "108",
+              "sourceSpanSha256": "9537f32ec7599e1ae953af6c9f929fe747ff9dadf79a9beff1f304c550173011"
+            },
+            {
+              "expression": "132",
+              "sourceSpanSha256": "dbb1ded63bc70732626c5dfe6c7f50ced3d560e970f30b15335ac290358748f6"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 165
+          },
+          "outputRange": [
+            0.9,
+            1,
+            0.75,
+            0.5
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.9",
+              "sourceSpanSha256": "8139b33952401b3ee0e2ca84651cb9a1d7f66d442bf908f9cf1f53ea746e5801"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.75",
+              "sourceSpanSha256": "ce5d3aa79ae56155078af52e8fac68eb2d0a78489f82bc26c1e1bbc667ba9fde"
+            },
+            {
+              "expression": "0.5",
+              "sourceSpanSha256": "d2cbad71ff333de67d07ec676e352ab7f38248eb69c942950157220607c55e84"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "bgLit",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            8,
+            44,
+            96,
+            128
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "8",
+              "sourceSpanSha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+            },
+            {
+              "expression": "44",
+              "sourceSpanSha256": "71ee45a3c0db9a9865f7313dd3372cf60dca6479d46261f3542eb9346e4a04d6"
+            },
+            {
+              "expression": "96",
+              "sourceSpanSha256": "7b1a278f5abe8e9da907fc9c29dfd432d60dc76e17b0fabab659d2a508bc65c4"
+            },
+            {
+              "expression": "128",
+              "sourceSpanSha256": "2747b7c718564ba5f066f0523b03e17f6a496b06851333d2d59ab6d863225848"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 169
+          },
+          "outputRange": [
+            0.15,
+            1,
+            0.85,
+            0.06
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.15",
+              "sourceSpanSha256": "7932a07a8cbc0885919d30c43799f0247ef96badbc79ba5427e6306232508c78"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.85",
+              "sourceSpanSha256": "1e181f0934d441445f03ff51c972ef44275b830c10a80401e53b27bf5baf327a"
+            },
+            {
+              "expression": "0.06",
+              "sourceSpanSha256": "bb1a364b44db63819dccae493a7d0cf92a7015ead0d9a92e48c643320aa064ca"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "settle",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            70
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "70",
+              "sourceSpanSha256": "ff5a1ae012afa5d4c889c50ad427aaf545d31a4fac04ffc1c4d03d403ba4250a"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 173
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "drop",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            34,
+            98
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "34",
+              "sourceSpanSha256": "86e50149658661312a9e0b35558d84f6c6d3da797f552a9657fe0558ca40cdef"
+            },
+            {
+              "expression": "98",
+              "sourceSpanSha256": "29db0c6782dbd5000559ef4d9e953e300e2b479eed26d887ef3f92b921c06a67"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 184
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 212
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${scale}) rotateY(${rotY}deg) rotateX(${rotX}deg) rotateZ(${rotZ}deg)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx#9215"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 218
+          },
+          "motionProperties": [
+            {
+              "expression": "trace > 0.55 ? 1 : 0",
+              "property": "opacity"
+            },
+            {
+              "expression": "`brightness(${Math.max(0.05, lit)})`",
+              "property": "filter"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx#9509"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 221
+          },
+          "motionProperties": [
+            {
+              "expression": "1 - lit",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx#9680"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 228
+          },
+          "motionProperties": [
+            {
+              "expression": "rimGlow * Math.min(1, trace * 1.6)",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx#9983"
+        },
+        {
+          "jsxTag": "rect",
+          "location": {
+            "column": 15,
+            "line": 202
+          },
+          "motionProperties": [
+            {
+              "expression": "op * 0.8",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx#8750"
+        },
+        {
+          "jsxTag": "rect",
+          "location": {
+            "column": 15,
+            "line": 204
+          },
+          "motionProperties": [
+            {
+              "expression": "op",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx#8905"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 13,
+            "line": 219
+          },
+          "motionProperties": [
+            {
+              "expression": "drop",
+              "property": "attribute:t"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx#9615"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 17,
+            "line": 253
+          },
+          "motionProperties": [
+            {
+              "expression": "`${headP} ${PL}`",
+              "property": "attribute:strokeDasharray"
+            },
+            {
+              "expression": "dir === 1 ? 0 : -(PL - headP)",
+              "property": "attribute:strokeDashoffset"
+            },
+            {
+              "expression": "0.6 * rimGlow",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx#11358"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 17,
+            "line": 259
+          },
+          "motionProperties": [
+            {
+              "expression": "`${headP} ${PL}`",
+              "property": "attribute:strokeDasharray"
+            },
+            {
+              "expression": "dir === 1 ? 0 : -(PL - headP)",
+              "property": "attribute:strokeDashoffset"
+            },
+            {
+              "expression": "0.95 * Math.max(frameLine, 0.25)",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx#11727"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 19,
+            "line": 266
+          },
+          "motionProperties": [
+            {
+              "expression": "dir === 1 ? -(Math.max(0, headP - 8)) : -(PL - headP)",
+              "property": "attribute:strokeDashoffset"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx#12115"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx",
+        "sha256": "4309853bd3b1768a37df059b544c635837d95806553b3736fd3db788ed1d5e6f"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "neon-frame-forerun",
+  "extractionHash": "3fd019bb3034d97960f7c6971613df611ae2863d297fa2b09378586f5cf7abca"
+}

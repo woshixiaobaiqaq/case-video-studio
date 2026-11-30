@@ -1,0 +1,207 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:letterspace-materialize:interpolate:000",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "p",
+        "column": 13,
+        "driverKind": "INTERPOLATE",
+        "line": 30,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/opening/letterspace-materialize/LetterspaceMaterialize.tsx",
+        "sourceSha256": "c66c6a726608e8de3584afd8ff25406eecd387edcf313c701a14d577cf7c9341",
+        "trackSignatureSha256": "5dfd2eae20a5f6632ea78345b9f9713370d8e2f287ac2471b722078ad89306aa"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "a2f2c59c15ced8dbc57c71ac04dbb3a21ff0f44e4d78c4531def4147673e272a",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "5dfd2eae20a5f6632ea78345b9f9713370d8e2f287ac2471b722078ad89306aa",
+        "parametersJson": "{\"binding\":\"p\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[16,68],\"inputRangeExpressions\":[{\"expression\":\"START\",\"sourceSpanSha256\":\"39f17ec6ebcf3cec37a06d85dc61882be3898d7573f284b7b41222087b6b6a2c\"},{\"expression\":\"START + DUR\",\"sourceSpanSha256\":\"b23c03a67c5a1f190fd5b14c1c172c256c5380a65326fc73a4cdfbd72977cf9d\"}],\"location\":{\"column\":13,\"line\":30},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/letterspace-materialize.json",
+          "sha256": "8e11c0c65fd5e2239211599fedd45911bdd97182e535af7f0ce1f29a3d24bdc0"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/letterspace-materialize.mp4",
+          "sha256": "281ee004529f73621f3b222ac99b5dc92c753cb01e92f7c3d3dbd32031a06bcb"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/fa83bc522eb398b09564c60e.json",
+          "sha256": "1bae93869444ad0c0ec4748636009a8e4d68b0c39c41b30e727b5ad45ee62147"
+        }
+      ],
+      "propertyDomains": [
+        "text.p"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "low"
+        ],
+        "materialTypes": [
+          "brand",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "introduce",
+          "reveal"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "hook"
+        ],
+        "understandingTasks": [
+          "opening-result"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/opening/letterspace-materialize/LetterspaceMaterialize.tsx",
+          "sha256": "c66c6a726608e8de3584afd8ff25406eecd387edcf313c701a14d577cf7c9341"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:letterspace-materialize:interpolate:001",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "doneGlow",
+        "column": 20,
+        "driverKind": "INTERPOLATE",
+        "line": 36,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/opening/letterspace-materialize/LetterspaceMaterialize.tsx",
+        "sourceSha256": "c66c6a726608e8de3584afd8ff25406eecd387edcf313c701a14d577cf7c9341",
+        "trackSignatureSha256": "2187c61ecb91d18ed5ef8736e4bf07e334c8ab8ead4053e42118635e0bb468ba"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "a2f2c59c15ced8dbc57c71ac04dbb3a21ff0f44e4d78c4531def4147673e272a",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "2187c61ecb91d18ed5ef8736e4bf07e334c8ab8ead4053e42118635e0bb468ba",
+        "parametersJson": "{\"binding\":\"doneGlow\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[68,76],\"inputRangeExpressions\":[{\"expression\":\"START + DUR\",\"sourceSpanSha256\":\"b23c03a67c5a1f190fd5b14c1c172c256c5380a65326fc73a4cdfbd72977cf9d\"},{\"expression\":\"START + DUR + 8\",\"sourceSpanSha256\":\"930a5db3bf53f04cc7324756e7d358f8a8db24704b063a110d11d648d38e7774\"}],\"location\":{\"column\":20,\"line\":36},\"outputRange\":[1,0],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/letterspace-materialize.json",
+          "sha256": "8e11c0c65fd5e2239211599fedd45911bdd97182e535af7f0ce1f29a3d24bdc0"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/letterspace-materialize.mp4",
+          "sha256": "281ee004529f73621f3b222ac99b5dc92c753cb01e92f7c3d3dbd32031a06bcb"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/1e75818c1f0bd2de6a58efb7.json",
+          "sha256": "1f441ed22cc4787afdafb18e1c11f4fbe7ad625a285d92bd0c1a5ccaf5297f43"
+        }
+      ],
+      "propertyDomains": [
+        "text.doneglow"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "low"
+        ],
+        "materialTypes": [
+          "brand",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "introduce",
+          "reveal"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "hook"
+        ],
+        "understandingTasks": [
+          "opening-result"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/opening/letterspace-materialize/LetterspaceMaterialize.tsx",
+          "sha256": "c66c6a726608e8de3584afd8ff25406eecd387edcf313c701a14d577cf7c9341"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "letterspace-materialize",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "letterspace-materialize",
+  "effectHash": "0d8934a957614e768dfa7bb710a8d1f470e4af3301c756b333e86b23d8d395ab"
+}

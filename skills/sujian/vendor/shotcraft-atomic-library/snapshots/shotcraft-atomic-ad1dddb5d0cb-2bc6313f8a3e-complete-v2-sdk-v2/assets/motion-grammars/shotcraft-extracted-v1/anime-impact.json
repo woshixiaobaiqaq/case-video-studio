@@ -1,0 +1,303 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/anime-impact.mp4",
+      "sha256": "ee85a6b83d02fe00d9685bb6446b1bf13b5c25f3a6b30016a2545e761d06662e"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/effects/impact-feedback.md",
+      "sha256": "823876ebd6b955693ce6665db33cbb9fb07f6c5ab5ca6f2da9212b0bb16b94d6"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/effects/impact-feedback/AnimeImpact.tsx",
+        "sha256": "8a513f31e9899de5eae15962e4a3884f3640c352111dd0ba231e6221a9fef2dc"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4,
+    "fps": 30,
+    "frameCount": 120
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame >= ZOOM_END",
+          "location": {
+            "column": 18,
+            "line": 90
+          }
+        },
+        {
+          "expression": "impact",
+          "location": {
+            "column": 17,
+            "line": 91
+          }
+        },
+        {
+          "expression": "since >= 0",
+          "location": {
+            "column": 15,
+            "line": 95
+          }
+        },
+        {
+          "expression": "impact",
+          "location": {
+            "column": 40,
+            "line": 107
+          }
+        },
+        {
+          "expression": "impact",
+          "location": {
+            "column": 45,
+            "line": 110
+          }
+        },
+        {
+          "expression": "impact",
+          "location": {
+            "column": 10,
+            "line": 114
+          }
+        },
+        {
+          "expression": "phase % 2 === 0",
+          "location": {
+            "column": 47,
+            "line": 121
+          }
+        },
+        {
+          "expression": "phase % 2 === 0",
+          "location": {
+            "column": 46,
+            "line": 134
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "1c6647b1b3ca98475e756462d09ac413764aa9a8ef4e285441a770febcc95429",
+          "location": {
+            "column": 8,
+            "line": 52
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/impact-feedback/AnimeImpact.tsx#1897:2013"
+        },
+        {
+          "expressionSha256": "378bc807d518f5dab80b14f373123fafa7f9f56bbea497bee1eafc1225e54164",
+          "location": {
+            "column": 10,
+            "line": 114
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/impact-feedback/AnimeImpact.tsx#3873:5017"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 78
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "p",
+          "easingExpression": "Easing.in(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            24,
+            30
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "ZOOM_START",
+              "sourceSpanSha256": "592cc51c6c826ba8bcce56110a33354f47ed9a16ea969a40504cdc5f7b8599a0"
+            },
+            {
+              "expression": "ZOOM_END",
+              "sourceSpanSha256": "c2db8b220e3e2aca9087b9d9672c8a36c8684ed6eeb6b9342488cc90d8cfc18d"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 81
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 13,
+            "line": 24
+          },
+          "name": "rnd",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/impact-feedback/AnimeImpact.tsx#838:930",
+          "sourceSpanSha256": "915f9bde98c538677faa19e3657a8f779a91447bae8f2af2cad1027f5f1864e1"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 5,
+            "line": 107
+          },
+          "motionProperties": [
+            {
+              "expression": "impact ? '#131315' : G.bg",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/impact-feedback/AnimeImpact.tsx#3451"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 108
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(${shakeX}px, ${shakeY}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/impact-feedback/AnimeImpact.tsx#3542"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 110
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(${tx}px, ${ty}px) scale(${scale})`",
+              "property": "transform"
+            },
+            {
+              "expression": "impact ? 'invert(1) grayscale(1)' : 'none'",
+              "property": "filter"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/impact-feedback/AnimeImpact.tsx#3680"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 116
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(-8px, ${phase % 2 === 0 ? 4 : -4}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/impact-feedback/AnimeImpact.tsx#3910"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 15,
+            "line": 124
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(${tx}px, ${ty}px) scale(${scale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/impact-feedback/AnimeImpact.tsx#4164"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 129
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(8px, ${phase % 2 === 0 ? -4 : 4}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/impact-feedback/AnimeImpact.tsx#4421"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 15,
+            "line": 137
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(${tx}px, ${ty}px) scale(${scale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/impact-feedback/AnimeImpact.tsx#4674"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 13,
+            "line": 143
+          },
+          "motionProperties": [
+            {
+              "expression": "phase",
+              "property": "attribute:phase"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/impact-feedback/AnimeImpact.tsx#4965"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/effects/impact-feedback/AnimeImpact.tsx",
+        "sha256": "8a513f31e9899de5eae15962e4a3884f3640c352111dd0ba231e6221a9fef2dc"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "anime-impact",
+  "extractionHash": "bc63f4b22c8c59b3847f9d371f898040f02827c6670ff68653f1d11c3e9f7544"
+}

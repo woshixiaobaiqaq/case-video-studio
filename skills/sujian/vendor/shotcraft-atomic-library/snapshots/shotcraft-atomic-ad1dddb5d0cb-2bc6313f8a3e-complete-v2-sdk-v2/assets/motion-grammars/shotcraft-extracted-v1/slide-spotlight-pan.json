@@ -1,0 +1,360 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/slide-spotlight-pan.mp4",
+      "sha256": "0640b7d5423a5acf826c3e44dd3464fd929374e342c60c5b9c9dfcd2f29e7257"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/effects/spotlight-sweep-moves.md",
+      "sha256": "35b5a5bde17662af0e303315c5a34f9d79bce89b4779e0c74f0452a80c99af94"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx",
+        "sha256": "4ed15797a085a5526a8c075217413d6b49ceb20d65fcd1b5f2a1c472fd6c4755"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.4,
+    "fps": 30,
+    "frameCount": 132
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "head < 0",
+          "location": {
+            "column": 17,
+            "line": 97
+          }
+        },
+        {
+          "expression": "head < 0",
+          "location": {
+            "column": 84,
+            "line": 124
+          }
+        }
+      ],
+      "dynamicContentBindings": [],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 81
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "slide",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            132
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "132",
+              "sourceSpanSha256": "dbb1ded63bc70732626c5dfe6c7f50ced3d560e970f30b15335ac290358748f6"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 83
+          },
+          "outputRange": [
+            180,
+            -1100
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "180",
+              "sourceSpanSha256": "7b69759630f869f2723875f873935fed29d2d12b10ef763c1c33b8e0004cb405"
+            },
+            {
+              "expression": "-1100",
+              "sourceSpanSha256": "6f6b5c19cac119f19146ec859608fac791b3a82bbaad3a97fd81a7dba3a21a8e"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "head",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            132
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "132",
+              "sourceSpanSha256": "dbb1ded63bc70732626c5dfe6c7f50ced3d560e970f30b15335ac290358748f6"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 86
+          },
+          "outputRange": [
+            -360,
+            2600
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "-360",
+              "sourceSpanSha256": "c0b0f2be84cf75d9b60f5d1db7dc32ef231639ee3921251ce317ccdb3f8738b7"
+            },
+            {
+              "expression": "2600",
+              "sourceSpanSha256": "3a0e14026c6b1d6b4cae899e451e9ebcbd9646c44a956440f2227b2212447be6"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 107
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${slide}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx#4736"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 110
+          },
+          "motionProperties": [
+            {
+              "expression": "onTop - 620",
+              "property": "left"
+            },
+            {
+              "expression": "hGlow",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx#4911"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 116
+          },
+          "motionProperties": [
+            {
+              "expression": "vertHeadY - TOP - 320",
+              "property": "top"
+            },
+            {
+              "expression": "vGlow",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx#5250"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 122
+          },
+          "motionProperties": [
+            {
+              "expression": "`radial-gradient(ellipse 1350px 1000px at ${onTop + 60}px ${(head < 0 ? vertHeadY - TOP : 40) + 260}px, rgba(0,0,0,0) 26%, rgba(0,0,0,0.55) 60%, rgba(5,4,9,0.96) 100%)`",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx#5618"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 130
+          },
+          "motionProperties": [
+            {
+              "expression": "hGlow",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx#5986"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 131
+          },
+          "motionProperties": [
+            {
+              "expression": "headScreenX - 640",
+              "property": "left"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx#6027"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 135
+          },
+          "motionProperties": [
+            {
+              "expression": "headScreenX - 470",
+              "property": "left"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx#6245"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 139
+          },
+          "motionProperties": [
+            {
+              "expression": "headScreenX - 330",
+              "property": "left"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx#6461"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 143
+          },
+          "motionProperties": [
+            {
+              "expression": "headScreenX - 300",
+              "property": "left"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx#6676"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 149
+          },
+          "motionProperties": [
+            {
+              "expression": "vGlow",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx#6922"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 150
+          },
+          "motionProperties": [
+            {
+              "expression": "leftEdgeX - 52",
+              "property": "left"
+            },
+            {
+              "expression": "vertHeadY - 420",
+              "property": "top"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx#6963"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 154
+          },
+          "motionProperties": [
+            {
+              "expression": "leftEdgeX - 14",
+              "property": "left"
+            },
+            {
+              "expression": "vertHeadY - 330",
+              "property": "top"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx#7184"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 158
+          },
+          "motionProperties": [
+            {
+              "expression": "leftEdgeX - 3",
+              "property": "left"
+            },
+            {
+              "expression": "vertHeadY - 260",
+              "property": "top"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx#7404"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx",
+        "sha256": "4ed15797a085a5526a8c075217413d6b49ceb20d65fcd1b5f2a1c472fd6c4755"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "slide-spotlight-pan",
+  "extractionHash": "5797cd2b8e59af8bcce031bee81cfc921ea59e653f28ad1f3883c4c7d5646c5d"
+}

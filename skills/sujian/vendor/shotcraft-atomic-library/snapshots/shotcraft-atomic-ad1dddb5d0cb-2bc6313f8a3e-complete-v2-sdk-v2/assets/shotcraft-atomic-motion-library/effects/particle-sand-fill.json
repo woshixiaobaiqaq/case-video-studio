@@ -1,0 +1,225 @@
+{
+  "adapterFamilyId": "DATA_CHART_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:particle-sand-fill:interpolate:000",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "solidOp",
+        "column": 25,
+        "driverKind": "INTERPOLATE",
+        "line": 61,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/data/particle-sand-fill/ParticleSandFill.tsx",
+        "sourceSha256": "f0094421646b5c68af5a57592d4e7f554daeb94d8892aa4bbf40bf381ca97617",
+        "trackSignatureSha256": "47fc0e98a421762ce68536a4053fe90332b19c33beaee0d40197c11a18228b77"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "c1ca39d605313795d94de5d56f8c4693126d205ba329560fe8b771f3c3b1535a",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "doneAt",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftDataChartAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "47fc0e98a421762ce68536a4053fe90332b19c33beaee0d40197c11a18228b77",
+        "parametersJson": "{\"binding\":\"solidOp\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"doneAt\",\"sourceSpanSha256\":\"b5698a5b1e0a81a9660adf6a2611452f1ab5908cfc615924a55d70bef492053b\"},{\"expression\":\"doneAt + 10\",\"sourceSpanSha256\":\"c0f6dbfe3a32f398cba2e3eb429f26b6287dae9d3ca3cbb9732e8cf08d5ad2b6\"}],\"location\":{\"column\":25,\"line\":61},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/particle-sand-fill.json",
+          "sha256": "f34f4694b7a4a2bc045c0635549edd318a539545f5e722b763ed1ecca31eed5f"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/particle-sand-fill.mp4",
+          "sha256": "a5aff1a7449aa6d05757af2062f9b6ef7d8c1a11435ffd493840b94f692cc8fd"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/2ab7da91b8b2a2080a1abdcd.json",
+          "sha256": "97a929a4136047e7ea755dd557a068978bd8199352104e4b03efb166d90dd668"
+        }
+      ],
+      "propertyDomains": [
+        "data.solidop"
+      ],
+      "rendererAdapter": "ShotcraftDataChartAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "before-after-images",
+          "chart",
+          "numeric-result"
+        ],
+        "semanticActions": [
+          "reveal-difference",
+          "show-growth",
+          "verify-result"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "compare",
+          "read",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/data/particle-sand-fill/ParticleSandFill.tsx",
+          "sha256": "f0094421646b5c68af5a57592d4e7f554daeb94d8892aa4bbf40bf381ca97617"
+        }
+      ],
+      "targetLayer": "DATA"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:particle-sand-fill:interpolate:001",
+      "capability": "FOCUS_SCALE",
+      "codeRef": {
+        "binding": "labelScale",
+        "column": 28,
+        "driverKind": "INTERPOLATE",
+        "line": 62,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/data/particle-sand-fill/ParticleSandFill.tsx",
+        "sourceSha256": "f0094421646b5c68af5a57592d4e7f554daeb94d8892aa4bbf40bf381ca97617",
+        "trackSignatureSha256": "a963ec449dd9f8a53b10fbd9caf7ac64d0810782177c35887a82e66d14140c2c"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "a36e6c41fcb56085c7be8a8ecf9351539de6a694e72f7418d3d3226096111c49",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "doneAt",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftDataChartAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "a963ec449dd9f8a53b10fbd9caf7ac64d0810782177c35887a82e66d14140c2c",
+        "parametersJson": "{\"binding\":\"labelScale\",\"easingExpression\":\"Easing.out(Easing.back(2.2))\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"doneAt + 6\",\"sourceSpanSha256\":\"995ae0892db8d4a0125016e0149b1b8363facb07e54380c5a6cb70ccd12f9455\"},{\"expression\":\"doneAt + 18\",\"sourceSpanSha256\":\"b0fcd37ada93b17bd7c6c75ddce1c1bcfd4cd44129ffedfa4e664cc2d3cc241d\"}],\"location\":{\"column\":28,\"line\":62},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/particle-sand-fill.json",
+          "sha256": "f34f4694b7a4a2bc045c0635549edd318a539545f5e722b763ed1ecca31eed5f"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/particle-sand-fill.mp4",
+          "sha256": "a5aff1a7449aa6d05757af2062f9b6ef7d8c1a11435ffd493840b94f692cc8fd"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/fea6559b65d3ab1f12d1397a.json",
+          "sha256": "c7c2bb3b82944c8bd8b2063b25d5470d5790fb75a5e5a27f850b206b1c0917fd"
+        }
+      ],
+      "propertyDomains": [
+        "data.labelscale"
+      ],
+      "rendererAdapter": "ShotcraftDataChartAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "before-after-images",
+          "chart",
+          "numeric-result"
+        ],
+        "semanticActions": [
+          "reveal-difference",
+          "show-growth",
+          "verify-result"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "compare",
+          "read",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/data/particle-sand-fill/ParticleSandFill.tsx",
+          "sha256": "f0094421646b5c68af5a57592d4e7f554daeb94d8892aa4bbf40bf381ca97617"
+        }
+      ],
+      "targetLayer": "DATA"
+    }
+  ],
+  "blockers": [],
+  "cardId": "particle-sand-fill",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftDataChartAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "particle-sand-fill",
+  "effectHash": "a30de09776a5b074a92fb56013c73747545b0512587061189138c88b08919895"
+}

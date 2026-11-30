@@ -1,0 +1,114 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/page-waterfall-wall.mp4",
+      "sha256": "ad54f718918e4f68241612586ff93f44ef2bd2d5134097565c3efbd55bd726f7"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/ui-entrance/page-waterfall-wall.md",
+      "sha256": "7f5691a48c167a52e2a6dc6d0472cdc35dca03270e5040d8942a296f54c056ca"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/page-waterfall-wall/PageWaterfallWall.tsx",
+        "sha256": "b3e2de8674a22c0d1f523db4bf40443447e143b35b7d3ecd81ff3ea8db4f9f79"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [],
+      "dynamicContentBindings": [],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 47
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "push",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "durationInFrames",
+              "sourceSpanSha256": "0c5cc7c78b467250cc972438fa1567d6dc16743a8b897f8037b7470f242db335"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 50
+          },
+          "outputRange": [
+            1,
+            1.06
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.06",
+              "sourceSpanSha256": "89e0e9d0a617da9caa29fe12a267c23041bc2b92ffb0ca592ce4dfa4ca32b5da"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 54
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${push})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/page-waterfall-wall/PageWaterfallWall.tsx#1375"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/page-waterfall-wall/PageWaterfallWall.tsx",
+        "sha256": "b3e2de8674a22c0d1f523db4bf40443447e143b35b7d3ecd81ff3ea8db4f9f79"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "page-waterfall-wall",
+  "extractionHash": "1fc6f853e2a2b76555f3a6294fb715bd2c2d34ccb818af7ccac941630312e431"
+}

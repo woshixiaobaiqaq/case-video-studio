@@ -1,0 +1,703 @@
+{
+  "adapterFamilyId": "ELEMENT_FOCUS_CAMERA",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/graze-face-tour.mp4",
+      "sha256": "c1c8b50d0af0441c2af68d01cb5b13d7b0c82efbce248a2a9b651b84b82b30b2"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/camera/graze-face-tour.md",
+      "sha256": "5ce46610dee7fbdd5d07679353d71c464ba8797273351bc8dbaac5182db5b9a3"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx",
+        "sha256": "67a92ec45709381b23e79b669a154c9fab2d4ce4997d95226c97c297fd038165"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "local < -FADE || local > SEG_LEN + FADE",
+          "location": {
+            "column": 13,
+            "line": 430
+          }
+        },
+        {
+          "expression": "local < -FADE",
+          "location": {
+            "column": 13,
+            "line": 430
+          }
+        },
+        {
+          "expression": "i === SEGS.length - 1",
+          "location": {
+            "column": 105,
+            "line": 433
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "4896da438729b3399d36086dd3b006fa3e462a97c9df18c58007df94dc94f199",
+          "location": {
+            "column": 6,
+            "line": 21
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#763:1113"
+        },
+        {
+          "expressionSha256": "11da881ad30fd40bc849f6166c0344ce25cbc0692e7f9328a036d42232ba51b4",
+          "location": {
+            "column": 10,
+            "line": 130
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#5796:5995"
+        },
+        {
+          "expressionSha256": "b6d539b973c4a54db39c706733e43306a3ce02edbb2cee21112a461d5dd429d2",
+          "location": {
+            "column": 10,
+            "line": 140
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#6269:6471"
+        },
+        {
+          "expressionSha256": "1af1466a946e09fada9bba5a146831d4d3e6c3e1c5c99f4ef16d748ac8be1733",
+          "location": {
+            "column": 8,
+            "line": 193
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#8592:9183"
+        },
+        {
+          "expressionSha256": "294cf0a98f765ea36c14769eb4eea414b51aa136a5e1aa6b762ff9bb7ca84b0b",
+          "location": {
+            "column": 10,
+            "line": 230
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#10704:11191"
+        },
+        {
+          "expressionSha256": "6e9420c0ea8d0ac910a408056b062fb0813ab8ac58e3c125c8ba9b34d37c8baa",
+          "location": {
+            "column": 6,
+            "line": 304
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#14466:15216"
+        },
+        {
+          "expressionSha256": "9bd8ae88f1898aff249b7c3f1d1d41ac6ecc5f84882fe0ec5c26787ec2da16d4",
+          "location": {
+            "column": 14,
+            "line": 342
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#16213:17394"
+        },
+        {
+          "expressionSha256": "6ff9e8516e1eba49157a29c95f7e97029a2b750ace8d4e5b279a40299cd77d2a",
+          "location": {
+            "column": 8,
+            "line": 427
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#19668:20326"
+        },
+        {
+          "expressionSha256": "c642bf7aef8bd545a9b61dc5e16cd0873a394365984bf9b3c5d4574c8b156fc2",
+          "location": {
+            "column": 53,
+            "line": 437
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#20260:20271"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 446
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "x",
+          "easingExpression": "Easing.bezier(0.45, 0, 0.25, 1)",
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 330
+          },
+          "outputRange": null,
+          "outputRangeExpressions": [
+            {
+              "expression": "cam.x",
+              "sourceSpanSha256": "45b65ef1eb5ec6faad1fea296949b432459f7395e9b29cc75e604bbc1e2892ce"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "y",
+          "easingExpression": "Easing.bezier(0.45, 0, 0.25, 1)",
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 331
+          },
+          "outputRange": null,
+          "outputRangeExpressions": [
+            {
+              "expression": "cam.y",
+              "sourceSpanSha256": "391fa100a35f4052d190c71cd77ecee56df7308fe7f7b3b4969c6b0f3166d395"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "opacity",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "local",
+          "inputRange": [
+            -7,
+            0,
+            43,
+            50
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "-FADE",
+              "sourceSpanSha256": "4415bcca0737186189df43a00f76998da4a7110f95b345bf1a3f87b485b6c4f4"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "SEG_LEN - FADE",
+              "sourceSpanSha256": "d4954a64c62c402dd78913c4bedf7574496f6a1818a1cf8f6d19a2b68a6e48c1"
+            },
+            {
+              "expression": "SEG_LEN",
+              "sourceSpanSha256": "e08f821f30c6b328451ded6149d38dac762cebc502afed0313ce5e04e4f6fc0f"
+            }
+          ],
+          "location": {
+            "column": 25,
+            "line": 433
+          },
+          "outputRange": null,
+          "outputRangeExpressions": [
+            {
+              "expression": "i === 0 ? 1 : 0",
+              "sourceSpanSha256": "d0155379eb8416ad2aa3cc64ccb27cbaa6475ad0539644459b608048409c6ae5"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "i === SEGS.length - 1 ? 1 : 0",
+              "sourceSpanSha256": "84fc8a9a37df6bdea1a2bdc45d2a9c9f706af614bc0f7755d8a4e85c1c00d241"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 18,
+            "line": 14
+          },
+          "name": "easeFall",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#471:503",
+          "sourceSpanSha256": "18121ea01d6a2951f853ee3942ce57d49841179119ea7650a04b3fe44d462f81"
+        },
+        {
+          "location": {
+            "column": 16,
+            "line": 35
+          },
+          "name": "liftOf",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#1288:1448",
+          "sourceSpanSha256": "ef621ab976e7a71f8a977fd768f16c9c417b9d87ca40a32468220064fbceacc7"
+        },
+        {
+          "location": {
+            "column": 13,
+            "line": 110
+          },
+          "name": "L",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#4685:4745",
+          "sourceSpanSha256": "19df9a7030cb36cd5f13280ebca2e9bfd2d9c8f28314bcc81e6cd65272f43c02"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 339
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate3d(${x}px, ${y}px, 0)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#16002"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 435
+          },
+          "motionProperties": [
+            {
+              "expression": "interpolate(local, [-FADE, 0, SEG_LEN - FADE, SEG_LEN], [i === 0 ? 1 : 0, 1, 1, i === SEGS.length - 1 ? 1 : 0])",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#20129"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 455
+          },
+          "motionProperties": [
+            {
+              "expression": "`radial-gradient(ellipse 58% 52% at ${focusX}% ${focusY}%, transparent 34%, rgba(0,0,0,0.85) 72%, black 92%)`",
+              "property": "WebkitMaskImage"
+            },
+            {
+              "expression": "`radial-gradient(ellipse 58% 52% at ${focusX}% ${focusY}%, transparent 34%, rgba(0,0,0,0.85) 72%, black 92%)`",
+              "property": "maskImage"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#20712"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 131
+          },
+          "motionProperties": [
+            {
+              "expression": "L(i)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#5839"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 136
+          },
+          "motionProperties": [
+            {
+              "expression": "L(4)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#6044"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 141
+          },
+          "motionProperties": [
+            {
+              "expression": "L(i + 4.6)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#6309"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 147
+          },
+          "motionProperties": [
+            {
+              "expression": "liftOf(t, 0.3, 150)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#6561"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 155
+          },
+          "motionProperties": [
+            {
+              "expression": "liftOf(t, 0.42, 170)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#6971"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 158
+          },
+          "motionProperties": [
+            {
+              "expression": "liftOf(t, 0.55, 170)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#7101"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 163
+          },
+          "motionProperties": [
+            {
+              "expression": "liftOf(t, 0.68, 150)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#7307"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 171
+          },
+          "motionProperties": [
+            {
+              "expression": "liftOf(t, 0.8, 150)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#7688"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 194
+          },
+          "motionProperties": [
+            {
+              "expression": "liftOf(t, 0.2 + i * 0.1, 140)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#8692"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 208
+          },
+          "motionProperties": [
+            {
+              "expression": "liftOf(t, 0.34, 150)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#9302"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 216
+          },
+          "motionProperties": [
+            {
+              "expression": "liftOf(t, 0.46, 160)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#9872"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 231
+          },
+          "motionProperties": [
+            {
+              "expression": "liftOf(t, 0.55 + i * 0.08, 140)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#10787"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 240
+          },
+          "motionProperties": [
+            {
+              "expression": "liftOf(t, 0.4, 150)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#11304"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 248
+          },
+          "motionProperties": [
+            {
+              "expression": "liftOf(t, 0.58, 180)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#11768"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 252
+          },
+          "motionProperties": [
+            {
+              "expression": "liftOf(t, 0.74, 160)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#11972"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 5,
+            "line": 270
+          },
+          "motionProperties": [
+            {
+              "expression": "liftOf(t, 0.22, 150)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#12733"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 5,
+            "line": 279
+          },
+          "motionProperties": [
+            {
+              "expression": "liftOf(t, 0.32, 150)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#13153"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 5,
+            "line": 293
+          },
+          "motionProperties": [
+            {
+              "expression": "liftOf(t, 0.44, 160)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#13914"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 5,
+            "line": 300
+          },
+          "motionProperties": [
+            {
+              "expression": "liftOf(t, 0.54, 150)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#14254"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 305
+          },
+          "motionProperties": [
+            {
+              "expression": "liftOf(t, 0.62 + i * 0.09, 160)",
+              "property": "attribute:h"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#14569"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 34,
+            "line": 406
+          },
+          "motionProperties": [
+            {
+              "expression": "t",
+              "property": "attribute:t"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#19040"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 33,
+            "line": 411
+          },
+          "motionProperties": [
+            {
+              "expression": "t",
+              "property": "attribute:t"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#19241"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 34,
+            "line": 416
+          },
+          "motionProperties": [
+            {
+              "expression": "t",
+              "property": "attribute:t"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#19442"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 13,
+            "line": 436
+          },
+          "motionProperties": [
+            {
+              "expression": "t",
+              "property": "attribute:drift"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#20184"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 13,
+            "line": 437
+          },
+          "motionProperties": [
+            {
+              "expression": "t",
+              "property": "attribute:t"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx#20220"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx",
+        "sha256": "67a92ec45709381b23e79b669a154c9fab2d4ce4997d95226c97c297fd038165"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "graze-face-tour",
+  "extractionHash": "228dbb0267b6de8eb33a9fdf6e76c7993969f7fbab028cedcbd8f923e7c11f5b"
+}

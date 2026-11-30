@@ -1,0 +1,690 @@
+{
+  "adapterFamilyId": "BRAND_REVEAL",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/ui-strip-away-outro.mp4",
+      "sha256": "3f2cc1ce743ff026c48769e047be72fb4c660fb76bb8aca144fd5f981d3582f8"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/outro/ui-strip-away-outro.md",
+      "sha256": "db597a2edd6fbcecd7172585a7a8724f4f17cc29bf96715d2f9377a8b7af6669"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx",
+        "sha256": "68bc9a8437b2c8f3f4a1980dc8b4e5a3fa4e40127615270140042e5b93a866e3"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.333333,
+    "fps": 30,
+    "frameCount": 130
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame < CLICK",
+          "location": {
+            "column": 22,
+            "line": 58
+          }
+        },
+        {
+          "expression": "frame >= LOGO_IN",
+          "location": {
+            "column": 8,
+            "line": 181
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "d1d965ca7d987ee5c819cc09fe8a58266879dfe0e072cadd09f56e2dcc8c76fd",
+          "location": {
+            "column": 10,
+            "line": 135
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx#6590:6890"
+        },
+        {
+          "expressionSha256": "00c47c0fc116696a7083674893d58c508ba13905d63629072c8143f1e3ec72cf",
+          "location": {
+            "column": 8,
+            "line": 181
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx#7942:8448"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 36
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "p",
+          "easingExpression": "Easing.in(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start",
+              "sourceSpanSha256": "cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa"
+            },
+            {
+              "expression": "start + STRIP_DUR",
+              "sourceSpanSha256": "46a420a50dcdeeb747500ce0db5fab1e7e4d215977a952a201fb49850f5bd459"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 24
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "bgDark",
+          "easingExpression": "Easing.inOut(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            54,
+            74
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "STRIP.canvasBg",
+              "sourceSpanSha256": "e38e7d6c598efcdc43c1d05ed1f81f9b8f57724e8bc8b80cd44b0f099c645d38"
+            },
+            {
+              "expression": "STRIP.canvasBg + STRIP_DUR + 6",
+              "sourceSpanSha256": "434313415bc53d0d7a33e832e13c953dbe25cb58e097394ab334981292f56b9b"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 40
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "btnOp",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            86,
+            98
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "BTN_FADE",
+              "sourceSpanSha256": "f9c4868eb5c90c17c2d22e22f07a9f0f6986cd70d68dd5f15baeb400fd02759c"
+            },
+            {
+              "expression": "BTN_FADE + 12",
+              "sourceSpanSha256": "7f767df420ed1ab8699ab3c5e588978ad58bbd0a5a6cd23c9c1495e2ca6a63a6"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 59
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "btnCenter",
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            58,
+            76
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "STRIP.toolbarShell",
+              "sourceSpanSha256": "5cb1a91271f7c87d9b0b72d9f490b0626189ee5e5893dee9002c3c68850ab2ea"
+            },
+            {
+              "expression": "STRIP.toolbarShell + 18",
+              "sourceSpanSha256": "c7e093deb753266bba23ccfc898e9e2a35a914c154dfac80583c2c4de9c497be"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 64
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "curX",
+          "easingExpression": "Easing.inOut(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            4,
+            32
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "4",
+              "sourceSpanSha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+            },
+            {
+              "expression": "CLICK - 2",
+              "sourceSpanSha256": "009cda54a2752677fe144a0bdcf931ff7f7bb3278c7ac2d8eb884f4d4ce16319"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 77
+          },
+          "outputRange": [
+            820,
+            1636
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "820",
+              "sourceSpanSha256": "edbad80a93adb5830afc3fccfe0e7c27a81359b59bb2a8c277f95d4adec7c389"
+            },
+            {
+              "expression": "1636",
+              "sourceSpanSha256": "245db7164aace830256c713e17486f1785096c86049d6409349fff5f810da253"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "curY",
+          "easingExpression": "Easing.inOut(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            4,
+            32
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "4",
+              "sourceSpanSha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+            },
+            {
+              "expression": "CLICK - 2",
+              "sourceSpanSha256": "009cda54a2752677fe144a0bdcf931ff7f7bb3278c7ac2d8eb884f4d4ce16319"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 80
+          },
+          "outputRange": [
+            640,
+            64
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "640",
+              "sourceSpanSha256": "3f1bb7c0da3c01e685edd592f3a3ca0b149a399d25b97c0da47118c24a39f59a"
+            },
+            {
+              "expression": "64",
+              "sourceSpanSha256": "a68b412c4282555f15546cf6e1fc42893b7e07f271557ceb021821098dd66c1b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "curOp",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            40,
+            50
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "CLICK + 6",
+              "sourceSpanSha256": "8677f7a9ac153f5edc939590216668b485f21f8ded51bbbbcadf3badcbb1b7b5"
+            },
+            {
+              "expression": "CLICK + 16",
+              "sourceSpanSha256": "be4f6ffd09ceba29219eaa99836bf3a71f7c506b39f60bd281a848ecfda32ef0"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 83
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "p",
+          "easingExpression": "Easing.in(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start",
+              "sourceSpanSha256": "cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa"
+            },
+            {
+              "expression": "start + STRIP_DUR",
+              "sourceSpanSha256": "46a420a50dcdeeb747500ce0db5fab1e7e4d215977a952a201fb49850f5bd459"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 209
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 18,
+            "line": 23
+          },
+          "name": "useStrip",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx#664:995",
+          "sourceSpanSha256": "d72fda95e0bcf610a1e60c8f051bea253b4475a507ef0499b732e74ffa8874bb"
+        },
+        {
+          "location": {
+            "column": 24,
+            "line": 208
+          },
+          "name": "useStripStatic",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx#8825:9148",
+          "sourceSpanSha256": "5187323d352ac8df8a6dcff243e2cc78ef8cfad44d384796a991c65e91884ac8"
+        },
+        {
+          "location": {
+            "column": 21,
+            "line": 54
+          },
+          "name": "cardStrip",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx#1773:1869",
+          "sourceSpanSha256": "99f6f92ff85798ee8d6c422e406b463282423a41439a3c98b9be3844172a325d"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 90
+          },
+          "motionProperties": [
+            {
+              "expression": "1 - bgDark",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx#3294"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 93
+          },
+          "motionProperties": [
+            {
+              "expression": "sha256:0d7bb8467b350afacb23774a0061bc81964c0f32696c127ded0e8a73b0036ade",
+              "property": "SOURCE_STYLE_OBJECT"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx#3392"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 100
+          },
+          "motionProperties": [
+            {
+              "expression": "sha256:2f4f352ffb37799bbb074e7c82b5ca26aad167dc77011180c898cd506d907b2b",
+              "property": "SOURCE_STYLE_OBJECT"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx#3829"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 110
+          },
+          "motionProperties": [
+            {
+              "expression": "sha256:bd90b77a86aeba7c8dcac465f89a279b1038785892cefa684b1c3fcbc612afab",
+              "property": "SOURCE_STYLE_OBJECT"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx#4483"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 117
+          },
+          "motionProperties": [
+            {
+              "expression": "sha256:459bfee2e0453a14bd3d8b206c40e6c83028fe25cd0c6e8ecb4a89b1b791d911",
+              "property": "SOURCE_STYLE_OBJECT"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx#5016"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 121
+          },
+          "motionProperties": [
+            {
+              "expression": "sha256:07e2a319ebe54b81a9da4bb00814be2b558a82fdceb7f20a4257bcf417151bcc",
+              "property": "SOURCE_STYLE_OBJECT"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx#5422"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 126
+          },
+          "motionProperties": [
+            {
+              "expression": "sha256:a155054811a2eeae456ca2fa0ea556238f23bcba6167f667eb8bc96df7f754ed",
+              "property": "SOURCE_STYLE_OBJECT"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx#5874"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 138
+          },
+          "motionProperties": [
+            {
+              "expression": "sha256:e7d610285a6d14fb36ec838fdfbb099a9d095c36990888e6cb3542cbaf53943d",
+              "property": "SOURCE_STYLE_OBJECT"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx#6681"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 146
+          },
+          "motionProperties": [
+            {
+              "expression": "btnX",
+              "property": "left"
+            },
+            {
+              "expression": "btnY",
+              "property": "top"
+            },
+            {
+              "expression": "btnOp",
+              "property": "opacity"
+            },
+            {
+              "expression": "`scale(${pressScale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx#6947"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 158
+          },
+          "motionProperties": [
+            {
+              "expression": "176 * btnScale",
+              "property": "width"
+            },
+            {
+              "expression": "44 * btnScale",
+              "property": "height"
+            },
+            {
+              "expression": "-((176 * btnScale - 176) / 2)",
+              "property": "marginLeft"
+            },
+            {
+              "expression": "-((44 * btnScale - 44) / 2)",
+              "property": "marginTop"
+            },
+            {
+              "expression": "22 * btnScale",
+              "property": "borderRadius"
+            },
+            {
+              "expression": "`0 0 ${30 + 40 * btnCenter}px rgba(255,255,255,${0.25 + 0.3 * btnCenter * bgDark})`",
+              "property": "boxShadow"
+            },
+            {
+              "expression": "20 * btnScale",
+              "property": "fontSize"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx#7208"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 183
+          },
+          "motionProperties": [
+            {
+              "expression": "logoP",
+              "property": "opacity"
+            },
+            {
+              "expression": "`scale(${0.86 + 0.14 * logoP})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx#8056"
+        },
+        {
+          "jsxTag": "svg",
+          "location": {
+            "column": 7,
+            "line": 200
+          },
+          "motionProperties": [
+            {
+              "expression": "curX",
+              "property": "left"
+            },
+            {
+              "expression": "curY",
+              "property": "top"
+            },
+            {
+              "expression": "curOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx#8474"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/outro/ui-strip-away-outro/UiStripAwayOutro.tsx",
+        "sha256": "68bc9a8437b2c8f3f4a1980dc8b4e5a3fa4e40127615270140042e5b93a866e3"
+      },
+      "springTracks": [
+        {
+          "binding": "press",
+          "config": {
+            "damping": 12,
+            "mass": 1,
+            "stiffness": 220
+          },
+          "durationInFrames": null,
+          "fpsExpression": "fps",
+          "frameExpression": "frame - CLICK",
+          "implicitDefaults": [
+            "mass"
+          ],
+          "location": {
+            "column": 17,
+            "line": 57
+          }
+        },
+        {
+          "binding": "logoP",
+          "config": {
+            "damping": 14,
+            "mass": 1,
+            "stiffness": 90
+          },
+          "durationInFrames": null,
+          "fpsExpression": "fps",
+          "frameExpression": "frame - LOGO_IN",
+          "implicitDefaults": [
+            "mass"
+          ],
+          "location": {
+            "column": 17,
+            "line": 74
+          }
+        }
+      ]
+    }
+  ],
+  "styleId": "ui-strip-away-outro",
+  "extractionHash": "b7396a4b68e86f2a197ca234d9389b8b4390a1bfcd7b3e49a086db05969af741"
+}

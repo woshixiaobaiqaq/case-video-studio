@@ -1,0 +1,117 @@
+{
+  "adapterFamilyId": "SCENE_PAIR_TRANSITION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/whip-pan.mp4",
+      "sha256": "1a97803606738750243a4676f7779f2bda128b2410fef06bfc3e8546e0324154"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/transition/shot-transitions.md",
+      "sha256": "c4e6093997ead518d22ecefab1983e4b66a9c09b27959fb87fc347d2739b2a5a"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/transition/shot-transitions/WhipPanReal.tsx",
+        "sha256": "eda7132e8c2e142be87995b50a30e48c60c925872a9047c6bb8f54a8406be37f"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4,
+    "fps": 30,
+    "frameCount": 120
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [],
+      "dynamicContentBindings": [],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 15
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "dx",
+          "easingExpression": "Easing.bezier(0.6, 0, 0.4, 1)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            35,
+            43
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "35",
+              "sourceSpanSha256": "9f14025af0065b30e47e23ebb3b491d39ae8ed17d33739e5ff3827ffb3634953"
+            },
+            {
+              "expression": "43",
+              "sourceSpanSha256": "44cb730c420480a0477b505ae68af508fb90f96cf0ec54c6ad16949dd427f13a"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 16
+          },
+          "outputRange": [
+            0,
+            2880
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "SWING",
+              "sourceSpanSha256": "245e7f1f1d501a36bccafb42fb83df469dad0ab55e57821165c7c9524243947c"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 23
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${-dx}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/shot-transitions/WhipPanReal.tsx#837"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/transition/shot-transitions/WhipPanReal.tsx",
+        "sha256": "eda7132e8c2e142be87995b50a30e48c60c925872a9047c6bb8f54a8406be37f"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "whip-pan",
+  "extractionHash": "08d769fa84dd7c9e5c9eed3e5787aa5fbce655585ed627821e5ec1175c0547cd"
+}

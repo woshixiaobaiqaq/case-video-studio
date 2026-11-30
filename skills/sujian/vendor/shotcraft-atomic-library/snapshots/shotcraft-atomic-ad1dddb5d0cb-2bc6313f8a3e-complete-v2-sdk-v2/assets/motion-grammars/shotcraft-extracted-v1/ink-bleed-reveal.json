@@ -1,0 +1,243 @@
+{
+  "adapterFamilyId": "SCENE_PAIR_TRANSITION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/ink-bleed-reveal.mp4",
+      "sha256": "8237a62c8ec58160ecafe464085e8236cc193329bb2bac0352939ba2f3c11994"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/transition/print-texture-transitions.md",
+      "sha256": "a1ccb5edbd881ec2c2a3981cc1a8b5969ec63cae63d6b421169d8247c1180b70"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/transition/print-texture-transitions/InkBleedReveal.tsx",
+        "sha256": "d102409530b09f1d8f03332bab9d098b7e105f1287ae06d0948fe6449c9ac8f9"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.333333,
+    "fps": 30,
+    "frameCount": 130
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "settled",
+          "location": {
+            "column": 8,
+            "line": 50
+          }
+        },
+        {
+          "expression": "r > 0.5",
+          "location": {
+            "column": 16,
+            "line": 69
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "990cf5837d5397eeea569d29698c12996d913053a8136d95a9a5b12a8eb50142",
+          "location": {
+            "column": 8,
+            "line": 50
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/print-texture-transitions/InkBleedReveal.tsx#1836:3079"
+        },
+        {
+          "expressionSha256": "6fd826c63afa055a5f82f9ba00c169c2fe60b6ac0eed713b19729f917834ef7b",
+          "location": {
+            "column": 16,
+            "line": 69
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/print-texture-transitions/InkBleedReveal.tsx#2747:2827"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 14
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "baseR",
+          "easingExpression": "Easing.out(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            20,
+            98
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "20",
+              "sourceSpanSha256": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b"
+            },
+            {
+              "expression": "98",
+              "sourceSpanSha256": "29db0c6782dbd5000559ef4d9e953e300e2b479eed26d887ef3f92b921c06a67"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 21
+          },
+          "outputRange": [
+            0,
+            1450
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1450",
+              "sourceSpanSha256": "b0193ceb57d22ae3f35716d0e3d5ee4a45452b7b3af33fdc710013b6a65b3b67"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "wobbleEnv",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            78,
+            98
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "78",
+              "sourceSpanSha256": "349c41201b62db851192665c504b350ff98c6b45fb62a8a2161f78b6534d8de9"
+            },
+            {
+              "expression": "98",
+              "sourceSpanSha256": "29db0c6782dbd5000559ef4d9e953e300e2b479eed26d887ef3f92b921c06a67"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 28
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "dispScale",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            20,
+            98
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "20",
+              "sourceSpanSha256": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b"
+            },
+            {
+              "expression": "98",
+              "sourceSpanSha256": "29db0c6782dbd5000559ef4d9e953e300e2b479eed26d887ef3f92b921c06a67"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 35
+          },
+          "outputRange": [
+            60,
+            160
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "60",
+              "sourceSpanSha256": "39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9"
+            },
+            {
+              "expression": "160",
+              "sourceSpanSha256": "a512db2741cd20693e4b16f19891e72b9ff12cead72761fc5e92d2aaf34740c1"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "feDisplacementMap",
+          "location": {
+            "column": 15,
+            "line": 65
+          },
+          "motionProperties": [
+            {
+              "expression": "dispScale",
+              "property": "attribute:scale"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/print-texture-transitions/InkBleedReveal.tsx#2424"
+        },
+        {
+          "jsxTag": "circle",
+          "location": {
+            "column": 27,
+            "line": 69
+          },
+          "motionProperties": [
+            {
+              "expression": "r",
+              "property": "attribute:r"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/print-texture-transitions/InkBleedReveal.tsx#2758"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/transition/print-texture-transitions/InkBleedReveal.tsx",
+        "sha256": "d102409530b09f1d8f03332bab9d098b7e105f1287ae06d0948fe6449c9ac8f9"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "ink-bleed-reveal",
+  "extractionHash": "2c91282ea74e6f1454bfa41908c833ab1a956926b4ccb3feebd479e66741e622"
+}

@@ -1,0 +1,657 @@
+{
+  "adapterFamilyId": "DATA_CHART_MOTION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/dataviz-landscape-open.mp4",
+      "sha256": "af45b40bc532c342ab0b13e4bb478d7b6bdff21ad036c0d89ab2f1bb97b0a11d"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/opening/dataviz-landscape-open.md",
+      "sha256": "40318d4903ce1aecf1b39a0beb7738e7ec9b41f35ce49978eafe875efa402439"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx",
+        "sha256": "f575d1387ed5fe5bd1172ab50cdda20fe0562d44bfb469ec6d199b97bacd024a"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5.5,
+    "fps": 30,
+    "frameCount": 165
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "t <= g",
+          "location": {
+            "column": 34,
+            "line": 205
+          }
+        },
+        {
+          "expression": "Math.hypot(dx, dy)",
+          "location": {
+            "column": 24,
+            "line": 315
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "ca81bafba75d5a75c8b92f5fe3394b974d021b01878d4160c00b9aa44c4ef3ac",
+          "location": {
+            "column": 14,
+            "line": 180
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#6254:7354"
+        },
+        {
+          "expressionSha256": "f2f4c0ebd2da7a2adad4b2ca8ba050bc3f9418fda72baf3d85b7db5185d8baa0",
+          "location": {
+            "column": 20,
+            "line": 196
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#6853:7300"
+        },
+        {
+          "expressionSha256": "b24f08cae2dbc345e20bd573167f5eeeb971496e7c3d8d96c701521e1de11b33",
+          "location": {
+            "column": 16,
+            "line": 231
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#8019:8498"
+        },
+        {
+          "expressionSha256": "be5e4b24a100bc40b1584186f37471a7cd3b52c5075cb86606a010f2d3c64673",
+          "location": {
+            "column": 14,
+            "line": 259
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#8913:9359"
+        },
+        {
+          "expressionSha256": "319ecf3e1f148fdb2d6343f01b8388d5ac73f9bc585502ad11575190f9a35e0e",
+          "location": {
+            "column": 14,
+            "line": 284
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#9746:10176"
+        },
+        {
+          "expressionSha256": "b0dacfefb59eb57b189f4596376ccdc22af3b8629eb5419998f8b9dee4e625c4",
+          "location": {
+            "column": 12,
+            "line": 300
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#10258:12240"
+        },
+        {
+          "expressionSha256": "73e25395569e74ba32c145d2523cf7ee3b957e487ffe46808366fae1386ee84b",
+          "location": {
+            "column": 14,
+            "line": 373
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#12990:13424"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 125
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "zoom",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            164
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "DUR - 1",
+              "sourceSpanSha256": "b62ea0c9212b0e018529c3254ee68627e73a3d50ea7c41381ccd4f6dc97ac2bc"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 130
+          },
+          "outputRange": [
+            1,
+            1.06
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.06",
+              "sourceSpanSha256": "89e0e9d0a617da9caa29fe12a267c23041bc2b92ffb0ca592ce4dfa4ca32b5da"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "gEnd",
+              "sourceSpanSha256": "f816dc0859308ecd3402335351b0d41d7b30d9e3b083854b1248c4244361c704"
+            },
+            {
+              "expression": "gEnd + 20",
+              "sourceSpanSha256": "62e9e86077a8eb08e60b3518e60443dc7ef900cb13fae01528cb7feb8401d0f7"
+            }
+          ],
+          "location": {
+            "column": 5,
+            "line": 145
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "handoffGlow",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            118,
+            160
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "118",
+              "sourceSpanSha256": "85daaf6f7055cd5736287faed9603d712920092c4f8fd0097ec3b650bf27530e"
+            },
+            {
+              "expression": "160",
+              "sourceSpanSha256": "a512db2741cd20693e4b16f19891e72b9ff12cead72761fc5e92d2aaf34740c1"
+            }
+          ],
+          "location": {
+            "column": 23,
+            "line": 151
+          },
+          "outputRange": [
+            0,
+            0.4
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "0.4",
+              "sourceSpanSha256": "f3e360d89952f40d3b79d0b07dd0b94f1cbf9017cba5d2a5f8128e4146d6e3c1"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "fadeIn",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "l.appear",
+              "sourceSpanSha256": "e79e2d3f1b74addc543ead8113acb98118d5d66f719ccf0ef13ab81a26a10629"
+            },
+            {
+              "expression": "l.appear + 12",
+              "sourceSpanSha256": "4dba9a44bd51a90755d9b14f7bee2044c93e4ba33bd12ed7e3ea2928a3775c9f"
+            }
+          ],
+          "location": {
+            "column": 28,
+            "line": 303
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "drift",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "l.appear",
+              "sourceSpanSha256": "e79e2d3f1b74addc543ead8113acb98118d5d66f719ccf0ef13ab81a26a10629"
+            },
+            {
+              "expression": "DUR - 1",
+              "sourceSpanSha256": "b62ea0c9212b0e018529c3254ee68627e73a3d50ea7c41381ccd4f6dc97ac2bc"
+            }
+          ],
+          "location": {
+            "column": 27,
+            "line": 308
+          },
+          "outputRange": [
+            0,
+            6
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "6",
+              "sourceSpanSha256": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 18,
+            "line": 19
+          },
+          "name": "outCubic",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#444:481",
+          "sourceSpanSha256": "1916f210ec891bc35249ff7a6abef24db0e4462aaf4ba2aded61b5f6e3e9bc9c"
+        },
+        {
+          "location": {
+            "column": 16,
+            "line": 21
+          },
+          "name": "growth",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#499:632",
+          "sourceSpanSha256": "42d4aa7c7dda81c0eacf23742c2937854a506afdf4c3d4a2cc5da3ed422a2ceb"
+        },
+        {
+          "location": {
+            "column": 22,
+            "line": 156
+          },
+          "name": "layerStyle",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#5498:5666",
+          "sourceSpanSha256": "f1f2348ab7e784aec74088ed2ab79fd474c070b67bb15a0446e66a287eea2187"
+        },
+        {
+          "location": {
+            "column": 17,
+            "line": 42
+          },
+          "name": "cubicAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#1121:1390",
+          "sourceSpanSha256": "67e75b054090129c754fa674bac661fa003121a74c5b1faffa3e9cec1a2c89cd"
+        },
+        {
+          "location": {
+            "column": 18,
+            "line": 82
+          },
+          "name": "tribPath",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#2430:2532",
+          "sourceSpanSha256": "84d3a92f4af93a9235d9315d5caff0e05ed71faaa04f83564a68b205e3f809be"
+        },
+        {
+          "location": {
+            "column": 18,
+            "line": 144
+          },
+          "name": "flowIn",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#5163:5304",
+          "sourceSpanSha256": "62e58a633cb46f5b6b4bbbec6cbcd909a2ff6b634146a880f0acb5313adca9f9"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 168
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${zoom})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#5794"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 178
+          },
+          "motionProperties": [
+            {
+              "expression": "sha256:51e6f3df2c539173409fe21779c0e85d46ba39ea4f7048619f223e0b3c9116c2",
+              "property": "SOURCE_STYLE_OBJECT"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#6136"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 216
+          },
+          "motionProperties": [
+            {
+              "expression": "sha256:5a7a5c42e0626f1513f53acca24c0f06092bbb9a98c70b66e361753d378c5a79",
+              "property": "SOURCE_STYLE_OBJECT"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#7440"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 17,
+            "line": 323
+          },
+          "motionProperties": [
+            {
+              "expression": "px - 8",
+              "property": "left"
+            },
+            {
+              "expression": "py - 8",
+              "property": "top"
+            },
+            {
+              "expression": "fadeIn * 0.9",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#11324"
+        },
+        {
+          "jsxTag": "span",
+          "location": {
+            "column": 17,
+            "line": 334
+          },
+          "motionProperties": [
+            {
+              "expression": "px + 14",
+              "property": "left"
+            },
+            {
+              "expression": "py + textOff",
+              "property": "top"
+            },
+            {
+              "expression": "fadeIn * 0.92",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#11675"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 354
+          },
+          "motionProperties": [
+            {
+              "expression": "handoffGlow",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#12295"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 371
+          },
+          "motionProperties": [
+            {
+              "expression": "sha256:dd2ea20e4c8a87b1a5b9df701f8197a4b47d1500a3606d9f1b7b1a74944be790",
+              "property": "SOURCE_STYLE_OBJECT"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#12844"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 19,
+            "line": 184
+          },
+          "motionProperties": [
+            {
+              "expression": "1 - g",
+              "property": "attribute:strokeDashoffset"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#6412"
+        },
+        {
+          "jsxTag": "circle",
+          "location": {
+            "column": 23,
+            "line": 199
+          },
+          "motionProperties": [
+            {
+              "expression": "p.x",
+              "property": "attribute:cx"
+            },
+            {
+              "expression": "p.y",
+              "property": "attribute:cy"
+            },
+            {
+              "expression": "t <= g ? l.op + 0.08 : 0",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#6998"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 15,
+            "line": 220
+          },
+          "motionProperties": [
+            {
+              "expression": "1 - trunkGrow",
+              "property": "attribute:strokeDashoffset"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#7671"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 17,
+            "line": 232
+          },
+          "motionProperties": [
+            {
+              "expression": "tribPath(t)",
+              "property": "attribute:d"
+            },
+            {
+              "expression": "t.opacity * 0.18",
+              "property": "attribute:opacity"
+            },
+            {
+              "expression": "1 - growth(frame, t.growStart, t.growDur)",
+              "property": "attribute:strokeDashoffset"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#8061"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 13,
+            "line": 247
+          },
+          "motionProperties": [
+            {
+              "expression": "1 - trunkGrow",
+              "property": "attribute:strokeDashoffset"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#8557"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 15,
+            "line": 260
+          },
+          "motionProperties": [
+            {
+              "expression": "tribPath(t)",
+              "property": "attribute:d"
+            },
+            {
+              "expression": "t.opacity",
+              "property": "attribute:opacity"
+            },
+            {
+              "expression": "1 - growth(frame, t.growStart, t.growDur)",
+              "property": "attribute:strokeDashoffset"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#8953"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 13,
+            "line": 274
+          },
+          "motionProperties": [
+            {
+              "expression": "0.3 * flowIn(38)",
+              "property": "attribute:opacity"
+            },
+            {
+              "expression": "flowOffset",
+              "property": "attribute:strokeDashoffset"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#9431"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 15,
+            "line": 285
+          },
+          "motionProperties": [
+            {
+              "expression": "tribPath(t)",
+              "property": "attribute:d"
+            },
+            {
+              "expression": "0.26 * flowIn(t.growStart + t.growDur)",
+              "property": "attribute:opacity"
+            },
+            {
+              "expression": "flowOffset",
+              "property": "attribute:strokeDashoffset"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#9786"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 15,
+            "line": 374
+          },
+          "motionProperties": [
+            {
+              "expression": "1 - growth(frame, l.growStart, l.growDur)",
+              "property": "attribute:strokeDashoffset"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx#13031"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx",
+        "sha256": "f575d1387ed5fe5bd1172ab50cdda20fe0562d44bfb469ec6d199b97bacd024a"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "dataviz-landscape-open",
+  "extractionHash": "1120af663ecaf3333255707162a0a44ae83d0dea00da1f62f48942fd76e4abda"
+}

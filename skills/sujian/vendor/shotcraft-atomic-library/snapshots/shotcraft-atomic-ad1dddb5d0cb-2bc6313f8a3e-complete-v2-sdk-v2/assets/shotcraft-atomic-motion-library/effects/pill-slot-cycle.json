@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:pill-slot-cycle:keyframes:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "approved-text.opacity",
+        "column": null,
+        "driverKind": "KEYFRAMES",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx",
+        "sourceSha256": "a8db19162d267d107904fd8e46573e9b74854bcbf871dd604fac56ff58b87f2f",
+        "trackSignatureSha256": "532459a53fdf19c27273f817885352a474e6d17d99ef6a33562ac3ef0ccba029"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6a16a56651fe3906379c68c8a62e3b8d6ad2793afa7120fb2c53a8169079ab1d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "532459a53fdf19c27273f817885352a474e6d17d99ef6a33562ac3ef0ccba029",
+        "parametersJson": "{\"driver\":{\"damping\":null,\"kind\":\"KEYFRAMES\",\"mass\":null,\"stiffness\":null},\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":174,\"value\":1}],\"property\":\"opacity\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/pill-slot-cycle.json",
+          "sha256": "837ea36784a065bc347a843f06b859b5cfbc20908080bd16b5e6c97664b75c54"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/pill-slot-cycle.mp4",
+          "sha256": "472e18ed0f4e2408598b9cc1305b92a2c7d582b2b30f66680ad8e7dc21680171"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/1067ea2fef374aa9dec2eab1.json",
+          "sha256": "4d459f89dc87dde4646ed7641ed211f2570f44cb64fcc257ca803af11126492a"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx",
+          "sha256": "a8db19162d267d107904fd8e46573e9b74854bcbf871dd604fac56ff58b87f2f"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:pill-slot-cycle:typography-program",
+      "capability": "APPROVED_TEXT_PROGRAM",
+      "codeRef": {
+        "binding": "pill-slot-cycle",
+        "column": null,
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx",
+        "sourceSha256": "a8db19162d267d107904fd8e46573e9b74854bcbf871dd604fac56ff58b87f2f",
+        "trackSignatureSha256": "7d1cc7f16505c1c73fafa9eb64919ab08d7e7ddcbe8161972fe733b1500b3593"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "HOLD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "executorKind": "TEXT_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "APPROVED_TEXT_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableTextHost",
+        "programHash": "75b40ac68885046758544757b2c3d5c6c448679583eb5fd6587423f9ce505dbb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "text.program",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableTextHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "7d1cc7f16505c1c73fafa9eb64919ab08d7e7ddcbe8161972fe733b1500b3593",
+        "parametersJson": "{\"alternateContentField\":null,\"contentField\":\"APPROVED_TEXT\",\"kind\":\"SOURCE_LOCKED_TYPOGRAPHY_V1\",\"parameters\":[{\"name\":\"beatFrames\",\"value\":21},{\"name\":\"entryStartFrame\",\"value\":0},{\"name\":\"incomingBlurPx\",\"value\":14},{\"name\":\"incomingOffsetPx\",\"value\":120},{\"name\":\"introFrames\",\"value\":12},{\"name\":\"motionPeakFrame\",\"value\":75},{\"name\":\"outgoingOffsetPx\",\"value\":-130},{\"name\":\"proofFontSize\",\"value\":84},{\"name\":\"readableHoldFrame\",\"value\":152},{\"name\":\"settleFrame\",\"value\":152},{\"name\":\"staggerFrames\",\"value\":21},{\"name\":\"swapFrames\",\"value\":8}],\"programId\":\"pill-slot-cycle\",\"sourceExpressionRefs\":[{\"sha256\":\"a8db19162d267d107904fd8e46573e9b74854bcbf871dd604fac56ff58b87f2f\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx\"},{\"sha256\":\"f1239ecefb8c48a58d910f77b39a4f314d655621c7a715068ef770479b895282\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx#3274:3664\"},{\"sha256\":\"68e73533d4fc724e89aedbbb003187184eb88c13c45167c72bd21b74df46cfe6\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx#4838:5258\"},{\"sha256\":\"6558838331b742a6f1d5935b32b4612aecdbcc7254868c7eeece68fbd0149ea3\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx#5964:5968\"},{\"sha256\":\"b70c2a2370c6fb2f085054985df951d0934850b10653dd5f6bfb100d898df1cd\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx#range:-130\"},{\"sha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx#range:0\"},{\"sha256\":\"973b372a514f91db8219fef585cdf81b09196afd7948f5fb1e29c2016dd995a0\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx#range:0.7\"},{\"sha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx#range:1\"},{\"sha256\":\"2abaca4911e68fa9bfbf3482ee797fd5b9045b841fdff7253557c5fe15de6477\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx#range:120\"},{\"sha256\":\"8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx#range:14\"},{\"sha256\":\"4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx#range:4\"},{\"sha256\":\"579e398ddbc429ea37555141ba24fd7935c65a82659958967953ad1148dce0f2\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx#range:cycleEnd\"},{\"sha256\":\"e65e6f76620f023762b2604a2258ce6e2e24778d1889c12b73ac1fa3b1c3d60d\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx#range:cycleEnd + 14\"},{\"sha256\":\"863c03b15ba4903ba0304e4ddb4c1a7d6fdc5a2d33050598f87d72a69988f2ce\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx#range:cycleEnd + 7\"},{\"sha256\":\"7b303c55d8e8c1ba8fbbcfdeb83b1044901f10928590542001fa6546945180f9\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx#range:INTRO\"},{\"sha256\":\"f4d4ba0eb85abd1c9cd7e4d285dee0546b72156513255c57351ab5b52b8873fc\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx#range:SWAP\"},{\"sha256\":\"1fcc5e1818f0c8f7df0dcb0c90e6b31e98e5e76e5798db2be75b215cf7557a00\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx#range:SWAP - 1\"}]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/pill-slot-cycle.json",
+          "sha256": "837ea36784a065bc347a843f06b859b5cfbc20908080bd16b5e6c97664b75c54"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/pill-slot-cycle.mp4",
+          "sha256": "472e18ed0f4e2408598b9cc1305b92a2c7d582b2b30f66680ad8e7dc21680171"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/fccd4fcfb755fa55a702aa96.json",
+          "sha256": "a8ff00f2d8f21482bd4d8d0c41631bf877d11173cc81bc3fb37411bba50ae8e7"
+        }
+      ],
+      "propertyDomains": [
+        "text.registered-program"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/pill-slot-cycle/PillSlotCycle.tsx",
+          "sha256": "a8db19162d267d107904fd8e46573e9b74854bcbf871dd604fac56ff58b87f2f"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "pill-slot-cycle",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "pill-slot-cycle",
+  "effectHash": "0395fc06383760eb4ede165e4d6e4412b57ca634859963281c12155fafa7837c"
+}

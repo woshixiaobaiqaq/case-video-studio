@@ -1,0 +1,217 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/letterspace-materialize.mp4",
+      "sha256": "281ee004529f73621f3b222ac99b5dc92c753cb01e92f7c3d3dbd32031a06bcb"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/opening/letterspace-materialize.md",
+      "sha256": "f6632e8da2ab2bef13248514617e3e636c79d9140de4605997312b01060ddd4a"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/opening/letterspace-materialize/LetterspaceMaterialize.tsx",
+        "sha256": "c66c6a726608e8de3584afd8ff25406eecd387edcf313c701a14d577cf7c9341"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.333333,
+    "fps": 30,
+    "frameCount": 130
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "p < 0.5",
+          "location": {
+            "column": 13,
+            "line": 34
+          }
+        },
+        {
+          "expression": "p >= 1",
+          "location": {
+            "column": 19,
+            "line": 39
+          }
+        },
+        {
+          "expression": "p > 0.7",
+          "location": {
+            "column": 39,
+            "line": 39
+          }
+        },
+        {
+          "expression": "p > 0",
+          "location": {
+            "column": 8,
+            "line": 44
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "a28359850ee27366f46e0ae8928cdb2b17372c938912897fe0510f9c9ede8828",
+          "location": {
+            "column": 8,
+            "line": 44
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/letterspace-materialize/LetterspaceMaterialize.tsx#1869:2306"
+        },
+        {
+          "expressionSha256": "7ad8dbe5dbed0dcda5e2fa713de5ddb5b6db23d8b7f4fc0ed2650b5b071107c7",
+          "location": {
+            "column": 10,
+            "line": 81
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/letterspace-materialize/LetterspaceMaterialize.tsx#3188:3195"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 27
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "p",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            16,
+            68
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "START",
+              "sourceSpanSha256": "39f17ec6ebcf3cec37a06d85dc61882be3898d7573f284b7b41222087b6b6a2c"
+            },
+            {
+              "expression": "START + DUR",
+              "sourceSpanSha256": "b23c03a67c5a1f190fd5b14c1c172c256c5380a65326fc73a4cdfbd72977cf9d"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 30
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "doneGlow",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            68,
+            76
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "START + DUR",
+              "sourceSpanSha256": "b23c03a67c5a1f190fd5b14c1c172c256c5380a65326fc73a4cdfbd72977cf9d"
+            },
+            {
+              "expression": "START + DUR + 8",
+              "sourceSpanSha256": "930a5db3bf53f04cc7324756e7d358f8a8db24704b063a110d11d648d38e7774"
+            }
+          ],
+          "location": {
+            "column": 20,
+            "line": 36
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 9,
+            "line": 45
+          },
+          "motionProperties": [
+            {
+              "expression": "`drop-shadow(0 0 ${6 + glowAmt * 10}px rgba(240,235,255,${0.35 + glowAmt * 0.35}))`",
+              "property": "filter"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/letterspace-materialize/LetterspaceMaterialize.tsx#1888"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 9,
+            "line": 45
+          },
+          "motionProperties": [
+            {
+              "expression": "1 - e",
+              "property": "attribute:strokeDashoffset"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/letterspace-materialize/LetterspaceMaterialize.tsx#1888"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/opening/letterspace-materialize/LetterspaceMaterialize.tsx",
+        "sha256": "c66c6a726608e8de3584afd8ff25406eecd387edcf313c701a14d577cf7c9341"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "letterspace-materialize",
+  "extractionHash": "3b2d02fbcfd6d079fbb41e45a12506640e7cb79803825085358106c2d11ddfaa"
+}

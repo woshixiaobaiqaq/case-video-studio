@@ -1,0 +1,397 @@
+{
+  "adapterFamilyId": "ANCHORED_SCENE_TRANSITION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/line-carry-transition.mp4",
+      "sha256": "b593fe16a28457625b0dcfb814fb59d0b4c90db9c65f71b38692b3cda8e6ec6f"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/transition/line-carry-transition.md",
+      "sha256": "fd032128329b222c8769911fe5419c9ee0aad4411055c26bd5f7a238bbf59c97"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/transition/line-carry-transition/LineCarryTransition.tsx",
+        "sha256": "e3cf0eafab68e3fced8705adedadcd685033af84595d3c738e92af782687ac95"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5.333333,
+    "fps": 30,
+    "frameCount": 160
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame < 24",
+          "location": {
+            "column": 7,
+            "line": 50
+          }
+        },
+        {
+          "expression": "frame < 34",
+          "location": {
+            "column": 14,
+            "line": 56
+          }
+        },
+        {
+          "expression": "frame < 94",
+          "location": {
+            "column": 14,
+            "line": 60
+          }
+        },
+        {
+          "expression": "tipMounted",
+          "location": {
+            "column": 12,
+            "line": 117
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "fc86f9c3d793459cd59dd1e80d2aedce7019813307a68d2a5c4e67de5de87fac",
+          "location": {
+            "column": 12,
+            "line": 117
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/line-carry-transition/LineCarryTransition.tsx#3966:4047"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 39
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "cam",
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            34,
+            94
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "34",
+              "sourceSpanSha256": "86e50149658661312a9e0b35558d84f6c6d3da797f552a9657fe0558ca40cdef"
+            },
+            {
+              "expression": "94",
+              "sourceSpanSha256": "e3d6c4d4599e00882384ca981ee287ed961fa5f3828e2adb5e9ea890ab0d0525"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 42
+          },
+          "outputRange": [
+            0,
+            1920
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1920",
+              "sourceSpanSha256": "6b5f40c09215713a1fa83ea2de2adcae17e605b8958a2d7379e15b561687ee8f"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            24
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "24",
+              "sourceSpanSha256": "c2356069e9d1e79ca924378153cfbbfb4d4416b1f99d41a2940bfdb66c5319db"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 51
+          },
+          "outputRange": [
+            0,
+            560
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "560",
+              "sourceSpanSha256": "6bcaea9882504292b2f6ea37a84b215463e71ab73b824ee90ecdc10c8dde71ed"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            24,
+            34
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "24",
+              "sourceSpanSha256": "c2356069e9d1e79ca924378153cfbbfb4d4416b1f99d41a2940bfdb66c5319db"
+            },
+            {
+              "expression": "34",
+              "sourceSpanSha256": "86e50149658661312a9e0b35558d84f6c6d3da797f552a9657fe0558ca40cdef"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 57
+          },
+          "outputRange": [
+            560,
+            1100
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "560",
+              "sourceSpanSha256": "6bcaea9882504292b2f6ea37a84b215463e71ab73b824ee90ecdc10c8dde71ed"
+            },
+            {
+              "expression": "1100",
+              "sourceSpanSha256": "ab9828ca390581b72629069049793ba3c99bb8e5e9e7b97a55c71957e04df9a3"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            94,
+            112
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "94",
+              "sourceSpanSha256": "e3d6c4d4599e00882384ca981ee287ed961fa5f3828e2adb5e9ea890ab0d0525"
+            },
+            {
+              "expression": "112",
+              "sourceSpanSha256": "b1556dea32e9d0cdbfed038fd7787275775ea40939c146a64e205bcb349ad02f"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 63
+          },
+          "outputRange": [
+            3020,
+            3980
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "3020",
+              "sourceSpanSha256": "ecd6512bdf3b727d065dec7da7b0523023594a474c7fb63bf0efce1e8d080da6"
+            },
+            {
+              "expression": "TOTAL",
+              "sourceSpanSha256": "ab2882c86465b1daf5745ec9617b8093dcedf720cddc978f715fafa6f0d91bc9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "contentOpacity",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            112,
+            124
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "112",
+              "sourceSpanSha256": "b1556dea32e9d0cdbfed038fd7787275775ea40939c146a64e205bcb349ad02f"
+            },
+            {
+              "expression": "124",
+              "sourceSpanSha256": "6affdae3b3c1aa6aa7689e9b6a7b3225a636aa1ac0025f490cca1285ceaf1487"
+            }
+          ],
+          "location": {
+            "column": 26,
+            "line": 71
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "tipOpacity",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            112,
+            118
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "112",
+              "sourceSpanSha256": "b1556dea32e9d0cdbfed038fd7787275775ea40939c146a64e205bcb349ad02f"
+            },
+            {
+              "expression": "118",
+              "sourceSpanSha256": "85daaf6f7055cd5736287faed9603d712920092c4f8fd0097ec3b650bf27530e"
+            }
+          ],
+          "location": {
+            "column": 22,
+            "line": 78
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 87
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${-cam}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/line-carry-transition/LineCarryTransition.tsx#2785"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 121
+          },
+          "motionProperties": [
+            {
+              "expression": "contentOpacity",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/line-carry-transition/LineCarryTransition.tsx#4124"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 145
+          },
+          "motionProperties": [
+            {
+              "expression": "contentOpacity",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/line-carry-transition/LineCarryTransition.tsx#5169"
+        },
+        {
+          "jsxTag": "circle",
+          "location": {
+            "column": 26,
+            "line": 117
+          },
+          "motionProperties": [
+            {
+              "expression": "tipOpacity",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/line-carry-transition/LineCarryTransition.tsx#3980"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/transition/line-carry-transition/LineCarryTransition.tsx",
+        "sha256": "e3cf0eafab68e3fced8705adedadcd685033af84595d3c738e92af782687ac95"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "line-carry-transition",
+  "extractionHash": "8d4a82d626d147cd5ce719abb853ff95a34b34fa4e642017e1c6cb34483ec691"
+}

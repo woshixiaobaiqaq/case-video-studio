@@ -1,0 +1,189 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "kind": "shotcraft-locked-motion-grammar",
+  "layers": [
+    {
+      "contentRef": {
+        "chromeKind": null,
+        "kind": "FIELD_NAME",
+        "ref": "APPROVED_TEXT"
+      },
+      "geometryRef": "APPROVED_TEXT_BOX",
+      "layerId": "approved-text",
+      "parentLayerId": null,
+      "staggerFrames": 2,
+      "temporalBlur": null,
+      "tracks": [
+        {
+          "driver": {
+            "damping": null,
+            "kind": "KEYFRAMES",
+            "mass": null,
+            "stiffness": null
+          },
+          "keyframes": [
+            {
+              "easing": "linear",
+              "frame": 0,
+              "value": 1
+            },
+            {
+              "easing": "linear",
+              "frame": 144,
+              "value": 1
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "visual": {
+        "fit": "contain",
+        "fontSize": null,
+        "fontToken": "MEMEX_MONO",
+        "fontWeight": null,
+        "lineHeight": null,
+        "overflow": "hidden",
+        "paletteToken": "MEMEX_INK",
+        "textAlign": "center",
+        "textMaskAssetRole": null,
+        "transformOriginUnit": "PERCENT",
+        "transformOriginX": 50,
+        "transformOriginY": 50
+      }
+    }
+  ],
+  "source": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx",
+    "sha256": "e589839ebf66e85c8710ddaf16f7eca4b8d994d16851345038f6cadcf6456f72"
+  },
+  "sourceDurationFrames": 144,
+  "sourceFps": 30,
+  "styleId": "terminal-typewriter",
+  "textCapacity": {
+    "geometryRef": "APPROVED_TEXT_BOX",
+    "maxGraphemes": 32,
+    "maxLines": 1,
+    "maxWords": 8,
+    "metrics": {
+      "fontSizeField": "fontSize",
+      "fontWeightField": "fontWeight",
+      "graphemeCountField": "graphemeCount",
+      "lineCountField": "lineCount",
+      "lineHeightField": "lineHeight",
+      "measuredHeightField": "measuredHeight",
+      "measuredWidthField": "measuredWidth"
+    },
+    "minGraphemes": 1
+  },
+  "typographyProgram": {
+    "alternateContentField": null,
+    "contentField": "APPROVED_TEXT",
+    "kind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+    "parameters": [
+      {
+        "name": "cursorPeriodFrames",
+        "value": 12
+      },
+      {
+        "name": "entryStartFrame",
+        "value": 10
+      },
+      {
+        "name": "motionPeakFrame",
+        "value": 58
+      },
+      {
+        "name": "proofFontSize",
+        "value": 70
+      },
+      {
+        "name": "pushBlurPx",
+        "value": 10
+      },
+      {
+        "name": "pushEndFrame",
+        "value": 64
+      },
+      {
+        "name": "pushScale",
+        "value": 3.2
+      },
+      {
+        "name": "pushStartFrame",
+        "value": 58
+      },
+      {
+        "name": "readableHoldFrame",
+        "value": 68
+      },
+      {
+        "name": "settleEndFrame",
+        "value": 68
+      },
+      {
+        "name": "settleFrame",
+        "value": 68
+      },
+      {
+        "name": "staggerFrames",
+        "value": 2
+      },
+      {
+        "name": "typeFramesPerGrapheme",
+        "value": 2
+      }
+    ],
+    "programId": "terminal-typewriter",
+    "sourceExpressionRefs": [
+      {
+        "sha256": "e589839ebf66e85c8710ddaf16f7eca4b8d994d16851345038f6cadcf6456f72",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx"
+      },
+      {
+        "sha256": "6f73f999b938e23baa4a6a01d853d9be025045733e665e488c40a40cd9c24608",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#2314:2337"
+      },
+      {
+        "sha256": "f8feaa77ac3a1969840e8f7439650f2bc8cb1fab0658327fb9864f321aae989f",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#3618:4264"
+      },
+      {
+        "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#range:0"
+      },
+      {
+        "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#range:1"
+      },
+      {
+        "sha256": "89e0e9d0a617da9caa29fe12a267c23041bc2b92ffb0ca592ce4dfa4ca32b5da",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#range:1.06"
+      },
+      {
+        "sha256": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#range:10"
+      },
+      {
+        "sha256": "3135d2d71bff77be4838a7102bbac5b87af7fd0b9aef3d416f963a5afbb19061",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#range:3.2"
+      },
+      {
+        "sha256": "4e73e4cd543dcad900e25a7704ac72744e8c3e2f0cf3f104eefa6daf7738106f",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#range:T.enter"
+      },
+      {
+        "sha256": "11923be94d1883931f649b3b731b6ea0b3f6422f2425f6a4f4d5584a99eee7ea",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#range:T.pushEnd"
+      },
+      {
+        "sha256": "2f1a9c1d8202445a62ecd5fe4b15fe09ca51b594b05dca7e5de9750457cd1a71",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#range:T.pushEnd - 2"
+      },
+      {
+        "sha256": "12fe313145a7ab72564fc884f29adc7cacc9169155f8a51159c72ea81324eac4",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#range:T.settleEnd"
+      }
+    ]
+  },
+  "grammarHash": "6a07fb33279682f0ecb7a90a021fa78a3424383d394d679f8fa062fd94445219"
+}

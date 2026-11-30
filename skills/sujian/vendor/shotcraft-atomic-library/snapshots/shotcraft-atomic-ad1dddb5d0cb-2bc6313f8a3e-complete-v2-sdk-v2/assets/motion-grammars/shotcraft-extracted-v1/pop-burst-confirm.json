@@ -1,0 +1,549 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/pop-burst-confirm.mp4",
+      "sha256": "5a664b74f90d2d24efbbebcb6c768826ebfb4915966e769a41e51bc4896410d1"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/effects/icon-performance-moves.md",
+      "sha256": "e643217134fe454c5049a4bf02ece3a2c0d066a4bf7f2c92e3d2c17daed351fe"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/PopBurstConfirm.tsx",
+        "sha256": "cca22774f4d75754795f96e0060f727a8b062c3005b7bab5cf45fce86f02b80f"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4,
+    "fps": 30,
+    "frameCount": 120
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "f <= 20",
+          "location": {
+            "column": 9,
+            "line": 21
+          }
+        },
+        {
+          "expression": "f <= 23",
+          "location": {
+            "column": 9,
+            "line": 22
+          }
+        },
+        {
+          "expression": "f <= POP",
+          "location": {
+            "column": 9,
+            "line": 24
+          }
+        },
+        {
+          "expression": "f <= 33",
+          "location": {
+            "column": 9,
+            "line": 25
+          }
+        },
+        {
+          "expression": "rt > 0 && rt < 1",
+          "location": {
+            "column": 8,
+            "line": 70
+          }
+        },
+        {
+          "expression": "rt > 0",
+          "location": {
+            "column": 8,
+            "line": 70
+          }
+        },
+        {
+          "expression": "pt > 0 && pt < 1",
+          "location": {
+            "column": 8,
+            "line": 81
+          }
+        },
+        {
+          "expression": "pt > 0",
+          "location": {
+            "column": 8,
+            "line": 81
+          }
+        },
+        {
+          "expression": "checkT > 0",
+          "location": {
+            "column": 10,
+            "line": 121
+          }
+        },
+        {
+          "expression": "tagT > 0",
+          "location": {
+            "column": 8,
+            "line": 137
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "0d114c313fde0ecd6a6664b68af7bf0c3ff00bdf8bcdc4fc419520f30d4980e7",
+          "location": {
+            "column": 8,
+            "line": 70
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/PopBurstConfirm.tsx#2171:2471"
+        },
+        {
+          "expressionSha256": "b2d256b7ad028a1f21a0f1d21606bd735353114b98f6cd77d2050752d6a3b48a",
+          "location": {
+            "column": 8,
+            "line": 81
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/PopBurstConfirm.tsx#2522:3381"
+        },
+        {
+          "expressionSha256": "637f33356577b692a7402c945b2a2d570b8ef0f9e10196179b6f9471dc84cbc7",
+          "location": {
+            "column": 12,
+            "line": 87
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/PopBurstConfirm.tsx#2699:3357"
+        },
+        {
+          "expressionSha256": "554257e3b7f5c08e9fea660c2a02ebec266dc78306de409f7e85a56493166444",
+          "location": {
+            "column": 10,
+            "line": 121
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/PopBurstConfirm.tsx#3806:4156"
+        },
+        {
+          "expressionSha256": "4c41dd7d1cb2b189ad10edec759580267d86e923548cbc3282e71bc91f386ff5",
+          "location": {
+            "column": 8,
+            "line": 137
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/PopBurstConfirm.tsx#4206:4805"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 17
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.in(Easing.quad)",
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "f",
+          "inputRange": [
+            20,
+            23
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "20",
+              "sourceSpanSha256": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b"
+            },
+            {
+              "expression": "23",
+              "sourceSpanSha256": "535fa30d7e25dd8a49f1536779734ec8286108d115da5045d77f3b4185d8f790"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 23
+          },
+          "outputRange": [
+            1,
+            0.6
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.6",
+              "sourceSpanSha256": "b4af4e0d40391d3a00179d935c63b7e15ba8cd3dfa29f218dedc270bd3eb3e79"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "f",
+          "inputRange": [
+            27,
+            33
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "POP",
+              "sourceSpanSha256": "52e740adf6668a800c33fb039a4bfc6cb540a57e08b64f94601a9ad8eb8a72d3"
+            },
+            {
+              "expression": "33",
+              "sourceSpanSha256": "c6f3ac57944a531490cd39902d0f777715fd005efac9a30622d5f5205e7f6894"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 26
+          },
+          "outputRange": [
+            0.6,
+            1.35
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.6",
+              "sourceSpanSha256": "b4af4e0d40391d3a00179d935c63b7e15ba8cd3dfa29f218dedc270bd3eb3e79"
+            },
+            {
+              "expression": "1.35",
+              "sourceSpanSha256": "98737cf8964673a0a3049f9494464c72759fd03af06bbdb81130e8ef9a927405"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.back(2))",
+          "extrapolateLeft": null,
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            33,
+            44
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "33",
+              "sourceSpanSha256": "c6f3ac57944a531490cd39902d0f777715fd005efac9a30622d5f5205e7f6894"
+            },
+            {
+              "expression": "44",
+              "sourceSpanSha256": "71ee45a3c0db9a9865f7313dd3372cf60dca6479d46261f3542eb9346e4a04d6"
+            }
+          ],
+          "location": {
+            "column": 12,
+            "line": 27
+          },
+          "outputRange": [
+            1.35,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1.35",
+              "sourceSpanSha256": "98737cf8964673a0a3049f9494464c72759fd03af06bbdb81130e8ef9a927405"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "checkT",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            27,
+            35
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "POP",
+              "sourceSpanSha256": "52e740adf6668a800c33fb039a4bfc6cb540a57e08b64f94601a9ad8eb8a72d3"
+            },
+            {
+              "expression": "POP + 8",
+              "sourceSpanSha256": "df026854ef18876739e5c85c6de46cdece2e1d06c73b872bd59feb7561bbfbef"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 34
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "pt",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            27,
+            41
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "POP",
+              "sourceSpanSha256": "52e740adf6668a800c33fb039a4bfc6cb540a57e08b64f94601a9ad8eb8a72d3"
+            },
+            {
+              "expression": "POP + 14",
+              "sourceSpanSha256": "31dcc7da170b3a7cb87b9bcaa3df86fb147d445a3af2089f1b6a0a86f049a478"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 41
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "rt",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            27,
+            47
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "POP",
+              "sourceSpanSha256": "52e740adf6668a800c33fb039a4bfc6cb540a57e08b64f94601a9ad8eb8a72d3"
+            },
+            {
+              "expression": "POP + 20",
+              "sourceSpanSha256": "c625b6a499d38853bf8d1aec7cb4246e46903c5b37fe64fa01d841e87a6b7c0c"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 49
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "tagT",
+          "easingExpression": "Easing.out(Easing.back(2.6))",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            40,
+            50
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "40",
+              "sourceSpanSha256": "d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103"
+            },
+            {
+              "expression": "50",
+              "sourceSpanSha256": "1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 58
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "svg",
+          "location": {
+            "column": 7,
+            "line": 108
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${scale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/PopBurstConfirm.tsx#3433"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 138
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${tagT})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/PopBurstConfirm.tsx#4228"
+        },
+        {
+          "jsxTag": "circle",
+          "location": {
+            "column": 11,
+            "line": 76
+          },
+          "motionProperties": [
+            {
+              "expression": "ringR",
+              "property": "attribute:r"
+            },
+            {
+              "expression": "ringW",
+              "property": "attribute:strokeWidth"
+            },
+            {
+              "expression": "ringO",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/PopBurstConfirm.tsx#2347"
+        },
+        {
+          "jsxTag": "line",
+          "location": {
+            "column": 15,
+            "line": 94
+          },
+          "motionProperties": [
+            {
+              "expression": "x1",
+              "property": "attribute:x1"
+            },
+            {
+              "expression": "y1",
+              "property": "attribute:y1"
+            },
+            {
+              "expression": "x2",
+              "property": "attribute:x2"
+            },
+            {
+              "expression": "y2",
+              "property": "attribute:y2"
+            },
+            {
+              "expression": "1 - pt",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/PopBurstConfirm.tsx#3080"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 11,
+            "line": 122
+          },
+          "motionProperties": [
+            {
+              "expression": "1 - checkT",
+              "property": "attribute:strokeDashoffset"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/PopBurstConfirm.tsx#3832"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/PopBurstConfirm.tsx",
+        "sha256": "cca22774f4d75754795f96e0060f727a8b062c3005b7bab5cf45fce86f02b80f"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "pop-burst-confirm",
+  "extractionHash": "62865d83bb8eec9bb01103c37cc18417af7664623bc87df2b6a0e8fe9884e4c8"
+}

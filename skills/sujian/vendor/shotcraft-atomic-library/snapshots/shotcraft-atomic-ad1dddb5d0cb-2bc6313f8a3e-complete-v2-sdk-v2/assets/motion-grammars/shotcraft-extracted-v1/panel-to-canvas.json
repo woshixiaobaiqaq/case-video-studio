@@ -1,0 +1,616 @@
+{
+  "adapterFamilyId": "ELEMENT_MATERIALIZATION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/panel-to-canvas.mp4",
+      "sha256": "c689debab30ad7c12edc2342e5eda43e327332ba69e0238e30762afcc7bf2ccb"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/interaction/canvas-materialize-moves.md",
+      "sha256": "8f62da7fc1ffcfa904f35c42ca68464632e62cd0178878868cf53926d3346045"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+        "sha256": "1db5d71355732e59394aaade156e7c9c588bdc1fa7f901b1bdcdaf641f52b595"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.333333,
+    "fps": 30,
+    "frameCount": 130
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "btnPress > 0",
+          "location": {
+            "column": 25,
+            "line": 80
+          }
+        },
+        {
+          "expression": "flown",
+          "location": {
+            "column": 17,
+            "line": 118
+          }
+        },
+        {
+          "expression": "flown",
+          "location": {
+            "column": 21,
+            "line": 119
+          }
+        },
+        {
+          "expression": "flown",
+          "location": {
+            "column": 18,
+            "line": 125
+          }
+        },
+        {
+          "expression": "!flown",
+          "location": {
+            "column": 8,
+            "line": 128
+          }
+        },
+        {
+          "expression": "checked",
+          "location": {
+            "column": 36,
+            "line": 136
+          }
+        },
+        {
+          "expression": "checked",
+          "location": {
+            "column": 27,
+            "line": 137
+          }
+        },
+        {
+          "expression": "checked",
+          "location": {
+            "column": 26,
+            "line": 139
+          }
+        },
+        {
+          "expression": "checked",
+          "location": {
+            "column": 14,
+            "line": 145
+          }
+        },
+        {
+          "expression": "frame < flyF",
+          "location": {
+            "column": 7,
+            "line": 162
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "541c8b26e9bf4aa5e5e766eeae131484e8873df28e8c4ba7160f5a8ed86f90fd",
+          "location": {
+            "column": 10,
+            "line": 68
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx#2104:2199"
+        },
+        {
+          "expressionSha256": "8036b6ae31bc3bb945c591b01fae68c75156064397e58ed8a7f8f299a6d36e94",
+          "location": {
+            "column": 8,
+            "line": 94
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx#2905:2999"
+        },
+        {
+          "expressionSha256": "ba91ee08c89a40cd281e2182177469d0a5accc22a039bb5a08eabdc922d9eb40",
+          "location": {
+            "column": 8,
+            "line": 128
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx#3871:4923"
+        },
+        {
+          "expressionSha256": "226c7942c15ed870b131e824f1b9453c11efac9aa71a3e0c0089f6524c40c949",
+          "location": {
+            "column": 14,
+            "line": 145
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx#4423:4676"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 28
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "btnPress",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            46,
+            49,
+            55
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "BUTTON_FRAME",
+              "sourceSpanSha256": "37b3fabe74f0b6ae5ef0fbf3f14fc648cceaa43e80171ee3ce06aeb092b75434"
+            },
+            {
+              "expression": "BUTTON_FRAME + 3",
+              "sourceSpanSha256": "9c8c4c562cffc6420255bd38c30f1605a372e290b402cc9fb6ed14af0cad9bba"
+            },
+            {
+              "expression": "BUTTON_FRAME + 9",
+              "sourceSpanSha256": "377aa3b55623a79adc8c34b6f9a0a21351f3ab242b66030d4ce07611f0ffba92"
+            }
+          ],
+          "location": {
+            "column": 20,
+            "line": 31
+          },
+          "outputRange": [
+            0,
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "shadow",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "u",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 184
+          },
+          "outputRange": [
+            0.08,
+            0.16
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.08",
+              "sourceSpanSha256": "36819111cffb9e1e90eb1fb7c0c29b56a1bc148d41478af66a3de0e5486bb688"
+            },
+            {
+              "expression": "0.16",
+              "sourceSpanSha256": "9e08a62f297ef6828f0285e2c71caa63185cb5c2aa87b306f2d195f61e65f2ed"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "x",
+          "easingExpression": "Easing.inOut(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            8,
+            42
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "8",
+              "sourceSpanSha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+            },
+            {
+              "expression": "BUTTON_FRAME - 4",
+              "sourceSpanSha256": "3032bb31be85f1f416ea527c56dd3902cb4050d727058309a98153b50c5e8752"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 230
+          },
+          "outputRange": [
+            900,
+            1520
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "900",
+              "sourceSpanSha256": "bdc5d8a48c23897906b09a9a3680bd2e9c8b3121edbda36f949800f0959c8d55"
+            },
+            {
+              "expression": "bx",
+              "sourceSpanSha256": "3ff1726cd4437f1f30e268f95c9e56d7d77ddbaa40ef94d7fb376882e9c32ada"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "y",
+          "easingExpression": "Easing.inOut(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            8,
+            42
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "8",
+              "sourceSpanSha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+            },
+            {
+              "expression": "BUTTON_FRAME - 4",
+              "sourceSpanSha256": "3032bb31be85f1f416ea527c56dd3902cb4050d727058309a98153b50c5e8752"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 235
+          },
+          "outputRange": [
+            560,
+            930
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "560",
+              "sourceSpanSha256": "6bcaea9882504292b2f6ea37a84b215463e71ab73b824ee90ecdc10c8dde71ed"
+            },
+            {
+              "expression": "by",
+              "sourceSpanSha256": "a7e2d26e8d15814dd9c6a1bdc90585c8d0a3170dfffeb21fc42986683113041b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "press",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            46,
+            49,
+            54
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "BUTTON_FRAME",
+              "sourceSpanSha256": "37b3fabe74f0b6ae5ef0fbf3f14fc648cceaa43e80171ee3ce06aeb092b75434"
+            },
+            {
+              "expression": "BUTTON_FRAME + 3",
+              "sourceSpanSha256": "9c8c4c562cffc6420255bd38c30f1605a372e290b402cc9fb6ed14af0cad9bba"
+            },
+            {
+              "expression": "BUTTON_FRAME + 8",
+              "sourceSpanSha256": "a53e97d7abbd8f0efe8331517f2744aa0a0e8e98bac6d9b20fcc4ff48533ace7"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 240
+          },
+          "outputRange": [
+            1,
+            0.78,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.78",
+              "sourceSpanSha256": "5ee92f21d3c61bf71992119e116c4770aafb5a14f78c0516037dd41f8f6746f8"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 72
+          },
+          "motionProperties": [
+            {
+              "expression": "btnPress > 0 ? G.ink : G.side",
+              "property": "background"
+            },
+            {
+              "expression": "`scale(${1 - btnPress * 0.06})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx#2232"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 5,
+            "line": 113
+          },
+          "motionProperties": [
+            {
+              "expression": "flown ? `2px dashed ${G.line}` : `2px solid ${G.border}`",
+              "property": "border"
+            },
+            {
+              "expression": "flown ? 'transparent' : G.card",
+              "property": "background"
+            },
+            {
+              "expression": "flown ? 0.7 : 1",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx#3457"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 131
+          },
+          "motionProperties": [
+            {
+              "expression": "`3px solid ${checked ? G.ink : G.bar}`",
+              "property": "border"
+            },
+            {
+              "expression": "checked ? G.ink : 'transparent'",
+              "property": "background"
+            },
+            {
+              "expression": "checked ? `scale(${0.8 + 0.2 * checkPop})` : 'scale(1)'",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx#3926"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 5,
+            "line": 190
+          },
+          "motionProperties": [
+            {
+              "expression": "x",
+              "property": "left"
+            },
+            {
+              "expression": "y",
+              "property": "top"
+            },
+            {
+              "expression": "w",
+              "property": "width"
+            },
+            {
+              "expression": "h",
+              "property": "height"
+            },
+            {
+              "expression": "radius",
+              "property": "borderRadius"
+            },
+            {
+              "expression": "`0 ${10 + 14 * u}px ${24 + 20 * u}px rgba(0,0,0,${shadow})`",
+              "property": "boxShadow"
+            },
+            {
+              "expression": "`rotate(${rot}deg)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx#6011"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 208
+          },
+          "motionProperties": [
+            {
+              "expression": "rowOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx#6478"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 213
+          },
+          "motionProperties": [
+            {
+              "expression": "cardOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx#6833"
+        },
+        {
+          "jsxTag": "svg",
+          "location": {
+            "column": 5,
+            "line": 245
+          },
+          "motionProperties": [
+            {
+              "expression": "x",
+              "property": "left"
+            },
+            {
+              "expression": "y",
+              "property": "top"
+            },
+            {
+              "expression": "`scale(${press})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx#8274"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 69
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx#2137"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 95
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx#2936"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 99
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx#3025"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+        "sha256": "1db5d71355732e59394aaade156e7c9c588bdc1fa7f901b1bdcdaf641f52b595"
+      },
+      "springTracks": [
+        {
+          "binding": "checkPop",
+          "config": {
+            "damping": 10,
+            "mass": 1,
+            "stiffness": 260
+          },
+          "durationInFrames": null,
+          "fpsExpression": "fps",
+          "frameExpression": "frame - checkF",
+          "implicitDefaults": [
+            "mass"
+          ],
+          "location": {
+            "column": 20,
+            "line": 109
+          }
+        },
+        {
+          "binding": "t",
+          "config": {
+            "damping": 16,
+            "mass": 1,
+            "stiffness": 60
+          },
+          "durationInFrames": 34,
+          "fpsExpression": "fps",
+          "frameExpression": "frame - flyF",
+          "implicitDefaults": [
+            "mass"
+          ],
+          "location": {
+            "column": 13,
+            "line": 164
+          }
+        }
+      ]
+    }
+  ],
+  "styleId": "panel-to-canvas",
+  "extractionHash": "ab55bc1f2b47757e34e592540097c3e10aeeb597f0cdb6ac9c7f07680d6a7442"
+}

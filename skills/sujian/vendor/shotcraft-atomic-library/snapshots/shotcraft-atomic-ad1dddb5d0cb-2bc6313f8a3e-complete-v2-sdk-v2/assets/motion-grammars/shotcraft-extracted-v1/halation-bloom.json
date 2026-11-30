@@ -1,0 +1,370 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/halation-bloom.mp4",
+      "sha256": "5547a29e0e8e17d252b68c69b6aa6ce4158434f19ad49cc190fdc877a0bed1fb"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/effects/light-play-moves.md",
+      "sha256": "e45f10c67bca8d9bf20af879f60328182ba71a67fa0f90c082f8c8feedb42328"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/HalationBloom.tsx",
+        "sha256": "515567c881a3b18c8ae92d001b0b656b506f3bbadea32d75a82a476c6ea47096"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.833333,
+    "fps": 30,
+    "frameCount": 145
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame < IMPACT",
+          "location": {
+            "column": 21,
+            "line": 52
+          }
+        },
+        {
+          "expression": "frame < FALL_END",
+          "location": {
+            "column": 24,
+            "line": 76
+          }
+        },
+        {
+          "expression": "frame >= IMPACT",
+          "location": {
+            "column": 8,
+            "line": 106
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "e84ab3e60ac303ef36a16f8f1b845a3edb33f93fa32693cac7483cc5f7e5f478",
+          "location": {
+            "column": 8,
+            "line": 106
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/HalationBloom.tsx#3014:3439"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 39
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "zoomIn",
+          "easingExpression": "Easing.in(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            8,
+            15
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "ZOOM_START",
+              "sourceSpanSha256": "592cc51c6c826ba8bcce56110a33354f47ed9a16ea969a40504cdc5f7b8599a0"
+            },
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 42
+          },
+          "outputRange": [
+            2.4,
+            0.94
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "2.4",
+              "sourceSpanSha256": "0814305f8cfb2f14744b7c7ce9da6768802df7bdd801d62be3e0d7caa0d84c81"
+            },
+            {
+              "expression": "0.94",
+              "sourceSpanSha256": "119e73caef7730ccc4c080b14f716ece0b91fddf01b5b6bac2a57f54d3465157"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "rebound",
+          "easingExpression": "Easing.out(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            15,
+            17
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            },
+            {
+              "expression": "REBOUND_END",
+              "sourceSpanSha256": "3daa710f95cd749e0d36d4240bddcfb5d5b224e808d77d04dba5c3cf4d732e53"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 47
+          },
+          "outputRange": [
+            0.94,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.94",
+              "sourceSpanSha256": "119e73caef7730ccc4c080b14f716ece0b91fddf01b5b6bac2a57f54d3465157"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "textOpacity",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            8,
+            11
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "ZOOM_START",
+              "sourceSpanSha256": "592cc51c6c826ba8bcce56110a33354f47ed9a16ea969a40504cdc5f7b8599a0"
+            },
+            {
+              "expression": "ZOOM_START + 3",
+              "sourceSpanSha256": "0d5f01b66662a800c1ab9207e874faba06c6c25e28a77b49d85ba753fc6179bd"
+            }
+          ],
+          "location": {
+            "column": 23,
+            "line": 53
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "bloomScale",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            15,
+            21
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            },
+            {
+              "expression": "POP_END",
+              "sourceSpanSha256": "29989aff0b965cb48bd4ac284ef2e54d239900baa6444f65c6030224176b01d7"
+            }
+          ],
+          "location": {
+            "column": 22,
+            "line": 60
+          },
+          "outputRange": [
+            1,
+            1.3
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.3",
+              "sourceSpanSha256": "9c193c604ad7de942961af97b39ff541f2e611fdf0b93a3044e16dfbd808f41b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "bloomFall",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            21,
+            41
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "POP_END",
+              "sourceSpanSha256": "29989aff0b965cb48bd4ac284ef2e54d239900baa6444f65c6030224176b01d7"
+            },
+            {
+              "expression": "FALL_END",
+              "sourceSpanSha256": "5ead1488b32045506d6952f4d06964bf8f0ce10530892d57e7420be7bf130fa1"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 66
+          },
+          "outputRange": [
+            1,
+            0.35
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.35",
+              "sourceSpanSha256": "a976726b1d1bda3e1f271287f3aa7229ca3204ff8bf9cb2b581c610b9c811bef"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "bloomSettle",
+          "easingExpression": "Easing.out(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            41,
+            56
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "FALL_END",
+              "sourceSpanSha256": "5ead1488b32045506d6952f4d06964bf8f0ce10530892d57e7420be7bf130fa1"
+            },
+            {
+              "expression": "SETTLE_END",
+              "sourceSpanSha256": "6af02641ff1d563cc04c4790b22b2c73e8ee8ad698bd8fb80ce87453151491af"
+            }
+          ],
+          "location": {
+            "column": 23,
+            "line": 71
+          },
+          "outputRange": [
+            0.35,
+            0.22
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.35",
+              "sourceSpanSha256": "a976726b1d1bda3e1f271287f3aa7229ca3204ff8bf9cb2b581c610b9c811bef"
+            },
+            {
+              "expression": "0.22",
+              "sourceSpanSha256": "dc08a4e8bbdd4019572c30507de074a79e24846715cd9028fb82bda6f3f8f9d7"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 107
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${bloomScale})`",
+              "property": "transform"
+            },
+            {
+              "expression": "bloomOpacity",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/HalationBloom.tsx#3043"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 124
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${textScale})`",
+              "property": "transform"
+            },
+            {
+              "expression": "textOpacity",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/HalationBloom.tsx#3481"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/HalationBloom.tsx",
+        "sha256": "515567c881a3b18c8ae92d001b0b656b506f3bbadea32d75a82a476c6ea47096"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "halation-bloom",
+  "extractionHash": "72337370203567b094bf999fd952b9fe782063c2a81c1a0dcbb1d652143f5db2"
+}

@@ -1,0 +1,173 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "kind": "shotcraft-locked-motion-grammar",
+  "layers": [
+    {
+      "contentRef": {
+        "chromeKind": null,
+        "kind": "FIELD_NAME",
+        "ref": "APPROVED_TEXT"
+      },
+      "geometryRef": "APPROVED_TEXT_BOX",
+      "layerId": "approved-text",
+      "parentLayerId": null,
+      "staggerFrames": 0,
+      "temporalBlur": null,
+      "tracks": [
+        {
+          "driver": {
+            "damping": null,
+            "kind": "KEYFRAMES",
+            "mass": null,
+            "stiffness": null
+          },
+          "keyframes": [
+            {
+              "easing": "linear",
+              "frame": 0,
+              "value": 1
+            },
+            {
+              "easing": "linear",
+              "frame": 129,
+              "value": 1
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "visual": {
+        "fit": "contain",
+        "fontSize": null,
+        "fontToken": "MEMEX_SANS",
+        "fontWeight": null,
+        "lineHeight": null,
+        "overflow": "hidden",
+        "paletteToken": "MEMEX_INK",
+        "textAlign": "center",
+        "textMaskAssetRole": null,
+        "transformOriginUnit": "PERCENT",
+        "transformOriginX": 50,
+        "transformOriginY": 50
+      }
+    }
+  ],
+  "source": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx",
+    "sha256": "86880648f010b1b39a0500152d3ac0bfb10622f17c0dbf6dd243af64dbe11732"
+  },
+  "sourceDurationFrames": 129,
+  "sourceFps": 30,
+  "styleId": "tracking-expand",
+  "textCapacity": {
+    "geometryRef": "APPROVED_TEXT_BOX",
+    "maxGraphemes": 16,
+    "maxLines": 1,
+    "maxWords": 3,
+    "metrics": {
+      "fontSizeField": "fontSize",
+      "fontWeightField": "fontWeight",
+      "graphemeCountField": "graphemeCount",
+      "lineCountField": "lineCount",
+      "lineHeightField": "lineHeight",
+      "measuredHeightField": "measuredHeight",
+      "measuredWidthField": "measuredWidth"
+    },
+    "minGraphemes": 1
+  },
+  "typographyProgram": {
+    "alternateContentField": null,
+    "contentField": "APPROVED_TEXT",
+    "kind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+    "parameters": [
+      {
+        "name": "endTrackingEm",
+        "value": 0.14
+      },
+      {
+        "name": "entryStartFrame",
+        "value": 0
+      },
+      {
+        "name": "expandFrames",
+        "value": 50
+      },
+      {
+        "name": "motionPeakFrame",
+        "value": 35
+      },
+      {
+        "name": "proofFontSize",
+        "value": 136
+      },
+      {
+        "name": "readableHoldFrame",
+        "value": 58
+      },
+      {
+        "name": "settleFrame",
+        "value": 58
+      },
+      {
+        "name": "staggerFrames",
+        "value": 0
+      },
+      {
+        "name": "startBlurPx",
+        "value": 10
+      },
+      {
+        "name": "startOpacity",
+        "value": 0.6
+      },
+      {
+        "name": "startScaleX",
+        "value": 0.92
+      },
+      {
+        "name": "startTrackingEm",
+        "value": -0.42
+      }
+    ],
+    "programId": "tracking-expand",
+    "sourceExpressionRefs": [
+      {
+        "sha256": "86880648f010b1b39a0500152d3ac0bfb10622f17c0dbf6dd243af64dbe11732",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx"
+      },
+      {
+        "sha256": "f58cc8084c59c85cea0af7352f630d3888c0986db9b12df67dcad0c9c4df8023",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx#2492:2895"
+      },
+      {
+        "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx#range:0"
+      },
+      {
+        "sha256": "b4af4e0d40391d3a00179d935c63b7e15ba8cd3dfa29f218dedc270bd3eb3e79",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx#range:0.6"
+      },
+      {
+        "sha256": "0f06ac7db8e6851dd14cc47c4a331528b73aa262bb3e762571551095d8b0ad4e",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx#range:0.92"
+      },
+      {
+        "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx#range:1"
+      },
+      {
+        "sha256": "9f14025af0065b30e47e23ebb3b491d39ae8ed17d33739e5ff3827ffb3634953",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx#range:35"
+      },
+      {
+        "sha256": "1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx#range:50"
+      },
+      {
+        "sha256": "6208ef0f7750c111548cf90b6ea1d0d0a66f6bff40dbef07cb45ec436263c7d6",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx#range:58"
+      }
+    ]
+  },
+  "grammarHash": "166e8fb70b2bdb8b47bf22301b501a975ded7f3907594057f8d5f88273856be2"
+}

@@ -1,0 +1,279 @@
+{
+  "adapterFamilyId": "EDIT_RHYTHM_SEQUENCE",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/trailer-bumper.mp4",
+      "sha256": "2a08f5853d40882d16e02940c562443c752dc7cf31f6aaba9eea758e824b4759"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/rhythm/trailer-grammar-moves.md",
+      "sha256": "1a898754876bc6cb5b1fa818564634df7932abf5dddaf430d492dfc72d556cdf"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/TrailerBumper.tsx",
+        "sha256": "b91f352e150d02ee286e8ed1169496503d50fed911c34381fc84195757d9b31d"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame < BLACK",
+          "location": {
+            "column": 7,
+            "line": 28
+          }
+        },
+        {
+          "expression": "frame < CUT_2",
+          "location": {
+            "column": 9,
+            "line": 30
+          }
+        },
+        {
+          "expression": "frame < CUT_3",
+          "location": {
+            "column": 16,
+            "line": 37
+          }
+        },
+        {
+          "expression": "frame < TITLE",
+          "location": {
+            "column": 7,
+            "line": 61
+          }
+        }
+      ],
+      "dynamicContentBindings": [],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 25
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start",
+              "sourceSpanSha256": "cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa"
+            },
+            {
+              "expression": "start + 9",
+              "sourceSpanSha256": "bb8de77a1a14ee0633429aa97f48afb6d0347a308c549609b31f69842a176492"
+            }
+          ],
+          "location": {
+            "column": 3,
+            "line": 19
+          },
+          "outputRange": [
+            1,
+            1.04
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.04",
+              "sourceSpanSha256": "dd024733e8e4a8a7c7837a72855fd7a61db0a20ef0f706d3b6588a958f2fa735"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "opacity",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            33,
+            49
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "TITLE",
+              "sourceSpanSha256": "5d106b1ed4249f057bd208354edc50e8e9648964def4c892003eadfdc94cdf8b"
+            },
+            {
+              "expression": "TITLE + TITLE_IN",
+              "sourceSpanSha256": "c94eb650fcc8f17c392b5369535250a46527953749b55012f0c6c6ed2523869b"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 66
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "rise",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            33,
+            49
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "TITLE",
+              "sourceSpanSha256": "5d106b1ed4249f057bd208354edc50e8e9648964def4c892003eadfdc94cdf8b"
+            },
+            {
+              "expression": "TITLE + TITLE_IN",
+              "sourceSpanSha256": "c94eb650fcc8f17c392b5369535250a46527953749b55012f0c6c6ed2523869b"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 70
+          },
+          "outputRange": [
+            44,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "44",
+              "sourceSpanSha256": "71ee45a3c0db9a9865f7313dd3372cf60dca6479d46261f3542eb9346e4a04d6"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 14,
+            "line": 18
+          },
+          "name": "push",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/TrailerBumper.tsx#601:754",
+          "sourceSpanSha256": "f3fab3664be72fe2783c46e3ff9960fade090fe3966e41cee23a7442ec1d5e2e"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 33
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${push(frame, CUT_1)})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/TrailerBumper.tsx#991"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 40
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${push(frame, CUT_2)})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/TrailerBumper.tsx#1250"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 48
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${s})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/TrailerBumper.tsx#1556"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 87
+          },
+          "motionProperties": [
+            {
+              "expression": "interpolate(frame, [TITLE, TITLE + TITLE_IN], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', })",
+              "property": "opacity"
+            },
+            {
+              "expression": "`translateY(${rise}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/TrailerBumper.tsx#2607"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/TrailerBumper.tsx",
+        "sha256": "b91f352e150d02ee286e8ed1169496503d50fed911c34381fc84195757d9b31d"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "trailer-bumper",
+  "extractionHash": "8664c8eff19aa61eac27cf72d01cb56d1af34913f7d483e5cdb8412ccfef83fd"
+}

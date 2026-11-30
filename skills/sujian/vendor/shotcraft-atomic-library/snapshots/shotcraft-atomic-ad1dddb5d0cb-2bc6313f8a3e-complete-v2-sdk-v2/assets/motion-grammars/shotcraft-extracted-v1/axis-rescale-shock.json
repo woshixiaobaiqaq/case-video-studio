@@ -1,0 +1,721 @@
+{
+  "adapterFamilyId": "DATA_CHART_MOTION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/axis-rescale-shock.mp4",
+      "sha256": "ae667829cc194ad6c0fdbea82e08bacc9fcf0ed34323ef5c3255b8e1af6674aa"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/data/chart-live-moves.md",
+      "sha256": "a24e5d3711e75d00670d0cb7595f684cf02fd7ddebadafd2fc12974e273359b9"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+        "sha256": "13ad5232884e4ad2a3439c4949f7237136ef98d98de17efd7fd261852ebb7313"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5.333333,
+    "fps": 30,
+    "frameCount": 160
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "upto < N - 2 && upto > Math.floor(upto)",
+          "location": {
+            "column": 7,
+            "line": 76
+          }
+        },
+        {
+          "expression": "upto < N - 2",
+          "location": {
+            "column": 7,
+            "line": 76
+          }
+        },
+        {
+          "expression": "shockT > 0",
+          "location": {
+            "column": 7,
+            "line": 88
+          }
+        },
+        {
+          "expression": "frame >= SHOCK_END && frame < SHOCK_END + 8",
+          "location": {
+            "column": 5,
+            "line": 124
+          }
+        },
+        {
+          "expression": "frame >= SHOCK_END",
+          "location": {
+            "column": 5,
+            "line": 124
+          }
+        },
+        {
+          "expression": "shockOn && frame < RESCALE_END",
+          "location": {
+            "column": 30,
+            "line": 219
+          }
+        },
+        {
+          "expression": "shockOn",
+          "location": {
+            "column": 30,
+            "line": 219
+          }
+        },
+        {
+          "expression": "markS > 0",
+          "location": {
+            "column": 14,
+            "line": 225
+          }
+        },
+        {
+          "expression": "valS > 0",
+          "location": {
+            "column": 12,
+            "line": 234
+          }
+        },
+        {
+          "expression": "i === N - 1",
+          "location": {
+            "column": 24,
+            "line": 272
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "c2056f3adc0d1ea33d708030db2fdf645d12e94dd9767d1c3a21c043b0c6ca30",
+          "location": {
+            "column": 12,
+            "line": 160
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#5690:5871"
+        },
+        {
+          "expressionSha256": "db27f2b8cb38c26158fd5e5960437721cdfbd2d89d4b17fc16b8055d2abe5b33",
+          "location": {
+            "column": 12,
+            "line": 163
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#5884:6089"
+        },
+        {
+          "expressionSha256": "559bc5d97a2b89989a62e0e896e4481aa6f93cf198b35f5d7bdac89ed38a3d6e",
+          "location": {
+            "column": 12,
+            "line": 168
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#6145:7460"
+        },
+        {
+          "expressionSha256": "616a2fdb4248d8521308731923bf1efd750ea659f6a78b91f3960140e5178429",
+          "location": {
+            "column": 20,
+            "line": 200
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#7375:7387"
+        },
+        {
+          "expressionSha256": "aeb711ce32f8daa4a6f2cda165bf34d30eec4da0018c5018a14471f2d5bf9780",
+          "location": {
+            "column": 14,
+            "line": 214
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#8131:8460"
+        },
+        {
+          "expressionSha256": "119b8cf8bb132b9915f89297e90a5447a464b47663a4ea55267024edcaab0bcb",
+          "location": {
+            "column": 14,
+            "line": 225
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#8500:8762"
+        },
+        {
+          "expressionSha256": "a52f39fd3374ac5d5da1ebf0817c03665b70c57180d6dacc6feaa266957011b5",
+          "location": {
+            "column": 12,
+            "line": 234
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#8831:9569"
+        },
+        {
+          "expressionSha256": "96a3a110d1face7faba6422360fd5da292544c02c3f69665b801fd145e2eb697",
+          "location": {
+            "column": 12,
+            "line": 260
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#9608:10125"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 41
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "range",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            78,
+            90
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "BEAT",
+              "sourceSpanSha256": "4ed89036519dd8e3d6ae46802a62885a8a3679e946e2fb445acab85f58e31572"
+            },
+            {
+              "expression": "RESCALE_END",
+              "sourceSpanSha256": "67071eba0524694d32246136e62748a5e54897b966a2ee450b1f10906cd41346"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 44
+          },
+          "outputRange": [
+            100,
+            400
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "100",
+              "sourceSpanSha256": "ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306"
+            },
+            {
+              "expression": "400",
+              "sourceSpanSha256": "26d228663f13a88592a12d16cf9587caab0388b262d6d9f126ed62f9333aca94"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "drawT",
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            12,
+            46
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "HOLD",
+              "sourceSpanSha256": "aacf94b7be62f4948e03aa845eeab5649eed97292900c2b9d9c934fc852d23e4"
+            },
+            {
+              "expression": "DRAW_END",
+              "sourceSpanSha256": "e4346088b106af1548f684e3f0ff481a2111eee9a24ebdf5b4dd4e3a0bddfca3"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 51
+          },
+          "outputRange": null,
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "N - 2",
+              "sourceSpanSha256": "bd85b86882f3a3fa275bb7c4ffbc7112eea1d5c364543d207b6e99c6a9411ed1"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "shockT",
+          "easingExpression": "Easing.in(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            48,
+            62
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "DRAW_END + 2",
+              "sourceSpanSha256": "3142ba7bcecf932599135cd292a528ecf94ecdd0ab4f1c512775fdc037934f4c"
+            },
+            {
+              "expression": "SHOCK_END",
+              "sourceSpanSha256": "bbba63aaa42647b921d22f0faf87683230a076f724d1afb83dc854434b9ea5cc"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 56
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "rescaleP",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            78,
+            90
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "BEAT",
+              "sourceSpanSha256": "4ed89036519dd8e3d6ae46802a62885a8a3679e946e2fb445acab85f58e31572"
+            },
+            {
+              "expression": "RESCALE_END",
+              "sourceSpanSha256": "67071eba0524694d32246136e62748a5e54897b966a2ee450b1f10906cd41346"
+            }
+          ],
+          "location": {
+            "column": 20,
+            "line": 64
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "swap",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            78,
+            88
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "BEAT",
+              "sourceSpanSha256": "4ed89036519dd8e3d6ae46802a62885a8a3679e946e2fb445acab85f58e31572"
+            },
+            {
+              "expression": "BEAT + 10",
+              "sourceSpanSha256": "a19d5247e348d9b7fab1595e7bcb4b7022248a23ea9eadac9fe52655bc6057bc"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 100
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "markS",
+          "easingExpression": "Easing.out(Easing.back(2.2))",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            90,
+            98
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "RESCALE_END",
+              "sourceSpanSha256": "67071eba0524694d32246136e62748a5e54897b966a2ee450b1f10906cd41346"
+            },
+            {
+              "expression": "MARK_END",
+              "sourceSpanSha256": "a04f1ba8bdb531d7e876c350f6635355d879cc9e8c51e07670d4a5f9eb9b00a2"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 111
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "valS",
+          "easingExpression": "Easing.out(Easing.back(1.8))",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            98,
+            108
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "MARK_END",
+              "sourceSpanSha256": "a04f1ba8bdb531d7e876c350f6635355d879cc9e8c51e07670d4a5f9eb9b00a2"
+            },
+            {
+              "expression": "VAL_END",
+              "sourceSpanSha256": "013dc1406550b2f82e2d38a70553e74b4a12030e7c41903e7cbaa5004e10bb83"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 116
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 15,
+            "line": 70
+          },
+          "name": "xOf",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#2348:2393",
+          "sourceSpanSha256": "9aa85bf444ce89239d9b42dd3926c0479583a42860ad0dbe175f9edadaacd9da"
+        },
+        {
+          "location": {
+            "column": 15,
+            "line": 49
+          },
+          "name": "yOf",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#1678:1730",
+          "sourceSpanSha256": "e5915cd0905c6d5e707ff864b6fcd29d4623f5f5261d07440fee6f30c7596288"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 136
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateY(${kick.toFixed(2)}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#4721"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 161
+          },
+          "motionProperties": [
+            {
+              "expression": "(PLOT_H / 4) * i",
+              "property": "top"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#5731"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 164
+          },
+          "motionProperties": [
+            {
+              "expression": "(PLOT_H / 8) * i",
+              "property": "top"
+            },
+            {
+              "expression": "0.8 * denseOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#5922"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 15,
+            "line": 171
+          },
+          "motionProperties": [
+            {
+              "expression": "y - 13",
+              "property": "top"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#6252"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 17,
+            "line": 172
+          },
+          "motionProperties": [
+            {
+              "expression": "1 - swap",
+              "property": "opacity"
+            },
+            {
+              "expression": "`translateY(${(swap * 30).toFixed(2)}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#6401"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 17,
+            "line": 187
+          },
+          "motionProperties": [
+            {
+              "expression": "swap",
+              "property": "opacity"
+            },
+            {
+              "expression": "`translateY(${((swap - 1) * 30).toFixed(2)}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#6908"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 235
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${valS.toFixed(4)})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#8857"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 261
+          },
+          "motionProperties": [
+            {
+              "expression": "xOf(i) - 30",
+              "property": "left"
+            },
+            {
+              "expression": "i === N - 1 ? AMBER : G.mid",
+              "property": "color"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#9643"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 161
+          },
+          "motionProperties": [
+            {
+              "expression": "`g${i}`",
+              "property": "attribute:key"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#5731"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 164
+          },
+          "motionProperties": [
+            {
+              "expression": "`gd${i}`",
+              "property": "attribute:key"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#5922"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 15,
+            "line": 171
+          },
+          "motionProperties": [
+            {
+              "expression": "`t${i}`",
+              "property": "attribute:key"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#6252"
+        },
+        {
+          "jsxTag": "polyline",
+          "location": {
+            "column": 15,
+            "line": 215
+          },
+          "motionProperties": [
+            {
+              "expression": "shockOn && frame < RESCALE_END ? 10 : 6",
+              "property": "attribute:strokeWidth"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#8170"
+        },
+        {
+          "jsxTag": "circle",
+          "location": {
+            "column": 17,
+            "line": 227
+          },
+          "motionProperties": [
+            {
+              "expression": "13 * markS",
+              "property": "attribute:r"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#8548"
+        },
+        {
+          "jsxTag": "circle",
+          "location": {
+            "column": 17,
+            "line": 228
+          },
+          "motionProperties": [
+            {
+              "expression": "22 * markS",
+              "property": "attribute:r"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#8625"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 261
+          },
+          "motionProperties": [
+            {
+              "expression": "`m${i}`",
+              "property": "attribute:key"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx#9643"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+        "sha256": "13ad5232884e4ad2a3439c4949f7237136ef98d98de17efd7fd261852ebb7313"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "axis-rescale-shock",
+  "extractionHash": "4fd3887b7a5bcc690d0877a03343585fc1254ca6b495feba8cc53df10f3eaf88"
+}

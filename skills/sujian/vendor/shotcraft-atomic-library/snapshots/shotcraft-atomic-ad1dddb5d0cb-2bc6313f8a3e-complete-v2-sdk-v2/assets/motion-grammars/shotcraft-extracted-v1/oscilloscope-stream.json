@@ -1,0 +1,391 @@
+{
+  "adapterFamilyId": "DATA_CHART_MOTION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/oscilloscope-stream.mp4",
+      "sha256": "70475b2a96d2e39f4c4d82b88bbfe797cc04bd7b0b837c8cf0a09eb954b5d1b5"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/data/chart-live-moves.md",
+      "sha256": "a24e5d3711e75d00670d0cb7595f684cf02fd7ddebadafd2fc12974e273359b9"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/OscilloscopeStreamV2.tsx",
+        "sha256": "ef59ae09fda561c104995ad0f080024fb0f1c3a7016ca911f3a68454c4b2675c"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5.333333,
+    "fps": 30,
+    "frameCount": 160
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame <= FREEZE_START",
+          "location": {
+            "column": 7,
+            "line": 44
+          }
+        },
+        {
+          "expression": "!frozen",
+          "location": {
+            "column": 7,
+            "line": 94
+          }
+        },
+        {
+          "expression": "spikeK > 0.15",
+          "location": {
+            "column": 20,
+            "line": 107
+          }
+        },
+        {
+          "expression": "hot",
+          "location": {
+            "column": 63,
+            "line": 145
+          }
+        },
+        {
+          "expression": "hot",
+          "location": {
+            "column": 63,
+            "line": 148
+          }
+        },
+        {
+          "expression": "!frozen && glowOp > 0",
+          "location": {
+            "column": 14,
+            "line": 182
+          }
+        },
+        {
+          "expression": "!frozen",
+          "location": {
+            "column": 14,
+            "line": 182
+          }
+        },
+        {
+          "expression": "!frozen && glowOp > 0",
+          "location": {
+            "column": 14,
+            "line": 195
+          }
+        },
+        {
+          "expression": "!frozen",
+          "location": {
+            "column": 14,
+            "line": 195
+          }
+        },
+        {
+          "expression": "spikeK > 0.15",
+          "location": {
+            "column": 61,
+            "line": 197
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "9a46d3ff3e39cd5baa15f2e3f20fc5dadd9a9cae264b634112f9c96adcce86c1",
+          "location": {
+            "column": 14,
+            "line": 146
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/OscilloscopeStreamV2.tsx#5027:5034"
+        },
+        {
+          "expressionSha256": "e48cb121920491e1bac959004abd8ebedf38c27ced113ad673ca01e6327a7e3f",
+          "location": {
+            "column": 14,
+            "line": 182
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/OscilloscopeStreamV2.tsx#6517:6899"
+        },
+        {
+          "expressionSha256": "bdf199ea7095492e2fc1d69dbb04b4d92bc77cff7974107db2d03b71abb0321f",
+          "location": {
+            "column": 14,
+            "line": 195
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/OscilloscopeStreamV2.tsx#6946:7267"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 73
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": null,
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            100,
+            112
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "FREEZE_START",
+              "sourceSpanSha256": "93bb76ccd044872ec2961ee00be6adf582485f8993a97a722f0990b079c96b9f"
+            },
+            {
+              "expression": "FREEZE_END",
+              "sourceSpanSha256": "9dadc25df7f0f8b64bf27be6de74bd6554182f1a24df17ddc513be2dc3fd3526"
+            }
+          ],
+          "location": {
+            "column": 5,
+            "line": 48
+          },
+          "outputRange": null,
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "brakeDist",
+              "sourceSpanSha256": "8fc6ac0d3e03aa3d4a262c2a2bfc93cb5c65e61ff2fc8efdfc648ffcae7794ec"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "glowOp",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            100,
+            112
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "FREEZE_START",
+              "sourceSpanSha256": "93bb76ccd044872ec2961ee00be6adf582485f8993a97a722f0990b079c96b9f"
+            },
+            {
+              "expression": "FREEZE_END",
+              "sourceSpanSha256": "9dadc25df7f0f8b64bf27be6de74bd6554182f1a24df17ddc513be2dc3fd3526"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 86
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 13,
+            "line": 43
+          },
+          "name": "t",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/OscilloscopeStreamV2.tsx#1374:1418",
+          "sourceSpanSha256": "9311f1942e57e39382a4ef2b227f982350f297f84c2516bb3a67eb2ab48b7943"
+        },
+        {
+          "location": {
+            "column": 17,
+            "line": 42
+          },
+          "name": "effTime",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/OscilloscopeStreamV2.tsx#1333:1716",
+          "sourceSpanSha256": "12f07d15584d806de0033a604869952b272d624f42c90a6702704898cfa10772"
+        },
+        {
+          "location": {
+            "column": 13,
+            "line": 63
+          },
+          "name": "yOf",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/OscilloscopeStreamV2.tsx#2031:2091",
+          "sourceSpanSha256": "e2e0abb99486f73c585fd6bedee357b12b0920b8b91ad9cb14da8ba8fd344359"
+        },
+        {
+          "location": {
+            "column": 13,
+            "line": 35
+          },
+          "name": "env",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/OscilloscopeStreamV2.tsx#1076:1265",
+          "sourceSpanSha256": "f3fb499c896ad78061a74f8c102af566ef9d22ad95b2a54712b7a2a11776596e"
+        },
+        {
+          "location": {
+            "column": 13,
+            "line": 67
+          },
+          "name": "fmt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/OscilloscopeStreamV2.tsx#2226:2299",
+          "sourceSpanSha256": "a5c72c47ef8ebe8f6e692a0e35a2d893964c7de12a9b997e721ae8096cb4ff63"
+        },
+        {
+          "location": {
+            "column": 17,
+            "line": 65
+          },
+          "name": "valueOf",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/OscilloscopeStreamV2.tsx#2153:2211",
+          "sourceSpanSha256": "b4ab894339858b1db4eac3f5b12bcd260cac888536f8f5668a1a5c41c94c6825"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 134
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${readScale.toFixed(4)})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/OscilloscopeStreamV2.tsx#4560"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 145
+          },
+          "motionProperties": [
+            {
+              "expression": "hot ? AMBER : G.ink",
+              "property": "color"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/OscilloscopeStreamV2.tsx#4883"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 148
+          },
+          "motionProperties": [
+            {
+              "expression": "hot ? AMBER : G.mid",
+              "property": "color"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/OscilloscopeStreamV2.tsx#5063"
+        },
+        {
+          "jsxTag": "polyline",
+          "location": {
+            "column": 15,
+            "line": 183
+          },
+          "motionProperties": [
+            {
+              "expression": "0.55 * glowOp",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/OscilloscopeStreamV2.tsx#6558"
+        },
+        {
+          "jsxTag": "circle",
+          "location": {
+            "column": 17,
+            "line": 197
+          },
+          "motionProperties": [
+            {
+              "expression": "headY",
+              "property": "attribute:cy"
+            },
+            {
+              "expression": "spikeK > 0.15 ? AMBER : '#8f8f8d'",
+              "property": "attribute:fill"
+            },
+            {
+              "expression": "0.35 * glowOp",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/OscilloscopeStreamV2.tsx#7006"
+        },
+        {
+          "jsxTag": "circle",
+          "location": {
+            "column": 17,
+            "line": 198
+          },
+          "motionProperties": [
+            {
+              "expression": "headY",
+              "property": "attribute:cy"
+            },
+            {
+              "expression": "dotColor",
+              "property": "attribute:fill"
+            },
+            {
+              "expression": "glowOp",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/OscilloscopeStreamV2.tsx#7160"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/OscilloscopeStreamV2.tsx",
+        "sha256": "ef59ae09fda561c104995ad0f080024fb0f1c3a7016ca911f3a68454c4b2675c"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "oscilloscope-stream",
+  "extractionHash": "dacab42f5abe6cbe25087e0e33430598159762b350ca2c902630b98ed1fe2059"
+}

@@ -1,0 +1,112 @@
+{
+  "adapterFamilyId": "BRAND_REVEAL",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:neon-triple-marquee:interpolate:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "groupOpacity",
+        "column": 24,
+        "driverKind": "INTERPOLATE",
+        "line": 81,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/outro/neon-triple-marquee/NeonTripleMarquee.tsx",
+        "sourceSha256": "990ff41bf447308d6dab8b0d9d84320ed1515df6c71ab848830c173c45847df5",
+        "trackSignatureSha256": "321ba990c090b632cb786a394e6afa6d3b6eafea652c2f8562646d7b261cc8e8"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "d616c8048c9fb60c01ee6824d5e1886840d35bbe94855d190e7432808fa0790b",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftBrandRevealAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "321ba990c090b632cb786a394e6afa6d3b6eafea652c2f8562646d7b261cc8e8",
+        "parametersJson": "{\"binding\":\"groupOpacity\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"f\",\"inputRange\":[0,10,128,148],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"10\",\"sourceSpanSha256\":\"4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5\"},{\"expression\":\"128\",\"sourceSpanSha256\":\"2747b7c718564ba5f066f0523b03e17f6a496b06851333d2d59ab6d863225848\"},{\"expression\":\"148\",\"sourceSpanSha256\":\"ec2e990b934dde55cb87300629cedfc21b15cd28bbcf77d8bbdc55359d7689da\"}],\"location\":{\"column\":24,\"line\":81},\"outputRange\":[0,1,1,0],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/neon-triple-marquee.json",
+          "sha256": "e66cd79e5b0092f7b3328907ff4e2b17b9e49f5abf0f3f1b545f6449ff1e17f5"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/neon-triple-marquee.mp4",
+          "sha256": "df8e2cb59d5c0c16a2606f87e0e3e9f854cb086f5ed6389ab99cdcc75b8f9b08"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/ddca26a31b784785e6a1060f.json",
+          "sha256": "a360b98436458fc0c05f4e27218b29b957362e98bbde8115817de767bd45fced"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.groupopacity"
+      ],
+      "rendererAdapter": "ShotcraftBrandRevealAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "brand",
+          "evidence-group",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "conclude",
+          "group"
+        ],
+        "timelineRoles": [
+          "outro"
+        ],
+        "understandingTasks": [
+          "conclude",
+          "summarize"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/outro/neon-triple-marquee/NeonTripleMarquee.tsx",
+          "sha256": "990ff41bf447308d6dab8b0d9d84320ed1515df6c71ab848830c173c45847df5"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "neon-triple-marquee",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftBrandRevealAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "neon-triple-marquee",
+  "effectHash": "5c870a58c9aa42d7e5c2e1223238dcf5ad10146734b771748ef2e5e0be29a1c3"
+}

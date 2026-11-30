@@ -1,0 +1,207 @@
+{
+  "adapterFamilyId": "SCENE_PAIR_TRANSITION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:barn-door-split:interpolate:000",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "slide",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 17,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/BarnDoorSplit.tsx",
+        "sourceSha256": "5d1d04f5685e9d270a68beea2c02b6ab90f208f4e3d7ded1722fe260608cfc14",
+        "trackSignatureSha256": "4f7962ecfbd29a47d1a87eaa5e2c2bafcaaa1675c63b5e941530f71941087ed2"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "d5b7e1fe149d634a412a20c611d30c7694c3ff9a7ce7c6f36e9b28d74a4ba8b4",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftScenePairTransitionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.translate",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "4f7962ecfbd29a47d1a87eaa5e2c2bafcaaa1675c63b5e941530f71941087ed2",
+        "parametersJson": "{\"binding\":\"slide\",\"easingExpression\":\"Easing.in(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[30,50],\"inputRangeExpressions\":[{\"expression\":\"30\",\"sourceSpanSha256\":\"624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4\"},{\"expression\":\"50\",\"sourceSpanSha256\":\"1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb\"}],\"location\":{\"column\":17,\"line\":17},\"outputRange\":[0,980],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"980\",\"sourceSpanSha256\":\"38879b6376fbabdc8fbfb85f6b11a296aca6de14093a54881b73528b62848d8c\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/barn-door-split.json",
+          "sha256": "9604182786dd03e847e182e654a7f7aafdb557d2f4239c1ab83a0c418c11c26c"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/barn-door-split.mp4",
+          "sha256": "357b518210b09ab488ef89f8f5ed552ece5423e38328a1fc60f2281ec9ecbb72"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/4b2a4ac5030a1d7dee4620f9.json",
+          "sha256": "1fff3fb1826427c03cb445a6ba3a2a71072efc9dec3cacf577b7fa0c0149a5fd"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.slide"
+      ],
+      "rendererAdapter": "ShotcraftScenePairTransitionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "scene-pair"
+        ],
+        "semanticActions": [
+          "connect",
+          "transition"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "transition"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/BarnDoorSplit.tsx",
+          "sha256": "5d1d04f5685e9d270a68beea2c02b6ab90f208f4e3d7ded1722fe260608cfc14"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:barn-door-split:interpolate:001",
+      "capability": "FOCUS_SCALE",
+      "codeRef": {
+        "binding": "bScale",
+        "column": 18,
+        "driverKind": "INTERPOLATE",
+        "line": 24,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/BarnDoorSplit.tsx",
+        "sourceSha256": "5d1d04f5685e9d270a68beea2c02b6ab90f208f4e3d7ded1722fe260608cfc14",
+        "trackSignatureSha256": "71563fdf713783746a6431bbc57f13d1d5641807dede25740bde23ec9fd5c6a1"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6af44a35f5b9a5aa7938a42d9957a53ada761be94e0d81d1431fad68225b7504",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftScenePairTransitionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "71563fdf713783746a6431bbc57f13d1d5641807dede25740bde23ec9fd5c6a1",
+        "parametersJson": "{\"binding\":\"bScale\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[30,55],\"inputRangeExpressions\":[{\"expression\":\"30\",\"sourceSpanSha256\":\"624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4\"},{\"expression\":\"55\",\"sourceSpanSha256\":\"02d20bbd7e394ad5999a4cebabac9619732c343a4cac99470c03e23ba2bdc2bc\"}],\"location\":{\"column\":18,\"line\":24},\"outputRange\":[1.06,1],\"outputRangeExpressions\":[{\"expression\":\"1.06\",\"sourceSpanSha256\":\"89e0e9d0a617da9caa29fe12a267c23041bc2b92ffb0ca592ce4dfa4ca32b5da\"},{\"expression\":\"1.0\",\"sourceSpanSha256\":\"d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/barn-door-split.json",
+          "sha256": "9604182786dd03e847e182e654a7f7aafdb557d2f4239c1ab83a0c418c11c26c"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/barn-door-split.mp4",
+          "sha256": "357b518210b09ab488ef89f8f5ed552ece5423e38328a1fc60f2281ec9ecbb72"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/06bc6d7ffe6be2d7599a255e.json",
+          "sha256": "39b21db627425822d5ec99045c88df601e065774a42a8797662eb14edb83d99f"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.bscale"
+      ],
+      "rendererAdapter": "ShotcraftScenePairTransitionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "scene-pair"
+        ],
+        "semanticActions": [
+          "connect",
+          "transition"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "transition"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/BarnDoorSplit.tsx",
+          "sha256": "5d1d04f5685e9d270a68beea2c02b6ab90f208f4e3d7ded1722fe260608cfc14"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "page-turn-transitions",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftScenePairTransitionAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "barn-door-split",
+  "effectHash": "0a41e9478730447f3013bb936a09b1f383019c35b2ef1488bf46b1e3e808f61b"
+}

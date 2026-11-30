@@ -1,0 +1,268 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/wireframe-draw-on.mp4",
+      "sha256": "1b09574be4695e2b9de732fd779c8efee428acabe41edd4f15665a732ba824b3"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/ui-entrance/wall-reveal-moves.md",
+      "sha256": "e0783733037425ca97c48fce97fd10fbd1c104855d59faf8b50115f54f72d91d"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/WireframeDrawOn.tsx",
+        "sha256": "18d2fc4192a67dbfdcfca390d753eb52f6bcb50be316b71480e54ed32208558f"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "d6c354f65185d036bf026a6e7959ded3c47d7687c507432ceca8484e18ec7c17",
+          "location": {
+            "column": 10,
+            "line": 83
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/WireframeDrawOn.tsx#2623:2986"
+        },
+        {
+          "expressionSha256": "091cf732f5388a1101d6df6735ab8108a4684f033891c6f9948cae82884ca325",
+          "location": {
+            "column": 10,
+            "line": 104
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/WireframeDrawOn.tsx#3360:4190"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 23
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.bezier(0.4, 0, 0.3, 1)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start",
+              "sourceSpanSha256": "cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa"
+            },
+            {
+              "expression": "start + 30",
+              "sourceSpanSha256": "4900011cb3335e91c120423aaaeae9b7824c63303c944e0953feaeae682195b8"
+            }
+          ],
+          "location": {
+            "column": 5,
+            "line": 27
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "scan",
+          "easingExpression": "Easing.bezier(0.55, 0, 0.25, 1)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            88,
+            118
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "88",
+              "sourceSpanSha256": "8b940be7fb78aaa6b6567dd7a3987996947460df1c668e698eb92ca77e425349"
+            },
+            {
+              "expression": "118",
+              "sourceSpanSha256": "85daaf6f7055cd5736287faed9603d712920092c4f8fd0097ec3b650bf27530e"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 39
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "lineOpacity",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            86,
+            92,
+            112,
+            120
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "86",
+              "sourceSpanSha256": "434c9b5ae514646bbd91b50032ca579efec8f22bf0b4aac12e65997c418e0dd6"
+            },
+            {
+              "expression": "92",
+              "sourceSpanSha256": "8241649609f88ccd2a0a5b233a07a538ec313ff6adf695aa44a969dbca39f67d"
+            },
+            {
+              "expression": "112",
+              "sourceSpanSha256": "b1556dea32e9d0cdbfed038fd7787275775ea40939c146a64e205bcb349ad02f"
+            },
+            {
+              "expression": "120",
+              "sourceSpanSha256": "2abaca4911e68fa9bfbf3482ee797fd5b9045b841fdff7253557c5fe15de6477"
+            }
+          ],
+          "location": {
+            "column": 23,
+            "line": 45
+          },
+          "outputRange": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 16,
+            "line": 26
+          },
+          "name": "draw",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/WireframeDrawOn.tsx#820:1009",
+          "sourceSpanSha256": "40e00337de717e8d9a2700da1b4abc0bd9496e6422222fed934df2200414ae97"
+        },
+        {
+          "location": {
+            "column": 18,
+            "line": 51
+          },
+          "name": "stroke",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/WireframeDrawOn.tsx#1616:1858",
+          "sourceSpanSha256": "ba079a0086f31a4bf927e8d56f02f9cf7405754bb0962c63f61c30c616931ada"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 124
+          },
+          "motionProperties": [
+            {
+              "expression": "`inset(0 ${(1 - scan) * 100}% 0 0)`",
+              "property": "clipPath"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/WireframeDrawOn.tsx#4365"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 135
+          },
+          "motionProperties": [
+            {
+              "expression": "scanX - 2",
+              "property": "left"
+            },
+            {
+              "expression": "lineOpacity",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/WireframeDrawOn.tsx#4610"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/WireframeDrawOn.tsx",
+        "sha256": "18d2fc4192a67dbfdcfca390d753eb52f6bcb50be316b71480e54ed32208558f"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "wireframe-draw-on",
+  "extractionHash": "44aa6d125deb5fa05dcdd3c0ef50dbb0862eebc97c855f4f58416eb77c4d741b"
+}

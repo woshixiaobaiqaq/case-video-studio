@@ -1,0 +1,667 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:row-embed:interpolate:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "patchOpacity",
+        "column": 30,
+        "driverKind": "INTERPOLATE",
+        "line": 34,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneDetail.tsx",
+        "sourceSha256": "b407f28bbccdf90b9666db453f122f9f9d0f1cee76807812b40b931e4704d2bd",
+        "trackSignatureSha256": "96f5f94f7dea6786f0120019ca03884573a01e37559b5ef1a04e1c8581ebed01"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "74c2a17acd68063ae60e3b4050e111693050875b78177174a608b9d060ed8daa",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "df",
+            "required": true
+          },
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "land",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "96f5f94f7dea6786f0120019ca03884573a01e37559b5ef1a04e1c8581ebed01",
+        "parametersJson": "{\"binding\":\"patchOpacity\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"df\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"land\",\"sourceSpanSha256\":\"90eae63487cae2df5b793b07c622680d2df6c9a024891c8a9bd98d08d5bc3d92\"},{\"expression\":\"land + 2\",\"sourceSpanSha256\":\"4fdba500ad26d1cd0275fc6ff24c41c6ad4a8e83b7306306c8338d5a9255e99d\"}],\"location\":{\"column\":30,\"line\":34},\"outputRange\":[1,0],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/row-embed.json",
+          "sha256": "96dd2b9eeb1de09fed79f95759574aac9491c7e67afa21ef000d1644e6efde3d"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/row-embed.mp4",
+          "sha256": "6bbf9be7faef244dc6434b21abc89c154d7ddcd5f777d7551af4d94388f0bc86"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/bf1377516bc5211a59209cb7.json",
+          "sha256": "a44f7d715c32d2529e02aba3bd1246363d020da5e324c023edc5ccb9508707ac"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.patchopacity"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneDetail.tsx",
+          "sha256": "b407f28bbccdf90b9666db453f122f9f9d0f1cee76807812b40b931e4704d2bd"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:row-embed:interpolate:001",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "p",
+        "column": 21,
+        "driverKind": "INTERPOLATE",
+        "line": 60,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneDetail.tsx",
+        "sourceSha256": "b407f28bbccdf90b9666db453f122f9f9d0f1cee76807812b40b931e4704d2bd",
+        "trackSignatureSha256": "fcf3e5fefffdfa86d90922239a38b2a8c4e349b638ddb23bb1401a309a531f94"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "f7863978469a2b0c82426642bb14eb5769ad8d078f91f703cb343c018c106092",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "cue",
+            "required": true
+          },
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "df",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "fcf3e5fefffdfa86d90922239a38b2a8c4e349b638ddb23bb1401a309a531f94",
+        "parametersJson": "{\"binding\":\"p\",\"easingExpression\":\"Easing.bezier(0.3, 0, 0.25, 1)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"df\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"cue\",\"sourceSpanSha256\":\"14da5d70daaa665ecfedd7e76c13706bbf00cc8ba7dc361555a78ce0cecc334a\"},{\"expression\":\"cue + 12\",\"sourceSpanSha256\":\"05c5493b3703c2d034e5cf61d252aeae2a2c4cd5bf4ff7908e547e3e564637a3\"}],\"location\":{\"column\":21,\"line\":60},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/row-embed.json",
+          "sha256": "96dd2b9eeb1de09fed79f95759574aac9491c7e67afa21ef000d1644e6efde3d"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/row-embed.mp4",
+          "sha256": "6bbf9be7faef244dc6434b21abc89c154d7ddcd5f777d7551af4d94388f0bc86"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/0995f92d307f1eaf71154848.json",
+          "sha256": "bb8e82f98df8797a763f12ae0bb1d3d996805e6715fb5e9d2dc3e57e42d8bc22"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.p"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneDetail.tsx",
+          "sha256": "b407f28bbccdf90b9666db453f122f9f9d0f1cee76807812b40b931e4704d2bd"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:row-embed:interpolate:002",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "appear",
+        "column": 26,
+        "driverKind": "INTERPOLATE",
+        "line": 65,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneDetail.tsx",
+        "sourceSha256": "b407f28bbccdf90b9666db453f122f9f9d0f1cee76807812b40b931e4704d2bd",
+        "trackSignatureSha256": "a5fe18a8c20cf0d0daae2dac49e7f434f32004bb2a682e66e93b6e5c1e376e79"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "f7863978469a2b0c82426642bb14eb5769ad8d078f91f703cb343c018c106092",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "cue",
+            "required": true
+          },
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "df",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "a5fe18a8c20cf0d0daae2dac49e7f434f32004bb2a682e66e93b6e5c1e376e79",
+        "parametersJson": "{\"binding\":\"appear\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"df\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"cue\",\"sourceSpanSha256\":\"14da5d70daaa665ecfedd7e76c13706bbf00cc8ba7dc361555a78ce0cecc334a\"},{\"expression\":\"cue + 3\",\"sourceSpanSha256\":\"24740bc939491703de741d402c66d35a6f2ae48309615c7dd186bb01f2b0a6d2\"}],\"location\":{\"column\":26,\"line\":65},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/row-embed.json",
+          "sha256": "96dd2b9eeb1de09fed79f95759574aac9491c7e67afa21ef000d1644e6efde3d"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/row-embed.mp4",
+          "sha256": "6bbf9be7faef244dc6434b21abc89c154d7ddcd5f777d7551af4d94388f0bc86"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/6ed7f4acc86aec6829a4af6f.json",
+          "sha256": "e91d33e478b4d306c093c744e992a7f68a0d2359cd0ec22d92dfb575a715e6ca"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.appear"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneDetail.tsx",
+          "sha256": "b407f28bbccdf90b9666db453f122f9f9d0f1cee76807812b40b931e4704d2bd"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:row-embed:interpolate:003",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 73,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneDetail.tsx",
+        "sourceSha256": "b407f28bbccdf90b9666db453f122f9f9d0f1cee76807812b40b931e4704d2bd",
+        "trackSignatureSha256": "a1f5d402aac90e9c5523214a061a60016daec7bdca6f329d6fb1d9a54ceb21de"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "1016e00625120aa1f62810b048d7ddb966c16bf7fbee17a6f6b3305774f83670",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "df",
+            "required": true
+          },
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "land",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "a1f5d402aac90e9c5523214a061a60016daec7bdca6f329d6fb1d9a54ceb21de",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":\"Easing.out(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"df\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"land\",\"sourceSpanSha256\":\"90eae63487cae2df5b793b07c622680d2df6c9a024891c8a9bd98d08d5bc3d92\"},{\"expression\":\"land + 4\",\"sourceSpanSha256\":\"d69ab1ba364b6ff9b7f3bd0534fe3bcdf96e7bb1b7b12ea48924636919816e89\"}],\"location\":{\"column\":17,\"line\":73},\"outputRange\":[0.995,1],\"outputRangeExpressions\":[{\"expression\":\"0.995\",\"sourceSpanSha256\":\"ff3f24f8dfed36ad8b6adf92ef40b534b197bf2584ab6422d0544fe3f130fd17\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/row-embed.json",
+          "sha256": "96dd2b9eeb1de09fed79f95759574aac9491c7e67afa21ef000d1644e6efde3d"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/row-embed.mp4",
+          "sha256": "6bbf9be7faef244dc6434b21abc89c154d7ddcd5f777d7551af4d94388f0bc86"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/f2e9da923304c44a3926e21c.json",
+          "sha256": "ed1a29cc9d147ccf34217d50cabb1d6007f51b024484cf603e5fa7e89d84dddb"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneDetail.tsx",
+          "sha256": "b407f28bbccdf90b9666db453f122f9f9d0f1cee76807812b40b931e4704d2bd"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:row-embed:interpolate:004",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "spread",
+        "column": 26,
+        "driverKind": "INTERPOLATE",
+        "line": 107,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneDetail.tsx",
+        "sourceSha256": "b407f28bbccdf90b9666db453f122f9f9d0f1cee76807812b40b931e4704d2bd",
+        "trackSignatureSha256": "b490596954cc5303d51d342cc7ec93d4af4765082b6a2d353e2a97e6080733da"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "1016e00625120aa1f62810b048d7ddb966c16bf7fbee17a6f6b3305774f83670",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "df",
+            "required": true
+          },
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "land",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "b490596954cc5303d51d342cc7ec93d4af4765082b6a2d353e2a97e6080733da",
+        "parametersJson": "{\"binding\":\"spread\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"df\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"land\",\"sourceSpanSha256\":\"90eae63487cae2df5b793b07c622680d2df6c9a024891c8a9bd98d08d5bc3d92\"},{\"expression\":\"land + 5\",\"sourceSpanSha256\":\"023b5b53d9212bf244e272c0aa86ced3ae9f6718e5456d35d9e969c1438be7f5\"}],\"location\":{\"column\":26,\"line\":107},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/row-embed.json",
+          "sha256": "96dd2b9eeb1de09fed79f95759574aac9491c7e67afa21ef000d1644e6efde3d"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/row-embed.mp4",
+          "sha256": "6bbf9be7faef244dc6434b21abc89c154d7ddcd5f777d7551af4d94388f0bc86"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/1080fb1191747fa3fcfb4759.json",
+          "sha256": "fa8a224557d8eb8e13c52995d80d204b580134254ab289cda240a09f8d6709bf"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.spread"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneDetail.tsx",
+          "sha256": "b407f28bbccdf90b9666db453f122f9f9d0f1cee76807812b40b931e4704d2bd"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:row-embed:interpolate:005",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "seamOpacity",
+        "column": 31,
+        "driverKind": "INTERPOLATE",
+        "line": 112,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneDetail.tsx",
+        "sourceSha256": "b407f28bbccdf90b9666db453f122f9f9d0f1cee76807812b40b931e4704d2bd",
+        "trackSignatureSha256": "d99b55b83cdf700b6322d0e6ed74815e2fe63e2b3e741489f30a466c4530b90b"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "74c2a17acd68063ae60e3b4050e111693050875b78177174a608b9d060ed8daa",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "df",
+            "required": true
+          },
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "land",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "d99b55b83cdf700b6322d0e6ed74815e2fe63e2b3e741489f30a466c4530b90b",
+        "parametersJson": "{\"binding\":\"seamOpacity\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"df\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"land\",\"sourceSpanSha256\":\"90eae63487cae2df5b793b07c622680d2df6c9a024891c8a9bd98d08d5bc3d92\"},{\"expression\":\"land + 2\",\"sourceSpanSha256\":\"4fdba500ad26d1cd0275fc6ff24c41c6ad4a8e83b7306306c8338d5a9255e99d\"},{\"expression\":\"land + 8\",\"sourceSpanSha256\":\"ef0583c12da802a1e86f7f74274e8abdaf7f73161e641e18a8e445548e8736af\"}],\"location\":{\"column\":31,\"line\":112},\"outputRange\":[1,1,0],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/row-embed.json",
+          "sha256": "96dd2b9eeb1de09fed79f95759574aac9491c7e67afa21ef000d1644e6efde3d"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/row-embed.mp4",
+          "sha256": "6bbf9be7faef244dc6434b21abc89c154d7ddcd5f777d7551af4d94388f0bc86"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/56109b92bf3539fa5b10ccc3.json",
+          "sha256": "30d00696820bf7aba5d4ded27c8601bdcf7bb1f5e32ae801b06478c6fd0aea81"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.seamopacity"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneDetail.tsx",
+          "sha256": "b407f28bbccdf90b9666db453f122f9f9d0f1cee76807812b40b931e4704d2bd"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "row-embed",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftCollectionAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "row-embed",
+  "effectHash": "ed42c41eaf454ce09a3840e4dc32335a7b3984388c7da7f1b361a3b84d09455f"
+}

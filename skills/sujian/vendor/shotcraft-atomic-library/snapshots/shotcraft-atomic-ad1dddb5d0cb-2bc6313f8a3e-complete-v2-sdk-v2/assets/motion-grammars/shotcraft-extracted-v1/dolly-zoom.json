@@ -1,0 +1,135 @@
+{
+  "adapterFamilyId": "LAYERED_MEDIA_CAMERA",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/dolly-zoom.mp4",
+      "sha256": "ff447c6b66739abd86b92ed3d8a6b529e34d063e4830c98c50c6a2026affe0da"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/camera/depth-layer-moves.md",
+      "sha256": "3caa8ebc9c5ae5af8dfe3932f43bc88c1f1bd5d4e6980a0c0461be121bcf1acc"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/camera/depth-layer-moves/DollyZoomReal.tsx",
+        "sha256": "47d44cad258e8a3c7b7bfd7c5e5b3535360b486f21621e6fb25d210c7e4797b0"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.5,
+    "fps": 30,
+    "frameCount": 135
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [],
+      "dynamicContentBindings": [],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 12
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "t",
+          "easingExpression": "Easing.bezier(0.4, 0, 0.3, 1)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            15,
+            110
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "15",
+              "sourceSpanSha256": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb"
+            },
+            {
+              "expression": "110",
+              "sourceSpanSha256": "9bdb2af6799204a299c603994b8e400e4b1fd625efdb74066cc869fee42c9df3"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 13
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 22
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${bgScale})`",
+              "property": "transform"
+            },
+            {
+              "expression": "`blur(${bgBlur}px) saturate(0.9)`",
+              "property": "filter"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/depth-layer-moves/DollyZoomReal.tsx#815"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 45
+          },
+          "motionProperties": [
+            {
+              "expression": "`0 ${12 + t * 16}px ${40 + t * 28}px rgba(31,28,23,${0.16 + t * 0.10})`",
+              "property": "boxShadow"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/depth-layer-moves/DollyZoomReal.tsx#1730"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/camera/depth-layer-moves/DollyZoomReal.tsx",
+        "sha256": "47d44cad258e8a3c7b7bfd7c5e5b3535360b486f21621e6fb25d210c7e4797b0"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "dolly-zoom",
+  "extractionHash": "ffc237b1a547b253b4a7e9bec35f5219abff9ca2f31de0dd21ee9f3478598155"
+}

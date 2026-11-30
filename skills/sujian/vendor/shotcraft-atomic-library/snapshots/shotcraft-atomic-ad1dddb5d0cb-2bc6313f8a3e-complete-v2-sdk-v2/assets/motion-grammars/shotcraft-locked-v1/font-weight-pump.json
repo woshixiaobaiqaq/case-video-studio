@@ -1,0 +1,149 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "kind": "shotcraft-locked-motion-grammar",
+  "layers": [
+    {
+      "contentRef": {
+        "chromeKind": null,
+        "kind": "FIELD_NAME",
+        "ref": "APPROVED_TEXT"
+      },
+      "geometryRef": "APPROVED_TEXT_BOX",
+      "layerId": "approved-text",
+      "parentLayerId": null,
+      "staggerFrames": 0,
+      "temporalBlur": null,
+      "tracks": [
+        {
+          "driver": {
+            "damping": null,
+            "kind": "KEYFRAMES",
+            "mass": null,
+            "stiffness": null
+          },
+          "keyframes": [
+            {
+              "easing": "linear",
+              "frame": 0,
+              "value": 1
+            },
+            {
+              "easing": "linear",
+              "frame": 139,
+              "value": 1
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "visual": {
+        "fit": "contain",
+        "fontSize": null,
+        "fontToken": "MEMEX_SANS",
+        "fontWeight": null,
+        "lineHeight": null,
+        "overflow": "hidden",
+        "paletteToken": "MEMEX_INK",
+        "textAlign": "center",
+        "textMaskAssetRole": null,
+        "transformOriginUnit": "PERCENT",
+        "transformOriginX": 50,
+        "transformOriginY": 50
+      }
+    }
+  ],
+  "source": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/type-rhythm-sync/FontWeightPump.tsx",
+    "sha256": "a79557ac62b13fce83f2477ba15dadebb641006acd1d20f1b2d941f465e7671c"
+  },
+  "sourceDurationFrames": 139,
+  "sourceFps": 30,
+  "styleId": "font-weight-pump",
+  "textCapacity": {
+    "geometryRef": "APPROVED_TEXT_BOX",
+    "maxGraphemes": 24,
+    "maxLines": 1,
+    "maxWords": 6,
+    "metrics": {
+      "fontSizeField": "fontSize",
+      "fontWeightField": "fontWeight",
+      "graphemeCountField": "graphemeCount",
+      "lineCountField": "lineCount",
+      "lineHeightField": "lineHeight",
+      "measuredHeightField": "measuredHeight",
+      "measuredWidthField": "measuredWidth"
+    },
+    "minGraphemes": 1
+  },
+  "typographyProgram": {
+    "alternateContentField": null,
+    "contentField": "APPROVED_TEXT",
+    "kind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+    "parameters": [
+      {
+        "name": "accentScaleX",
+        "value": 1.08
+      },
+      {
+        "name": "beatCount",
+        "value": 5
+      },
+      {
+        "name": "beatStepFrames",
+        "value": 20
+      },
+      {
+        "name": "decayFrames",
+        "value": 10
+      },
+      {
+        "name": "entryStartFrame",
+        "value": 0
+      },
+      {
+        "name": "firstBeatFrame",
+        "value": 30
+      },
+      {
+        "name": "motionPeakFrame",
+        "value": 70
+      },
+      {
+        "name": "proofFontSize",
+        "value": 132
+      },
+      {
+        "name": "readableHoldFrame",
+        "value": 120
+      },
+      {
+        "name": "settleFrame",
+        "value": 120
+      },
+      {
+        "name": "staggerFrames",
+        "value": 0
+      },
+      {
+        "name": "strokeAmplitudePx",
+        "value": 10
+      }
+    ],
+    "programId": "font-weight-pump",
+    "sourceExpressionRefs": [
+      {
+        "sha256": "a79557ac62b13fce83f2477ba15dadebb641006acd1d20f1b2d941f465e7671c",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-rhythm-sync/FontWeightPump.tsx"
+      },
+      {
+        "sha256": "378b763b676f2d4baa4850a6f73775ef6c9b66c9be2b895f2fd2a1e33ff46cf5",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-rhythm-sync/FontWeightPump.tsx#2506:3303"
+      },
+      {
+        "sha256": "8b16cbcc71f697f2a3ca2e74b3bf96520ba9adaa22448d03cf86b717462c5ebe",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-rhythm-sync/FontWeightPump.tsx#659:797"
+      }
+    ]
+  },
+  "grammarHash": "ce54de17ab3d5224f860d090b30ec5b7ea051dad98f4343bfb16d3d0ccf15a8b"
+}

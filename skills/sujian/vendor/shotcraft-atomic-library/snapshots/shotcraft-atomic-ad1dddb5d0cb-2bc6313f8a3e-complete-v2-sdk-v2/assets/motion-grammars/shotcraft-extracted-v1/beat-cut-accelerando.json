@@ -1,0 +1,162 @@
+{
+  "adapterFamilyId": "EDIT_RHYTHM_SEQUENCE",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/beat-cut-accelerando.mp4",
+      "sha256": "4c2af7e631f0348dcd96321a062cf5421dbe64db32781705d1be6b2e0c867025"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/rhythm/beat-cut-moves.md",
+      "sha256": "8ddffa6bffa58ce9bd7573211e0decd7182e4719b3772a48e9b27085b325d8e7"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/beat-cut-moves/BeatCutAccelerando.tsx",
+        "sha256": "e84aa85acb422b851c1a65182538a6e23501878a0d64f143a611174832a25b1b"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.333333,
+    "fps": 30,
+    "frameCount": 130
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame >= CUTS[i]",
+          "location": {
+            "column": 9,
+            "line": 48
+          }
+        },
+        {
+          "expression": "isCutFrame",
+          "location": {
+            "column": 17,
+            "line": 64
+          }
+        },
+        {
+          "expression": "isCutFrame",
+          "location": {
+            "column": 8,
+            "line": 72
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "523502694b5e7a1d213675dec2d494b1b80a2e877c8a610ad58f0e0552dd7336",
+          "location": {
+            "column": 8,
+            "line": 72
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/beat-cut-moves/BeatCutAccelerando.tsx#2434:2531"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 43
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            95,
+            115
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "FINAL",
+              "sourceSpanSha256": "e37811fce6143132da65f180c6ed004b85a766374681bded89cff588a3f49f5f"
+            },
+            {
+              "expression": "FINAL + 20",
+              "sourceSpanSha256": "239ec6d74394eaee91f79266b5db15b31f9f915c5f7d36f99dceb51cd35e3397"
+            }
+          ],
+          "location": {
+            "column": 7,
+            "line": 55
+          },
+          "outputRange": [
+            1,
+            1.06
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.06",
+              "sourceSpanSha256": "89e0e9d0a617da9caa29fe12a267c23041bc2b92ffb0ca592ce4dfa4ca32b5da"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 68
+          },
+          "motionProperties": [
+            {
+              "expression": "`brightness(${flash})`",
+              "property": "filter"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/beat-cut-moves/BeatCutAccelerando.tsx#2250"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 69
+          },
+          "motionProperties": [
+            {
+              "expression": "push",
+              "property": "attribute:extraScale"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/beat-cut-moves/BeatCutAccelerando.tsx#2339"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/beat-cut-moves/BeatCutAccelerando.tsx",
+        "sha256": "e84aa85acb422b851c1a65182538a6e23501878a0d64f143a611174832a25b1b"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "beat-cut-accelerando",
+  "extractionHash": "b77a3b8b1526035f3e639055a7bf15f9109c82cd92995f53c83393efddd93772"
+}

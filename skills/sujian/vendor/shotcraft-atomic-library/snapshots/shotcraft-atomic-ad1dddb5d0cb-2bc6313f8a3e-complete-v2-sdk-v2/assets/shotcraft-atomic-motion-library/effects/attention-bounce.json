@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:attention-bounce:interpolate:000",
+      "capability": "FOCUS_SCALE",
+      "codeRef": {
+        "binding": "zoomT",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 51,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/AttentionBounce.tsx",
+        "sourceSha256": "c467057383f91a4433be617db40d92d03f5f53f47e4cbcedb66091492f50cb87",
+        "trackSignatureSha256": "3b6dd8a85484901c7479e6499ba86e735b73406816deb0da44d79df644544980"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "1506ccd76ca4ceabbbdc472d07c067def6689e4a176ccb364b228e750c9d7e40",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "3b6dd8a85484901c7479e6499ba86e735b73406816deb0da44d79df644544980",
+        "parametersJson": "{\"binding\":\"zoomT\",\"easingExpression\":\"Easing.inOut(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"f\",\"inputRange\":[72,88],\"inputRangeExpressions\":[{\"expression\":\"72\",\"sourceSpanSha256\":\"8722616204217eddb39e7df969e0698aed8e599ba62ed2de1ce49b03ade0fede\"},{\"expression\":\"88\",\"sourceSpanSha256\":\"8b940be7fb78aaa6b6567dd7a3987996947460df1c668e698eb92ca77e425349\"}],\"location\":{\"column\":17,\"line\":51},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/attention-bounce.json",
+          "sha256": "0dda9776eb38a27c1c2d114911c9bf37ed4a8839e44cb750121f39e09d9a5033"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/attention-bounce.mp4",
+          "sha256": "382cd2c15e1986b0af8924a0def33e31544ec0a7180a580f4ea28a18344a8562"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/ee145c44cc09d00bddab05a7.json",
+          "sha256": "a9a9c47e0adf1102d32a5d448503c7052f832a8bbc883d54c17071ff6f266f5b"
+        }
+      ],
+      "propertyDomains": [
+        "text.zoomt"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/AttentionBounce.tsx",
+          "sha256": "c467057383f91a4433be617db40d92d03f5f53f47e4cbcedb66091492f50cb87"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:attention-bounce:interpolate:001",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "panelT",
+        "column": 18,
+        "driverKind": "INTERPOLATE",
+        "line": 79,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/AttentionBounce.tsx",
+        "sourceSha256": "c467057383f91a4433be617db40d92d03f5f53f47e4cbcedb66091492f50cb87",
+        "trackSignatureSha256": "ee8c6e7f7222417bd06fc66908e0237d030ff4218da20ad7e538766c47c7652b"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "SETTLE",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "8636a68d0e9f8a4084b33f8c185ce21cea45dbee3d1b901e7d7e2a4c5a67898f",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.translate",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "ee8c6e7f7222417bd06fc66908e0237d030ff4218da20ad7e538766c47c7652b",
+        "parametersJson": "{\"binding\":\"panelT\",\"easingExpression\":\"Easing.out(Easing.back(1.8))\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"f\",\"inputRange\":[98,110],\"inputRangeExpressions\":[{\"expression\":\"98\",\"sourceSpanSha256\":\"29db0c6782dbd5000559ef4d9e953e300e2b479eed26d887ef3f92b921c06a67\"},{\"expression\":\"110\",\"sourceSpanSha256\":\"9bdb2af6799204a299c603994b8e400e4b1fd625efdb74066cc869fee42c9df3\"}],\"location\":{\"column\":18,\"line\":79},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/attention-bounce.json",
+          "sha256": "0dda9776eb38a27c1c2d114911c9bf37ed4a8839e44cb750121f39e09d9a5033"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/attention-bounce.mp4",
+          "sha256": "382cd2c15e1986b0af8924a0def33e31544ec0a7180a580f4ea28a18344a8562"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/bab505562df2c0041744cfd3.json",
+          "sha256": "b8891b7f7419e740ea74390f52ff868e2e4f867517c3a22d3838bba563a5e7b1"
+        }
+      ],
+      "propertyDomains": [
+        "text.panelt"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/AttentionBounce.tsx",
+          "sha256": "c467057383f91a4433be617db40d92d03f5f53f47e4cbcedb66091492f50cb87"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "icon-performance-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "attention-bounce",
+  "effectHash": "27694907b7663d791c07b6b62506a6c0dea91c0bf402d6a828109af1aca5055f"
+}

@@ -1,0 +1,320 @@
+{
+  "adapterFamilyId": "VIDEO_ANNOTATION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/freeze-annotate.mp4",
+      "sha256": "79585b409076ad51f17ae141a0bb85be30dd24191603550e10bfb9e6908f3ee6"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/rhythm/speed-ramp-freeze.md",
+      "sha256": "7d365e36082978b66ec5bca6623b9dbe57c7898b472f031a84d2bbbd09c3f56f"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/speed-ramp-freeze/FreezeAnnotateReal.tsx",
+        "sha256": "d656033ae7b3f1d159a8bde2db181f1d09daaed91a4cc3b297c2a865c5534f89"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.5,
+    "fps": 30,
+    "frameCount": 135
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "bcaf894d63b88d03292b9323b7a8d1a2276f74239e215614a2d5789448e7986d",
+          "location": {
+            "column": 10,
+            "line": 31
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/speed-ramp-freeze/FreezeAnnotateReal.tsx#1414:1950"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 16
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "src",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            45,
+            100,
+            135
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "45",
+              "sourceSpanSha256": "811786ad1ae74adfdd20dd0372abaaebc6246e343aebd01da0bfc4c02bf0106c"
+            },
+            {
+              "expression": "100",
+              "sourceSpanSha256": "ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306"
+            },
+            {
+              "expression": "135",
+              "sourceSpanSha256": "13671077b66a29874a2578b5240319092ef2a1043228e433e9b006b5e53e7513"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 17
+          },
+          "outputRange": [
+            0,
+            45,
+            45,
+            94
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "45",
+              "sourceSpanSha256": "811786ad1ae74adfdd20dd0372abaaebc6246e343aebd01da0bfc4c02bf0106c"
+            },
+            {
+              "expression": "45",
+              "sourceSpanSha256": "811786ad1ae74adfdd20dd0372abaaebc6246e343aebd01da0bfc4c02bf0106c"
+            },
+            {
+              "expression": "94",
+              "sourceSpanSha256": "e3d6c4d4599e00882384ca981ee287ed961fa5f3828e2adb5e9ea890ab0d0525"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "draw",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            52,
+            60
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "52",
+              "sourceSpanSha256": "41cfc0d1f2d127b04555b7246d84019b4d27710a3f3aff6e7764375b1e06e05d"
+            },
+            {
+              "expression": "60",
+              "sourceSpanSha256": "39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 21
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "arrowDraw",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            60,
+            66
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "60",
+              "sourceSpanSha256": "39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9"
+            },
+            {
+              "expression": "66",
+              "sourceSpanSha256": "3ada92f28b4ceda38562ebf047c6ff05400d4c572352a1142eedfef67d21e662"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 22
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "fade",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            96,
+            104
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "96",
+              "sourceSpanSha256": "7b1a278f5abe8e9da907fc9c29dfd432d60dc76e17b0fabab659d2a508bc65c4"
+            },
+            {
+              "expression": "104",
+              "sourceSpanSha256": "5ef6fdf32513aa7cd11f72beccf132b9224d33f271471fff402742887a171edf"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 23
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 30
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${-dx + X0}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/speed-ramp-freeze/FreezeAnnotateReal.tsx#1316"
+        },
+        {
+          "jsxTag": "svg",
+          "location": {
+            "column": 7,
+            "line": 47
+          },
+          "motionProperties": [
+            {
+              "expression": "fade",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/speed-ramp-freeze/FreezeAnnotateReal.tsx#1971"
+        },
+        {
+          "jsxTag": "ellipse",
+          "location": {
+            "column": 9,
+            "line": 54
+          },
+          "motionProperties": [
+            {
+              "expression": "targetX",
+              "property": "attribute:cx"
+            },
+            {
+              "expression": "C * (1 - draw)",
+              "property": "attribute:strokeDashoffset"
+            },
+            {
+              "expression": "`rotate(-6 ${targetX} 560)`",
+              "property": "attribute:transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/speed-ramp-freeze/FreezeAnnotateReal.tsx#2350"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 9,
+            "line": 61
+          },
+          "motionProperties": [
+            {
+              "expression": "`M ${targetX + 330} 190 Q ${targetX + 220} 240 ${targetX + 140} 320`",
+              "property": "attribute:d"
+            },
+            {
+              "expression": "420 * (1 - arrowDraw)",
+              "property": "attribute:strokeDashoffset"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/speed-ramp-freeze/FreezeAnnotateReal.tsx#2648"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/speed-ramp-freeze/FreezeAnnotateReal.tsx",
+        "sha256": "d656033ae7b3f1d159a8bde2db181f1d09daaed91a4cc3b297c2a865c5534f89"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "freeze-annotate",
+  "extractionHash": "64b36161fddedec0aa3f16f94f507cb4670fd04a239101cd3f943878f4040879"
+}

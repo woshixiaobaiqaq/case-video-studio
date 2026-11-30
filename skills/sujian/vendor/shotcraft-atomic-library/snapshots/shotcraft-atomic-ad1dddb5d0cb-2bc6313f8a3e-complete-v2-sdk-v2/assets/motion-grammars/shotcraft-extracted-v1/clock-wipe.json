@@ -1,0 +1,251 @@
+{
+  "adapterFamilyId": "SCENE_PAIR_TRANSITION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/clock-wipe.mp4",
+      "sha256": "9e7afa5633df316250062a7452af4fa98bf0b9e1be79f5b853d5a6f1886b5d53"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/transition/wipe-transitions.md",
+      "sha256": "d3588e8ccb16dd6561c5298bfdfd1183a93716367148c1a153dba2ba5c0a6d43"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/transition/wipe-transitions/ClockWipe.tsx",
+        "sha256": "44a9acb719879eb491d20aa52119cda5d0517e9799d2d0c8ac996c6fd3689ad7"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame >= 30",
+          "location": {
+            "column": 23,
+            "line": 45
+          }
+        },
+        {
+          "expression": "!wipeDone",
+          "location": {
+            "column": 8,
+            "line": 52
+          }
+        },
+        {
+          "expression": "frame >= 30",
+          "location": {
+            "column": 8,
+            "line": 59
+          }
+        },
+        {
+          "expression": "wipeDone",
+          "location": {
+            "column": 30,
+            "line": 60
+          }
+        },
+        {
+          "expression": "lineMounted",
+          "location": {
+            "column": 8,
+            "line": 66
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "3ab7efde78a7053c2ba999cb9237f94bea29b3a987262f01b6600e9f5aa79ce4",
+          "location": {
+            "column": 8,
+            "line": 52
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/wipe-transitions/ClockWipe.tsx#1586:1695"
+        },
+        {
+          "expressionSha256": "66d4aa6688f2ff5e8f3b6d5cc565d00777a958f4ee83a835b0d0742f8bf42c2a",
+          "location": {
+            "column": 8,
+            "line": 59
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/wipe-transitions/ClockWipe.tsx#1751:1922"
+        },
+        {
+          "expressionSha256": "8e06a12c160bc9923f5c5226eff2ca914b5e089f99c3832b5efe5ce118eaf051",
+          "location": {
+            "column": 8,
+            "line": 66
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/wipe-transitions/ClockWipe.tsx#1975:2777"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 31
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "theta",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            30,
+            90
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "30",
+              "sourceSpanSha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4"
+            },
+            {
+              "expression": "90",
+              "sourceSpanSha256": "69f59c273b6e669ac32a6dd5e1b2cb63333d8b004f9696447aee2d422ce63763"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 34
+          },
+          "outputRange": [
+            0,
+            360
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "360",
+              "sourceSpanSha256": "838f461c2fa673cec73e6eecdafa88b127802d6cb0a61c53175197a122cb645a"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "lineOpacity",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            90,
+            96
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "90",
+              "sourceSpanSha256": "69f59c273b6e669ac32a6dd5e1b2cb63333d8b004f9696447aee2d422ce63763"
+            },
+            {
+              "expression": "96",
+              "sourceSpanSha256": "7b1a278f5abe8e9da907fc9c29dfd432d60dc76e17b0fabab659d2a508bc65c4"
+            }
+          ],
+          "location": {
+            "column": 23,
+            "line": 41
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 15,
+            "line": 16
+          },
+          "name": "polar",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/wipe-transitions/ClockWipe.tsx#525:664",
+          "sourceSpanSha256": "e97684ed19fe7847d010a9e329597897c905dcd7da81946f2b81384c059a25b1"
+        },
+        {
+          "location": {
+            "column": 17,
+            "line": 21
+          },
+          "name": "fanClip",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/wipe-transitions/ClockWipe.tsx#683:939",
+          "sourceSpanSha256": "fe1bb325d7db869609c0efb18122bd71c7a7c174fb878ac34fe4bab661173580"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 60
+          },
+          "motionProperties": [
+            {
+              "expression": "sha256:ceb3daf0e39e59819455be9ec1bab586c963a3ccae5a61e9bc389ad86073293c",
+              "property": "SOURCE_STYLE_OBJECT"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/wipe-transitions/ClockWipe.tsx#1776"
+        },
+        {
+          "jsxTag": "svg",
+          "location": {
+            "column": 9,
+            "line": 67
+          },
+          "motionProperties": [
+            {
+              "expression": "lineOpacity",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/wipe-transitions/ClockWipe.tsx#2000"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/transition/wipe-transitions/ClockWipe.tsx",
+        "sha256": "44a9acb719879eb491d20aa52119cda5d0517e9799d2d0c8ac996c6fd3689ad7"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "clock-wipe",
+  "extractionHash": "646a1636791c6c6f379ee3d35a137efd8e0d04a4a9cbe99d5ce9caa799a90f23"
+}

@@ -1,0 +1,105 @@
+{
+  "adapterFamilyId": "SCENE_PAIR_TRANSITION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:shot-transitions-6:interpolate:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "opacity",
+        "column": 1,
+        "driverKind": "INTERPOLATE",
+        "line": 162,
+        "sourcePath": "apps/remotion-runtime-renderer/src/components/shotcraft/CleanRoomTransitions.tsx",
+        "sourceSha256": "e7277ec11eda96f0a863375ec6fb43ce3c900b67e7d7adef18bfbe8a11abb513",
+        "trackSignatureSha256": "106e32f97ce7a044a99a20e1470ea16be302e186e0dd33e4c64f949d89ec3139"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "483b13838efa1372f58e6acb1b171951b258a6eea7d116b0f943ad83864538ee",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftBlackTitleCardTransition",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "106e32f97ce7a044a99a20e1470ea16be302e186e0dd33e4c64f949d89ec3139",
+        "parametersJson": "{\"easingExpression\":\"linear\",\"inputRange\":[8,12,54,62],\"outputRange\":[0,1,1,0]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/1964b584e7c5e10340581d5a.json",
+          "sha256": "831277889546cc7b4aefbbe20678398966c6bc65a7feb7ec3fb085dd14dbf9ff"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftBlackTitleCardTransition",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "scene-pair"
+        ],
+        "semanticActions": [
+          "connect",
+          "transition"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "transition"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "apps/remotion-runtime-renderer/src/components/shotcraft/CleanRoomTransitions.tsx",
+          "sha256": "e7277ec11eda96f0a863375ec6fb43ce3c900b67e7d7adef18bfbe8a11abb513"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "shot-transitions",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftBlackTitleCardTransition",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "PREVIEW_PROMPT_ONLY",
+  "styleId": "shot-transitions-6",
+  "effectHash": "b71e61cce82bfe6d70b15a8c0036c9d807935697059247dd0e93f83740efec4c"
+}

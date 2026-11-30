@@ -1,0 +1,185 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "kind": "shotcraft-locked-motion-grammar",
+  "layers": [
+    {
+      "contentRef": {
+        "chromeKind": null,
+        "kind": "FIELD_NAME",
+        "ref": "APPROVED_TEXT"
+      },
+      "geometryRef": "APPROVED_TEXT_BOX",
+      "layerId": "approved-text",
+      "parentLayerId": null,
+      "staggerFrames": 4,
+      "temporalBlur": null,
+      "tracks": [
+        {
+          "driver": {
+            "damping": null,
+            "kind": "KEYFRAMES",
+            "mass": null,
+            "stiffness": null
+          },
+          "keyframes": [
+            {
+              "easing": "linear",
+              "frame": 0,
+              "value": 1
+            },
+            {
+              "easing": "linear",
+              "frame": 54,
+              "value": 1
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "visual": {
+        "fit": "contain",
+        "fontSize": null,
+        "fontToken": "MEMEX_SANS",
+        "fontWeight": null,
+        "lineHeight": null,
+        "overflow": "hidden",
+        "paletteToken": "MEMEX_INK",
+        "textAlign": "center",
+        "textMaskAssetRole": null,
+        "transformOriginUnit": "PERCENT",
+        "transformOriginX": 50,
+        "transformOriginY": 50
+      }
+    }
+  ],
+  "source": {
+    "path": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx",
+    "sha256": "3de80a3a0fff738084dae6101e3e5299d9137dcfe2b6dc64297c9e990c1ad7f7"
+  },
+  "sourceDurationFrames": 54,
+  "sourceFps": 30,
+  "styleId": "paper-title-card",
+  "textCapacity": {
+    "geometryRef": "APPROVED_TEXT_BOX",
+    "maxGraphemes": 32,
+    "maxLines": 2,
+    "maxWords": 8,
+    "metrics": {
+      "fontSizeField": "fontSize",
+      "fontWeightField": "fontWeight",
+      "graphemeCountField": "graphemeCount",
+      "lineCountField": "lineCount",
+      "lineHeightField": "lineHeight",
+      "measuredHeightField": "measuredHeight",
+      "measuredWidthField": "measuredWidth"
+    },
+    "minGraphemes": 1
+  },
+  "typographyProgram": {
+    "alternateContentField": null,
+    "contentField": "APPROVED_TEXT",
+    "kind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+    "parameters": [
+      {
+        "name": "entryStartFrame",
+        "value": 4
+      },
+      {
+        "name": "motionPeakFrame",
+        "value": 16
+      },
+      {
+        "name": "proofFontSize",
+        "value": 104
+      },
+      {
+        "name": "readableHoldFrame",
+        "value": 40
+      },
+      {
+        "name": "settleFrame",
+        "value": 34
+      },
+      {
+        "name": "staggerFrames",
+        "value": 4
+      },
+      {
+        "name": "underlineEndFrame",
+        "value": 34
+      },
+      {
+        "name": "underlineStartFrame",
+        "value": 16
+      },
+      {
+        "name": "wordEntryFrames",
+        "value": 9
+      },
+      {
+        "name": "wordStartBlurPx",
+        "value": 7
+      },
+      {
+        "name": "wordStartScale",
+        "value": 1.28
+      }
+    ],
+    "programId": "paper-title-card",
+    "sourceExpressionRefs": [
+      {
+        "sha256": "3de80a3a0fff738084dae6101e3e5299d9137dcfe2b6dc64297c9e990c1ad7f7",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx"
+      },
+      {
+        "sha256": "dff87cd606692a5148f15c5cba0fac3756e860f04aebd77e0f1485bf1d43fe32",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#1743:2540"
+      },
+      {
+        "sha256": "86bf9b2749252c9e860a5bc4502db147dbfc1f28773c0259d24a733b4b9fb69c",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#2779:3194"
+      },
+      {
+        "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:0"
+      },
+      {
+        "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:1"
+      },
+      {
+        "sha256": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:10"
+      },
+      {
+        "sha256": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:16"
+      },
+      {
+        "sha256": "785f3ec7eb32f30b90cd0fcf3657d388b5ff4297f2f9716ff66e9b69c05ddd09",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:22"
+      },
+      {
+        "sha256": "86e50149658661312a9e0b35558d84f6c6d3da797f552a9657fe0558ca40cdef",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:34"
+      },
+      {
+        "sha256": "6e16db102267e6e7de7f08f9c28836861561b6ac5a9aec0d26e263c37267f54e",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:delay"
+      },
+      {
+        "sha256": "5ff16b57f72ac4de837f5ec9134e03158c209b7c1a71f8434f92ae9975326dec",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:delay + 9"
+      },
+      {
+        "sha256": "caa79af4db67695cce51988cda2f98423bb7420fbaee8968cd4aca151f55d3a2",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:duration"
+      },
+      {
+        "sha256": "c862386a7e2fb637d1879c0ed0499224e9231d534c9ec56e8d3ffa5eb8b93db3",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:duration - 8"
+      }
+    ]
+  },
+  "grammarHash": "f1962253f6980c0149499caff3969fb8f632b2550c5411146947762916c55620"
+}

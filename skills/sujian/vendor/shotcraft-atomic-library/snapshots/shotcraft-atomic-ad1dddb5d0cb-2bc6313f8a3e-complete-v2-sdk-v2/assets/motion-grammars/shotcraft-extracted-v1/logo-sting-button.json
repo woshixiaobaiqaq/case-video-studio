@@ -1,0 +1,285 @@
+{
+  "adapterFamilyId": "BRAND_REVEAL",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/logo-sting-button.mp4",
+      "sha256": "9c2b19246648dbb7fa8718fa4969731102b476d1dc833fcf06696e9787959206"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/outro/edit-hook-moves.md",
+      "sha256": "1baf040246f537057fa7ef22a3fcb1607a6d297c1495e1808d071e6564720263"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/outro/edit-hook-moves/LogoStingButton.tsx",
+        "sha256": "b693cbed3ca283502684e3585fb58844e2f707733cec9675c8376143b4cf5d43"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.733333,
+    "fps": 30,
+    "frameCount": 142
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame < T.shotAEnd",
+          "location": {
+            "column": 7,
+            "line": 49
+          }
+        },
+        {
+          "expression": "frame < T.blackEnd",
+          "location": {
+            "column": 7,
+            "line": 63
+          }
+        },
+        {
+          "expression": "frame >= T.holdEnd && frame < T.eggEnd",
+          "location": {
+            "column": 7,
+            "line": 68
+          }
+        },
+        {
+          "expression": "frame >= T.holdEnd",
+          "location": {
+            "column": 7,
+            "line": 68
+          }
+        },
+        {
+          "expression": "egg >= 4",
+          "location": {
+            "column": 20,
+            "line": 71
+          }
+        },
+        {
+          "expression": "tickOn",
+          "location": {
+            "column": 10,
+            "line": 83
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "ea0ac0e9df49eb6e80daa6c6cd39e5448a2f94b0292e6fbbcaac6b32f6ba902b",
+          "location": {
+            "column": 10,
+            "line": 83
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/edit-hook-moves/LogoStingButton.tsx#2973:3351"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 46
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "dark",
+          "easingExpression": "Easing.in(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            14,
+            23
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "T.darkenStart",
+              "sourceSpanSha256": "0906296109fb64d51a55d3f0b94fc5c91c85cf279ce06c0801afde7467491558"
+            },
+            {
+              "expression": "T.shotAEnd - 1",
+              "sourceSpanSha256": "0bcd8638b78d29e8bb002e60304cad13dbcaa6183845b8bfa1d72b61186ed884"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 50
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "opacity",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            30,
+            40
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "T.blackEnd",
+              "sourceSpanSha256": "c1c5b636ede507ccf0f53a32543526e4c4628789b7366a34a43a1b77495a475b"
+            },
+            {
+              "expression": "T.logoInEnd",
+              "sourceSpanSha256": "0af6f5c51de30e1d6b373b971d4116b48965caf73905e7e8d44f39c5fc0eeff3"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 97
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "scale",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            30,
+            40
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "T.blackEnd",
+              "sourceSpanSha256": "c1c5b636ede507ccf0f53a32543526e4c4628789b7366a34a43a1b77495a475b"
+            },
+            {
+              "expression": "T.logoInEnd",
+              "sourceSpanSha256": "0af6f5c51de30e1d6b373b971d4116b48965caf73905e7e8d44f39c5fc0eeff3"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 101
+          },
+          "outputRange": [
+            0.96,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.96",
+              "sourceSpanSha256": "bf5fac6e3a727da62db6ff6df60ddb6cac3f2acc0909ddbe6d221fd2c628ae01"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 5,
+            "line": 24
+          },
+          "motionProperties": [
+            {
+              "expression": "interpolate(frame, [T.blackEnd, T.logoInEnd], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic), })",
+              "property": "opacity"
+            },
+            {
+              "expression": "`scale(${scale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/edit-hook-moves/LogoStingButton.tsx#843"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 57
+          },
+          "motionProperties": [
+            {
+              "expression": "dark",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/edit-hook-moves/LogoStingButton.tsx#1987"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 10,
+            "line": 105
+          },
+          "motionProperties": [
+            {
+              "expression": "opacity",
+              "property": "attribute:opacity"
+            },
+            {
+              "expression": "scale",
+              "property": "attribute:scale"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/edit-hook-moves/LogoStingButton.tsx#3789"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/outro/edit-hook-moves/LogoStingButton.tsx",
+        "sha256": "b693cbed3ca283502684e3585fb58844e2f707733cec9675c8376143b4cf5d43"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "logo-sting-button",
+  "extractionHash": "a9c7c844f5367be5a8e7ed8fc6164e585664df56d76d035477e64c7fd61fbdc9"
+}

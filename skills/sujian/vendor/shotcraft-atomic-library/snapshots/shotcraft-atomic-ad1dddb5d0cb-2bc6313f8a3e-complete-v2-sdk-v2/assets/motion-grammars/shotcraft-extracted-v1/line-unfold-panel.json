@@ -1,0 +1,428 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/line-unfold-panel.mp4",
+      "sha256": "902ab1bcf4f889953b847d2eaa5a5c63e9496b83a02e911c980e615e6c9fcb3b"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/effects/fui-hud-moves.md",
+      "sha256": "480e920e376e8f18529142d06c4de84544406b0e5f2dd37062dfe274b3f51305"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/effects/fui-hud-moves/LineUnfoldPanel.tsx",
+        "sha256": "87329b62b3dfe20b6c08c9f3a559b2f77ee4841b4860cc2be1a00ddf2d5d0122"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame < OUT0",
+          "location": {
+            "column": 14,
+            "line": 60
+          }
+        },
+        {
+          "expression": "frame < OUT0",
+          "location": {
+            "column": 14,
+            "line": 61
+          }
+        },
+        {
+          "expression": "frame >= T0",
+          "location": {
+            "column": 17,
+            "line": 69
+          }
+        },
+        {
+          "expression": "alive",
+          "location": {
+            "column": 8,
+            "line": 90
+          }
+        },
+        {
+          "expression": "isPanel",
+          "location": {
+            "column": 12,
+            "line": 103
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "63c243ec90e10992339268c88588d92e798c5932a88a790ab67870d4c4ccc6c3",
+          "location": {
+            "column": 8,
+            "line": 90
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/fui-hud-moves/LineUnfoldPanel.tsx#2675:3804"
+        },
+        {
+          "expressionSha256": "bdedd257f76670cff074875d4ea947c44016244742497959a1c1c5ff73183b55",
+          "location": {
+            "column": 12,
+            "line": 103
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/fui-hud-moves/LineUnfoldPanel.tsx#3036:3780"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 30
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "inSX",
+          "easingExpression": "Easing.out(Easing.poly(4))",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            12,
+            17
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "T0",
+              "sourceSpanSha256": "c9c2be9fdb0b42d17fb5b7a60ddc455109781682f15af87e2943c53a2a9973fa"
+            },
+            {
+              "expression": "LINE_END",
+              "sourceSpanSha256": "7d77d7d9fd217a339f73f84de75aab39998c3faa49fde40c62ede2bb4dc7921c"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 33
+          },
+          "outputRange": [
+            0.004,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.004",
+              "sourceSpanSha256": "f02deddb9bc67d81bd57e9942d5b86a6b7eeca3c1841fe8379da22f6d95e8683"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "inSY",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            17,
+            26
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "LINE_END",
+              "sourceSpanSha256": "7d77d7d9fd217a339f73f84de75aab39998c3faa49fde40c62ede2bb4dc7921c"
+            },
+            {
+              "expression": "UNFOLD_END",
+              "sourceSpanSha256": "149c7c817330f41f79dc2495ad97daca492e6302c4d23f88aa45da6eb05d6281"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 38
+          },
+          "outputRange": [
+            0.006521739130434782,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "3 / PANEL_H",
+              "sourceSpanSha256": "5ea4a0a05f4e885e70bccae87323dd4ccfee8042ec8c4ce02b814af4fd1b62c0"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "contentOp",
+          "easingExpression": "Easing.out(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            23,
+            34
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "UNFOLD_END - 3",
+              "sourceSpanSha256": "cdc9cb8c98b380f00adb61626857b70ffe3342f99050ca703eff6ef3a29f8f46"
+            },
+            {
+              "expression": "CONTENT_END",
+              "sourceSpanSha256": "50bd8ef70b670afc20e996c6db49f1ae96972f8d2f5fa5cd1d361a83739de990"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 43
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "outSY",
+          "easingExpression": "Easing.in(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            78,
+            85
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "OUT0",
+              "sourceSpanSha256": "700fc9ae3ea3c61d18a4e2c61e0f7b71b8ad4188255073d8eb96dd632ee9ba05"
+            },
+            {
+              "expression": "COLLAPSE_END",
+              "sourceSpanSha256": "9cfb50049b554908ba7af60fce4bd2230ed83f51f4241dc54db71e77e7e2df3a"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 49
+          },
+          "outputRange": [
+            1,
+            0.006521739130434782
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "3 / PANEL_H",
+              "sourceSpanSha256": "5ea4a0a05f4e885e70bccae87323dd4ccfee8042ec8c4ce02b814af4fd1b62c0"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "outSX",
+          "easingExpression": "Easing.in(Easing.poly(4))",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            85,
+            91
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "COLLAPSE_END",
+              "sourceSpanSha256": "9cfb50049b554908ba7af60fce4bd2230ed83f51f4241dc54db71e77e7e2df3a"
+            },
+            {
+              "expression": "SHRINK_END",
+              "sourceSpanSha256": "056380bc8686f1692fedd5cf36963f0aed09d57ea7507681852938fb9d227b29"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 53
+          },
+          "outputRange": [
+            1,
+            0.004
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.004",
+              "sourceSpanSha256": "f02deddb9bc67d81bd57e9942d5b86a6b7eeca3c1841fe8379da22f6d95e8683"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "contentOutOp",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            74,
+            80
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "OUT0 - 4",
+              "sourceSpanSha256": "d3065c75f9e18dc58286e24b520a2b147f3beefa8bf42f19ac94ac77edf9ad8b"
+            },
+            {
+              "expression": "OUT0 + 2",
+              "sourceSpanSha256": "111d0ceb03cc4f0cfe07784cd6c3c5f578c5e31dd4e01e870d856834ae56defb"
+            }
+          ],
+          "location": {
+            "column": 24,
+            "line": 58
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "dotOp",
+          "easingExpression": "Easing.in(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            91,
+            95
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SHRINK_END",
+              "sourceSpanSha256": "056380bc8686f1692fedd5cf36963f0aed09d57ea7507681852938fb9d227b29"
+            },
+            {
+              "expression": "OFF",
+              "sourceSpanSha256": "38cca6bea010af8adaf4be7d270456fa9adef8c0252db91f2767c607d077319b"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 64
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 91
+          },
+          "motionProperties": [
+            {
+              "expression": "`scaleX(${sx}) scaleY(${sy})`",
+              "property": "transform"
+            },
+            {
+              "expression": "dotOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/fui-hud-moves/LineUnfoldPanel.tsx#2694"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 15,
+            "line": 107
+          },
+          "motionProperties": [
+            {
+              "expression": "1 - Math.min(contentOp, contentOutOp)",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/fui-hud-moves/LineUnfoldPanel.tsx#3271"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/effects/fui-hud-moves/LineUnfoldPanel.tsx",
+        "sha256": "87329b62b3dfe20b6c08c9f3a559b2f77ee4841b4860cc2be1a00ddf2d5d0122"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "line-unfold-panel",
+  "extractionHash": "7998d84cf5c292f544b21e28d4a07a3b0077dc2530ed1fd3e5a7c5321ff330d9"
+}

@@ -1,0 +1,153 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "kind": "shotcraft-locked-motion-grammar",
+  "layers": [
+    {
+      "contentRef": {
+        "chromeKind": null,
+        "kind": "FIELD_NAME",
+        "ref": "APPROVED_TEXT"
+      },
+      "geometryRef": "APPROVED_TEXT_BOX",
+      "layerId": "approved-text",
+      "parentLayerId": null,
+      "staggerFrames": 5,
+      "temporalBlur": null,
+      "tracks": [
+        {
+          "driver": {
+            "damping": null,
+            "kind": "KEYFRAMES",
+            "mass": null,
+            "stiffness": null
+          },
+          "keyframes": [
+            {
+              "easing": "linear",
+              "frame": 0,
+              "value": 1
+            },
+            {
+              "easing": "linear",
+              "frame": 149,
+              "value": 1
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "visual": {
+        "fit": "contain",
+        "fontSize": null,
+        "fontToken": "MEMEX_SANS",
+        "fontWeight": null,
+        "lineHeight": null,
+        "overflow": "hidden",
+        "paletteToken": "MEMEX_INK",
+        "textAlign": "center",
+        "textMaskAssetRole": null,
+        "transformOriginUnit": "PERCENT",
+        "transformOriginX": 50,
+        "transformOriginY": 50
+      }
+    }
+  ],
+  "source": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/LetterDropPhysics.tsx",
+    "sha256": "1aefaaba267e4b7084b094c18c35a818da2ba91d4260412ed9ee0e8197e9b442"
+  },
+  "sourceDurationFrames": 149,
+  "sourceFps": 30,
+  "styleId": "letter-drop-physics",
+  "textCapacity": {
+    "geometryRef": "APPROVED_TEXT_BOX",
+    "maxGraphemes": 12,
+    "maxLines": 1,
+    "maxWords": 3,
+    "metrics": {
+      "fontSizeField": "fontSize",
+      "fontWeightField": "fontWeight",
+      "graphemeCountField": "graphemeCount",
+      "lineCountField": "lineCount",
+      "lineHeightField": "lineHeight",
+      "measuredHeightField": "measuredHeight",
+      "measuredWidthField": "measuredWidth"
+    },
+    "minGraphemes": 1
+  },
+  "typographyProgram": {
+    "alternateContentField": null,
+    "contentField": "APPROVED_TEXT",
+    "kind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+    "parameters": [
+      {
+        "name": "dropDistancePx",
+        "value": 720
+      },
+      {
+        "name": "entryStartFrame",
+        "value": 10
+      },
+      {
+        "name": "fallFrames",
+        "value": 24
+      },
+      {
+        "name": "firstBounceFrames",
+        "value": 16
+      },
+      {
+        "name": "motionPeakFrame",
+        "value": 110
+      },
+      {
+        "name": "proofFontSize",
+        "value": 128
+      },
+      {
+        "name": "readableHoldFrame",
+        "value": 116
+      },
+      {
+        "name": "secondBounceFrames",
+        "value": 8
+      },
+      {
+        "name": "settleFrame",
+        "value": 116
+      },
+      {
+        "name": "snapFrame",
+        "value": 110
+      },
+      {
+        "name": "snapFrames",
+        "value": 6
+      },
+      {
+        "name": "staggerFrames",
+        "value": 5
+      }
+    ],
+    "programId": "letter-drop-physics",
+    "sourceExpressionRefs": [
+      {
+        "sha256": "1aefaaba267e4b7084b094c18c35a818da2ba91d4260412ed9ee0e8197e9b442",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/LetterDropPhysics.tsx"
+      },
+      {
+        "sha256": "73fad2446a0109ae7a079bc4d31d9ee87d5310268c79a38531c07cec5f145d8d",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/LetterDropPhysics.tsx#1041:1083"
+      },
+      {
+        "sha256": "baf2b32b1f5844c750029a599e0693d13a5ac3ee7ea1be4dcf919c6a55799c12",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/LetterDropPhysics.tsx#1125:1512"
+      },
+      {
+        "sha256": "fe2ba9a6542f93cd816f6c27664e4ffc80f136c20e36482134a375fcaa832972",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/LetterDropPhysics.tsx#1988:3272"
+      }
+    ]
+  },
+  "grammarHash": "494df9e0fd025779557a415ba60be4a63516afc74dadbeb4e6d3d0608500171b"
+}

@@ -1,0 +1,659 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/skeleton-reveal.mp4",
+      "sha256": "4c271b777cf57f76acdc4b6e3067bbcdc55caacd84dc08dfa8aee7b505484d26"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/ui-entrance/skeleton-reveal.md",
+      "sha256": "d841c44eb95c693bdab7c7c5c30eb0ba287f3cc51683c19957e6cb2365d6f278"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx",
+        "sha256": "a2338fd7daf9988805794b69ed1c75f2a035dae1336a7cca65ee3eb3534d5c47"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5.733333,
+    "fps": 30,
+    "frameCount": 172
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "f >= SWAP",
+          "location": {
+            "column": 8,
+            "line": 227
+          }
+        },
+        {
+          "expression": "rowSlide(i) > 500",
+          "location": {
+            "column": 93,
+            "line": 258
+          }
+        },
+        {
+          "expression": "doodleVisible",
+          "location": {
+            "column": 8,
+            "line": 269
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "0e782ffce6b3105fbd1569b50a5cbc71214e8fbe4fca06849d8b93809c04345f",
+          "location": {
+            "column": 8,
+            "line": 89
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#2955:3197"
+        },
+        {
+          "expressionSha256": "63ef547ef1d0f1ad1e363756cf4a75a4521b92a292a99e91772c19fef489ca8c",
+          "location": {
+            "column": 8,
+            "line": 98
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#3243:3736"
+        },
+        {
+          "expressionSha256": "17c294067c6b6baf47ce7284d527b5e9c2b7a9801c8f8b4fc2ef0587e5dedf9a",
+          "location": {
+            "column": 14,
+            "line": 154
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#5723:6188"
+        },
+        {
+          "expressionSha256": "731b063636d1c8732306298d2f61fa74d4c5f6147c15d5344c9d006b7d4b0ed8",
+          "location": {
+            "column": 8,
+            "line": 227
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#7962:9963"
+        },
+        {
+          "expressionSha256": "6749e895631a7dccf678be8644c08246189dfb7bf9cbbe07a181068465c9b241",
+          "location": {
+            "column": 18,
+            "line": 257
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#9598:9873"
+        },
+        {
+          "expressionSha256": "df9b9989bc6b34cacc0fca4fae7e4e3ac0090f58f687e90beca62ba4874ca6f4",
+          "location": {
+            "column": 8,
+            "line": 269
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#10013:10324"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 178
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "doodleOut",
+          "easingExpression": "Easing.in(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            32,
+            40
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SWAP",
+              "sourceSpanSha256": "f4d4ba0eb85abd1c9cd7e4d285dee0546b72156513255c57351ab5b52b8873fc"
+            },
+            {
+              "expression": "SWAP + 8",
+              "sourceSpanSha256": "538606df9961cb7c9ebdc3fdefb36343f5650bcf8e77c27123088761d87ed287"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 185
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            44,
+            66
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SWAP + 12 + i * 6",
+              "sourceSpanSha256": "43197a27f2ecb3be1e3ee3eab2e1644a428aa1c4fc1e0d222fc99ba1375b6199"
+            },
+            {
+              "expression": "SWAP + 34 + i * 6",
+              "sourceSpanSha256": "4de041abdc63a999ba0a76c4839eb7082e5c71f220b124fee106cf559ffad085"
+            }
+          ],
+          "location": {
+            "column": 5,
+            "line": 196
+          },
+          "outputRange": [
+            520,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "520",
+              "sourceSpanSha256": "0b35b06a22779418f775a804f36485f7bc978071d1709ad263a68f4f18117b11"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "zoom",
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            66,
+            142
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "66",
+              "sourceSpanSha256": "3ada92f28b4ceda38562ebf047c6ff05400d4c572352a1142eedfef67d21e662"
+            },
+            {
+              "expression": "142",
+              "sourceSpanSha256": "d4ee9f58e5860574ca98e3b4839391e7a356328d4bd6afecefc2381df5f5b41b"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 202
+          },
+          "outputRange": [
+            1,
+            1.34
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.34",
+              "sourceSpanSha256": "a9e7e9637d9e0d0ee8a185eb82dd6362b7a1f19412480c8e752b85ce6a42e6e2"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            80,
+            92
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "80 + i * 13",
+              "sourceSpanSha256": "026926e95f74162ae8146c57397c8f86d0db2860c4e3c8a5635b25958da802b3"
+            },
+            {
+              "expression": "92 + i * 13",
+              "sourceSpanSha256": "c986ee3619aa86d7783732bbd7fc5001c2d65732d69c47919f1a7f17eac88758"
+            }
+          ],
+          "location": {
+            "column": 5,
+            "line": 209
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start",
+              "sourceSpanSha256": "cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa"
+            },
+            {
+              "expression": "start + 9",
+              "sourceSpanSha256": "bb8de77a1a14ee0633429aa97f48afb6d0347a308c549609b31f69842a176492"
+            }
+          ],
+          "location": {
+            "column": 12,
+            "line": 218
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "winIn",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 35,
+            "line": 241
+          },
+          "outputRange": [
+            1.08,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1.08",
+              "sourceSpanSha256": "2af765db0219612b34a92b3043fb46afcac1c3df9cb094c6b992ff82f84b7441"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 24,
+            "line": 41
+          },
+          "name": "wobbleBlobRect",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#1056:1876",
+          "sourceSpanSha256": "c086013b3c3af042e13137ad7a51a177cb93c1b4d0618cba900e646445960c78"
+        },
+        {
+          "location": {
+            "column": 20,
+            "line": 26
+          },
+          "name": "wobbleLine",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#613:1030",
+          "sourceSpanSha256": "bcd18ba06b5cc5fd6c5aaf99bbfd31ad0c2e46b569498167264caa39b6453552"
+        },
+        {
+          "location": {
+            "column": 22,
+            "line": 61
+          },
+          "name": "wobbleCircle",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#1900:2280",
+          "sourceSpanSha256": "aacb8778b20c6424fe5c6627f06534e367bf4e0355bf08d1d44df509c2e6cb01"
+        },
+        {
+          "location": {
+            "column": 18,
+            "line": 215
+          },
+          "name": "wordAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#7454:7799",
+          "sourceSpanSha256": "2f153c7e3c6a605b4d1f752bddcf3ffee7fae2bf763a1362ae2e443d8dff23e4"
+        },
+        {
+          "location": {
+            "column": 20,
+            "line": 195
+          },
+          "name": "rowSlide",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#6840:7031",
+          "sourceSpanSha256": "066ce7cebcf7bc11ca2cecf113cdb48fb5808239e1099c678479cc72256a7ddc"
+        },
+        {
+          "location": {
+            "column": 17,
+            "line": 208
+          },
+          "name": "devAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#7228:7404",
+          "sourceSpanSha256": "73db2a19adbeeaadc00bfd5b1f2907cc268447bd49ffc09446b391ddcbc9defc"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "span",
+          "location": {
+            "column": 17,
+            "line": 157
+          },
+          "motionProperties": [
+            {
+              "expression": "p",
+              "property": "opacity"
+            },
+            {
+              "expression": "`translateY(${(1 - p) * 14}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#5835"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 228
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${zoom})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#7985"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 234
+          },
+          "motionProperties": [
+            {
+              "expression": "Math.min(1, winIn * 2)",
+              "property": "opacity"
+            },
+            {
+              "expression": "`scale(${interpolate(winIn, [0, 1], [1.08, 1])})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#8132"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 19,
+            "line": 258
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateY(${rowSlide(i)}px)`",
+              "property": "transform"
+            },
+            {
+              "expression": "rowSlide(i) > 500 ? 0 : 1",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#9658"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 270
+          },
+          "motionProperties": [
+            {
+              "expression": "1 - doodleOut",
+              "property": "opacity"
+            },
+            {
+              "expression": "`scale(${1 - doodleOut * 0.14})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#10040"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 7,
+            "line": 84
+          },
+          "motionProperties": [
+            {
+              "expression": "wobbleBlobRect(250, 140, 1420, 800, S + 1)",
+              "property": "attribute:d"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#2644"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 7,
+            "line": 86
+          },
+          "motionProperties": [
+            {
+              "expression": "wobbleLine(600, 160, 600, 920, S + 2)",
+              "property": "attribute:d"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#2754"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 7,
+            "line": 88
+          },
+          "motionProperties": [
+            {
+              "expression": "wobbleCircle(420, 260, 52, S + 3)",
+              "property": "attribute:d"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#2872"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 9,
+            "line": 90
+          },
+          "motionProperties": [
+            {
+              "expression": "wobbleLine(330, 400 + i * 82, 470 + ((i * 53) % 70), 400 + i * 82, S + 10 + i)",
+              "property": "attribute:d"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#3005"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 13,
+            "line": 102
+          },
+          "motionProperties": [
+            {
+              "expression": "wobbleCircle(720, y, 44, S + 30 + i)",
+              "property": "attribute:d"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#3377"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 13,
+            "line": 103
+          },
+          "motionProperties": [
+            {
+              "expression": "wobbleLine(810, y - 28, 1180 + ((i * 97) % 220), y - 28, S + 40 + i)",
+              "property": "attribute:d"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#3468"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 13,
+            "line": 104
+          },
+          "motionProperties": [
+            {
+              "expression": "wobbleLine(810, y + 24, 1420 - ((i * 71) % 260), y + 24, S + 50 + i)",
+              "property": "attribute:d"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#3591"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 21,
+            "line": 259
+          },
+          "motionProperties": [
+            {
+              "expression": "devAt(i)",
+              "property": "attribute:dev"
+            },
+            {
+              "expression": "wordAt(i)",
+              "property": "attribute:wordAt"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#9782"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 278
+          },
+          "motionProperties": [
+            {
+              "expression": "boil",
+              "property": "attribute:boil"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx#10270"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/skeleton-reveal/SkeletonReveal.tsx",
+        "sha256": "a2338fd7daf9988805794b69ed1c75f2a035dae1336a7cca65ee3eb3534d5c47"
+      },
+      "springTracks": [
+        {
+          "binding": "winIn",
+          "config": {
+            "damping": 16,
+            "mass": 0.7,
+            "stiffness": 160
+          },
+          "durationInFrames": null,
+          "fpsExpression": "fps",
+          "frameExpression": "f - SWAP",
+          "implicitDefaults": [],
+          "location": {
+            "column": 17,
+            "line": 192
+          }
+        }
+      ]
+    }
+  ],
+  "styleId": "skeleton-reveal",
+  "extractionHash": "faf8b8b1b5b9c5cc2fcc1172baf0fe94a1672ecf39106c3be31c18bcd52baae5"
+}

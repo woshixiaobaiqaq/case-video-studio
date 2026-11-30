@@ -1,0 +1,475 @@
+{
+  "adapterFamilyId": "AUDIO_REACTIVE_EVIDENCE",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/voice-waveform-live.mp4",
+      "sha256": "0a1198f39906b7935237e6b1ce99c7fc219cc49518a917c3940737b0f20f9f37"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/interaction/voice-waveform-live.md",
+      "sha256": "d5835944532b621f55fef1894bbf6e7ade6c453402a8a9a01133626b81708d98"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/interaction/voice-waveform-live/VoiceWaveformLive.tsx",
+        "sha256": "77ab5983344687d7d591e2101febe8f80bd72fcef2043b470fa24fb95ee9f833"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "sampleT < 0",
+          "location": {
+            "column": 17,
+            "line": 74
+          }
+        },
+        {
+          "expression": "submitted",
+          "location": {
+            "column": 19,
+            "line": 84
+          }
+        },
+        {
+          "expression": "submitted",
+          "location": {
+            "column": 29,
+            "line": 150
+          }
+        },
+        {
+          "expression": "submitted",
+          "location": {
+            "column": 28,
+            "line": 153
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "1652e2c36942fea989f859db1078ce96e09b2943aec29399aef9703be7d1e6ff",
+          "location": {
+            "column": 16,
+            "line": 135
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/voice-waveform-live/VoiceWaveformLive.tsx#4891:5177"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 40
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "t",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "a",
+              "sourceSpanSha256": "ca978112ca1bbdcafac231b39a23dc4da786eff8147c4e72b9807785afee48bb"
+            },
+            {
+              "expression": "a + rise",
+              "sourceSpanSha256": "72ebc3aa639e5f17df4dca495d30e7fbe6e772d31611bd1aa381df575d71c883"
+            },
+            {
+              "expression": "b - fall",
+              "sourceSpanSha256": "0a304fac8e92f5cb6dbb993888dfb0800586bd6ca3d80598a60326de8ff4ecb5"
+            },
+            {
+              "expression": "b",
+              "sourceSpanSha256": "3e23e8160039594a33894f6564e1b1348bbd7a0088d42c4acb73eeaed59c009d"
+            }
+          ],
+          "location": {
+            "column": 5,
+            "line": 28
+          },
+          "outputRange": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "btnPress",
+          "easingExpression": "Easing.out(Easing.ease)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            126,
+            129,
+            135
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "submitAt",
+              "sourceSpanSha256": "b32e6b44460c1226a5c470ec661c6439fe99723ed0e525ee6e92f0f8946073fc"
+            },
+            {
+              "expression": "submitAt + 3",
+              "sourceSpanSha256": "b820ad82ee57447f20119bae522af162321627c5ac2dd7ae66dd2cf2034729d4"
+            },
+            {
+              "expression": "submitAt + 9",
+              "sourceSpanSha256": "d24e4314b592afbeeec55fa1da393afe0e1ddd9eb61e02dacc6450349f86aadb"
+            }
+          ],
+          "location": {
+            "column": 20,
+            "line": 45
+          },
+          "outputRange": [
+            1,
+            0.82,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.82",
+              "sourceSpanSha256": "5bcccbeaf5d2a2118d29892cbe54534cecba8f031e0c9333632281250d7cf5f5"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "collapse",
+          "easingExpression": "Easing.in(Easing.ease)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            126,
+            138
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "submitAt",
+              "sourceSpanSha256": "b32e6b44460c1226a5c470ec661c6439fe99723ed0e525ee6e92f0f8946073fc"
+            },
+            {
+              "expression": "submitAt + 12",
+              "sourceSpanSha256": "93d2dfaf054fecce37892018f192b4c019476fd470f97d31608a9686ca3655e2"
+            }
+          ],
+          "location": {
+            "column": 20,
+            "line": 50
+          },
+          "outputRange": [
+            1,
+            0.06
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.06",
+              "sourceSpanSha256": "bb1a364b44db63819dccae493a7d0cf92a7015ead0d9a92e48c643320aa064ca"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "capsuleScale",
+          "easingExpression": "Easing.out(Easing.ease)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            126,
+            146
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "submitAt",
+              "sourceSpanSha256": "b32e6b44460c1226a5c470ec661c6439fe99723ed0e525ee6e92f0f8946073fc"
+            },
+            {
+              "expression": "submitAt + 20",
+              "sourceSpanSha256": "c6a638fc6990b43c2f36a3d28a7bdb44af9efe886bf05a76f5cae5e937d64949"
+            }
+          ],
+          "location": {
+            "column": 24,
+            "line": 54
+          },
+          "outputRange": [
+            1,
+            0.96
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.96",
+              "sourceSpanSha256": "bf5fac6e3a727da62db6ff6df60ddb6cac3f2acc0909ddbe6d221fd2c628ae01"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "inOp",
+          "easingExpression": "Easing.out(Easing.ease)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            0,
+            12
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "12",
+              "sourceSpanSha256": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 60
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "inScale",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            0,
+            14
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "14",
+              "sourceSpanSha256": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 64
+          },
+          "outputRange": [
+            1.04,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1.04",
+              "sourceSpanSha256": "dd024733e8e4a8a7c7837a72855fd7a61db0a20ef0f706d3b6588a958f2fa735"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 18,
+            "line": 26
+          },
+          "name": "envelope",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/voice-waveform-live/VoiceWaveformLive.tsx#814:1175",
+          "sourceSpanSha256": "a6eda545ccea0497e68ebdb52fb0dff6ff4b51b3daddd92016bf79e8104ffeaa"
+        },
+        {
+          "location": {
+            "column": 17,
+            "line": 16
+          },
+          "name": "noiseAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/voice-waveform-live/VoiceWaveformLive.tsx#539:768",
+          "sourceSpanSha256": "2f8d5a7c4853a9e188f7a889b8267108bb9824f780b76ae6adafe68e31f61a36"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 89
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(${f * 0.6}px, ${f * 0.25}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/voice-waveform-live/VoiceWaveformLive.tsx#2934"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 96
+          },
+          "motionProperties": [
+            {
+              "expression": "inOp",
+              "property": "opacity"
+            },
+            {
+              "expression": "`scale(${inScale * capsuleScale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/voice-waveform-live/VoiceWaveformLive.tsx#3286"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 117
+          },
+          "motionProperties": [
+            {
+              "expression": "`rgba(255,255,255,${0.08 + micGlow * 0.14})`",
+              "property": "background"
+            },
+            {
+              "expression": "`0 0 ${28 * micGlow}px rgba(235,235,245,${micGlow * 0.5})`",
+              "property": "boxShadow"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/voice-waveform-live/VoiceWaveformLive.tsx#4140"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 17,
+            "line": 136
+          },
+          "motionProperties": [
+            {
+              "expression": "h",
+              "property": "height"
+            },
+            {
+              "expression": "`rgba(240,240,248,${0.4 + (h / 235) * 0.6})`",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/voice-waveform-live/VoiceWaveformLive.tsx#4928"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 147
+          },
+          "motionProperties": [
+            {
+              "expression": "submitted ? '#ffffff' : 'rgba(255,255,255,0.92)'",
+              "property": "background"
+            },
+            {
+              "expression": "`scale(${btnPress})`",
+              "property": "transform"
+            },
+            {
+              "expression": "submitted ? '0 0 60px rgba(255,255,255,0.55)' : '0 8px 24px rgba(0,0,0,0.4)'",
+              "property": "boxShadow"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/voice-waveform-live/VoiceWaveformLive.tsx#5244"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/interaction/voice-waveform-live/VoiceWaveformLive.tsx",
+        "sha256": "77ab5983344687d7d591e2101febe8f80bd72fcef2043b470fa24fb95ee9f833"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "voice-waveform-live",
+  "extractionHash": "c9a3efc7c1cb13513ec6638edcfcab1e6ffca78197371da4131ccad96a42051a"
+}

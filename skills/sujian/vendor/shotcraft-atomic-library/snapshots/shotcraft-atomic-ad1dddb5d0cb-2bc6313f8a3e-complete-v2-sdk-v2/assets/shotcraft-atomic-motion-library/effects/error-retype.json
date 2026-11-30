@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:error-retype:keyframes:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "approved-text.opacity",
+        "column": null,
+        "driverKind": "KEYFRAMES",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TypewriterErrorRetype.tsx",
+        "sourceSha256": "5af87340386005641592173da47d049a53b965db7bb7c2bc8a9a0f77d3821560",
+        "trackSignatureSha256": "999a0cbabb224f99a2c6ed0fb65e3bf5b5bf05533194b4cbb470c1c53aac8eb3"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6a16a56651fe3906379c68c8a62e3b8d6ad2793afa7120fb2c53a8169079ab1d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "999a0cbabb224f99a2c6ed0fb65e3bf5b5bf05533194b4cbb470c1c53aac8eb3",
+        "parametersJson": "{\"driver\":{\"damping\":null,\"kind\":\"KEYFRAMES\",\"mass\":null,\"stiffness\":null},\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":159,\"value\":1}],\"property\":\"opacity\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/error-retype.json",
+          "sha256": "778c4c2a72e6042fdd7dbd8c16151934d168ea8eff29b090b4b556e376815c37"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/error-retype.mp4",
+          "sha256": "f7d1b4984c0c61d13e101b0fbf8724cf3f27f3d8681a5a096b325ae1f0c7598c"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/412243311a0c10eab06a1ab9.json",
+          "sha256": "a4986bc23add3b63a1763c1125404ac504df4c2e7b966317961daaffc7ab34c3"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TypewriterErrorRetype.tsx",
+          "sha256": "5af87340386005641592173da47d049a53b965db7bb7c2bc8a9a0f77d3821560"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:error-retype:typography-program",
+      "capability": "APPROVED_TEXT_PROGRAM",
+      "codeRef": {
+        "binding": "error-retype",
+        "column": null,
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TypewriterErrorRetype.tsx",
+        "sourceSha256": "5af87340386005641592173da47d049a53b965db7bb7c2bc8a9a0f77d3821560",
+        "trackSignatureSha256": "0859609743f57dd19140d306d95d4a3e2f27a84363265b0d1619cfba20d8565b"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "HOLD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "executorKind": "TEXT_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "APPROVED_TEXT_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableTextHost",
+        "programHash": "75b40ac68885046758544757b2c3d5c6c448679583eb5fd6587423f9ce505dbb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "text.program",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableTextHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "0859609743f57dd19140d306d95d4a3e2f27a84363265b0d1619cfba20d8565b",
+        "parametersJson": "{\"alternateContentField\":\"APPROVED_TEXT_ALTERNATE\",\"contentField\":\"APPROVED_TEXT\",\"kind\":\"SOURCE_LOCKED_TYPOGRAPHY_V1\",\"parameters\":[{\"name\":\"cursorOffFrame\",\"value\":115},{\"name\":\"deleteFramesPerGrapheme\",\"value\":1.5},{\"name\":\"entryStartFrame\",\"value\":2},{\"name\":\"firstTypeFramesPerGrapheme\",\"value\":2},{\"name\":\"motionPeakFrame\",\"value\":68},{\"name\":\"pauseFrames\",\"value\":16},{\"name\":\"proofFontSize\",\"value\":84},{\"name\":\"readableHoldFrame\",\"value\":115},{\"name\":\"retypeFramesPerGrapheme\",\"value\":1.5},{\"name\":\"retypeStartFrame\",\"value\":68},{\"name\":\"settleFrame\",\"value\":115},{\"name\":\"staggerFrames\",\"value\":2}],\"programId\":\"error-retype\",\"sourceExpressionRefs\":[{\"sha256\":\"5af87340386005641592173da47d049a53b965db7bb7c2bc8a9a0f77d3821560\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TypewriterErrorRetype.tsx\"},{\"sha256\":\"0316819c6762ac369bee68488be3df8e2e68c259ec4e98256ec331dfaec107a6\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TypewriterErrorRetype.tsx#1072:1499\"},{\"sha256\":\"494361027f2aab879cc6b09d20c6b3b0ceb7b6c1b4177d429ec1424928ada31e\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TypewriterErrorRetype.tsx#2433:2885\"},{\"sha256\":\"0d877fb8652c5c92e0adbdc12fee2d7fc292fdd594f654b0c875fa01822d3ba7\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TypewriterErrorRetype.tsx#2935:3178\"}]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/error-retype.json",
+          "sha256": "778c4c2a72e6042fdd7dbd8c16151934d168ea8eff29b090b4b556e376815c37"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/error-retype.mp4",
+          "sha256": "f7d1b4984c0c61d13e101b0fbf8724cf3f27f3d8681a5a096b325ae1f0c7598c"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/77928e3e2ef89838c1fe0609.json",
+          "sha256": "b5cfa647f65b03e12f7e854ee19a55f67d12c6f8e9df4193f63031a22e2fe98f"
+        }
+      ],
+      "propertyDomains": [
+        "text.registered-program"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TypewriterErrorRetype.tsx",
+          "sha256": "5af87340386005641592173da47d049a53b965db7bb7c2bc8a9a0f77d3821560"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "typewriter-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "error-retype",
+  "effectHash": "ac311428fbfe86ac56971c020659fecd1e5188cad3d893ed50dffb1579607f93"
+}

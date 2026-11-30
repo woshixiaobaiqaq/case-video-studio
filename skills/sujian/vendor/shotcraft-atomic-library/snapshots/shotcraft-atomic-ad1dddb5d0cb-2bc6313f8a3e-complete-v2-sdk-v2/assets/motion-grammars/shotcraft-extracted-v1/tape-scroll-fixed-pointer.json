@@ -1,0 +1,322 @@
+{
+  "adapterFamilyId": "NUMERIC_EVIDENCE_MOTION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/tape-scroll-fixed-pointer.mp4",
+      "sha256": "0a01c4e56ed1d2f605799608fb014e1bd6310e8018fa6698c2f92f15b95d51bd"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/data/gauge-readout-moves.md",
+      "sha256": "dbd2801aa6ce647725230216e8d4bc593e6ad91f097ad3e4d3555211d7966698"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/data/gauge-readout-moves/TapeScrollFixedPointer.tsx",
+        "sha256": "dd9c6b97788c86fc96de6cf1711da5d9048b6e9c8ba824e18e0d92efc8d49941"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame <= 12",
+          "location": {
+            "column": 7,
+            "line": 20
+          }
+        },
+        {
+          "expression": "frame <= 55",
+          "location": {
+            "column": 7,
+            "line": 21
+          }
+        },
+        {
+          "expression": "frame <= 78",
+          "location": {
+            "column": 7,
+            "line": 24
+          }
+        },
+        {
+          "expression": "frame <= 88",
+          "location": {
+            "column": 7,
+            "line": 29
+          }
+        },
+        {
+          "expression": "y < 180 || y > 1010",
+          "location": {
+            "column": 9,
+            "line": 50
+          }
+        },
+        {
+          "expression": "y < 180",
+          "location": {
+            "column": 9,
+            "line": 50
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "55fe0de431f64dad6f9bd908af1e324cad170d24759b4c6a232bdaa4c86313c7",
+          "location": {
+            "column": 12,
+            "line": 115
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/gauge-readout-moves/TapeScrollFixedPointer.tsx#4251:4264"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 41
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "frame",
+          "inputRange": [
+            12,
+            55
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "12",
+              "sourceSpanSha256": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+            },
+            {
+              "expression": "55",
+              "sourceSpanSha256": "02d20bbd7e394ad5999a4cebabac9619732c343a4cac99470c03e23ba2bdc2bc"
+            }
+          ],
+          "location": {
+            "column": 12,
+            "line": 22
+          },
+          "outputRange": [
+            60,
+            140
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "60",
+              "sourceSpanSha256": "39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9"
+            },
+            {
+              "expression": "140",
+              "sourceSpanSha256": "dbae772db29058a88f9bd830e957c695347c41b6162a7eb9a9ea13def34be56b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "frame",
+          "inputRange": [
+            55,
+            78
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "55",
+              "sourceSpanSha256": "02d20bbd7e394ad5999a4cebabac9619732c343a4cac99470c03e23ba2bdc2bc"
+            },
+            {
+              "expression": "78",
+              "sourceSpanSha256": "349c41201b62db851192665c504b350ff98c6b45fb62a8a2161f78b6534d8de9"
+            }
+          ],
+          "location": {
+            "column": 12,
+            "line": 25
+          },
+          "outputRange": [
+            140,
+            442
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "140",
+              "sourceSpanSha256": "dbae772db29058a88f9bd830e957c695347c41b6162a7eb9a9ea13def34be56b"
+            },
+            {
+              "expression": "442",
+              "sourceSpanSha256": "5627b4a8f9efbd8fbdadaf4177824186f8c734f320935c88e926bc027af6c50f"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "frame",
+          "inputRange": [
+            78,
+            88
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "78",
+              "sourceSpanSha256": "349c41201b62db851192665c504b350ff98c6b45fb62a8a2161f78b6534d8de9"
+            },
+            {
+              "expression": "88",
+              "sourceSpanSha256": "8b940be7fb78aaa6b6567dd7a3987996947460df1c668e698eb92ca77e425349"
+            }
+          ],
+          "location": {
+            "column": 12,
+            "line": 30
+          },
+          "outputRange": [
+            442,
+            415
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "442",
+              "sourceSpanSha256": "5627b4a8f9efbd8fbdadaf4177824186f8c734f320935c88e926bc027af6c50f"
+            },
+            {
+              "expression": "415",
+              "sourceSpanSha256": "fc72c98a6c2916c1bbf9f39fce094f5785bb6f1d656971520b660b2e8a760fe3"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": null,
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            88,
+            96
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "88",
+              "sourceSpanSha256": "8b940be7fb78aaa6b6567dd7a3987996947460df1c668e698eb92ca77e425349"
+            },
+            {
+              "expression": "96",
+              "sourceSpanSha256": "7b1a278f5abe8e9da907fc9c29dfd432d60dc76e17b0fabab659d2a508bc65c4"
+            }
+          ],
+          "location": {
+            "column": 10,
+            "line": 34
+          },
+          "outputRange": [
+            415,
+            420
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "415",
+              "sourceSpanSha256": "fc72c98a6c2916c1bbf9f39fce094f5785bb6f1d656971520b660b2e8a760fe3"
+            },
+            {
+              "expression": "420",
+              "sourceSpanSha256": "db55da3fc3098e9c42311c6013304ff36b19ef73d12ea932054b5ad51df4f49d"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 17,
+            "line": 19
+          },
+          "name": "valueAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/gauge-readout-moves/TapeScrollFixedPointer.tsx#663:1231",
+          "sourceSpanSha256": "c3c5dc6ca770c136e01e579de67d13be0728416068b4961d3c5d3a5fc801ca19"
+        },
+        {
+          "location": {
+            "column": 15,
+            "line": 45
+          },
+          "name": "yOf",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/gauge-readout-moves/TapeScrollFixedPointer.tsx#1421:1468",
+          "sourceSpanSha256": "952032dc23e36f64375a5ca3b490cb726a9602cf2e816938bd9bdc0a0394897f"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 53
+          },
+          "motionProperties": [
+            {
+              "expression": "y - 2",
+              "property": "top"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/gauge-readout-moves/TapeScrollFixedPointer.tsx#1673"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 61
+          },
+          "motionProperties": [
+            {
+              "expression": "y - 22",
+              "property": "top"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/gauge-readout-moves/TapeScrollFixedPointer.tsx#1924"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/data/gauge-readout-moves/TapeScrollFixedPointer.tsx",
+        "sha256": "dd9c6b97788c86fc96de6cf1711da5d9048b6e9c8ba824e18e0d92efc8d49941"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "tape-scroll-fixed-pointer",
+  "extractionHash": "e1df7c3bffa095f040f240b020e970d132dd1b1b946566c01531d03aa791e8d8"
+}

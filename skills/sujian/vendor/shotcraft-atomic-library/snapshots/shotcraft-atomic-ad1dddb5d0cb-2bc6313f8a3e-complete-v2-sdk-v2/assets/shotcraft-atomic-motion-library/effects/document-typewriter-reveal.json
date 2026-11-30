@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:document-typewriter-reveal:keyframes:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "approved-text.opacity",
+        "column": null,
+        "driverKind": "KEYFRAMES",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx",
+        "sourceSha256": "c44aa769ebc1158c91e0426e9e27d39375d99d7c606fddc95d554998ea073d5f",
+        "trackSignatureSha256": "1dcddc0bfffd08f990d71497b87433c20864d09df2e370b20d56049a99486f11"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6a16a56651fe3906379c68c8a62e3b8d6ad2793afa7120fb2c53a8169079ab1d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "1dcddc0bfffd08f990d71497b87433c20864d09df2e370b20d56049a99486f11",
+        "parametersJson": "{\"driver\":{\"damping\":null,\"kind\":\"KEYFRAMES\",\"mass\":null,\"stiffness\":null},\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":109,\"value\":1}],\"property\":\"opacity\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/document-typewriter-reveal.json",
+          "sha256": "0d4d6e50058111ed0e9c3366026b0d7ec8159614be1936da5d00ebed231cba05"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/document-typewriter-reveal.mp4",
+          "sha256": "d332ea767e28d4a68c89cd64f38ebf5b11fbd7357dc5c63e0e892f7f14c59041"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/4ad0861026d21da10c047a54.json",
+          "sha256": "5c4a55a08c85efc3e0e43abb5b283a63c203303f09c7dd815d2ef2d0fe2e26ec"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx",
+          "sha256": "c44aa769ebc1158c91e0426e9e27d39375d99d7c606fddc95d554998ea073d5f"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:document-typewriter-reveal:typography-program",
+      "capability": "APPROVED_TEXT_PROGRAM",
+      "codeRef": {
+        "binding": "document-typewriter-reveal",
+        "column": null,
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx",
+        "sourceSha256": "c44aa769ebc1158c91e0426e9e27d39375d99d7c606fddc95d554998ea073d5f",
+        "trackSignatureSha256": "848a0969b04b9d3cfda2fa779e7575f9f949728f722c6024fcf69a4b03e424aa"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "HOLD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "executorKind": "TEXT_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "APPROVED_TEXT_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableTextHost",
+        "programHash": "75b40ac68885046758544757b2c3d5c6c448679583eb5fd6587423f9ce505dbb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "text.program",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableTextHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "848a0969b04b9d3cfda2fa779e7575f9f949728f722c6024fcf69a4b03e424aa",
+        "parametersJson": "{\"alternateContentField\":null,\"contentField\":\"APPROVED_TEXT\",\"kind\":\"SOURCE_LOCKED_TYPOGRAPHY_V1\",\"parameters\":[{\"name\":\"cameraKickEndFrame\",\"value\":16},{\"name\":\"cameraKickStartFrame\",\"value\":8},{\"name\":\"entryStartFrame\",\"value\":6},{\"name\":\"motionPeakFrame\",\"value\":49},{\"name\":\"proofFontSize\",\"value\":72},{\"name\":\"readableHoldFrame\",\"value\":70},{\"name\":\"settleFrame\",\"value\":64},{\"name\":\"staggerFrames\",\"value\":3.5},{\"name\":\"wipeFrames\",\"value\":8}],\"programId\":\"document-typewriter-reveal\",\"sourceExpressionRefs\":[{\"sha256\":\"c44aa769ebc1158c91e0426e9e27d39375d99d7c606fddc95d554998ea073d5f\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx\"},{\"sha256\":\"c5981808df704fa1b32a1b8ab643b88bb6ea1340f91091f11b304ca63ed165bb\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#3651:7222\"},{\"sha256\":\"c0eb18a4e402501d6adbde69dedbd2823818495548ca8554450fdabcee8ba7f7\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#5070:5552\"},{\"sha256\":\"ea831b17bcc34b292e6d71ebad23eca0a29a0e1f3f61e18eeb64f3c8103a4297\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#5648:6367\"},{\"sha256\":\"4e2b2fa93ab7163b829721fc0915dc0c59c8b66eb58a99434f04804ace96a8dd\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#6460:7178\"},{\"sha256\":\"543669290fc7f2843852d6ee7fbe59303482930ce9b2c5b8382dbb30e9accacd\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#7393:9126\"},{\"sha256\":\"d1be7c7908b6cf8f26e14dcf830e3dbe62ff216d63a9ef16e3d0724076a51d94\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#8094:8499\"},{\"sha256\":\"3074b69b4005f95f65480aade43760e549f984ff86908db910907e1af9e5964c\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#8593:9082\"},{\"sha256\":\"68e75d1231eeed5ec927eae55cd9677fc189200dd50f1c00a6afcca6d25d70cf\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#9218:10995\"},{\"sha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:0\"},{\"sha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:1\"},{\"sha256\":\"b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:16\"},{\"sha256\":\"2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:8\"},{\"sha256\":\"14da5d70daaa665ecfedd7e76c13706bbf00cc8ba7dc361555a78ce0cecc334a\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:cue\"},{\"sha256\":\"4bec52acc42404cf66947faceff53d5b13e029a5291da710448eba39bfe9b6fa\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:cue + 10\"},{\"sha256\":\"6025ccf7fb0c95e786626317129071d3232cb5eb89aca8ff8d9e1b35e966f2f0\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:cue + 24\"},{\"sha256\":\"24740bc939491703de741d402c66d35a6f2ae48309615c7dd186bb01f2b0a6d2\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:cue + 3\"},{\"sha256\":\"ad28c7f879acd256b0a2170b3a28ade01c1f1bf00aff35a2bd2d37aedce0fcfd\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:cue + 8\"},{\"sha256\":\"81af98f78907f91a2ca2865e32ffa5687842d3690db0d1d528856d827cdae1ff\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:cue + WIPE\"},{\"sha256\":\"9816f950b79ec572c798b9e264070f80b72a70a561033b7920d4ee244dce8f11\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:cue + WIPE + 2\"},{\"sha256\":\"0eff435cd5d4b9dfe014b60a2c7f6997116569e8fab30e8b6b972bf55fc083d6\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:nameCue\"},{\"sha256\":\"9f871b57e78f00ca163f64d99d2ace9cb9d2aa2fb41f7a1c77c4d53672687c5a\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:nameCue + 8\"}]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/document-typewriter-reveal.json",
+          "sha256": "0d4d6e50058111ed0e9c3366026b0d7ec8159614be1936da5d00ebed231cba05"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/document-typewriter-reveal.mp4",
+          "sha256": "d332ea767e28d4a68c89cd64f38ebf5b11fbd7357dc5c63e0e892f7f14c59041"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/4f1e0b35d4ba1fb40cc0428a.json",
+          "sha256": "70d2a75c3dfa1632265aa13c1f9c2c4569056ab5ba625b4e42e0739dd4dda719"
+        }
+      ],
+      "propertyDomains": [
+        "text.registered-program"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx",
+          "sha256": "c44aa769ebc1158c91e0426e9e27d39375d99d7c606fddc95d554998ea073d5f"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "document-typewriter-reveal",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "document-typewriter-reveal",
+  "effectHash": "5e0f9461ff42b21d2467a06a18be353ebe97578bd5c58ccaaf4fda6932b61041"
+}

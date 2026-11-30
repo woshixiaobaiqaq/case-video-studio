@@ -1,0 +1,1290 @@
+{
+  "adapterFamilyId": "BRAND_REVEAL",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:icon-flip-bloom:interpolate:000",
+      "capability": "ROTATION_ORBIT",
+      "codeRef": {
+        "binding": "angle",
+        "column": 23,
+        "driverKind": "INTERPOLATE",
+        "line": 30,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+        "sourceSha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9",
+        "trackSignatureSha256": "0d7df7e9a2279a3e747e96a75fddf09286e8c6203fb29b50b845d7572a24ab81"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "f77f6ae3dc8ea5d26f8d900f1b771b19999f40da1823544d9edc844b5f51b9fb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "bloom",
+            "required": true
+          },
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "finalAngle",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftBrandRevealAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.rotation",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "0d7df7e9a2279a3e747e96a75fddf09286e8c6203fb29b50b845d7572a24ab81",
+        "parametersJson": "{\"binding\":\"angle\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"bloom\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":23,\"line\":30},\"outputRange\":null,\"outputRangeExpressions\":[{\"expression\":\"-90\",\"sourceSpanSha256\":\"24368442272dc5f3202b781776989fd947e98b86418d7ee95908d03091f54f57\"},{\"expression\":\"finalAngle\",\"sourceSpanSha256\":\"7eed381ba0853c227152caeaa212f8c1962e24e8377fe58affe205654616ca26\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/icon-flip-bloom.json",
+          "sha256": "9b29e71f455debb9f2ddf7e93caa2ba285b46c0ff9d680618fd5edf2d3e59575"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/icon-flip-bloom.mp4",
+          "sha256": "1dbc4e06a25901acadd21e4a5f8a196a8422da529603fdd40cbf52adddf48601"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/d0b781036d2d4276cc41824a.json",
+          "sha256": "1c50baf334e16c31ceaa13dd9ebd5be881919834b1ad3a5e2ef0b15bbb378321"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.angle"
+      ],
+      "rendererAdapter": "ShotcraftBrandRevealAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "brand",
+          "evidence-group",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "conclude",
+          "group"
+        ],
+        "timelineRoles": [
+          "outro"
+        ],
+        "understandingTasks": [
+          "conclude",
+          "summarize"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+          "sha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:icon-flip-bloom:interpolate:001",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "len",
+        "column": 21,
+        "driverKind": "INTERPOLATE",
+        "line": 31,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+        "sourceSha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9",
+        "trackSignatureSha256": "f00a470b33c4be65a3e5f72b8a13e688573465c4c6bcc9ac9fe43908997b64f8"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "18c0cadfc6e624472df648c39215020c6c44e8753919d2ea0e5735a84adc3ba8",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "bloom",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftBrandRevealAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "f00a470b33c4be65a3e5f72b8a13e688573465c4c6bcc9ac9fe43908997b64f8",
+        "parametersJson": "{\"binding\":\"len\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"bloom\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":21,\"line\":31},\"outputRange\":[20,38],\"outputRangeExpressions\":[{\"expression\":\"20\",\"sourceSpanSha256\":\"f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b\"},{\"expression\":\"38\",\"sourceSpanSha256\":\"aea92132c4cbeb263e6ac2bf6c183b5d81737f179f21efdc5863739672f0f470\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/icon-flip-bloom.json",
+          "sha256": "9b29e71f455debb9f2ddf7e93caa2ba285b46c0ff9d680618fd5edf2d3e59575"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/icon-flip-bloom.mp4",
+          "sha256": "1dbc4e06a25901acadd21e4a5f8a196a8422da529603fdd40cbf52adddf48601"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/b480bb40ed40364eb668096d.json",
+          "sha256": "3172bf1c25009e5b2672aa5d3cf16c1bb4bee14893b2dfe1f00bb78dc8df4668"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.len"
+      ],
+      "rendererAdapter": "ShotcraftBrandRevealAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "brand",
+          "evidence-group",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "conclude",
+          "group"
+        ],
+        "timelineRoles": [
+          "outro"
+        ],
+        "understandingTasks": [
+          "conclude",
+          "summarize"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+          "sha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:icon-flip-bloom:interpolate:002",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "wid",
+        "column": 21,
+        "driverKind": "INTERPOLATE",
+        "line": 32,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+        "sourceSha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9",
+        "trackSignatureSha256": "953afc4dcf2c0139031d8ca038e84b68a0002ba72a4c8a39078cb4f14b079bb4"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "18c0cadfc6e624472df648c39215020c6c44e8753919d2ea0e5735a84adc3ba8",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "bloom",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftBrandRevealAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "953afc4dcf2c0139031d8ca038e84b68a0002ba72a4c8a39078cb4f14b079bb4",
+        "parametersJson": "{\"binding\":\"wid\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"bloom\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":21,\"line\":32},\"outputRange\":[3,15],\"outputRangeExpressions\":[{\"expression\":\"3\",\"sourceSpanSha256\":\"4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce\"},{\"expression\":\"15\",\"sourceSpanSha256\":\"e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/icon-flip-bloom.json",
+          "sha256": "9b29e71f455debb9f2ddf7e93caa2ba285b46c0ff9d680618fd5edf2d3e59575"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/icon-flip-bloom.mp4",
+          "sha256": "1dbc4e06a25901acadd21e4a5f8a196a8422da529603fdd40cbf52adddf48601"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/98073155ae3e853ed5507bc0.json",
+          "sha256": "095c643fb2e5bc212a4f5bbdaa631a2cbbdddb266f60df486e2c4bad1009f038"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.wid"
+      ],
+      "rendererAdapter": "ShotcraftBrandRevealAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "brand",
+          "evidence-group",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "conclude",
+          "group"
+        ],
+        "timelineRoles": [
+          "outro"
+        ],
+        "understandingTasks": [
+          "conclude",
+          "summarize"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+          "sha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:icon-flip-bloom:interpolate:003",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 18,
+        "driverKind": "INTERPOLATE",
+        "line": 46,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+        "sourceSha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9",
+        "trackSignatureSha256": "d560b4a4b7bc270aa5b9e28882babb620a2e4ea6023990d179779673995bf29d"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "18c0cadfc6e624472df648c39215020c6c44e8753919d2ea0e5735a84adc3ba8",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "bloom",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftBrandRevealAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "d560b4a4b7bc270aa5b9e28882babb620a2e4ea6023990d179779673995bf29d",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"bloom\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":18,\"line\":46},\"outputRange\":[2,9],\"outputRangeExpressions\":[{\"expression\":\"2\",\"sourceSpanSha256\":\"d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35\"},{\"expression\":\"9\",\"sourceSpanSha256\":\"19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/icon-flip-bloom.json",
+          "sha256": "9b29e71f455debb9f2ddf7e93caa2ba285b46c0ff9d680618fd5edf2d3e59575"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/icon-flip-bloom.mp4",
+          "sha256": "1dbc4e06a25901acadd21e4a5f8a196a8422da529603fdd40cbf52adddf48601"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/242ecc8cdc3cb65f34ab38a1.json",
+          "sha256": "6d44fb768d79d303063a0eb8bd29de2ad37b2fb2c418334e456f9ff54458f506"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftBrandRevealAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "brand",
+          "evidence-group",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "conclude",
+          "group"
+        ],
+        "timelineRoles": [
+          "outro"
+        ],
+        "understandingTasks": [
+          "conclude",
+          "summarize"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+          "sha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:icon-flip-bloom:interpolate:004",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "wobble",
+        "column": 5,
+        "driverKind": "INTERPOLATE",
+        "line": 73,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+        "sourceSha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9",
+        "trackSignatureSha256": "e9bf7ccb329ac7334c38b9a1a9bf3fb5ef3277021f4b5116dc7a7accd5f5d926"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "2c62e271c75310ecba1ff975da9e84fee02aba37e954aad62e1cc2e895da04d8",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftBrandRevealAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "e9bf7ccb329ac7334c38b9a1a9bf3fb5ef3277021f4b5116dc7a7accd5f5d926",
+        "parametersJson": "{\"binding\":\"wobble\",\"easingExpression\":\"Easing.inOut(Easing.sin)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[12,18,24,30,34],\"inputRangeExpressions\":[{\"expression\":\"12\",\"sourceSpanSha256\":\"6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918\"},{\"expression\":\"18\",\"sourceSpanSha256\":\"4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a\"},{\"expression\":\"24\",\"sourceSpanSha256\":\"c2356069e9d1e79ca924378153cfbbfb4d4416b1f99d41a2940bfdb66c5319db\"},{\"expression\":\"30\",\"sourceSpanSha256\":\"624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4\"},{\"expression\":\"FLIP_START\",\"sourceSpanSha256\":\"cc985e54f448e6f5959ca64fc043c03d6c9a9b359944256beffdc00557a28004\"}],\"location\":{\"column\":5,\"line\":73},\"outputRange\":[0,-12,14,-18,0],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"-12\",\"sourceSpanSha256\":\"7ed00270e394c3e190d18a977f5d0e1ed889bdc03a637e8fe35f00946841b0bf\"},{\"expression\":\"14\",\"sourceSpanSha256\":\"8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61\"},{\"expression\":\"-18\",\"sourceSpanSha256\":\"a30584d2420bfa43f4ae498d288fffab0f7ec60bdc05274198575aa0e2cd0e68\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/icon-flip-bloom.json",
+          "sha256": "9b29e71f455debb9f2ddf7e93caa2ba285b46c0ff9d680618fd5edf2d3e59575"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/icon-flip-bloom.mp4",
+          "sha256": "1dbc4e06a25901acadd21e4a5f8a196a8422da529603fdd40cbf52adddf48601"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/151ea556b7cf0be741bc9b38.json",
+          "sha256": "d5fa618ca6f07e36de50f8cc9fc8d0b0374e5eedb9999a47dd47d4fa1073ee99"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.wobble"
+      ],
+      "rendererAdapter": "ShotcraftBrandRevealAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "brand",
+          "evidence-group",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "conclude",
+          "group"
+        ],
+        "timelineRoles": [
+          "outro"
+        ],
+        "understandingTasks": [
+          "conclude",
+          "summarize"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+          "sha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:icon-flip-bloom:interpolate:005",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "flipIn",
+        "column": 18,
+        "driverKind": "INTERPOLATE",
+        "line": 80,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+        "sourceSha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9",
+        "trackSignatureSha256": "c712b1535f4ad785f9642ffe56023ca467afb54bc6c259f76616ea26f29d7441"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "2c62e271c75310ecba1ff975da9e84fee02aba37e954aad62e1cc2e895da04d8",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftBrandRevealAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "c712b1535f4ad785f9642ffe56023ca467afb54bc6c259f76616ea26f29d7441",
+        "parametersJson": "{\"binding\":\"flipIn\",\"easingExpression\":\"Easing.in(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[34,46],\"inputRangeExpressions\":[{\"expression\":\"FLIP_START\",\"sourceSpanSha256\":\"cc985e54f448e6f5959ca64fc043c03d6c9a9b359944256beffdc00557a28004\"},{\"expression\":\"FLIP_MID\",\"sourceSpanSha256\":\"27fece0dcf150b5f1998793bd82bd84c9b4c01c3f235ca7795f1a9126645749f\"}],\"location\":{\"column\":18,\"line\":80},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/icon-flip-bloom.json",
+          "sha256": "9b29e71f455debb9f2ddf7e93caa2ba285b46c0ff9d680618fd5edf2d3e59575"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/icon-flip-bloom.mp4",
+          "sha256": "1dbc4e06a25901acadd21e4a5f8a196a8422da529603fdd40cbf52adddf48601"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/69534b28c6a8f0b83868ad44.json",
+          "sha256": "d19c272d4588f88e46eb763b584aea3ea38bef294df5fa127f8926dceb98f192"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.flipin"
+      ],
+      "rendererAdapter": "ShotcraftBrandRevealAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "brand",
+          "evidence-group",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "conclude",
+          "group"
+        ],
+        "timelineRoles": [
+          "outro"
+        ],
+        "understandingTasks": [
+          "conclude",
+          "summarize"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+          "sha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:icon-flip-bloom:interpolate:006",
+      "capability": "FOCUS_SCALE",
+      "codeRef": {
+        "binding": "iconScaleX",
+        "column": 22,
+        "driverKind": "INTERPOLATE",
+        "line": 85,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+        "sourceSha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9",
+        "trackSignatureSha256": "ed5f58f6efc8284f3d73344974b8f766fb5d412bd75357baeb9b6a819dffa32a"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "4671186772afbcf496ba4f4133bb08dd6881d423fc210607ae665141325c79bf",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "REGISTERED_TIMING_CONSTANT",
+            "name": "flipIn",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftBrandRevealAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "ed5f58f6efc8284f3d73344974b8f766fb5d412bd75357baeb9b6a819dffa32a",
+        "parametersJson": "{\"binding\":\"iconScaleX\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"flipIn\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":22,\"line\":85},\"outputRange\":[1,0.04],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0.04\",\"sourceSpanSha256\":\"a888fe9e2469182b8e3e3bca241d3189dc144349bc2d0ac64c56c444276e9763\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/icon-flip-bloom.json",
+          "sha256": "9b29e71f455debb9f2ddf7e93caa2ba285b46c0ff9d680618fd5edf2d3e59575"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/icon-flip-bloom.mp4",
+          "sha256": "1dbc4e06a25901acadd21e4a5f8a196a8422da529603fdd40cbf52adddf48601"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/bfb03a6cb3535ec8b6562ff4.json",
+          "sha256": "9ec9da86f922df7a8422bba3c0693859617ccf425ae3b66f28b24717889ef6ea"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.iconscalex"
+      ],
+      "rendererAdapter": "ShotcraftBrandRevealAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "brand",
+          "evidence-group",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "conclude",
+          "group"
+        ],
+        "timelineRoles": [
+          "outro"
+        ],
+        "understandingTasks": [
+          "conclude",
+          "summarize"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+          "sha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:icon-flip-bloom:interpolate:007",
+      "capability": "FOCUS_SCALE",
+      "codeRef": {
+        "binding": "markScaleX",
+        "column": 22,
+        "driverKind": "INTERPOLATE",
+        "line": 95,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+        "sourceSha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9",
+        "trackSignatureSha256": "b0c84069f2314c16b04d095e20147e077ea672a5743f1036ae5844ecb95c57a1"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "c6303b2f6a6eaa21eb582595e794e4ad880fd5c323bb8848d8c8493afcea85e8",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "bloom",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftBrandRevealAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "b0c84069f2314c16b04d095e20147e077ea672a5743f1036ae5844ecb95c57a1",
+        "parametersJson": "{\"binding\":\"markScaleX\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"bloom\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":22,\"line\":95},\"outputRange\":[0.04,1],\"outputRangeExpressions\":[{\"expression\":\"0.04\",\"sourceSpanSha256\":\"a888fe9e2469182b8e3e3bca241d3189dc144349bc2d0ac64c56c444276e9763\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/icon-flip-bloom.json",
+          "sha256": "9b29e71f455debb9f2ddf7e93caa2ba285b46c0ff9d680618fd5edf2d3e59575"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/icon-flip-bloom.mp4",
+          "sha256": "1dbc4e06a25901acadd21e4a5f8a196a8422da529603fdd40cbf52adddf48601"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/0bc5a0b2d333e793e35e1871.json",
+          "sha256": "1e1e93a1e97df3ca0a478ba42d3e60e61665577c43f9d2541a5ffa2b0c3fd048"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.markscalex"
+      ],
+      "rendererAdapter": "ShotcraftBrandRevealAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "brand",
+          "evidence-group",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "conclude",
+          "group"
+        ],
+        "timelineRoles": [
+          "outro"
+        ],
+        "understandingTasks": [
+          "conclude",
+          "summarize"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+          "sha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:icon-flip-bloom:interpolate:008",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "shift",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 98,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+        "sourceSha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9",
+        "trackSignatureSha256": "619ac0c1e9e374ea8c58784bb114ff87a981aa4506b810e9943a2cff10b615ff"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "2c62e271c75310ecba1ff975da9e84fee02aba37e954aad62e1cc2e895da04d8",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftBrandRevealAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "619ac0c1e9e374ea8c58784bb114ff87a981aa4506b810e9943a2cff10b615ff",
+        "parametersJson": "{\"binding\":\"shift\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[64,82],\"inputRangeExpressions\":[{\"expression\":\"WORD_START - 2\",\"sourceSpanSha256\":\"31f56a3668c816e7213ca60d4fe3be8fb716d232723588f221801a34498928ef\"},{\"expression\":\"WORD_START + 16\",\"sourceSpanSha256\":\"0ba2b4d95b494090059ccf37e220eafed1a75d7e6d4425606fd0f2c0187451ac\"}],\"location\":{\"column\":17,\"line\":98},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/icon-flip-bloom.json",
+          "sha256": "9b29e71f455debb9f2ddf7e93caa2ba285b46c0ff9d680618fd5edf2d3e59575"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/icon-flip-bloom.mp4",
+          "sha256": "1dbc4e06a25901acadd21e4a5f8a196a8422da529603fdd40cbf52adddf48601"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/9753eb67126fc070f630dd54.json",
+          "sha256": "035932996cad46166b31d5825231ea5e678b6303a8f851e61bfa47591da802da"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.shift"
+      ],
+      "rendererAdapter": "ShotcraftBrandRevealAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "brand",
+          "evidence-group",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "conclude",
+          "group"
+        ],
+        "timelineRoles": [
+          "outro"
+        ],
+        "understandingTasks": [
+          "conclude",
+          "summarize"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+          "sha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:icon-flip-bloom:interpolate:009",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "markX",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 103,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+        "sourceSha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9",
+        "trackSignatureSha256": "043ffa477ab221ebb1804585248062ab16ea6f8c5b679df68d26315293a4a4f0"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "4cb307c9250091e214407aa167df40cce6f9d802c3a36f046f5f2ba55d89dcbc",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "shift",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftBrandRevealAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.translate",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "043ffa477ab221ebb1804585248062ab16ea6f8c5b679df68d26315293a4a4f0",
+        "parametersJson": "{\"binding\":\"markX\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"shift\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":17,\"line\":103},\"outputRange\":[0,-420],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"-420\",\"sourceSpanSha256\":\"8e329972ec691fe20c4ad50458cb7dd278ee3d83cdef4de214c1b40a00d6d4e6\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/icon-flip-bloom.json",
+          "sha256": "9b29e71f455debb9f2ddf7e93caa2ba285b46c0ff9d680618fd5edf2d3e59575"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/icon-flip-bloom.mp4",
+          "sha256": "1dbc4e06a25901acadd21e4a5f8a196a8422da529603fdd40cbf52adddf48601"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/151cd87a179465a1306896e5.json",
+          "sha256": "0842452f44cd7dacf3624e3d838cb0e7f0f532e7199bd6544b35bdd61a74cc29"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.markx"
+      ],
+      "rendererAdapter": "ShotcraftBrandRevealAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "brand",
+          "evidence-group",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "conclude",
+          "group"
+        ],
+        "timelineRoles": [
+          "outro"
+        ],
+        "understandingTasks": [
+          "conclude",
+          "summarize"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+          "sha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:icon-flip-bloom:interpolate:010",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "cT",
+        "column": 24,
+        "driverKind": "INTERPOLATE",
+        "line": 176,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+        "sourceSha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9",
+        "trackSignatureSha256": "aaa82f801ff825480527a4890d37a143f2666e3f24ad43cbf42483300099982b"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "7ecb80ed215cb8f17a2ba9de776aca56bc7a5bd4bd2e967f5ec78eb631d98bb6",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "WORD_START",
+            "required": true
+          },
+          {
+            "bindingKind": "CURRENT_COLLECTION",
+            "name": "i",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftBrandRevealAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "aaa82f801ff825480527a4890d37a143f2666e3f24ad43cbf42483300099982b",
+        "parametersJson": "{\"binding\":\"cT\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"WORD_START + i * 2.2\",\"sourceSpanSha256\":\"ae806ab082f5b7313dee0f48613305a9d07623a60bbd0c83f5fed6d58b83c682\"},{\"expression\":\"WORD_START + i * 2.2 + 10\",\"sourceSpanSha256\":\"e58d65f3c10f0173c50a17f73d9e4f5134f8b11c79507fb31970bd67ec9bba58\"}],\"location\":{\"column\":24,\"line\":176},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/icon-flip-bloom.json",
+          "sha256": "9b29e71f455debb9f2ddf7e93caa2ba285b46c0ff9d680618fd5edf2d3e59575"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/icon-flip-bloom.mp4",
+          "sha256": "1dbc4e06a25901acadd21e4a5f8a196a8422da529603fdd40cbf52adddf48601"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/9e79c4ca72e5119e8dbb01a9.json",
+          "sha256": "ab78390e1a44cc23b76e7fec9126a10dd3e3c34026deb2924ce0493f29cefb1a"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.ct"
+      ],
+      "rendererAdapter": "ShotcraftBrandRevealAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "brand",
+          "evidence-group",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "conclude",
+          "group"
+        ],
+        "timelineRoles": [
+          "outro"
+        ],
+        "understandingTasks": [
+          "conclude",
+          "summarize"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+          "sha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:icon-flip-bloom:spring:011",
+      "capability": "SPRING_IMPACT",
+      "codeRef": {
+        "binding": "inT",
+        "column": 15,
+        "driverKind": "SPRING",
+        "line": 69,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+        "sourceSha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9",
+        "trackSignatureSha256": "fcc962fe68d902adc156e70412f86190234ff765505fa6a5325b103770d2df1f"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "EXIT",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SPRING",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "f8323935105f4e3f324b912f18438f32935e8cf05b6c83638eb5385985d3e977",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftBrandRevealAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "fcc962fe68d902adc156e70412f86190234ff765505fa6a5325b103770d2df1f",
+        "parametersJson": "{\"binding\":\"inT\",\"config\":{\"damping\":13,\"mass\":0.8,\"stiffness\":140},\"durationInFrames\":null,\"fpsExpression\":\"fps\",\"frameExpression\":\"useCurrentFrame()\",\"implicitDefaults\":[],\"location\":{\"column\":15,\"line\":69}}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/icon-flip-bloom.json",
+          "sha256": "9b29e71f455debb9f2ddf7e93caa2ba285b46c0ff9d680618fd5edf2d3e59575"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/icon-flip-bloom.mp4",
+          "sha256": "1dbc4e06a25901acadd21e4a5f8a196a8422da529603fdd40cbf52adddf48601"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/1b4e92337c32d4e7e18f9bad.json",
+          "sha256": "6a037b91cb0e7538ba6dda529898b755e76c607bcb2d86bc6757ea309890d3c9"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.int"
+      ],
+      "rendererAdapter": "ShotcraftBrandRevealAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "brand",
+          "evidence-group",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "conclude",
+          "group"
+        ],
+        "timelineRoles": [
+          "outro"
+        ],
+        "understandingTasks": [
+          "conclude",
+          "summarize"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+          "sha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:icon-flip-bloom:spring:012",
+      "capability": "SPRING_IMPACT",
+      "codeRef": {
+        "binding": "bloomSpring",
+        "column": 23,
+        "driverKind": "SPRING",
+        "line": 88,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+        "sourceSha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9",
+        "trackSignatureSha256": "2d738953d2e99d6d2bba5bc63c0ff233d4298ce9dddde14ce8a644c3936c9f24"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "EXIT",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SPRING",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "f0fec98e6a8d03a2eef5918b70f25467ae579a555e516a8d1389135b479ff95c",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "REGISTERED_TIMING_CONSTANT",
+            "name": "FLIP_MID",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftBrandRevealAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "2d738953d2e99d6d2bba5bc63c0ff233d4298ce9dddde14ce8a644c3936c9f24",
+        "parametersJson": "{\"binding\":\"bloomSpring\",\"config\":{\"damping\":11,\"mass\":0.9,\"stiffness\":130},\"durationInFrames\":null,\"fpsExpression\":\"fps\",\"frameExpression\":\"frame - FLIP_MID\",\"implicitDefaults\":[],\"location\":{\"column\":23,\"line\":88}}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/icon-flip-bloom.json",
+          "sha256": "9b29e71f455debb9f2ddf7e93caa2ba285b46c0ff9d680618fd5edf2d3e59575"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/icon-flip-bloom.mp4",
+          "sha256": "1dbc4e06a25901acadd21e4a5f8a196a8422da529603fdd40cbf52adddf48601"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/d8dbfb580328b0bc23a4a56c.json",
+          "sha256": "fbfbc105a38122583aa074396f115c52a8ce65eac9639f45b056c4198f82d32a"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.bloomspring"
+      ],
+      "rendererAdapter": "ShotcraftBrandRevealAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "brand",
+          "evidence-group",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "conclude",
+          "group"
+        ],
+        "timelineRoles": [
+          "outro"
+        ],
+        "understandingTasks": [
+          "conclude",
+          "summarize"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+          "sha256": "a4ed4cd2e998df90bb16b4ae958635d14d6bdd48bcd54e2291e8780093664bc9"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "ui-to-brand-morph",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftBrandRevealAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "icon-flip-bloom",
+  "effectHash": "bd92b98f21ba72632c44ed3381ca169bc5591ad4032b6ca16a61dac550dbb593"
+}

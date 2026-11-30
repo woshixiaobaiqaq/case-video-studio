@@ -1,0 +1,512 @@
+{
+  "adapterFamilyId": "DATA_CHART_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:dataviz-landscape-open:interpolate:000",
+      "capability": "FOCUS_SCALE",
+      "codeRef": {
+        "binding": "zoom",
+        "column": 16,
+        "driverKind": "INTERPOLATE",
+        "line": 130,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx",
+        "sourceSha256": "f575d1387ed5fe5bd1172ab50cdda20fe0562d44bfb469ec6d199b97bacd024a",
+        "trackSignatureSha256": "a044ad9e3bcbdc48631de5f4995fc46c6ea94d064e587052cda51fb55398064a"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "29f5e96fd63fdac79f88b9abc432421f5b0fc07999b050003c247f310fce6bb4",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftDataChartAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "a044ad9e3bcbdc48631de5f4995fc46c6ea94d064e587052cda51fb55398064a",
+        "parametersJson": "{\"binding\":\"zoom\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"frame\",\"inputRange\":[0,164],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"DUR - 1\",\"sourceSpanSha256\":\"b62ea0c9212b0e018529c3254ee68627e73a3d50ea7c41381ccd4f6dc97ac2bc\"}],\"location\":{\"column\":16,\"line\":130},\"outputRange\":[1,1.06],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"1.06\",\"sourceSpanSha256\":\"89e0e9d0a617da9caa29fe12a267c23041bc2b92ffb0ca592ce4dfa4ca32b5da\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/dataviz-landscape-open.json",
+          "sha256": "8db4c85340e8b509b20715098da8b3aadafd5c446ae381892377e70fc528a56a"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/dataviz-landscape-open.mp4",
+          "sha256": "af45b40bc532c342ab0b13e4bb478d7b6bdff21ad036c0d89ab2f1bb97b0a11d"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/53fd187f8d4db4de14867230.json",
+          "sha256": "c89345316d6b39bb71d3ed85fd04ae3972cdcc10ca7e16236f5777ea1047ebd2"
+        }
+      ],
+      "propertyDomains": [
+        "text.zoom"
+      ],
+      "rendererAdapter": "ShotcraftDataChartAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "low"
+        ],
+        "materialTypes": [
+          "brand",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "introduce",
+          "reveal"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "hook"
+        ],
+        "understandingTasks": [
+          "opening-result"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx",
+          "sha256": "f575d1387ed5fe5bd1172ab50cdda20fe0562d44bfb469ec6d199b97bacd024a"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:dataviz-landscape-open:interpolate:001",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 5,
+        "driverKind": "INTERPOLATE",
+        "line": 145,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx",
+        "sourceSha256": "f575d1387ed5fe5bd1172ab50cdda20fe0562d44bfb469ec6d199b97bacd024a",
+        "trackSignatureSha256": "970e052567bfa91ec95167c43f4c7eb5d9ede1576ac450727b18b355553be2c7"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "144c6b47356b0d57eebacc196f0f1267aa5e6f395dc3ac1e7a9199326581be03",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "gEnd",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftDataChartAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "970e052567bfa91ec95167c43f4c7eb5d9ede1576ac450727b18b355553be2c7",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"gEnd\",\"sourceSpanSha256\":\"f816dc0859308ecd3402335351b0d41d7b30d9e3b083854b1248c4244361c704\"},{\"expression\":\"gEnd + 20\",\"sourceSpanSha256\":\"62e9e86077a8eb08e60b3518e60443dc7ef900cb13fae01528cb7feb8401d0f7\"}],\"location\":{\"column\":5,\"line\":145},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/dataviz-landscape-open.json",
+          "sha256": "8db4c85340e8b509b20715098da8b3aadafd5c446ae381892377e70fc528a56a"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/dataviz-landscape-open.mp4",
+          "sha256": "af45b40bc532c342ab0b13e4bb478d7b6bdff21ad036c0d89ab2f1bb97b0a11d"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/e394ccdaac25447675a12d7e.json",
+          "sha256": "e818a07cbb9322484a036abaa51dbe63181309db6d5ab583eea9e205fe908603"
+        }
+      ],
+      "propertyDomains": [
+        "text.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftDataChartAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "low"
+        ],
+        "materialTypes": [
+          "brand",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "introduce",
+          "reveal"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "hook"
+        ],
+        "understandingTasks": [
+          "opening-result"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx",
+          "sha256": "f575d1387ed5fe5bd1172ab50cdda20fe0562d44bfb469ec6d199b97bacd024a"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:dataviz-landscape-open:interpolate:002",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "handoffGlow",
+        "column": 23,
+        "driverKind": "INTERPOLATE",
+        "line": 151,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx",
+        "sourceSha256": "f575d1387ed5fe5bd1172ab50cdda20fe0562d44bfb469ec6d199b97bacd024a",
+        "trackSignatureSha256": "96ea79486222c2f1be64189aa2ae718507173463b65721265095702398b451a0"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "SETTLE",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "ca30a9ebfb85da2972a55c8c569d87fb951302dc0a372403653c237c891a6134",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftDataChartAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "96ea79486222c2f1be64189aa2ae718507173463b65721265095702398b451a0",
+        "parametersJson": "{\"binding\":\"handoffGlow\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[118,160],\"inputRangeExpressions\":[{\"expression\":\"118\",\"sourceSpanSha256\":\"85daaf6f7055cd5736287faed9603d712920092c4f8fd0097ec3b650bf27530e\"},{\"expression\":\"160\",\"sourceSpanSha256\":\"a512db2741cd20693e4b16f19891e72b9ff12cead72761fc5e92d2aaf34740c1\"}],\"location\":{\"column\":23,\"line\":151},\"outputRange\":[0,0.4],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"0.4\",\"sourceSpanSha256\":\"f3e360d89952f40d3b79d0b07dd0b94f1cbf9017cba5d2a5f8128e4146d6e3c1\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/dataviz-landscape-open.json",
+          "sha256": "8db4c85340e8b509b20715098da8b3aadafd5c446ae381892377e70fc528a56a"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/dataviz-landscape-open.mp4",
+          "sha256": "af45b40bc532c342ab0b13e4bb478d7b6bdff21ad036c0d89ab2f1bb97b0a11d"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/d2993068d28424de590cc901.json",
+          "sha256": "9bae893b455c63391c4c344187e36ece7e88f9bfabda2dd1352cc84be8a5517e"
+        }
+      ],
+      "propertyDomains": [
+        "text.handoffglow"
+      ],
+      "rendererAdapter": "ShotcraftDataChartAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "low"
+        ],
+        "materialTypes": [
+          "brand",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "introduce",
+          "reveal"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "hook"
+        ],
+        "understandingTasks": [
+          "opening-result"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx",
+          "sha256": "f575d1387ed5fe5bd1172ab50cdda20fe0562d44bfb469ec6d199b97bacd024a"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:dataviz-landscape-open:interpolate:003",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "fadeIn",
+        "column": 28,
+        "driverKind": "INTERPOLATE",
+        "line": 303,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx",
+        "sourceSha256": "f575d1387ed5fe5bd1172ab50cdda20fe0562d44bfb469ec6d199b97bacd024a",
+        "trackSignatureSha256": "e229a9eac5811f2da0ba543ad54dc51eee4d8725f82fda2f37512552fceb937d"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "7ba0a53934c96799da3665eaf1b80626e01b770d6937a975d4b474363fb80977",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "l.appear",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftDataChartAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "e229a9eac5811f2da0ba543ad54dc51eee4d8725f82fda2f37512552fceb937d",
+        "parametersJson": "{\"binding\":\"fadeIn\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"l.appear\",\"sourceSpanSha256\":\"e79e2d3f1b74addc543ead8113acb98118d5d66f719ccf0ef13ab81a26a10629\"},{\"expression\":\"l.appear + 12\",\"sourceSpanSha256\":\"4dba9a44bd51a90755d9b14f7bee2044c93e4ba33bd12ed7e3ea2928a3775c9f\"}],\"location\":{\"column\":28,\"line\":303},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/dataviz-landscape-open.json",
+          "sha256": "8db4c85340e8b509b20715098da8b3aadafd5c446ae381892377e70fc528a56a"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/dataviz-landscape-open.mp4",
+          "sha256": "af45b40bc532c342ab0b13e4bb478d7b6bdff21ad036c0d89ab2f1bb97b0a11d"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/ec36a4d3df3f073a086c5dcb.json",
+          "sha256": "393b8ee51d1b9fc37473005aac1da8552e716955fa1057486a35ca6a0c2c3fd5"
+        }
+      ],
+      "propertyDomains": [
+        "text.fadein"
+      ],
+      "rendererAdapter": "ShotcraftDataChartAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "low"
+        ],
+        "materialTypes": [
+          "brand",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "introduce",
+          "reveal"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "hook"
+        ],
+        "understandingTasks": [
+          "opening-result"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx",
+          "sha256": "f575d1387ed5fe5bd1172ab50cdda20fe0562d44bfb469ec6d199b97bacd024a"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:dataviz-landscape-open:interpolate:004",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "drift",
+        "column": 27,
+        "driverKind": "INTERPOLATE",
+        "line": 308,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx",
+        "sourceSha256": "f575d1387ed5fe5bd1172ab50cdda20fe0562d44bfb469ec6d199b97bacd024a",
+        "trackSignatureSha256": "e4e4768f193c531d3a654f1e1724dd7455812036afdb53854ddef306f2971868"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "c0677d6727904d596f02a5baadec48f1d208a5bf7ffc08915583b447d4b90a9e",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "REGISTERED_TIMING_CONSTANT",
+            "name": "DUR",
+            "required": true
+          },
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "l.appear",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftDataChartAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.translate",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "e4e4768f193c531d3a654f1e1724dd7455812036afdb53854ddef306f2971868",
+        "parametersJson": "{\"binding\":\"drift\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"l.appear\",\"sourceSpanSha256\":\"e79e2d3f1b74addc543ead8113acb98118d5d66f719ccf0ef13ab81a26a10629\"},{\"expression\":\"DUR - 1\",\"sourceSpanSha256\":\"b62ea0c9212b0e018529c3254ee68627e73a3d50ea7c41381ccd4f6dc97ac2bc\"}],\"location\":{\"column\":27,\"line\":308},\"outputRange\":[0,6],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"6\",\"sourceSpanSha256\":\"e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/dataviz-landscape-open.json",
+          "sha256": "8db4c85340e8b509b20715098da8b3aadafd5c446ae381892377e70fc528a56a"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/dataviz-landscape-open.mp4",
+          "sha256": "af45b40bc532c342ab0b13e4bb478d7b6bdff21ad036c0d89ab2f1bb97b0a11d"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/6d88cc0a4c1fede8475c3934.json",
+          "sha256": "5b9f3d11fe380f59d1e3fea89512f6d8873cb4ffc311c6921cec12448c44434f"
+        }
+      ],
+      "propertyDomains": [
+        "text.drift"
+      ],
+      "rendererAdapter": "ShotcraftDataChartAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "low"
+        ],
+        "materialTypes": [
+          "brand",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "introduce",
+          "reveal"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "hook"
+        ],
+        "understandingTasks": [
+          "opening-result"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx",
+          "sha256": "f575d1387ed5fe5bd1172ab50cdda20fe0562d44bfb469ec6d199b97bacd024a"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "dataviz-landscape-open",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftDataChartAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "dataviz-landscape-open",
+  "effectHash": "6c8a3758079ee15fc7bde3e06e7c3724fbec4adbcb7aab994fc8bdd850b6e42c"
+}

@@ -1,0 +1,285 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/grid-wave-flip.mp4",
+      "sha256": "1e04e1a3e6a5e538ec25621aa2cba4855ade0ed8c54f5d12bca6599178c19289"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/ui-entrance/wall-reveal-moves.md",
+      "sha256": "e0783733037425ca97c48fce97fd10fbd1c104855d59faf8b50115f54f72d91d"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/GridWaveFlip.tsx",
+        "sha256": "c39a5cabdca00167d3354667442b4de477b76a36576815abc483609f1198f481"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.333333,
+    "fps": 30,
+    "frameCount": 130
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "glow > 0.01",
+          "location": {
+            "column": 16,
+            "line": 137
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "60fef7c5c095adf323a24896b0f02a0db87fd3f11b41a7626639f6309f5b0561",
+          "location": {
+            "column": 10,
+            "line": 71
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/GridWaveFlip.tsx#2095:5399"
+        },
+        {
+          "expressionSha256": "393c29553f38e1cf820fcb4ee964821b1caece9680ce197ec9be735631357c18",
+          "location": {
+            "column": 16,
+            "line": 137
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/GridWaveFlip.tsx#4718:5355"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 46
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.bezier(0.35, 0, 0.25, 1)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "delay",
+              "sourceSpanSha256": "6e16db102267e6e7de7f08f9c28836861561b6ac5a9aec0d26e263c37267f54e"
+            },
+            {
+              "expression": "delay + FLIP",
+              "sourceSpanSha256": "2325c62113e6cb61fea0e9950c948d4b99aee49ffd8d05fd54bed8fa41920c93"
+            }
+          ],
+          "location": {
+            "column": 12,
+            "line": 25
+          },
+          "outputRange": [
+            0,
+            180
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "180",
+              "sourceSpanSha256": "7b69759630f869f2723875f873935fed29d2d12b10ef763c1c33b8e0004cb405"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "main",
+          "easingExpression": "Easing.bezier(0.35, 0, 0.25, 1)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "delay",
+              "sourceSpanSha256": "6e16db102267e6e7de7f08f9c28836861561b6ac5a9aec0d26e263c37267f54e"
+            },
+            {
+              "expression": "delay + FLIP",
+              "sourceSpanSha256": "2325c62113e6cb61fea0e9950c948d4b99aee49ffd8d05fd54bed8fa41920c93"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 32
+          },
+          "outputRange": [
+            0,
+            190
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "190",
+              "sourceSpanSha256": "2397346b45823e070f6fc72ac94c0a999d234c472479f0e26b30cdf5942db854"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "settle",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "delay + FLIP",
+              "sourceSpanSha256": "2325c62113e6cb61fea0e9950c948d4b99aee49ffd8d05fd54bed8fa41920c93"
+            },
+            {
+              "expression": "delay + FLIP + 8",
+              "sourceSpanSha256": "d5fb22d34a4ec8c38fbea6d0bbcf93dc4a403ccfabbd096628f6a3d148480191"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 37
+          },
+          "outputRange": [
+            0,
+            -10
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "-10",
+              "sourceSpanSha256": "c171d4ec282b23db89a99880cd624e9ba2940c1d894783602edab5d7481dc1ea"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "glowTop",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "angle",
+          "inputRange": [
+            45,
+            135
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "45",
+              "sourceSpanSha256": "811786ad1ae74adfdd20dd0372abaaebc6246e343aebd01da0bfc4c02bf0106c"
+            },
+            {
+              "expression": "135",
+              "sourceSpanSha256": "13671077b66a29874a2578b5240319092ef2a1043228e433e9b006b5e53e7513"
+            }
+          ],
+          "location": {
+            "column": 27,
+            "line": 77
+          },
+          "outputRange": [
+            8,
+            92
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "8",
+              "sourceSpanSha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+            },
+            {
+              "expression": "92",
+              "sourceSpanSha256": "8241649609f88ccd2a0a5b233a07a538ec313ff6adf695aa44a969dbca39f67d"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 17,
+            "line": 21
+          },
+          "name": "angleAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/GridWaveFlip.tsx#624:1366",
+          "sourceSpanSha256": "0d43f0800aeb1c7d7c452e4220483297108b108b1b0023c0f01140f389f9bd87"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 15,
+            "line": 85
+          },
+          "motionProperties": [
+            {
+              "expression": "`rotateX(${angle}deg)`",
+              "property": "transform"
+            },
+            {
+              "expression": "`0 ${4 + lift * 22}px ${10 + lift * 40}px rgba(0,0,0,${0.08 + lift * 0.16})`",
+              "property": "boxShadow"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/GridWaveFlip.tsx#2779"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 17,
+            "line": 138
+          },
+          "motionProperties": [
+            {
+              "expression": "`${glowTop}%`",
+              "property": "top"
+            },
+            {
+              "expression": "glow",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/GridWaveFlip.tsx#4751"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/GridWaveFlip.tsx",
+        "sha256": "c39a5cabdca00167d3354667442b4de477b76a36576815abc483609f1198f481"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "grid-wave-flip",
+  "extractionHash": "5b7fef9858ee3d7a57923c2e0a7a31c19145d9805ffce1c68abce0b870ecacfe"
+}

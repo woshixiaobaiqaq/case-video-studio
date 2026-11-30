@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:cel-flash-stomp:keyframes:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "approved-text.opacity",
+        "column": null,
+        "driverKind": "KEYFRAMES",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx",
+        "sourceSha256": "f165ca8da06930e0211e34ad52c269023b3303f89dbb08495e5ebf092d7ed6a6",
+        "trackSignatureSha256": "2be04720892445bf176c80c2df060473f14d271108c307221bb905847650fcd4"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6a16a56651fe3906379c68c8a62e3b8d6ad2793afa7120fb2c53a8169079ab1d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "2be04720892445bf176c80c2df060473f14d271108c307221bb905847650fcd4",
+        "parametersJson": "{\"driver\":{\"damping\":null,\"kind\":\"KEYFRAMES\",\"mass\":null,\"stiffness\":null},\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":144,\"value\":1}],\"property\":\"opacity\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/cel-flash-stomp.json",
+          "sha256": "dfb392d9895ba0909c4c2e655468bd404b3df4df066e366f872ccccc0e961a6e"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/cel-flash-stomp.mp4",
+          "sha256": "87b4f6604fd38ba5d28264f163fb4bd23ed520edb27a01aa904df1d10a32b98e"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/6ef50bb939edf51fdb43633d.json",
+          "sha256": "82ba2e2df986a33226b9c7ab4e6c1b4e41e196ecc763ab0abe904b0a30a936d6"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx",
+          "sha256": "f165ca8da06930e0211e34ad52c269023b3303f89dbb08495e5ebf092d7ed6a6"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:cel-flash-stomp:typography-program",
+      "capability": "APPROVED_TEXT_PROGRAM",
+      "codeRef": {
+        "binding": "cel-flash-stomp",
+        "column": null,
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx",
+        "sourceSha256": "f165ca8da06930e0211e34ad52c269023b3303f89dbb08495e5ebf092d7ed6a6",
+        "trackSignatureSha256": "0d8fc59d12e4be79d6af44c8ec23131239996fb50b7846be0322c37bc8e6f9ad"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "HOLD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "executorKind": "TEXT_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "APPROVED_TEXT_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableTextHost",
+        "programHash": "75b40ac68885046758544757b2c3d5c6c448679583eb5fd6587423f9ce505dbb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "text.program",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableTextHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "0d8fc59d12e4be79d6af44c8ec23131239996fb50b7846be0322c37bc8e6f9ad",
+        "parametersJson": "{\"alternateContentField\":null,\"contentField\":\"APPROVED_TEXT\",\"kind\":\"SOURCE_LOCKED_TYPOGRAPHY_V1\",\"parameters\":[{\"name\":\"entryStartFrame\",\"value\":0},{\"name\":\"flashStepFrames\",\"value\":2},{\"name\":\"landFrames\",\"value\":6},{\"name\":\"motionPeakFrame\",\"value\":66},{\"name\":\"proofFontSize\",\"value\":160},{\"name\":\"readableHoldFrame\",\"value\":80},{\"name\":\"rotationDegrees\",\"value\":2.5},{\"name\":\"settleFrame\",\"value\":80},{\"name\":\"staggerFrames\",\"value\":30},{\"name\":\"startScale\",\"value\":1.18},{\"name\":\"undershootScale\",\"value\":0.98}],\"programId\":\"cel-flash-stomp\",\"sourceExpressionRefs\":[{\"sha256\":\"f165ca8da06930e0211e34ad52c269023b3303f89dbb08495e5ebf092d7ed6a6\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx\"},{\"sha256\":\"9f5cdc63fd34c60f056b5eb7b914df9cdca1bb1f3e82a31054d8a859f9e0f47f\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx#2898:2907\"},{\"sha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx#range:0\"},{\"sha256\":\"b8cbc38948375ba9789be4c7b4da56d790594cd5f488169fee62dd03cf39c9c3\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx#range:0.98\"},{\"sha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx#range:1\"},{\"sha256\":\"c851818da2c4baa901131d0263d782fe6a0439f636cbc559f2fb4f54ffa04c8a\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx#range:1.18\"},{\"sha256\":\"4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx#range:4\"},{\"sha256\":\"3ada92f28b4ceda38562ebf047c6ff05400d4c572352a1142eedfef67d21e662\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx#range:66\"},{\"sha256\":\"48449a14a4ff7d79bb7a1b6f3d488eba397c36ef25634c111b49baf362511afc\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx#range:80\"},{\"sha256\":\"10d4ae679adf6e1f1835d40be65068ae4c1c0b5bef99522abd8884affcb2a095\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx#range:LAND\"}]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/cel-flash-stomp.json",
+          "sha256": "dfb392d9895ba0909c4c2e655468bd404b3df4df066e366f872ccccc0e961a6e"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/cel-flash-stomp.mp4",
+          "sha256": "87b4f6604fd38ba5d28264f163fb4bd23ed520edb27a01aa904df1d10a32b98e"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/c11e6fb741b10972d2bbc614.json",
+          "sha256": "a1824b526ff491478a59ad7027f88cd45c21ceb5d5c56e6533cb55e1088109a6"
+        }
+      ],
+      "propertyDomains": [
+        "text.registered-program"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx",
+          "sha256": "f165ca8da06930e0211e34ad52c269023b3303f89dbb08495e5ebf092d7ed6a6"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "cel-flash-stomp",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "cel-flash-stomp",
+  "effectHash": "59cac76d424d75b540407fb0b0716635a3f0a7738b0d400e90a5c098ecd408c7"
+}

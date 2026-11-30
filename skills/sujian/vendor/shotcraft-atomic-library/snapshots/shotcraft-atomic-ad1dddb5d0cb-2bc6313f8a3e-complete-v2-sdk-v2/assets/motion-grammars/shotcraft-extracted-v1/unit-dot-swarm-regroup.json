@@ -1,0 +1,301 @@
+{
+  "adapterFamilyId": "DATA_CHART_MOTION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/unit-dot-swarm-regroup.mp4",
+      "sha256": "59c523ff1258680349f3f0be024c966c920f6a97eae46b9e8655fe793a4545c1"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/data/chart-live-moves.md",
+      "sha256": "a24e5d3711e75d00670d0cb7595f684cf02fd7ddebadafd2fc12974e273359b9"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/UnitDotSwarmRegroupV2.tsx",
+        "sha256": "8d5527f02869a91cf13b5fe091c347f672c8fab02105d948678b09a86be4e043"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5.666667,
+    "fps": 30,
+    "frameCount": 170
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "clusterLabelOp > 0",
+          "location": {
+            "column": 8,
+            "line": 179
+          }
+        },
+        {
+          "expression": "barLabelOp > 0",
+          "location": {
+            "column": 8,
+            "line": 201
+          }
+        },
+        {
+          "expression": "captionOp > 0",
+          "location": {
+            "column": 8,
+            "line": 227
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "e812ef6a1c79e460b9b3d669bf49bb85ea7db3bae979ff8a15c4e7ae7937bf00",
+          "location": {
+            "column": 10,
+            "line": 173
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/UnitDotSwarmRegroupV2.tsx#5769:5926"
+        },
+        {
+          "expressionSha256": "e7cf3dedeff6cdeb9d0488833ca436960c48e1a3e5378ef555cf692bb278c948",
+          "location": {
+            "column": 8,
+            "line": 179
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/UnitDotSwarmRegroupV2.tsx#5977:6535"
+        },
+        {
+          "expressionSha256": "6ec7e1b1d1c263d19a57452736df931ab21f8ea6adad35b62e7a24e78a8e865b",
+          "location": {
+            "column": 8,
+            "line": 201
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/UnitDotSwarmRegroupV2.tsx#6575:7344"
+        },
+        {
+          "expressionSha256": "d22ca75c8935f0cfc79b0b09bc091d541126ddfeb55b43930c39abd8496d66e6",
+          "location": {
+            "column": 12,
+            "line": 204
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/UnitDotSwarmRegroupV2.tsx#6763:7323"
+        },
+        {
+          "expressionSha256": "ab705fbc7734c34800da765e53d7cdebb9afc88b16509ecb02b3d74fe0263495",
+          "location": {
+            "column": 8,
+            "line": 227
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/UnitDotSwarmRegroupV2.tsx#7379:7830"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 123
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "fi",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "inA",
+              "sourceSpanSha256": "c6d8a88954f986c4f920bb1397e286f7f14beac20e870a0f7c10c88478591674"
+            },
+            {
+              "expression": "inB",
+              "sourceSpanSha256": "c5babd1787e1f9b563f6cd187c2e1ff121783307aa35ed69114ab99d9ba2260b"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 114
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "fo",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "outA",
+              "sourceSpanSha256": "59ebdab7e8a2c4fef5a76f29cef503744d49dc072a1e0039e8493e3adb7b6ee5"
+            },
+            {
+              "expression": "outB",
+              "sourceSpanSha256": "36700f56833f4506bcd8dc655f00ef5fb8e804ecfc52e65253d3954842eea16f"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 116
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 14,
+            "line": 108
+          },
+          "name": "lerp",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/UnitDotSwarmRegroupV2.tsx#3552:3686",
+          "sourceSpanSha256": "b5340989ba689e760c8b205c97b553a1e065c169dfadc77f1741591f3f9a876e"
+        },
+        {
+          "location": {
+            "column": 17,
+            "line": 127
+          },
+          "name": "mig",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/UnitDotSwarmRegroupV2.tsx#4346:4575",
+          "sourceSpanSha256": "ec98d23264b79f63f9c1929096673c2327542f2c38fddad55a4ca852695ad94d"
+        },
+        {
+          "location": {
+            "column": 14,
+            "line": 113
+          },
+          "name": "fade",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/UnitDotSwarmRegroupV2.tsx#3702:4096",
+          "sourceSpanSha256": "e8997e40a3b1501c325f8b3eefefbf4417cefd39609e73addd56b2cf3250d16e"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 181
+          },
+          "motionProperties": [
+            {
+              "expression": "clusterLabelOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/UnitDotSwarmRegroupV2.tsx#6043"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 203
+          },
+          "motionProperties": [
+            {
+              "expression": "barLabelOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/UnitDotSwarmRegroupV2.tsx#6616"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 205
+          },
+          "motionProperties": [
+            {
+              "expression": "barLabelOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/UnitDotSwarmRegroupV2.tsx#6797"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 228
+          },
+          "motionProperties": [
+            {
+              "expression": "captionOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/UnitDotSwarmRegroupV2.tsx#7406"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/UnitDotSwarmRegroupV2.tsx",
+        "sha256": "8d5527f02869a91cf13b5fe091c347f672c8fab02105d948678b09a86be4e043"
+      },
+      "springTracks": [
+        {
+          "binding": null,
+          "config": {
+            "damping": 11.5,
+            "mass": 0.8,
+            "stiffness": 150
+          },
+          "durationInFrames": 20,
+          "fpsExpression": "FPS",
+          "frameExpression": "frame - start - stag",
+          "implicitDefaults": [],
+          "location": {
+            "column": 7,
+            "line": 128
+          }
+        }
+      ]
+    }
+  ],
+  "styleId": "unit-dot-swarm-regroup",
+  "extractionHash": "03e76a3984db6ee019154af447d1333e091a4eba8d78703302d64e93f82283d1"
+}

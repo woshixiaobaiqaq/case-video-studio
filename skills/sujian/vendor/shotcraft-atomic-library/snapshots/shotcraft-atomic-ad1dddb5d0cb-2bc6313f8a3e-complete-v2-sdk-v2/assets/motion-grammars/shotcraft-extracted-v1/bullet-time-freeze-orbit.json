@@ -1,0 +1,364 @@
+{
+  "adapterFamilyId": "FULL_FRAME_MEDIA_CAMERA",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/bullet-time-freeze-orbit.mp4",
+      "sha256": "f6328b0de9350cc1b7f978c7965ac994613361331232d38078e8091c59399d46"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/camera/tension-camera-moves.md",
+      "sha256": "6612ba598559261d2bb556bd536eeb1659490102a48b57e034fe053e10774631"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/BulletTimeFreezeOrbit.tsx",
+        "sha256": "975f02697f579905a6d83461727f7e258f285fa4738d783ac96b3e6f997413bb"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame < 45",
+          "location": {
+            "column": 5,
+            "line": 25
+          }
+        },
+        {
+          "expression": "frame < 105",
+          "location": {
+            "column": 26,
+            "line": 25
+          }
+        },
+        {
+          "expression": "frame < 72",
+          "location": {
+            "column": 5,
+            "line": 29
+          }
+        },
+        {
+          "expression": "frame < 82",
+          "location": {
+            "column": 9,
+            "line": 35
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "936d9dd4cacce26c2fcb546e43cfcfdcba023e6d127edbe34bd77b01eea882dd",
+          "location": {
+            "column": 14,
+            "line": 183
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/BulletTimeFreezeOrbit.tsx#5270:6280"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 21
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            45,
+            72
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "45",
+              "sourceSpanSha256": "811786ad1ae74adfdd20dd0372abaaebc6246e343aebd01da0bfc4c02bf0106c"
+            },
+            {
+              "expression": "72",
+              "sourceSpanSha256": "8722616204217eddb39e7df969e0698aed8e599ba62ed2de1ce49b03ade0fede"
+            }
+          ],
+          "location": {
+            "column": 9,
+            "line": 30
+          },
+          "outputRange": [
+            0,
+            55
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "55",
+              "sourceSpanSha256": "02d20bbd7e394ad5999a4cebabac9619732c343a4cac99470c03e23ba2bdc2bc"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            82,
+            105
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "82",
+              "sourceSpanSha256": "a46e37632fa6ca51a13fe39a567b3c23b28c2f47d8af6be9bd63e030e214ba38"
+            },
+            {
+              "expression": "105",
+              "sourceSpanSha256": "1253e9373e781b7500266caa55150e08e210bc8cd8cc70d89985e3600155e860"
+            }
+          ],
+          "location": {
+            "column": 11,
+            "line": 37
+          },
+          "outputRange": [
+            55,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "55",
+              "sourceSpanSha256": "02d20bbd7e394ad5999a4cebabac9619732c343a4cac99470c03e23ba2bdc2bc"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "p",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "effFrame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start",
+              "sourceSpanSha256": "cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa"
+            },
+            {
+              "expression": "end",
+              "sourceSpanSha256": "361e48d0308f20e32dba5fb56328baf18d72ef0ccb43b84f5c262d2a6a1fc6c8"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 56
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "labelOp",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            118,
+            128
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "118",
+              "sourceSpanSha256": "85daaf6f7055cd5736287faed9603d712920092c4f8fd0097ec3b650bf27530e"
+            },
+            {
+              "expression": "128",
+              "sourceSpanSha256": "2747b7c718564ba5f066f0523b03e17f6a496b06851333d2d59ab6d863225848"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 67
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "freezeOp",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            45,
+            52,
+            98,
+            105
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "45",
+              "sourceSpanSha256": "811786ad1ae74adfdd20dd0372abaaebc6246e343aebd01da0bfc4c02bf0106c"
+            },
+            {
+              "expression": "52",
+              "sourceSpanSha256": "41cfc0d1f2d127b04555b7246d84019b4d27710a3f3aff6e7764375b1e06e05d"
+            },
+            {
+              "expression": "98",
+              "sourceSpanSha256": "29db0c6782dbd5000559ef4d9e953e300e2b479eed26d887ef3f92b921c06a67"
+            },
+            {
+              "expression": "105",
+              "sourceSpanSha256": "1253e9373e781b7500266caa55150e08e210bc8cd8cc70d89985e3600155e860"
+            }
+          ],
+          "location": {
+            "column": 20,
+            "line": 73
+          },
+          "outputRange": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 94
+          },
+          "motionProperties": [
+            {
+              "expression": "freezeOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/BulletTimeFreezeOrbit.tsx#2961"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 123
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${tx}px) translateY(${ty}px) rotateY(${rotY}deg) scale(${scale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/BulletTimeFreezeOrbit.tsx#3576"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 17,
+            "line": 197
+          },
+          "motionProperties": [
+            {
+              "expression": "3 + b.full + 14 - 10 * (1 - labelOp)",
+              "property": "bottom"
+            },
+            {
+              "expression": "labelOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/BulletTimeFreezeOrbit.tsx#5754"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/BulletTimeFreezeOrbit.tsx",
+        "sha256": "975f02697f579905a6d83461727f7e258f285fa4738d783ac96b3e6f997413bb"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "bullet-time-freeze-orbit",
+  "extractionHash": "045675fa293bcb5990a63ca80c8bc87d78ae86dffd1332083ce308d18a8d3e9b"
+}

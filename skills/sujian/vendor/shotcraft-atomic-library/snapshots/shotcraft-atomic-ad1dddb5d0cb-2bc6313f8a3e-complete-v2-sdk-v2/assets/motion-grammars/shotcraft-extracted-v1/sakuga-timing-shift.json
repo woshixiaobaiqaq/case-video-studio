@@ -1,0 +1,524 @@
+{
+  "adapterFamilyId": "EDIT_RHYTHM_SEQUENCE",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/sakuga-timing-shift.mp4",
+      "sha256": "0d10d5d1246ef407fabf6d01469faac072718388754149e5827e5fc0af2e82e1"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/rhythm/sakuga-timing-shift.md",
+      "sha256": "64b73c42b1d01883060b0ca611e9427c7b12ddad5a087c8f702591e83e7797b5"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/sakuga-timing-shift/SakugaTimingShift.tsx",
+        "sha256": "bc514f8b217c102c2ebbce24a546c30e444bd8f7102efa32d22a2792da8cda50"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "onThrees",
+          "location": {
+            "column": 13,
+            "line": 46
+          }
+        },
+        {
+          "expression": "onThrees",
+          "location": {
+            "column": 15,
+            "line": 49
+          }
+        },
+        {
+          "expression": "onThrees",
+          "location": {
+            "column": 13,
+            "line": 57
+          }
+        },
+        {
+          "expression": "!onThrees && f > SWITCH + 1 && f < ARRIVE + 2 && sFac > 0.15",
+          "location": {
+            "column": 5,
+            "line": 76
+          }
+        },
+        {
+          "expression": "!onThrees && f > SWITCH + 1 && f < ARRIVE + 2",
+          "location": {
+            "column": 5,
+            "line": 76
+          }
+        },
+        {
+          "expression": "!onThrees && f > SWITCH + 1",
+          "location": {
+            "column": 5,
+            "line": 76
+          }
+        },
+        {
+          "expression": "!onThrees",
+          "location": {
+            "column": 5,
+            "line": 76
+          }
+        },
+        {
+          "expression": "onThrees",
+          "location": {
+            "column": 10,
+            "line": 174
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "5b3fe88cca3e1e2170e668d459583060ee88f935a44f9b312796468abb27073a",
+          "location": {
+            "column": 8,
+            "line": 136
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/sakuga-timing-shift/SakugaTimingShift.tsx#4123:4387"
+        },
+        {
+          "expressionSha256": "367452a0acd3a4b88ff376d9bb3e5bfeab7bc7d08ed5e5d7db5222a5587cb665",
+          "location": {
+            "column": 10,
+            "line": 174
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/sakuga-timing-shift/SakugaTimingShift.tsx#5220:5248"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 41
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            48
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "SWITCH",
+              "sourceSpanSha256": "dc253e04c999bd7cec77b89a06aaad3c890d9677957c3d958c080f962527a503"
+            }
+          ],
+          "location": {
+            "column": 3,
+            "line": 27
+          },
+          "outputRange": [
+            120,
+            1380
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "X_LEFT",
+              "sourceSpanSha256": "806aef08ba0123eb040221839718973a72f2602477e3a0467f13e3af33a6260a"
+            },
+            {
+              "expression": "X_RIGHT",
+              "sourceSpanSha256": "fb9086738d10e7f0c48ddeb4cf968ba7ac0419766e4b8c5769f5ff52fa55f4ce"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.poly(4))",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "t",
+          "inputRange": [
+            48,
+            70,
+            75
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SWITCH",
+              "sourceSpanSha256": "dc253e04c999bd7cec77b89a06aaad3c890d9677957c3d958c080f962527a503"
+            },
+            {
+              "expression": "ARRIVE",
+              "sourceSpanSha256": "1455d6aab67f8fd217b9952d6900019bb80b2c66b5082d83c4dfc418648aff91"
+            },
+            {
+              "expression": "SETTLE",
+              "sourceSpanSha256": "1a070fdcde5b1b1075d1fd8119f2baddc493eb20e9a1827243b4a4c6eca5dab8"
+            }
+          ],
+          "location": {
+            "column": 3,
+            "line": 34
+          },
+          "outputRange": [
+            1380,
+            714,
+            750
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "X_RIGHT",
+              "sourceSpanSha256": "fb9086738d10e7f0c48ddeb4cf968ba7ac0419766e4b8c5769f5ff52fa55f4ce"
+            },
+            {
+              "expression": "X_CENTER - OVERSHOOT",
+              "sourceSpanSha256": "a689c17048ef9bfaa8855c7807e8795a2d711e04638036839334c53026fcb0cd"
+            },
+            {
+              "expression": "X_CENTER",
+              "sourceSpanSha256": "6cbe594eea8b5a1804ce1ad3f5cb8945d523cae26c7fff45d574962f4d828c56"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            48,
+            56
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SWITCH",
+              "sourceSpanSha256": "dc253e04c999bd7cec77b89a06aaad3c890d9677957c3d958c080f962527a503"
+            },
+            {
+              "expression": "SWITCH + 8",
+              "sourceSpanSha256": "62ec54e99eafac4fbd8dc24c94a4df7fa750ae86eae193c1278023621d64801b"
+            }
+          ],
+          "location": {
+            "column": 7,
+            "line": 51
+          },
+          "outputRange": null,
+          "outputRangeExpressions": [
+            {
+              "expression": "Math.sin(SWITCH * 0.7) * 5",
+              "sourceSpanSha256": "beb799c3f044fbd4ae0c9ede47a21ae06f93342b9ae24984adfd45c0168eb9fa"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "sqX",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            72,
+            75,
+            78
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SETTLE - 3",
+              "sourceSpanSha256": "1d1a537a3ee2f0fcafc3db9a42da424ff042301133043ecf71ed3e89a4fe133b"
+            },
+            {
+              "expression": "SETTLE",
+              "sourceSpanSha256": "1a070fdcde5b1b1075d1fd8119f2baddc493eb20e9a1827243b4a4c6eca5dab8"
+            },
+            {
+              "expression": "SETTLE + 3",
+              "sourceSpanSha256": "481c1035a3cdf2ff5cb290e11173dd7ae14358c8138d1eb58151f73b5b75de5d"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 63
+          },
+          "outputRange": [
+            1,
+            0.9,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.9",
+              "sourceSpanSha256": "8139b33952401b3ee0e2ca84651cb9a1d7f66d442bf908f9cf1f53ea746e5801"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "sqY",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            72,
+            75,
+            78
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SETTLE - 3",
+              "sourceSpanSha256": "1d1a537a3ee2f0fcafc3db9a42da424ff042301133043ecf71ed3e89a4fe133b"
+            },
+            {
+              "expression": "SETTLE",
+              "sourceSpanSha256": "1a070fdcde5b1b1075d1fd8119f2baddc493eb20e9a1827243b4a4c6eca5dab8"
+            },
+            {
+              "expression": "SETTLE + 3",
+              "sourceSpanSha256": "481c1035a3cdf2ff5cb290e11173dd7ae14358c8138d1eb58151f73b5b75de5d"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 68
+          },
+          "outputRange": [
+            1,
+            1.07,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.07",
+              "sourceSpanSha256": "1fedb9c592f8dc6e7c5316ba43da17271a42fa78ad4ddb63bd8dda326464f948"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "pop",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            48,
+            51,
+            57
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SWITCH",
+              "sourceSpanSha256": "dc253e04c999bd7cec77b89a06aaad3c890d9677957c3d958c080f962527a503"
+            },
+            {
+              "expression": "SWITCH + 3",
+              "sourceSpanSha256": "165ca7ea92ac051d8c22b60008abc1294edf3a683ede7f1956b0a38808ac8611"
+            },
+            {
+              "expression": "SWITCH + 9",
+              "sourceSpanSha256": "66d8ef75ce3c5bf4e9b32267b0e89b253deefd4cf9372246c3f341933362517e"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 93
+          },
+          "outputRange": [
+            1,
+            1.35,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.35",
+              "sourceSpanSha256": "98737cf8964673a0a3049f9494464c72759fd03af06bbdb81130e8ef9a927405"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "titleOp",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            0,
+            10
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "10",
+              "sourceSpanSha256": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 99
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 14,
+            "line": 26
+          },
+          "name": "pos1",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/sakuga-timing-shift/SakugaTimingShift.tsx#824:963",
+          "sourceSpanSha256": "a4c144df27b937fd7aeba0dd6a16992cc77055248d2f6acf3fd0bfa044f666a3"
+        },
+        {
+          "location": {
+            "column": 14,
+            "line": 33
+          },
+          "name": "pos2",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/sakuga-timing-shift/SakugaTimingShift.tsx#1021:1237",
+          "sourceSpanSha256": "daca6c40c54582a6fb0ecaebc73b01000217f52ba05eafff9683271a415b2d67"
+        },
+        {
+          "location": {
+            "column": 13,
+            "line": 84
+          },
+          "name": "h",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/sakuga-timing-shift/SakugaTimingShift.tsx#2643:2741",
+          "sourceSpanSha256": "ccc86d56608ac205e0d69f073538c774fceb6d63b7c3d25f1d2e9c716a029b6c"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 106
+          },
+          "motionProperties": [
+            {
+              "expression": "titleOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/sakuga-timing-shift/SakugaTimingShift.tsx#3369"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 146
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${x}px) rotate(${rot}deg) scaleX(${stretchX * sqX}) scaleY(${stretchY * sqY})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/sakuga-timing-shift/SakugaTimingShift.tsx#4413"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 159
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(${bx}px, ${by}px) rotate(${brot}deg) scale(${pop})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/sakuga-timing-shift/SakugaTimingShift.tsx#4778"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/sakuga-timing-shift/SakugaTimingShift.tsx",
+        "sha256": "bc514f8b217c102c2ebbce24a546c30e444bd8f7102efa32d22a2792da8cda50"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "sakuga-timing-shift",
+  "extractionHash": "66b251dbc49d74dbccd53b5aca2c9c9f52351da7b9689c856dc9054bd75a4f57"
+}

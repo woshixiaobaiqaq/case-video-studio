@@ -1,0 +1,431 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/glow-wake-sleep-panel.mp4",
+      "sha256": "ef3aca65c1d197d52a1b7988152470677619289a6fc33a68d0e352adb751b660"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/effects/spotlight-sweep-moves.md",
+      "sha256": "35b5a5bde17662af0e303315c5a34f9d79bce89b4779e0c74f0452a80c99af94"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/GlowWakeSleepPanel.tsx",
+        "sha256": "4ef113f4562992102cc5ffa05fc9f796a840ae9d2fb7cc40bc923b76257277b5"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.5,
+    "fps": 30,
+    "frameCount": 135
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [],
+      "dynamicContentBindings": [],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 99
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "sx",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            4,
+            120
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "4",
+              "sourceSpanSha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+            },
+            {
+              "expression": "120",
+              "sourceSpanSha256": "2abaca4911e68fa9bfbf3482ee797fd5b9045b841fdff7253557c5fe15de6477"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 102
+          },
+          "outputRange": [
+            -260,
+            1510
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "-260",
+              "sourceSpanSha256": "2953ae49674e31f1cbf70ba7c99f629816d713ae55e4e3ded9da3278bb1e0d9c"
+            },
+            {
+              "expression": "W + 260",
+              "sourceSpanSha256": "2a506be59203a81a313b05ff9e6764230e4a908947c0112f584cf7602c136681"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "env",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            16,
+            100,
+            130
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "16",
+              "sourceSpanSha256": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9"
+            },
+            {
+              "expression": "100",
+              "sourceSpanSha256": "ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306"
+            },
+            {
+              "expression": "130",
+              "sourceSpanSha256": "38d66d9692ac590000a91b03a88da1c88d51fab2b78f63171f553ecc551a0c6f"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 108
+          },
+          "outputRange": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "tailBlue",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            100,
+            116,
+            132
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "100",
+              "sourceSpanSha256": "ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306"
+            },
+            {
+              "expression": "116",
+              "sourceSpanSha256": "e5b861a6d8a966dfca7e7341cd3eb6be9901688d547a72ebed0b1f5e14f3d08d"
+            },
+            {
+              "expression": "132",
+              "sourceSpanSha256": "dbb1ded63bc70732626c5dfe6c7f50ced3d560e970f30b15335ac290358748f6"
+            }
+          ],
+          "location": {
+            "column": 20,
+            "line": 113
+          },
+          "outputRange": [
+            0,
+            0.8,
+            0.25
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "0.8",
+              "sourceSpanSha256": "1e9d7c27c8bbc8ddf0055c93e064a62fa995d177fee28cc8fa949bc8a4db06f4"
+            },
+            {
+              "expression": "0.25",
+              "sourceSpanSha256": "a30a043314fa89294fa2c1c989a01fbb5329e5c085a5c5a8d27317656de24ae0"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "drift",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            132
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "132",
+              "sourceSpanSha256": "dbb1ded63bc70732626c5dfe6c7f50ced3d560e970f30b15335ac290358748f6"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 121
+          },
+          "outputRange": [
+            -150,
+            150
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "-150",
+              "sourceSpanSha256": "3821691b2f28f7992d91defafc3b441b1473eb4556656e0746f1336ed6c27033"
+            },
+            {
+              "expression": "150",
+              "sourceSpanSha256": "9ae2bdd7beedc2e766c6b76585530e16925115707dc7a06ab5ee4aa2776b2c7b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "driftY",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            132
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "132",
+              "sourceSpanSha256": "dbb1ded63bc70732626c5dfe6c7f50ced3d560e970f30b15335ac290358748f6"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 122
+          },
+          "outputRange": [
+            -36,
+            36
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "-36",
+              "sourceSpanSha256": "fe64bc5494b5031c5f3093894cb52eb3f50e24d8da628627c30076fd3e2312fe"
+            },
+            {
+              "expression": "36",
+              "sourceSpanSha256": "76a50887d8f1c2e9301755428990ad81479ee21c25b43215cf524541e0503269"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 127
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(${drift}px, ${driftY}px) scale(1.05) rotateY(-13deg) rotateX(9deg) rotateZ(-17deg)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/GlowWakeSleepPanel.tsx#6356"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 133
+          },
+          "motionProperties": [
+            {
+              "expression": "sx - 520",
+              "property": "left"
+            },
+            {
+              "expression": "env",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/GlowWakeSleepPanel.tsx#6641"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 15,
+            "line": 143
+          },
+          "motionProperties": [
+            {
+              "expression": "`radial-gradient(circle 680px at ${sx - 46}px ${sy + 34}px, rgba(4,3,8,${1 - 0.45 * env}) 0%, rgba(4,3,8,${1 - 0.14 * env}) 55%, rgba(4,3,8,0.99) 88%)`",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/GlowWakeSleepPanel.tsx#7171"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 152
+          },
+          "motionProperties": [
+            {
+              "expression": "`radial-gradient(circle 640px at ${sx}px ${sy}px, rgba(4,3,8,${0.12 * (1 - env)}) 0%, rgba(4,3,8,${1 - 0.72 * env}) 58%, rgba(4,3,8,0.985) 92%)`",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/GlowWakeSleepPanel.tsx#7607"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 157
+          },
+          "motionProperties": [
+            {
+              "expression": "tailBlue",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/GlowWakeSleepPanel.tsx#7916"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 168
+          },
+          "motionProperties": [
+            {
+              "expression": "logoGlow",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/GlowWakeSleepPanel.tsx#8473"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 174
+          },
+          "motionProperties": [
+            {
+              "expression": "sx - 190",
+              "property": "left"
+            },
+            {
+              "expression": "env * 0.95",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/GlowWakeSleepPanel.tsx#8769"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 164
+          },
+          "motionProperties": [
+            {
+              "expression": "sx",
+              "property": "attribute:cx"
+            },
+            {
+              "expression": "env",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/GlowWakeSleepPanel.tsx#8209"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 166
+          },
+          "motionProperties": [
+            {
+              "expression": "Math.max(rightNear * env, tailBlue * 0.9)",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/GlowWakeSleepPanel.tsx#8314"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/GlowWakeSleepPanel.tsx",
+        "sha256": "4ef113f4562992102cc5ffa05fc9f796a840ae9d2fb7cc40bc923b76257277b5"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "glow-wake-sleep-panel",
+  "extractionHash": "ce48ff989489de94d9437ac5fa55ad7b002c71a9833f19b11e7b606c58e0cf54"
+}

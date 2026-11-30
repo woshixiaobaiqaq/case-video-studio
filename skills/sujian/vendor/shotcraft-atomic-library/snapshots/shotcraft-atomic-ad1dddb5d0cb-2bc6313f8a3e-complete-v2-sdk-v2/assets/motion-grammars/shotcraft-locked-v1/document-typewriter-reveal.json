@@ -1,0 +1,213 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "kind": "shotcraft-locked-motion-grammar",
+  "layers": [
+    {
+      "contentRef": {
+        "chromeKind": null,
+        "kind": "FIELD_NAME",
+        "ref": "APPROVED_TEXT"
+      },
+      "geometryRef": "APPROVED_TEXT_BOX",
+      "layerId": "approved-text",
+      "parentLayerId": null,
+      "staggerFrames": 3.5,
+      "temporalBlur": null,
+      "tracks": [
+        {
+          "driver": {
+            "damping": null,
+            "kind": "KEYFRAMES",
+            "mass": null,
+            "stiffness": null
+          },
+          "keyframes": [
+            {
+              "easing": "linear",
+              "frame": 0,
+              "value": 1
+            },
+            {
+              "easing": "linear",
+              "frame": 109,
+              "value": 1
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "visual": {
+        "fit": "contain",
+        "fontSize": null,
+        "fontToken": "MEMEX_SANS",
+        "fontWeight": null,
+        "lineHeight": null,
+        "overflow": "hidden",
+        "paletteToken": "MEMEX_INK",
+        "textAlign": "center",
+        "textMaskAssetRole": null,
+        "transformOriginUnit": "PERCENT",
+        "transformOriginX": 50,
+        "transformOriginY": 50
+      }
+    }
+  ],
+  "source": {
+    "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx",
+    "sha256": "c44aa769ebc1158c91e0426e9e27d39375d99d7c606fddc95d554998ea073d5f"
+  },
+  "sourceDurationFrames": 109,
+  "sourceFps": 30,
+  "styleId": "document-typewriter-reveal",
+  "textCapacity": {
+    "geometryRef": "APPROVED_TEXT_BOX",
+    "maxGraphemes": 32,
+    "maxLines": 2,
+    "maxWords": 12,
+    "metrics": {
+      "fontSizeField": "fontSize",
+      "fontWeightField": "fontWeight",
+      "graphemeCountField": "graphemeCount",
+      "lineCountField": "lineCount",
+      "lineHeightField": "lineHeight",
+      "measuredHeightField": "measuredHeight",
+      "measuredWidthField": "measuredWidth"
+    },
+    "minGraphemes": 1
+  },
+  "typographyProgram": {
+    "alternateContentField": null,
+    "contentField": "APPROVED_TEXT",
+    "kind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+    "parameters": [
+      {
+        "name": "cameraKickEndFrame",
+        "value": 16
+      },
+      {
+        "name": "cameraKickStartFrame",
+        "value": 8
+      },
+      {
+        "name": "entryStartFrame",
+        "value": 6
+      },
+      {
+        "name": "motionPeakFrame",
+        "value": 49
+      },
+      {
+        "name": "proofFontSize",
+        "value": 72
+      },
+      {
+        "name": "readableHoldFrame",
+        "value": 70
+      },
+      {
+        "name": "settleFrame",
+        "value": 64
+      },
+      {
+        "name": "staggerFrames",
+        "value": 3.5
+      },
+      {
+        "name": "wipeFrames",
+        "value": 8
+      }
+    ],
+    "programId": "document-typewriter-reveal",
+    "sourceExpressionRefs": [
+      {
+        "sha256": "c44aa769ebc1158c91e0426e9e27d39375d99d7c606fddc95d554998ea073d5f",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx"
+      },
+      {
+        "sha256": "c5981808df704fa1b32a1b8ab643b88bb6ea1340f91091f11b304ca63ed165bb",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#3651:7222"
+      },
+      {
+        "sha256": "c0eb18a4e402501d6adbde69dedbd2823818495548ca8554450fdabcee8ba7f7",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#5070:5552"
+      },
+      {
+        "sha256": "ea831b17bcc34b292e6d71ebad23eca0a29a0e1f3f61e18eeb64f3c8103a4297",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#5648:6367"
+      },
+      {
+        "sha256": "4e2b2fa93ab7163b829721fc0915dc0c59c8b66eb58a99434f04804ace96a8dd",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#6460:7178"
+      },
+      {
+        "sha256": "543669290fc7f2843852d6ee7fbe59303482930ce9b2c5b8382dbb30e9accacd",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#7393:9126"
+      },
+      {
+        "sha256": "d1be7c7908b6cf8f26e14dcf830e3dbe62ff216d63a9ef16e3d0724076a51d94",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#8094:8499"
+      },
+      {
+        "sha256": "3074b69b4005f95f65480aade43760e549f984ff86908db910907e1af9e5964c",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#8593:9082"
+      },
+      {
+        "sha256": "68e75d1231eeed5ec927eae55cd9677fc189200dd50f1c00a6afcca6d25d70cf",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#9218:10995"
+      },
+      {
+        "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:0"
+      },
+      {
+        "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:1"
+      },
+      {
+        "sha256": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:16"
+      },
+      {
+        "sha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:8"
+      },
+      {
+        "sha256": "14da5d70daaa665ecfedd7e76c13706bbf00cc8ba7dc361555a78ce0cecc334a",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:cue"
+      },
+      {
+        "sha256": "4bec52acc42404cf66947faceff53d5b13e029a5291da710448eba39bfe9b6fa",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:cue + 10"
+      },
+      {
+        "sha256": "6025ccf7fb0c95e786626317129071d3232cb5eb89aca8ff8d9e1b35e966f2f0",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:cue + 24"
+      },
+      {
+        "sha256": "24740bc939491703de741d402c66d35a6f2ae48309615c7dd186bb01f2b0a6d2",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:cue + 3"
+      },
+      {
+        "sha256": "ad28c7f879acd256b0a2170b3a28ade01c1f1bf00aff35a2bd2d37aedce0fcfd",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:cue + 8"
+      },
+      {
+        "sha256": "81af98f78907f91a2ca2865e32ffa5687842d3690db0d1d528856d827cdae1ff",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:cue + WIPE"
+      },
+      {
+        "sha256": "9816f950b79ec572c798b9e264070f80b72a70a561033b7920d4ee244dce8f11",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:cue + WIPE + 2"
+      },
+      {
+        "sha256": "0eff435cd5d4b9dfe014b60a2c7f6997116569e8fab30e8b6b972bf55fc083d6",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:nameCue"
+      },
+      {
+        "sha256": "9f871b57e78f00ca163f64d99d2ace9cb9d2aa2fb41f7a1c77c4d53672687c5a",
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneWbr.tsx#range:nameCue + 8"
+      }
+    ]
+  },
+  "grammarHash": "07d1bfc5bd5682e4c15de752ee71dad1d28c7c1f62bdaccf605538ec584d87cd"
+}

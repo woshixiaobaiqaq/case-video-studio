@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:split-flap-title:keyframes:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "approved-text.opacity",
+        "column": null,
+        "driverKind": "KEYFRAMES",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/split-flap-title/SplitFlapFlip.tsx",
+        "sourceSha256": "bbd82fe1d80cffa5a79a1018ac160a240cca38fe242cfbc8c950ab7e3470fa05",
+        "trackSignatureSha256": "19a9c9c2fe04fe488f92877caf232237b1c70519d1eaf2fbcdb811015c8125ab"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6a16a56651fe3906379c68c8a62e3b8d6ad2793afa7120fb2c53a8169079ab1d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "19a9c9c2fe04fe488f92877caf232237b1c70519d1eaf2fbcdb811015c8125ab",
+        "parametersJson": "{\"driver\":{\"damping\":null,\"kind\":\"KEYFRAMES\",\"mass\":null,\"stiffness\":null},\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":139,\"value\":1}],\"property\":\"opacity\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/split-flap-title.json",
+          "sha256": "fde9f2c7eb8140bb13d950c7a5fb709524b40a8a15a4f0d1d13bbfc1de29c64a"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/split-flap-title.mp4",
+          "sha256": "e51f32ee4ed0cb10decdbe40342734d25abdc028ecd3258393867b9739e86a2b"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/54c4f39e1348345e3aa09384.json",
+          "sha256": "ad1b605f740c06232b94ca09ac9b19f2bfeb7524c3c3aee31e3ff944bf38cb6d"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/split-flap-title/SplitFlapFlip.tsx",
+          "sha256": "bbd82fe1d80cffa5a79a1018ac160a240cca38fe242cfbc8c950ab7e3470fa05"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:split-flap-title:typography-program",
+      "capability": "APPROVED_TEXT_PROGRAM",
+      "codeRef": {
+        "binding": "split-flap-title",
+        "column": null,
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/split-flap-title/SplitFlapFlip.tsx",
+        "sourceSha256": "bbd82fe1d80cffa5a79a1018ac160a240cca38fe242cfbc8c950ab7e3470fa05",
+        "trackSignatureSha256": "a7396d5993679610e88a1246353acf7462f89aebc719f62b8e82a0eca294487f"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "HOLD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "executorKind": "TEXT_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "APPROVED_TEXT_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableTextHost",
+        "programHash": "75b40ac68885046758544757b2c3d5c6c448679583eb5fd6587423f9ce505dbb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "text.program",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableTextHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "a7396d5993679610e88a1246353acf7462f89aebc719f62b8e82a0eca294487f",
+        "parametersJson": "{\"alternateContentField\":null,\"contentField\":\"APPROVED_TEXT\",\"kind\":\"SOURCE_LOCKED_TYPOGRAPHY_V1\",\"parameters\":[{\"name\":\"cellHeightPx\",\"value\":156},{\"name\":\"cellWidthPx\",\"value\":118},{\"name\":\"deterministicSeed\",\"value\":517},{\"name\":\"entryStartFrame\",\"value\":0},{\"name\":\"flipCount\",\"value\":3},{\"name\":\"flipFrames\",\"value\":5},{\"name\":\"flipStartFrame\",\"value\":22},{\"name\":\"motionPeakFrame\",\"value\":48},{\"name\":\"proofFontSize\",\"value\":86},{\"name\":\"readableHoldFrame\",\"value\":78},{\"name\":\"settleFrame\",\"value\":78},{\"name\":\"staggerFrames\",\"value\":4}],\"programId\":\"split-flap-title\",\"sourceExpressionRefs\":[{\"sha256\":\"bbd82fe1d80cffa5a79a1018ac160a240cca38fe242cfbc8c950ab7e3470fa05\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/split-flap-title/SplitFlapFlip.tsx\"},{\"sha256\":\"22917db8acdcd33e43dcf72756693e654c13581bf1e19a2547ce396e17f3c8a6\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/split-flap-title/SplitFlapFlip.tsx#4085:4089\"},{\"sha256\":\"2bbebea02333af88b9c46ea89cf4ad7e42b635571698157944e0f3e71957f98b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/split-flap-title/SplitFlapFlip.tsx#4880:5142\"},{\"sha256\":\"61ee5a1b381a2838d28143d247abd4212c7747adabcdac9c64d6b418c87e1dc7\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/split-flap-title/SplitFlapFlip.tsx#605:697\"},{\"sha256\":\"37c2b212b94e5372b33df924ea2a91182d90c237d0bf942c1768e794ebef2376\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/split-flap-title/SplitFlapFlip.tsx#range:-1.5\"},{\"sha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/split-flap-title/SplitFlapFlip.tsx#range:0\"},{\"sha256\":\"e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/split-flap-title/SplitFlapFlip.tsx#range:15\"},{\"sha256\":\"4523540f1504cd17100c4835e85b7eefd49911580f8efff0599a8f283be6b9e3\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/split-flap-title/SplitFlapFlip.tsx#range:17\"},{\"sha256\":\"9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/split-flap-title/SplitFlapFlip.tsx#range:19\"},{\"sha256\":\"785f3ec7eb32f30b90cd0fcf3657d388b5ff4297f2f9716ff66e9b69c05ddd09\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/split-flap-title/SplitFlapFlip.tsx#range:22\"},{\"sha256\":\"e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/split-flap-title/SplitFlapFlip.tsx#range:6\"}]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/split-flap-title.json",
+          "sha256": "fde9f2c7eb8140bb13d950c7a5fb709524b40a8a15a4f0d1d13bbfc1de29c64a"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/split-flap-title.mp4",
+          "sha256": "e51f32ee4ed0cb10decdbe40342734d25abdc028ecd3258393867b9739e86a2b"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/464e2032387abcae8a3700e1.json",
+          "sha256": "c01cd4c2f5c9f9d4e8bb05bea68e7ccb772e8cfa18c9b5c1e31aada4b91f1331"
+        }
+      ],
+      "propertyDomains": [
+        "text.registered-program"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/split-flap-title/SplitFlapFlip.tsx",
+          "sha256": "bbd82fe1d80cffa5a79a1018ac160a240cca38fe242cfbc8c950ab7e3470fa05"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "split-flap-title",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "split-flap-title",
+  "effectHash": "9ca45efe5a86af32421f7506be5df5ec61b835f89f846c58f8a4c3f5706ce620"
+}

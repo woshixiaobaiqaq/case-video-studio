@@ -1,0 +1,289 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/diagram-cascade.mp4",
+      "sha256": "65a791dc6dde2d33bf850d37da076ebb84351abd960d2c17f154b92c507ac204"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/interaction/canvas-materialize-moves.md",
+      "sha256": "8f62da7fc1ffcfa904f35c42ca68464632e62cd0178878868cf53926d3346045"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/DiagramCascadeBuild.tsx",
+        "sha256": "c22146209dc68542d3ac630c8816d713d92786501c9cc9e592d1637852fbb548"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5.333333,
+    "fps": 30,
+    "frameCount": 160
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "promptDone",
+          "location": {
+            "column": 32,
+            "line": 88
+          }
+        },
+        {
+          "expression": "caretOn",
+          "location": {
+            "column": 35,
+            "line": 104
+          }
+        },
+        {
+          "expression": "grow <= 0",
+          "location": {
+            "column": 17,
+            "line": 121
+          }
+        },
+        {
+          "expression": "frame < start",
+          "location": {
+            "column": 15,
+            "line": 141
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "325ca35ca09df6f7c310dab852135e0869181e24f9dbd6d3d826eb14c422e6f1",
+          "location": {
+            "column": 12,
+            "line": 103
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/DiagramCascadeBuild.tsx#3361:3383"
+        },
+        {
+          "expressionSha256": "e07a8a58e0f0eb1349169e49ac1206bed3b160275bb2e877b3c6a0ac4512bc66",
+          "location": {
+            "column": 12,
+            "line": 112
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/DiagramCascadeBuild.tsx#3756:4564"
+        },
+        {
+          "expressionSha256": "a31f617c43429ffe6b411e037559c2329e92d8fddb4ace9c2429826ad077338d",
+          "location": {
+            "column": 10,
+            "line": 138
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/DiagramCascadeBuild.tsx#4611:5928"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 55
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "breathe",
+          "easingExpression": "Easing.inOut(Easing.sin)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "lastStart + 22",
+              "sourceSpanSha256": "09203a396f591c1005dc40928b810ea2e30a25af14c27ca33bdedac9caf725f7"
+            },
+            {
+              "expression": "lastStart + 34",
+              "sourceSpanSha256": "53d4961e2c455a973c88126af764a487667f9ba7021327137604a0feba4a94a8"
+            },
+            {
+              "expression": "lastStart + 50",
+              "sourceSpanSha256": "131bb43be7a75980f25ebe5a235f03c6274e5576e3faa278a05c0d4e479ab433"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 64
+          },
+          "outputRange": [
+            1,
+            1.035,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.035",
+              "sourceSpanSha256": "3aa63f5c7f5545623f396a5be330c807b0b035bd470f60106fc9637f41e9d2f3"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "grow",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start",
+              "sourceSpanSha256": "cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa"
+            },
+            {
+              "expression": "start + 16",
+              "sourceSpanSha256": "c251f089aa6135d55eefba2357fbf0b1c1a9d2488c78dc7b6491743d390a7a0c"
+            }
+          ],
+          "location": {
+            "column": 26,
+            "line": 116
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 80
+          },
+          "motionProperties": [
+            {
+              "expression": "`3px solid ${promptDone ? G.ink : G.border}`",
+              "property": "border"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/DiagramCascadeBuild.tsx#2632"
+        },
+        {
+          "jsxTag": "span",
+          "location": {
+            "column": 11,
+            "line": 104
+          },
+          "motionProperties": [
+            {
+              "expression": "caretOn ? 1 : 0",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/DiagramCascadeBuild.tsx#3395"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 109
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${breathe})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/DiagramCascadeBuild.tsx#3528"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 143
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${pop})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/DiagramCascadeBuild.tsx#4843"
+        },
+        {
+          "jsxTag": "path",
+          "location": {
+            "column": 15,
+            "line": 123
+          },
+          "motionProperties": [
+            {
+              "expression": "len * (1 - grow)",
+              "property": "attribute:strokeDashoffset"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/DiagramCascadeBuild.tsx#4232"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/DiagramCascadeBuild.tsx",
+        "sha256": "c22146209dc68542d3ac630c8816d713d92786501c9cc9e592d1637852fbb548"
+      },
+      "springTracks": [
+        {
+          "binding": "pop",
+          "config": {
+            "damping": 11,
+            "mass": 1,
+            "stiffness": 170
+          },
+          "durationInFrames": null,
+          "fpsExpression": "fps",
+          "frameExpression": "frame - start",
+          "implicitDefaults": [
+            "mass"
+          ],
+          "location": {
+            "column": 23,
+            "line": 140
+          }
+        }
+      ]
+    }
+  ],
+  "styleId": "diagram-cascade",
+  "extractionHash": "71cc1d329aaea8c60fb202bc81507795a24f002fdf16cbde22de358f102bd44c"
+}

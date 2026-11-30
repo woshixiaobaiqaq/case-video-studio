@@ -1,0 +1,459 @@
+{
+  "adapterFamilyId": "ELEMENT_FOCUS_CAMERA",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/steep-tilt-glide.mp4",
+      "sha256": "7162216ba5db202ae602cf535e6de35eb51343d6c2b418a283382518364e91ae"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/camera/steep-tilt-glide.md",
+      "sha256": "6dfdc1e8f114dfbe75f2eb6a7c0824930fbf77d83a2368818088f0cc05881703"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/camera/steep-tilt-glide/SteepTiltGlide.tsx",
+        "sha256": "ece059a0013c134effc1b3dbb9f8bc2d083eb40093fb3ed8164393a9d6cd0da6"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4,
+    "fps": 30,
+    "frameCount": 120
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "g2 > 0.02",
+          "location": {
+            "column": 8,
+            "line": 304
+          }
+        },
+        {
+          "expression": "g1 > 0.02",
+          "location": {
+            "column": 8,
+            "line": 305
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "87fde1c986dbbca492701dd38e1bcd55c452ba113bb839cba74865252c32a0da",
+          "location": {
+            "column": 8,
+            "line": 304
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/steep-tilt-glide/SteepTiltGlide.tsx#14316:14400"
+        },
+        {
+          "expressionSha256": "d07d6102fe837a54e81a6d1bd533b88f0b1147ecfd2135d880e1b64d24c9b2c4",
+          "location": {
+            "column": 8,
+            "line": 305
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/steep-tilt-glide/SteepTiltGlide.tsx#14409:14495"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 274
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "p",
+          "easingExpression": "Easing.bezier(0.3, 0.12, 0.72, 0.9)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            0,
+            120
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "120",
+              "sourceSpanSha256": "2abaca4911e68fa9bfbf3482ee797fd5b9045b841fdff7253557c5fe15de6477"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 280
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "p",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 12,
+            "line": 281
+          },
+          "outputRange": [
+            60,
+            -4100
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "60",
+              "sourceSpanSha256": "39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9"
+            },
+            {
+              "expression": "-4100",
+              "sourceSpanSha256": "958454230d2ea07aec1d04c279dc90b1ca1d3a5bde73cb198c819731e0c925f6"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "shade",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            18,
+            44
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "18",
+              "sourceSpanSha256": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a"
+            },
+            {
+              "expression": "44",
+              "sourceSpanSha256": "71ee45a3c0db9a9865f7313dd3372cf60dca6479d46261f3542eb9346e4a04d6"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 286
+          },
+          "outputRange": [
+            0.7,
+            0.4,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.7",
+              "sourceSpanSha256": "973b372a514f91db8219fef585cdf81b09196afd7948f5fb1e29c2016dd995a0"
+            },
+            {
+              "expression": "0.4",
+              "sourceSpanSha256": "f3e360d89952f40d3b79d0b07dd0b94f1cbf9017cba5d2a5f8128e4146d6e3c1"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "drop",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            4,
+            100
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "4",
+              "sourceSpanSha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+            },
+            {
+              "expression": "100",
+              "sourceSpanSha256": "ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 292
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "glow",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            14,
+            70
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "14",
+              "sourceSpanSha256": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+            },
+            {
+              "expression": "70",
+              "sourceSpanSha256": "ff5a1ae012afa5d4c889c50ad427aaf545d31a4fac04ffc1c4d03d403ba4250a"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 294
+          },
+          "outputRange": [
+            0.15,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.15",
+              "sourceSpanSha256": "7932a07a8cbc0885919d30c43799f0247ef96badbc79ba5427e6306232508c78"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 16,
+            "line": 279
+          },
+          "name": "lxAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/steep-tilt-glide/SteepTiltGlide.tsx#13214:13402",
+          "sourceSpanSha256": "e85a842f576b5aafb522045b5659d0f798a4a061b2c068ba2af8542b5aaae6a1"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 5,
+            "line": 240
+          },
+          "motionProperties": [
+            {
+              "expression": "shade",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/steep-tilt-glide/SteepTiltGlide.tsx#11655"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 5,
+            "line": 242
+          },
+          "motionProperties": [
+            {
+              "expression": "Math.min(1, shade * 1.6)",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/steep-tilt-glide/SteepTiltGlide.tsx#11782"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 265
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${CAM.scale}) translateX(${lx}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/steep-tilt-glide/SteepTiltGlide.tsx#12776"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 299
+          },
+          "motionProperties": [
+            {
+              "expression": "glow",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/steep-tilt-glide/SteepTiltGlide.tsx#14101"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 266
+          },
+          "motionProperties": [
+            {
+              "expression": "shade",
+              "property": "attribute:shade"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/steep-tilt-glide/SteepTiltGlide.tsx#12886"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 21,
+            "line": 304
+          },
+          "motionProperties": [
+            {
+              "expression": "lxAt(frame - 5)",
+              "property": "attribute:lx"
+            },
+            {
+              "expression": "shade",
+              "property": "attribute:shade"
+            },
+            {
+              "expression": "g2",
+              "property": "attribute:opacity"
+            },
+            {
+              "expression": "drop",
+              "property": "attribute:t"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/steep-tilt-glide/SteepTiltGlide.tsx#14329"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 21,
+            "line": 305
+          },
+          "motionProperties": [
+            {
+              "expression": "lxAt(frame - 2.5)",
+              "property": "attribute:lx"
+            },
+            {
+              "expression": "shade",
+              "property": "attribute:shade"
+            },
+            {
+              "expression": "g1",
+              "property": "attribute:opacity"
+            },
+            {
+              "expression": "drop",
+              "property": "attribute:t"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/steep-tilt-glide/SteepTiltGlide.tsx#14422"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 307
+          },
+          "motionProperties": [
+            {
+              "expression": "lx",
+              "property": "attribute:lx"
+            },
+            {
+              "expression": "shade",
+              "property": "attribute:shade"
+            },
+            {
+              "expression": "drop",
+              "property": "attribute:t"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/steep-tilt-glide/SteepTiltGlide.tsx#14520"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/camera/steep-tilt-glide/SteepTiltGlide.tsx",
+        "sha256": "ece059a0013c134effc1b3dbb9f8bc2d083eb40093fb3ed8164393a9d6cd0da6"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "steep-tilt-glide",
+  "extractionHash": "ed1d5c8ff62c21a24e042de793b85a456980cf89984229a9c1cfbf3c748fa52e"
+}

@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:gradient-word-sweep:keyframes:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "approved-text.opacity",
+        "column": null,
+        "driverKind": "KEYFRAMES",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/gradient-word-sweep/GradientWordSweep.tsx",
+        "sourceSha256": "36f6c2deadea09748bc3894c9d8e1960dfce42996fed370f8e193cc0dacc6799",
+        "trackSignatureSha256": "1dcddc0bfffd08f990d71497b87433c20864d09df2e370b20d56049a99486f11"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6a16a56651fe3906379c68c8a62e3b8d6ad2793afa7120fb2c53a8169079ab1d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "1dcddc0bfffd08f990d71497b87433c20864d09df2e370b20d56049a99486f11",
+        "parametersJson": "{\"driver\":{\"damping\":null,\"kind\":\"KEYFRAMES\",\"mass\":null,\"stiffness\":null},\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":109,\"value\":1}],\"property\":\"opacity\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/gradient-word-sweep.json",
+          "sha256": "b955575f7e10ad5c4c5fd02564ccc38b738354dac24da8ebc70dc634cfd2e86a"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/gradient-word-sweep.mp4",
+          "sha256": "b4a108cd3e2f45f427f0f39ee646fe9b7c00b5b51fc810cc823fdeccca768fed"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/6fad788fd77fb463c1688006.json",
+          "sha256": "d0dcd8e169e89841d2b35ca38e73bbfe55d76fc5e977e29dc3f017bb1d16dc7c"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/gradient-word-sweep/GradientWordSweep.tsx",
+          "sha256": "36f6c2deadea09748bc3894c9d8e1960dfce42996fed370f8e193cc0dacc6799"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:gradient-word-sweep:typography-program",
+      "capability": "APPROVED_TEXT_PROGRAM",
+      "codeRef": {
+        "binding": "gradient-word-sweep",
+        "column": null,
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/gradient-word-sweep/GradientWordSweep.tsx",
+        "sourceSha256": "36f6c2deadea09748bc3894c9d8e1960dfce42996fed370f8e193cc0dacc6799",
+        "trackSignatureSha256": "3279acce7332f015c41f0aa7ec388bf4b4223a68f1edc3ffca1c93dcad0e90c2"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "HOLD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "executorKind": "TEXT_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "APPROVED_TEXT_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableTextHost",
+        "programHash": "75b40ac68885046758544757b2c3d5c6c448679583eb5fd6587423f9ce505dbb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "text.program",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableTextHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "3279acce7332f015c41f0aa7ec388bf4b4223a68f1edc3ffca1c93dcad0e90c2",
+        "parametersJson": "{\"alternateContentField\":null,\"contentField\":\"APPROVED_TEXT\",\"kind\":\"SOURCE_LOCKED_TYPOGRAPHY_V1\",\"parameters\":[{\"name\":\"deterministicSeed\",\"value\":20260718},{\"name\":\"enterFrames\",\"value\":12},{\"name\":\"entryStartFrame\",\"value\":0},{\"name\":\"fillEndFrame\",\"value\":30},{\"name\":\"fillStartFrame\",\"value\":12},{\"name\":\"headFadeFrames\",\"value\":6},{\"name\":\"motionPeakFrame\",\"value\":30},{\"name\":\"proofFontSize\",\"value\":144},{\"name\":\"readableHoldFrame\",\"value\":40},{\"name\":\"settleFrame\",\"value\":40},{\"name\":\"staggerFrames\",\"value\":0},{\"name\":\"trailFadeFrames\",\"value\":10},{\"name\":\"trailWidthPercent\",\"value\":34}],\"programId\":\"gradient-word-sweep\",\"sourceExpressionRefs\":[{\"sha256\":\"36f6c2deadea09748bc3894c9d8e1960dfce42996fed370f8e193cc0dacc6799\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/gradient-word-sweep/GradientWordSweep.tsx\"},{\"sha256\":\"92425fd248f2d8af7ef4046c1b476fdf30f0386c9566ae94190e7d7d9e28c1a0\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/gradient-word-sweep/GradientWordSweep.tsx#6995:7420\"},{\"sha256\":\"a308507d4555ea434e665970192b4b09d416ab9db248bbe91c6032bc15fddfcc\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/gradient-word-sweep/GradientWordSweep.tsx#7483:8059\"},{\"sha256\":\"7857dc4930fef4415c1f0a3e91800faf98a90cd51542172326d57c0a581f2ae2\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/gradient-word-sweep/GradientWordSweep.tsx#8479:9655\"},{\"sha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/gradient-word-sweep/GradientWordSweep.tsx#range:0\"},{\"sha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/gradient-word-sweep/GradientWordSweep.tsx#range:1\"},{\"sha256\":\"6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/gradient-word-sweep/GradientWordSweep.tsx#range:12\"},{\"sha256\":\"25af50e8188b02eae619a62322cac156b03272bc341c0b4b35a2ed0201fa396f\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/gradient-word-sweep/GradientWordSweep.tsx#range:FILL_END\"},{\"sha256\":\"4d7036407131255985d066fce6e081f4f10d32de752762c0abfacc634dc0e539\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/gradient-word-sweep/GradientWordSweep.tsx#range:FILL_END + 10\"},{\"sha256\":\"a37b7f7d2e7a6a373e08f8b3c275460aac4312135a138640f64f0b0d22d3ad32\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/gradient-word-sweep/GradientWordSweep.tsx#range:FILL_END + 6\"},{\"sha256\":\"ac39a394292ef6ed465e40da17e57a93b28e1e8795f9c9485c428b064a5d32a0\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/gradient-word-sweep/GradientWordSweep.tsx#range:FILL_START\"}]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/gradient-word-sweep.json",
+          "sha256": "b955575f7e10ad5c4c5fd02564ccc38b738354dac24da8ebc70dc634cfd2e86a"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/gradient-word-sweep.mp4",
+          "sha256": "b4a108cd3e2f45f427f0f39ee646fe9b7c00b5b51fc810cc823fdeccca768fed"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/66519d46f2120a660e9d6da7.json",
+          "sha256": "27eaddf8cd9d5257a3cf1823e038e40fef6fa8d94795259ddef11b020ec14351"
+        }
+      ],
+      "propertyDomains": [
+        "text.registered-program"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/gradient-word-sweep/GradientWordSweep.tsx",
+          "sha256": "36f6c2deadea09748bc3894c9d8e1960dfce42996fed370f8e193cc0dacc6799"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "gradient-word-sweep",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "gradient-word-sweep",
+  "effectHash": "3b522ca37987dbe5fb34ec68b3eb2db413d3b0bdf02a125163deb8e4ff8fd402"
+}

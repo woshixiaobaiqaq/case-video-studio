@@ -1,0 +1,617 @@
+{
+  "adapterFamilyId": "UI_INTERACTION_TRACE",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/keycap-smash-cut.mp4",
+      "sha256": "5e1b87048b06eba457f40fd0de78d823fc4261e84cffb9594eab491a2cfd6a95"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/interaction/input-trigger-moves.md",
+      "sha256": "4ad36f963da66a7b1c9315da7f80ff75fe3e44d687036c876aebdc1b7484a992"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+        "sha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame >= s && frame < e",
+          "location": {
+            "column": 9,
+            "line": 100
+          }
+        },
+        {
+          "expression": "frame >= s",
+          "location": {
+            "column": 9,
+            "line": 100
+          }
+        },
+        {
+          "expression": "frame >= T.cut",
+          "location": {
+            "column": 7,
+            "line": 133
+          }
+        },
+        {
+          "expression": "frame < T.press",
+          "location": {
+            "column": 19,
+            "line": 147
+          }
+        },
+        {
+          "expression": "frame >= T.press",
+          "location": {
+            "column": 18,
+            "line": 161
+          }
+        },
+        {
+          "expression": "ringOn",
+          "location": {
+            "column": 10,
+            "line": 195
+          }
+        },
+        {
+          "expression": "frame >= T.pressEnd",
+          "location": {
+            "column": 8,
+            "line": 212
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "314e1d4dcebc40320046611d7e56553d51e00313f7b24a747f92da3fabdfd752",
+          "location": {
+            "column": 10,
+            "line": 195
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx#7280:7603"
+        },
+        {
+          "expressionSha256": "ef63e41536df1735fe7659b2c20092f2cf74225cfac3b48625284d858fe1bf26",
+          "location": {
+            "column": 8,
+            "line": 212
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx#7881:7994"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 129
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "p",
+          "easingExpression": "Easing.in(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "s",
+              "sourceSpanSha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89"
+            },
+            {
+              "expression": "e",
+              "sourceSpanSha256": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 105
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "pressY",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            25,
+            28
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "T.press",
+              "sourceSpanSha256": "c4459ae0a1f81d67b7054a56faabd4bd4cacd0243053fe69f29800e4b2adf83f"
+            },
+            {
+              "expression": "T.pressEnd",
+              "sourceSpanSha256": "aa2d85dfc5ff7345d20ae414a21f1089309a926546b00d500084a47ece7a367b"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 149
+          },
+          "outputRange": [
+            0,
+            14
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "14",
+              "sourceSpanSha256": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "thick",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            25,
+            28
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "T.press",
+              "sourceSpanSha256": "c4459ae0a1f81d67b7054a56faabd4bd4cacd0243053fe69f29800e4b2adf83f"
+            },
+            {
+              "expression": "T.pressEnd",
+              "sourceSpanSha256": "aa2d85dfc5ff7345d20ae414a21f1089309a926546b00d500084a47ece7a367b"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 153
+          },
+          "outputRange": [
+            12,
+            3
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "12",
+              "sourceSpanSha256": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+            },
+            {
+              "expression": "3",
+              "sourceSpanSha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "bright",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            25,
+            28
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "T.press",
+              "sourceSpanSha256": "c4459ae0a1f81d67b7054a56faabd4bd4cacd0243053fe69f29800e4b2adf83f"
+            },
+            {
+              "expression": "T.pressEnd",
+              "sourceSpanSha256": "aa2d85dfc5ff7345d20ae414a21f1089309a926546b00d500084a47ece7a367b"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 156
+          },
+          "outputRange": [
+            1,
+            0.9
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.9",
+              "sourceSpanSha256": "8139b33952401b3ee0e2ca84651cb9a1d7f66d442bf908f9cf1f53ea746e5801"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "ringD",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            25,
+            46
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "T.press",
+              "sourceSpanSha256": "c4459ae0a1f81d67b7054a56faabd4bd4cacd0243053fe69f29800e4b2adf83f"
+            },
+            {
+              "expression": "T.ringGrowEnd",
+              "sourceSpanSha256": "866dbb6ed3de759a0cf956c66611352827eff85857b2c0525e7269db8a7b592b"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 162
+          },
+          "outputRange": [
+            90,
+            640
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "90",
+              "sourceSpanSha256": "69f59c273b6e669ac32a6dd5e1b2cb63333d8b004f9696447aee2d422ce63763"
+            },
+            {
+              "expression": "640",
+              "sourceSpanSha256": "3f1bb7c0da3c01e685edd592f3a3ca0b149a399d25b97c0da47118c24a39f59a"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "ringA",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            25,
+            52
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "T.press",
+              "sourceSpanSha256": "c4459ae0a1f81d67b7054a56faabd4bd4cacd0243053fe69f29800e4b2adf83f"
+            },
+            {
+              "expression": "T.ringFadeEnd",
+              "sourceSpanSha256": "b135625e59a05f17d53133ec01349d1c8ee91d5ca61e4f065af33e2c10744773"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 166
+          },
+          "outputRange": [
+            0.9,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.9",
+              "sourceSpanSha256": "8139b33952401b3ee0e2ca84651cb9a1d7f66d442bf908f9cf1f53ea746e5801"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "ringBorder",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            25,
+            46
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "T.press",
+              "sourceSpanSha256": "c4459ae0a1f81d67b7054a56faabd4bd4cacd0243053fe69f29800e4b2adf83f"
+            },
+            {
+              "expression": "T.ringGrowEnd",
+              "sourceSpanSha256": "866dbb6ed3de759a0cf956c66611352827eff85857b2c0525e7269db8a7b592b"
+            }
+          ],
+          "location": {
+            "column": 22,
+            "line": 169
+          },
+          "outputRange": [
+            14,
+            3
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "14",
+              "sourceSpanSha256": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+            },
+            {
+              "expression": "3",
+              "sourceSpanSha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "bgScale",
+          "easingExpression": "Easing.in(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            28,
+            58
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "T.pressEnd",
+              "sourceSpanSha256": "aa2d85dfc5ff7345d20ae414a21f1089309a926546b00d500084a47ece7a367b"
+            },
+            {
+              "expression": "T.cut",
+              "sourceSpanSha256": "0bcc4f7bb010771cd696eb513f90a11480d4220e1dfe2483b20429aa62ce1997"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 175
+          },
+          "outputRange": [
+            1,
+            1.3
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.3",
+              "sourceSpanSha256": "9c193c604ad7de942961af97b39ff541f2e611fdf0b93a3044e16dfbd808f41b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "bgRot",
+          "easingExpression": "Easing.in(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            28,
+            58
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "T.pressEnd",
+              "sourceSpanSha256": "aa2d85dfc5ff7345d20ae414a21f1089309a926546b00d500084a47ece7a367b"
+            },
+            {
+              "expression": "T.cut",
+              "sourceSpanSha256": "0bcc4f7bb010771cd696eb513f90a11480d4220e1dfe2483b20429aa62ce1997"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 179
+          },
+          "outputRange": [
+            0,
+            1.5
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1.5",
+              "sourceSpanSha256": "9f29a130438b81170b92a42650f9a94291ecad60bd47af2a3886e75f7f728725"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 3,
+            "line": 26
+          },
+          "motionProperties": [
+            {
+              "expression": "[ `0 ${thick}px 0 #6e6e6c`, `0 ${thick + 4}px 2px #565654`, `0 ${thick * 2 + 10}px ${thick * 2 + 14}px rgba(0,0,0,0.28)`, 'inset 0 3px 0 rgba(255,255,255,0.9)', 'inset 0 -6px 10px rgba(0,0,0,0.07)', ].join(', ')",
+              "property": "boxShadow"
+            },
+            {
+              "expression": "`brightness(${bright})`",
+              "property": "filter"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx#988"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 5,
+            "line": 115
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(${x}px, ${y}px) rotate(${rot}deg) scale(${scale})`",
+              "property": "transform"
+            },
+            {
+              "expression": "`blur(${blur}px)`",
+              "property": "filter"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx#4385"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 190
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${bgScale}) rotate(${bgRot}deg)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx#7076"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 196
+          },
+          "motionProperties": [
+            {
+              "expression": "960 - ringD / 2",
+              "property": "left"
+            },
+            {
+              "expression": "540 + 120 + pressY - ringD / 2",
+              "property": "top"
+            },
+            {
+              "expression": "ringD",
+              "property": "width"
+            },
+            {
+              "expression": "ringD",
+              "property": "height"
+            },
+            {
+              "expression": "`${ringBorder}px solid #4a4a48`",
+              "property": "border"
+            },
+            {
+              "expression": "ringA",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx#7302"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 203
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateY(${breathY + pressY}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx#7613"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 207
+          },
+          "motionProperties": [
+            {
+              "expression": "thick",
+              "property": "attribute:thick"
+            },
+            {
+              "expression": "bright",
+              "property": "attribute:bright"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx#7772"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 213
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx#7936"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+        "sha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "keycap-smash-cut",
+  "extractionHash": "993d50762bcfeca2ac9bcb2389df346ad9ad7278413151861e1e6526b5f6bd7b"
+}

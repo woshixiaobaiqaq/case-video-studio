@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:slide-spotlight-pan:interpolate:000",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "slide",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 83,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx",
+        "sourceSha256": "4ed15797a085a5526a8c075217413d6b49ceb20d65fcd1b5f2a1c472fd6c4755",
+        "trackSignatureSha256": "a12157f711e1eac6969f28233941ff1162573b1adb8fd7bf096c09479eb919d3"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "8636a68d0e9f8a4084b33f8c185ce21cea45dbee3d1b901e7d7e2a4c5a67898f",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.translate",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "a12157f711e1eac6969f28233941ff1162573b1adb8fd7bf096c09479eb919d3",
+        "parametersJson": "{\"binding\":\"slide\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"frame\",\"inputRange\":[0,132],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"132\",\"sourceSpanSha256\":\"dbb1ded63bc70732626c5dfe6c7f50ced3d560e970f30b15335ac290358748f6\"}],\"location\":{\"column\":17,\"line\":83},\"outputRange\":[180,-1100],\"outputRangeExpressions\":[{\"expression\":\"180\",\"sourceSpanSha256\":\"7b69759630f869f2723875f873935fed29d2d12b10ef763c1c33b8e0004cb405\"},{\"expression\":\"-1100\",\"sourceSpanSha256\":\"6f6b5c19cac119f19146ec859608fac791b3a82bbaad3a97fd81a7dba3a21a8e\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/slide-spotlight-pan.json",
+          "sha256": "f0f6385aacb5623d38f6d7b745dad51a5cfe91c9b4475553b4538e538d9ab0fb"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/slide-spotlight-pan.mp4",
+          "sha256": "0640b7d5423a5acf826c3e44dd3464fd929374e342c60c5b9c9dfcd2f29e7257"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/1f3acaa6009dc3420b837290.json",
+          "sha256": "4c912e085ae544f51a9e798512d60f64a5da62884f8819f425c6cd6b7a65c1a1"
+        }
+      ],
+      "propertyDomains": [
+        "text.slide"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "low"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx",
+          "sha256": "4ed15797a085a5526a8c075217413d6b49ceb20d65fcd1b5f2a1c472fd6c4755"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:slide-spotlight-pan:interpolate:001",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "head",
+        "column": 16,
+        "driverKind": "INTERPOLATE",
+        "line": 86,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx",
+        "sourceSha256": "4ed15797a085a5526a8c075217413d6b49ceb20d65fcd1b5f2a1c472fd6c4755",
+        "trackSignatureSha256": "4675a62e677785ab3048729275a9f32f8880f416ed44345755ed120ba851ea59"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "eebeb1776d536f0c175c38f6c663738bff84602f838b3cfca515af9558f657fe",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "4675a62e677785ab3048729275a9f32f8880f416ed44345755ed120ba851ea59",
+        "parametersJson": "{\"binding\":\"head\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"frame\",\"inputRange\":[0,132],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"132\",\"sourceSpanSha256\":\"dbb1ded63bc70732626c5dfe6c7f50ced3d560e970f30b15335ac290358748f6\"}],\"location\":{\"column\":16,\"line\":86},\"outputRange\":[-360,2600],\"outputRangeExpressions\":[{\"expression\":\"-360\",\"sourceSpanSha256\":\"c0b0f2be84cf75d9b60f5d1db7dc32ef231639ee3921251ce317ccdb3f8738b7\"},{\"expression\":\"2600\",\"sourceSpanSha256\":\"3a0e14026c6b1d6b4cae899e451e9ebcbd9646c44a956440f2227b2212447be6\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/slide-spotlight-pan.json",
+          "sha256": "f0f6385aacb5623d38f6d7b745dad51a5cfe91c9b4475553b4538e538d9ab0fb"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/slide-spotlight-pan.mp4",
+          "sha256": "0640b7d5423a5acf826c3e44dd3464fd929374e342c60c5b9c9dfcd2f29e7257"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/50f1d5577afc6f7e4f5ead2a.json",
+          "sha256": "bf4092f1baf070f058678282f88c52dd52dc5a9f2becb56f6e23c15405c64c1e"
+        }
+      ],
+      "propertyDomains": [
+        "text.head"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "low"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/spotlight-sweep-moves/SlideSpotlightPan.tsx",
+          "sha256": "4ed15797a085a5526a8c075217413d6b49ceb20d65fcd1b5f2a1c472fd6c4755"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "spotlight-sweep-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "slide-spotlight-pan",
+  "effectHash": "85d9150e68fb0f96d686935ff8e0c1113c3de9b9aa534add35c040a359c50cce"
+}

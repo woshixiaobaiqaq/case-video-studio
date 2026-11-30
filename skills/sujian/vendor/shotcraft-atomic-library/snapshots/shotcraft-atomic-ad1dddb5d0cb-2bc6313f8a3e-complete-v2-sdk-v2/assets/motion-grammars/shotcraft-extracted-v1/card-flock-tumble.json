@@ -1,0 +1,579 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/card-flock-tumble.mp4",
+      "sha256": "a358216b4ad5b7c65816975931c70996199305afdb79f899a6e2b1eb9b01389b"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/transition/card-flock-tumble.md",
+      "sha256": "3e9766a79c9e85f364687ba3578ebe0477038722752586befdf97a148e0f7f0b"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/transition/card-flock-tumble/CardFlockTumble.tsx",
+        "sha256": "cd6d2ab375ec29cb0457af7c419edcffc3caa2c257ac453b2bb1b5e81fbfdd87"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.333333,
+    "fps": 30,
+    "frameCount": 130
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "u < 0.55",
+          "location": {
+            "column": 15,
+            "line": 216
+          }
+        },
+        {
+          "expression": "seg === 0",
+          "location": {
+            "column": 14,
+            "line": 217
+          }
+        },
+        {
+          "expression": "frame < CARD_OUT[1] + 2",
+          "location": {
+            "column": 8,
+            "line": 287
+          }
+        },
+        {
+          "expression": "frame < FLIGHT[0]",
+          "location": {
+            "column": 17,
+            "line": 302
+          }
+        },
+        {
+          "expression": "frame < CARD_OUT[0]",
+          "location": {
+            "column": 24,
+            "line": 304
+          }
+        },
+        {
+          "expression": "st >= 0",
+          "location": {
+            "column": 8,
+            "line": 341
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "6e5ecd410964cd56023ebbaabf7e1136957736c773bbff4a041c4f7e4ec0d1de",
+          "location": {
+            "column": 8,
+            "line": 51
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flock-tumble/CardFlockTumble.tsx#1810:2879"
+        },
+        {
+          "expressionSha256": "8bd174048428fc2ed92230379951556b28e721e40a9fea1d394e4e2ef9dd8c11",
+          "location": {
+            "column": 14,
+            "line": 69
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flock-tumble/CardFlockTumble.tsx#2385:2841"
+        },
+        {
+          "expressionSha256": "61330384bb0b4cd78c6989e4ad0ea9ca5aea0636eeaf0db311127a7fbc9e0153",
+          "location": {
+            "column": 8,
+            "line": 111
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flock-tumble/CardFlockTumble.tsx#3876:4059"
+        },
+        {
+          "expressionSha256": "bdded79c3c3f4f63bd5efcb4f451b1beadc654375b76f1fafeec978484622848",
+          "location": {
+            "column": 8,
+            "line": 118
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flock-tumble/CardFlockTumble.tsx#4367:4789"
+        },
+        {
+          "expressionSha256": "23d7423c7602a522c83eba41f8c78fe36a8c399d557fa481415e426d699681ca",
+          "location": {
+            "column": 8,
+            "line": 287
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flock-tumble/CardFlockTumble.tsx#11457:13726"
+        },
+        {
+          "expressionSha256": "378cf115c003e965285a0ea184d3399548d201e84fbce9208d60f184f104f0fb",
+          "location": {
+            "column": 12,
+            "line": 289
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flock-tumble/CardFlockTumble.tsx#11598:13693"
+        },
+        {
+          "expressionSha256": "dfc658634becfd0bbe215577df81dbb0e897fedb2f2d22d1736b6cc17bae94a9",
+          "location": {
+            "column": 8,
+            "line": 341
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flock-tumble/CardFlockTumble.tsx#13837:15103"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 268
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "up",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "WALL_UP[0]",
+              "sourceSpanSha256": "93b606f321eb516faa898d772355432ea462012fa238be82c2b0d790d2942fa0"
+            },
+            {
+              "expression": "WALL_UP[1]",
+              "sourceSpanSha256": "7dca350e3358cb7824327f2e3e83a277ed544975b622f00f49b9f27a81ba1c09"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 35
+          },
+          "outputRange": [
+            0.12,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.12",
+              "sourceSpanSha256": "4469f737b2dd804071928d213943ec492df9f8de7007c67001699a846cdccebb"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "out",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "CARD_OUT[0]",
+              "sourceSpanSha256": "19bfe5025179014e67f9f5ded604f29ea9b7d3361a60c746ac0fbaa95d346e62"
+            },
+            {
+              "expression": "CARD_OUT[1] + 4",
+              "sourceSpanSha256": "b3fc4c797b0701e3ef92104976f74a15f26d7adeea3442d65af678126665f4c8"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 39
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "blurOut",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "CARD_OUT[0]",
+              "sourceSpanSha256": "19bfe5025179014e67f9f5ded604f29ea9b7d3361a60c746ac0fbaa95d346e62"
+            },
+            {
+              "expression": "CARD_OUT[1] + 4",
+              "sourceSpanSha256": "b3fc4c797b0701e3ef92104976f74a15f26d7adeea3442d65af678126665f4c8"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 43
+          },
+          "outputRange": [
+            0,
+            26
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "26",
+              "sourceSpanSha256": "5f9c4ab08cac7457e9111a30e4664920607ea2c115a1433d7be98e97e64244ca"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "op",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": "clamp",
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            5,
+            30,
+            60
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "5",
+              "sourceSpanSha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"
+            },
+            {
+              "expression": "30",
+              "sourceSpanSha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4"
+            },
+            {
+              "expression": "60",
+              "sourceSpanSha256": "39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 143
+          },
+          "outputRange": [
+            0,
+            1,
+            0.92,
+            0.72
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.92",
+              "sourceSpanSha256": "0f06ac7db8e6851dd14cc47c4a331528b73aa262bb3e762571551095d8b0ad4e"
+            },
+            {
+              "expression": "0.72",
+              "sourceSpanSha256": "209c9aa4529a257f1aded8c64911e7195a2ab83dc5bc866084185e327c44af09"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": "clamp",
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            52
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "52",
+              "sourceSpanSha256": "41cfc0d1f2d127b04555b7246d84019b4d27710a3f3aff6e7764375b1e06e05d"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 145
+          },
+          "outputRange": [
+            0.36,
+            0.27
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.36",
+              "sourceSpanSha256": "9c9e5b4a9207b3c014ac5ebe6b6ff68d0fcef40c4c92d575950cfa6d89e7a928"
+            },
+            {
+              "expression": "0.27",
+              "sourceSpanSha256": "5b77c0a957ea84c0deff3918158e990ea91e613ef995d46aa5ade47bdb560bdf"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "textScale",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "st",
+          "inputRange": [
+            0,
+            34
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "34",
+              "sourceSpanSha256": "86e50149658661312a9e0b35558d84f6c6d3da797f552a9657fe0558ca40cdef"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 272
+          },
+          "outputRange": [
+            0.6,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.6",
+              "sourceSpanSha256": "b4af4e0d40391d3a00179d935c63b7e15ba8cd3dfa29f218dedc270bd3eb3e79"
+            },
+            {
+              "expression": "1.0",
+              "sourceSpanSha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "textOpacity",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "st",
+          "inputRange": [
+            0,
+            12,
+            34
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "12",
+              "sourceSpanSha256": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+            },
+            {
+              "expression": "34",
+              "sourceSpanSha256": "86e50149658661312a9e0b35558d84f6c6d3da797f552a9657fe0558ca40cdef"
+            }
+          ],
+          "location": {
+            "column": 23,
+            "line": 277
+          },
+          "outputRange": [
+            0,
+            0.8,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "0.8",
+              "sourceSpanSha256": "1e9d7c27c8bbc8ddf0055c93e064a62fa995d177fee28cc8fa949bc8a4db06f4"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 17,
+            "line": 203
+          },
+          "name": "catmull",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flock-tumble/CardFlockTumble.tsx#8988:9252",
+          "sourceSpanSha256": "7e2fa3f26de1d1f8bf6a29da556dd44808c6a472d3143b6ba131cf153b5d9e9c"
+        },
+        {
+          "location": {
+            "column": 28,
+            "line": 295
+          },
+          "name": "idleAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flock-tumble/CardFlockTumble.tsx#11841:12139",
+          "sourceSpanSha256": "9037ee564231fd848a55eac0f8d4d314bed8808e1a6e09e30d0932b0e2789fc0"
+        },
+        {
+          "location": {
+            "column": 20,
+            "line": 214
+          },
+          "name": "splinePose",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flock-tumble/CardFlockTumble.tsx#9273:9710",
+          "sourceSpanSha256": "fe920d3329338abe5b708513a995eb971708c8681864e22edefa26149128fb89"
+        },
+        {
+          "location": {
+            "column": 18,
+            "line": 261
+          },
+          "name": "lerpPose",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flock-tumble/CardFlockTumble.tsx#10755:10901",
+          "sourceSpanSha256": "7e77696e4c1f5b8556605b41bdc07a12291204b7522730fea3b93fb982809ea3"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 5,
+            "line": 50
+          },
+          "motionProperties": [
+            {
+              "expression": "up * out",
+              "property": "opacity"
+            },
+            {
+              "expression": "`blur(${blurOut}px)`",
+              "property": "filter"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flock-tumble/CardFlockTumble.tsx#1708"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 54
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${(row % 2 === 0 ? -1 : 1) * drift - 600}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flock-tumble/CardFlockTumble.tsx#1922"
+        },
+        {
+          "jsxTag": "svg",
+          "location": {
+            "column": 11,
+            "line": 343
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${textScale})`",
+              "property": "transform"
+            },
+            {
+              "expression": "textOpacity",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flock-tumble/CardFlockTumble.tsx#13942"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 284
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flock-tumble/CardFlockTumble.tsx#11404"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 338
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flock-tumble/CardFlockTumble.tsx#13767"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/transition/card-flock-tumble/CardFlockTumble.tsx",
+        "sha256": "cd6d2ab375ec29cb0457af7c419edcffc3caa2c257ac453b2bb1b5e81fbfdd87"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "card-flock-tumble",
+  "extractionHash": "958a148332927a4aac196013c9422b1e18af8b8688d662bb054eaa4a0404d589"
+}

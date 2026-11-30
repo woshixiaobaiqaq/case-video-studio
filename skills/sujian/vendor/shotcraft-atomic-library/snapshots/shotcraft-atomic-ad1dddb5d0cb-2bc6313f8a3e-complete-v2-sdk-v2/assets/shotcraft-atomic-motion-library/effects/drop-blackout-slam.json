@@ -1,0 +1,529 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:drop-blackout-slam:interpolate:000",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "beatOn",
+        "column": 20,
+        "driverKind": "INTERPOLATE",
+        "line": 29,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx",
+        "sourceSha256": "da2f4b7a3ed1767525e33ca44551e2ca7ad02dc5104fae14f6fb2eba51ec8529",
+        "trackSignatureSha256": "cdde0fe41338c6491ff8fba1534495db609bcaebb1f547ba83114b3f2955da06"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "e34660f7644fa7b5e01a0f3581a5483f86ba4f00c00a320fe551605b9a988a6d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "beatPhase",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "cdde0fe41338c6491ff8fba1534495db609bcaebb1f547ba83114b3f2955da06",
+        "parametersJson": "{\"binding\":\"beatOn\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"beatPhase\",\"inputRange\":[0,1,5],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"5\",\"sourceSpanSha256\":\"ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d\"}],\"location\":{\"column\":20,\"line\":29},\"outputRange\":[0.25,1,0.25],\"outputRangeExpressions\":[{\"expression\":\"0.25\",\"sourceSpanSha256\":\"a30a043314fa89294fa2c1c989a01fbb5329e5c085a5c5a8d27317656de24ae0\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0.25\",\"sourceSpanSha256\":\"a30a043314fa89294fa2c1c989a01fbb5329e5c085a5c5a8d27317656de24ae0\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/drop-blackout-slam.json",
+          "sha256": "ce9b5d1ef4f01e71e3dbf2ee7bbaad3f56c11f8793c9cb14f2cd66b1749a1983"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/drop-blackout-slam.mp4",
+          "sha256": "10046c42ab7c1546e58221fdd49e94ea6f3569d2bc206e2f10b0466691353c92"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/754fa3256a477872e8dd6f55.json",
+          "sha256": "8d6c3bc0ab45d2fb2a914bdca0d7b725bce5c7d4ffde08789d7507a57c6656a7"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.beaton"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx",
+          "sha256": "da2f4b7a3ed1767525e33ca44551e2ca7ad02dc5104fae14f6fb2eba51ec8529"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:drop-blackout-slam:interpolate:001",
+      "capability": "FOCUS_SCALE",
+      "codeRef": {
+        "binding": "beatScale",
+        "column": 23,
+        "driverKind": "INTERPOLATE",
+        "line": 33,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx",
+        "sourceSha256": "da2f4b7a3ed1767525e33ca44551e2ca7ad02dc5104fae14f6fb2eba51ec8529",
+        "trackSignatureSha256": "46fefa68c83ee6e4c64c20375c39bb6fa5f3931ca8c30e149570c4f3d0bdc093"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "0950b81011f96298b603e6de59d7723098d9bde9b65c1a9dbebfed941506b98f",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "beatPhase",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "46fefa68c83ee6e4c64c20375c39bb6fa5f3931ca8c30e149570c4f3d0bdc093",
+        "parametersJson": "{\"binding\":\"beatScale\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"beatPhase\",\"inputRange\":[0,1,5],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"5\",\"sourceSpanSha256\":\"ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d\"}],\"location\":{\"column\":23,\"line\":33},\"outputRange\":[1,1.5,1],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"1.5\",\"sourceSpanSha256\":\"9f29a130438b81170b92a42650f9a94291ecad60bd47af2a3886e75f7f728725\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/drop-blackout-slam.json",
+          "sha256": "ce9b5d1ef4f01e71e3dbf2ee7bbaad3f56c11f8793c9cb14f2cd66b1749a1983"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/drop-blackout-slam.mp4",
+          "sha256": "10046c42ab7c1546e58221fdd49e94ea6f3569d2bc206e2f10b0466691353c92"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/ec496f8624f71fab3111e35b.json",
+          "sha256": "d37104e302796b6a6e78f66c8f0b10e3578105536a189b31c6a9e2ba7d2aeb49"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.beatscale"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx",
+          "sha256": "da2f4b7a3ed1767525e33ca44551e2ca7ad02dc5104fae14f6fb2eba51ec8529"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:drop-blackout-slam:interpolate:002",
+      "capability": "FOCUS_SCALE",
+      "codeRef": {
+        "binding": "slamScale",
+        "column": 21,
+        "driverKind": "INTERPOLATE",
+        "line": 69,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx",
+        "sourceSha256": "da2f4b7a3ed1767525e33ca44551e2ca7ad02dc5104fae14f6fb2eba51ec8529",
+        "trackSignatureSha256": "7ad5d83262fbda13b0bad42d4ed4ea6c479c8789bac989fc58f455ef058e1d7c"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "5abdec13f582b0b59d4db3e4ea3c7d724b693fa47f0dd672527d9cc8530fd8b2",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "t",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "7ad5d83262fbda13b0bad42d4ed4ea6c479c8789bac989fc58f455ef058e1d7c",
+        "parametersJson": "{\"binding\":\"slamScale\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"t\",\"inputRange\":[0,5],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"5\",\"sourceSpanSha256\":\"ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d\"}],\"location\":{\"column\":21,\"line\":69},\"outputRange\":[1.35,1],\"outputRangeExpressions\":[{\"expression\":\"1.35\",\"sourceSpanSha256\":\"98737cf8964673a0a3049f9494464c72759fd03af06bbdb81130e8ef9a927405\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/drop-blackout-slam.json",
+          "sha256": "ce9b5d1ef4f01e71e3dbf2ee7bbaad3f56c11f8793c9cb14f2cd66b1749a1983"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/drop-blackout-slam.mp4",
+          "sha256": "10046c42ab7c1546e58221fdd49e94ea6f3569d2bc206e2f10b0466691353c92"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/1cc5d27dcef9d904afb804f9.json",
+          "sha256": "de232458df3cb13cfb22747ba49b7c056b4d67f5487aa9452ba4007fe55f400c"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.slamscale"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx",
+          "sha256": "da2f4b7a3ed1767525e33ca44551e2ca7ad02dc5104fae14f6fb2eba51ec8529"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:drop-blackout-slam:interpolate:003",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "ringR",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 81,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx",
+        "sourceSha256": "da2f4b7a3ed1767525e33ca44551e2ca7ad02dc5104fae14f6fb2eba51ec8529",
+        "trackSignatureSha256": "5845686b1883f574a4f6d0b3b7c0e9fc15c00ce99e142787d3f5e5dbb25ebb33"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "d762c0c2e2b9a9a5ff8e9aab0231c43cf565461ac36394c75198e462030c6edc",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "t",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "5845686b1883f574a4f6d0b3b7c0e9fc15c00ce99e142787d3f5e5dbb25ebb33",
+        "parametersJson": "{\"binding\":\"ringR\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"t\",\"inputRange\":[0,16],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"16\",\"sourceSpanSha256\":\"b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9\"}],\"location\":{\"column\":17,\"line\":81},\"outputRange\":[80,900],\"outputRangeExpressions\":[{\"expression\":\"80\",\"sourceSpanSha256\":\"48449a14a4ff7d79bb7a1b6f3d488eba397c36ef25634c111b49baf362511afc\"},{\"expression\":\"900\",\"sourceSpanSha256\":\"bdc5d8a48c23897906b09a9a3680bd2e9c8b3121edbda36f949800f0959c8d55\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/drop-blackout-slam.json",
+          "sha256": "ce9b5d1ef4f01e71e3dbf2ee7bbaad3f56c11f8793c9cb14f2cd66b1749a1983"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/drop-blackout-slam.mp4",
+          "sha256": "10046c42ab7c1546e58221fdd49e94ea6f3569d2bc206e2f10b0466691353c92"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/01645b2f8aa4ed3f3c97dde4.json",
+          "sha256": "03025c56ae15077712bccc576e7efc633410d46f4fd105c0095fa879232ee948"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.ringr"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx",
+          "sha256": "da2f4b7a3ed1767525e33ca44551e2ca7ad02dc5104fae14f6fb2eba51ec8529"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:drop-blackout-slam:interpolate:004",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "ringOpacity",
+        "column": 23,
+        "driverKind": "INTERPOLATE",
+        "line": 86,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx",
+        "sourceSha256": "da2f4b7a3ed1767525e33ca44551e2ca7ad02dc5104fae14f6fb2eba51ec8529",
+        "trackSignatureSha256": "24ae7aef9805645230b93644b94c232f1effb9039c6230b9b345ea8b7b067cb8"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "3d6f50e42a0a2077a180c0dd7b5cec13c73ddbefce5c44c4fd345111f8710244",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "t",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "24ae7aef9805645230b93644b94c232f1effb9039c6230b9b345ea8b7b067cb8",
+        "parametersJson": "{\"binding\":\"ringOpacity\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"t\",\"inputRange\":[0,3,16],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"3\",\"sourceSpanSha256\":\"4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce\"},{\"expression\":\"16\",\"sourceSpanSha256\":\"b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9\"}],\"location\":{\"column\":23,\"line\":86},\"outputRange\":[0.85,0.55,0],\"outputRangeExpressions\":[{\"expression\":\"0.85\",\"sourceSpanSha256\":\"1e181f0934d441445f03ff51c972ef44275b830c10a80401e53b27bf5baf327a\"},{\"expression\":\"0.55\",\"sourceSpanSha256\":\"a2cffa866c48b997372a62104161ba89e68fb439c418fc2559e2a32c44987ce8\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/drop-blackout-slam.json",
+          "sha256": "ce9b5d1ef4f01e71e3dbf2ee7bbaad3f56c11f8793c9cb14f2cd66b1749a1983"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/drop-blackout-slam.mp4",
+          "sha256": "10046c42ab7c1546e58221fdd49e94ea6f3569d2bc206e2f10b0466691353c92"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/a8918fa750682f3caa2b71ef.json",
+          "sha256": "dffc3baedba3654b526422a8b4b82ec1e6f5b59b6221508dc1248fadba021b6c"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.ringopacity"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx",
+          "sha256": "da2f4b7a3ed1767525e33ca44551e2ca7ad02dc5104fae14f6fb2eba51ec8529"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "montage-rhythm-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftCollectionAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "drop-blackout-slam",
+  "effectHash": "51b24e0af2eac648290950097b3b67b7aa3fc47eab00046db9f440f33e12e8da"
+}

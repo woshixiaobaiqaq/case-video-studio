@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:letter-drop-physics:keyframes:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "approved-text.opacity",
+        "column": null,
+        "driverKind": "KEYFRAMES",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/LetterDropPhysics.tsx",
+        "sourceSha256": "1aefaaba267e4b7084b094c18c35a818da2ba91d4260412ed9ee0e8197e9b442",
+        "trackSignatureSha256": "1ff6325db51d3a131e04ef7100670c61d9c1edbd573f8803a3cf929d1318e2d0"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6a16a56651fe3906379c68c8a62e3b8d6ad2793afa7120fb2c53a8169079ab1d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "1ff6325db51d3a131e04ef7100670c61d9c1edbd573f8803a3cf929d1318e2d0",
+        "parametersJson": "{\"driver\":{\"damping\":null,\"kind\":\"KEYFRAMES\",\"mass\":null,\"stiffness\":null},\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":149,\"value\":1}],\"property\":\"opacity\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/letter-drop-physics.json",
+          "sha256": "adda781a247b886bd73ec983457afe904f6509c28a49dc9e1834f9e0f518e6c4"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/letter-drop-physics.mp4",
+          "sha256": "a052b1d70dfeb4e9d332b5479952f22708ab3356d291a97a9f97cbdf7bad374b"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/f8061bbf0241576e0304b7ff.json",
+          "sha256": "376a7912c7408e8bc8ff48ba230642b7d63744cf3e7c1575618bb24144637699"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/LetterDropPhysics.tsx",
+          "sha256": "1aefaaba267e4b7084b094c18c35a818da2ba91d4260412ed9ee0e8197e9b442"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:letter-drop-physics:typography-program",
+      "capability": "APPROVED_TEXT_PROGRAM",
+      "codeRef": {
+        "binding": "letter-drop-physics",
+        "column": null,
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/LetterDropPhysics.tsx",
+        "sourceSha256": "1aefaaba267e4b7084b094c18c35a818da2ba91d4260412ed9ee0e8197e9b442",
+        "trackSignatureSha256": "76f9ba30cc5d29d7a40212760d4eb9fcff0b27bef25de5a768dbddd88f3e415f"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "HOLD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "executorKind": "TEXT_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "APPROVED_TEXT_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableTextHost",
+        "programHash": "75b40ac68885046758544757b2c3d5c6c448679583eb5fd6587423f9ce505dbb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "text.program",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableTextHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "76f9ba30cc5d29d7a40212760d4eb9fcff0b27bef25de5a768dbddd88f3e415f",
+        "parametersJson": "{\"alternateContentField\":null,\"contentField\":\"APPROVED_TEXT\",\"kind\":\"SOURCE_LOCKED_TYPOGRAPHY_V1\",\"parameters\":[{\"name\":\"dropDistancePx\",\"value\":720},{\"name\":\"entryStartFrame\",\"value\":10},{\"name\":\"fallFrames\",\"value\":24},{\"name\":\"firstBounceFrames\",\"value\":16},{\"name\":\"motionPeakFrame\",\"value\":110},{\"name\":\"proofFontSize\",\"value\":128},{\"name\":\"readableHoldFrame\",\"value\":116},{\"name\":\"secondBounceFrames\",\"value\":8},{\"name\":\"settleFrame\",\"value\":116},{\"name\":\"snapFrame\",\"value\":110},{\"name\":\"snapFrames\",\"value\":6},{\"name\":\"staggerFrames\",\"value\":5}],\"programId\":\"letter-drop-physics\",\"sourceExpressionRefs\":[{\"sha256\":\"1aefaaba267e4b7084b094c18c35a818da2ba91d4260412ed9ee0e8197e9b442\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/LetterDropPhysics.tsx\"},{\"sha256\":\"73fad2446a0109ae7a079bc4d31d9ee87d5310268c79a38531c07cec5f145d8d\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/LetterDropPhysics.tsx#1041:1083\"},{\"sha256\":\"baf2b32b1f5844c750029a599e0693d13a5ac3ee7ea1be4dcf919c6a55799c12\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/LetterDropPhysics.tsx#1125:1512\"},{\"sha256\":\"fe2ba9a6542f93cd816f6c27664e4ffc80f136c20e36482134a375fcaa832972\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/LetterDropPhysics.tsx#1988:3272\"}]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/letter-drop-physics.json",
+          "sha256": "adda781a247b886bd73ec983457afe904f6509c28a49dc9e1834f9e0f518e6c4"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/letter-drop-physics.mp4",
+          "sha256": "a052b1d70dfeb4e9d332b5479952f22708ab3356d291a97a9f97cbdf7bad374b"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/1595612c6b2d3bc16d5252b9.json",
+          "sha256": "b2d8f305c5a20c72d4178cdceee0075df0ee6b122cdd3bcd3a2fa1da844e703d"
+        }
+      ],
+      "propertyDomains": [
+        "text.registered-program"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/LetterDropPhysics.tsx",
+          "sha256": "1aefaaba267e4b7084b094c18c35a818da2ba91d4260412ed9ee0e8197e9b442"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "type-entrance-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "letter-drop-physics",
+  "effectHash": "13b4f2b5410a5e73b84ba3776113b072e56cfc7caacd1b4480890360c27cdbb8"
+}

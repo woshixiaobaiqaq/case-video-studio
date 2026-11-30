@@ -1,0 +1,239 @@
+{
+  "adapterFamilyId": "SCROLL_TIMELINE_EVIDENCE",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/changelog-scroll-brake.mp4",
+      "sha256": "1ba81111090dc64ce7eb1e995e7bcfdbb640cfb97ac24a4cae6999c5cb134394"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/data/scroll-brake-moves.md",
+      "sha256": "7ee15612aaa1539653a144939f571ef5e0d71252f46610ce6bb6b9a872c8f0c6"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/ChangelogScrollBrake.tsx",
+        "sha256": "d7a6d95511cde7b5d39fbcce7b4b75c1acd118da1ca0020b8bb33bc9c72f528e"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "isTarget && lift > 0",
+          "location": {
+            "column": 17,
+            "line": 67
+          }
+        },
+        {
+          "expression": "lift > 0",
+          "location": {
+            "column": 11,
+            "line": 76
+          }
+        },
+        {
+          "expression": "blur > 0.15",
+          "location": {
+            "column": 19,
+            "line": 108
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "523751306a877caa7f1b13e6d7556f95240adf44b3646969b89863e112149c4c",
+          "location": {
+            "column": 10,
+            "line": 111
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/ChangelogScrollBrake.tsx#3253:3351"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 91
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.exp)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            14,
+            64
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SCROLL0",
+              "sourceSpanSha256": "b8e70241a1ac0def22e29a28866f973d5e3806fe91383d35ac707c92b38e9216"
+            },
+            {
+              "expression": "SCROLL1",
+              "sourceSpanSha256": "8652a8856f8c053481e3c06da381d446dd24699bf2185130942c402f06f5da89"
+            }
+          ],
+          "location": {
+            "column": 3,
+            "line": 40
+          },
+          "outputRange": null,
+          "outputRangeExpressions": [
+            {
+              "expression": "START_T",
+              "sourceSpanSha256": "d02a3223144d410e704bd7606fd15e64a0adc5203e943acd123b05e17d69a05b"
+            },
+            {
+              "expression": "END_T",
+              "sourceSpanSha256": "145d3b0cab0e42fe10de02327f0c92cc884d07dcd5e5569b12d6901e4e26f2c3"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "t",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            68,
+            82
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "LIFT0",
+              "sourceSpanSha256": "377ba79ed0900a2cbcf02401c1aac320d4bfc7e76e60a49f30b7d134dc9e892d"
+            },
+            {
+              "expression": "LIFT1",
+              "sourceSpanSha256": "4d709e840269c7181126c6c9c07a7f15434cedfeaaa929b0aaec62601b4a98be"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 51
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 18,
+            "line": 39
+          },
+          "name": "scrollAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/ChangelogScrollBrake.tsx#1000:1131",
+          "sourceSpanSha256": "c293666bd58bce90ae2972b58055e4465e562b8144ef6242c1d3c0db9a5850a2"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 5,
+            "line": 59
+          },
+          "motionProperties": [
+            {
+              "expression": "isTarget && lift > 0 ? `3px solid rgba(47,47,47,${lift})` : `2px solid ${G.border}`",
+              "property": "border"
+            },
+            {
+              "expression": "`scale(${1 + 0.03 * lift})`",
+              "property": "transform"
+            },
+            {
+              "expression": "lift > 0 ? `0 ${6 + 22 * lift}px ${16 + 44 * lift}px rgba(0,0,0,${0.08 + 0.28 * lift})` : '0 2px 8px rgba(0,0,0,0.06)'",
+              "property": "boxShadow"
+            },
+            {
+              "expression": "1 - 0.62 * dim",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/ChangelogScrollBrake.tsx#1515"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 100
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateY(${T}px)`",
+              "property": "transform"
+            },
+            {
+              "expression": "blur > 0.15 ? `blur(${blur}px)` : undefined",
+              "property": "filter"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/ChangelogScrollBrake.tsx#2976"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 112
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/ChangelogScrollBrake.tsx#3305"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/ChangelogScrollBrake.tsx",
+        "sha256": "d7a6d95511cde7b5d39fbcce7b4b75c1acd118da1ca0020b8bb33bc9c72f528e"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "changelog-scroll-brake",
+  "extractionHash": "1950818231e8f73aa51277ac748350ac9426cdd6201bc459fe04d0cb94856924"
+}

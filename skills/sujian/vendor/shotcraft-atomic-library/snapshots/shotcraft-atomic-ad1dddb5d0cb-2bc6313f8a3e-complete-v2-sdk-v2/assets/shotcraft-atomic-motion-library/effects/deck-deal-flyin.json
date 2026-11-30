@@ -1,0 +1,1346 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:deck-deal-flyin:interpolate:000",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "dofStrength",
+        "column": 23,
+        "driverKind": "INTERPOLATE",
+        "line": 113,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+        "sourceSha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6",
+        "trackSignatureSha256": "8cc00f1b1a2cdad0e52a485ee7b2932928c62a3863e9139e3f77cce3b02ad7c0"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "bab43e37849e4ad72dadb1e80103d0a88f15bbbbfaa13f8e9af37ff2cfbe3e21",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "8cc00f1b1a2cdad0e52a485ee7b2932928c62a3863e9139e3f77cce3b02ad7c0",
+        "parametersJson": "{\"binding\":\"dofStrength\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[82,98],\"inputRangeExpressions\":[{\"expression\":\"82\",\"sourceSpanSha256\":\"a46e37632fa6ca51a13fe39a567b3c23b28c2f47d8af6be9bd63e030e214ba38\"},{\"expression\":\"98\",\"sourceSpanSha256\":\"29db0c6782dbd5000559ef4d9e953e300e2b479eed26d887ef3f92b921c06a67\"}],\"location\":{\"column\":23,\"line\":113},\"outputRange\":[5,0],\"outputRangeExpressions\":[{\"expression\":\"5\",\"sourceSpanSha256\":\"ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/deck-deal-flyin.json",
+          "sha256": "a6b0f1e30bd5fca20d8a9ea86f44a8bc9d45f93bf0a6e3ad22aea965607fe62f"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/deck-deal-flyin.mp4",
+          "sha256": "8fa29aa13a4a79642aad296ee461645913f2e6a03bfcea9fdede801b0c8e2f0f"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/1132b970d1efb44a124cc0b0.json",
+          "sha256": "af9c700e9e0960e6818fcf0f34a3966b03b1c641457dc37d1de93213d35b40a1"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.dofstrength"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+          "sha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:deck-deal-flyin:interpolate:001",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 22,
+        "driverKind": "INTERPOLATE",
+        "line": 147,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+        "sourceSha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6",
+        "trackSignatureSha256": "23b8130ee1efe978f878e63060608639db17beb2175b09a361f54707616cd77f"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "54ad7fe282f400f7416bfb63f636e1a347b73faf4ac71b8f4edebae4876b3e92",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "REGISTERED_TIMING_CONSTANT",
+            "name": "METAL_FADE[0]",
+            "required": true
+          },
+          {
+            "bindingKind": "REGISTERED_TIMING_CONSTANT",
+            "name": "METAL_FADE[1]",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "23b8130ee1efe978f878e63060608639db17beb2175b09a361f54707616cd77f",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"METAL_FADE[0]\",\"sourceSpanSha256\":\"7464697903a820a4e7113c049688d3886d7731857b20008d6ac5db5ea64fa9cb\"},{\"expression\":\"METAL_FADE[1]\",\"sourceSpanSha256\":\"28b86d662b80c35d72656a1c71c90759b215a66778881d69450fec8d6737454a\"}],\"location\":{\"column\":22,\"line\":147},\"outputRange\":[1,0],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/deck-deal-flyin.json",
+          "sha256": "a6b0f1e30bd5fca20d8a9ea86f44a8bc9d45f93bf0a6e3ad22aea965607fe62f"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/deck-deal-flyin.mp4",
+          "sha256": "8fa29aa13a4a79642aad296ee461645913f2e6a03bfcea9fdede801b0c8e2f0f"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/f6fdfe1b7f135833bd5ec257.json",
+          "sha256": "8035cd00692b275cd11d4d1b1c2fa738bdd0c689dd86e24a49fdffacc018d102"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+          "sha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:deck-deal-flyin:interpolate:002",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 22,
+        "driverKind": "INTERPOLATE",
+        "line": 189,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+        "sourceSha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6",
+        "trackSignatureSha256": "486966e45e95bc7e3fa49bcc122d23d2bd8caaf230d63ba5dd34a1b5aa08c7e2"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "EXIT",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "bab43e37849e4ad72dadb1e80103d0a88f15bbbbfaa13f8e9af37ff2cfbe3e21",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "486966e45e95bc7e3fa49bcc122d23d2bd8caaf230d63ba5dd34a1b5aa08c7e2",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[160,168],\"inputRangeExpressions\":[{\"expression\":\"FILTER_START\",\"sourceSpanSha256\":\"e7faa1b3e8483391707e52fb8d01254ae02984a8d6981f78dd99c93422d52622\"},{\"expression\":\"FILTER_START + 8\",\"sourceSpanSha256\":\"41ea0624b9698458d32ad464e33db24ec0d5a875cf3efe5c541769a735bb7d81\"}],\"location\":{\"column\":22,\"line\":189},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/deck-deal-flyin.json",
+          "sha256": "a6b0f1e30bd5fca20d8a9ea86f44a8bc9d45f93bf0a6e3ad22aea965607fe62f"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/deck-deal-flyin.mp4",
+          "sha256": "8fa29aa13a4a79642aad296ee461645913f2e6a03bfcea9fdede801b0c8e2f0f"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/d11c0151dc907d22a62c87be.json",
+          "sha256": "baa34f290b357fe6ec545ee52c8b47b5748347bb3500a2d8af6ef6b2f4ce5c47"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+          "sha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:deck-deal-flyin:interpolate:003",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 13,
+        "driverKind": "INTERPOLATE",
+        "line": 211,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+        "sourceSha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6",
+        "trackSignatureSha256": "318d0a65edebc0a6770488f947e8624afd9fd0b947f334b3effa2435ac7c81c5"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "b70259528133c3b97cc03471930b053963660ae89917a5eafb604a293e0ce71c",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "outCue",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "318d0a65edebc0a6770488f947e8624afd9fd0b947f334b3effa2435ac7c81c5",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":\"Easing.inOut(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"outCue\",\"sourceSpanSha256\":\"b6098bf622eb7c1a1496bf0293fc9a8e5bfa16166a2bd397720dfe59d30c3b30\"},{\"expression\":\"outCue + 5\",\"sourceSpanSha256\":\"80fd2898d9182b7c1f87a196118db9517bebcb233d18b3bf4867ec3b2cf8c98e\"}],\"location\":{\"column\":13,\"line\":211},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/deck-deal-flyin.json",
+          "sha256": "a6b0f1e30bd5fca20d8a9ea86f44a8bc9d45f93bf0a6e3ad22aea965607fe62f"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/deck-deal-flyin.mp4",
+          "sha256": "8fa29aa13a4a79642aad296ee461645913f2e6a03bfcea9fdede801b0c8e2f0f"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/4c88230640cc7407c434e2f4.json",
+          "sha256": "8a6b4120e7c62c07f8379d5d6e0f9fae5849325b43bfaf5dfc8cfa3fcb8916a7"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+          "sha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:deck-deal-flyin:interpolate:004",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "diveT",
+        "column": 23,
+        "driverKind": "INTERPOLATE",
+        "line": 218,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+        "sourceSha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6",
+        "trackSignatureSha256": "a675d373afc5a0971934878614886a89fbb7ffe090411ae453890fc9b69b075c"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "aa82a46a325e13a01e3356a867b79aed687c0eb63db0ce95fcb43d3305467bd6",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "cue",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "a675d373afc5a0971934878614886a89fbb7ffe090411ae453890fc9b69b075c",
+        "parametersJson": "{\"binding\":\"diveT\",\"easingExpression\":\"Easing.bezier(0.3, 0, 0.2, 1)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"cue\",\"sourceSpanSha256\":\"14da5d70daaa665ecfedd7e76c13706bbf00cc8ba7dc361555a78ce0cecc334a\"},{\"expression\":\"cue + 8\",\"sourceSpanSha256\":\"ad28c7f879acd256b0a2170b3a28ade01c1f1bf00aff35a2bd2d37aedce0fcfd\"}],\"location\":{\"column\":23,\"line\":218},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/deck-deal-flyin.json",
+          "sha256": "a6b0f1e30bd5fca20d8a9ea86f44a8bc9d45f93bf0a6e3ad22aea965607fe62f"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/deck-deal-flyin.mp4",
+          "sha256": "8fa29aa13a4a79642aad296ee461645913f2e6a03bfcea9fdede801b0c8e2f0f"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/6f15b8eec84a18908e1dba98.json",
+          "sha256": "383831609ef7ac4162cc822a59bfa381f2e081be757c5df0c5cad9e76f066ccb"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.divet"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+          "sha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:deck-deal-flyin:interpolate:005",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "settleT",
+        "column": 25,
+        "driverKind": "INTERPOLATE",
+        "line": 223,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+        "sourceSha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6",
+        "trackSignatureSha256": "d820a1f534eec002c74f244bedaead174647a358bf238712eb11761c7ef776e5"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "aa82a46a325e13a01e3356a867b79aed687c0eb63db0ce95fcb43d3305467bd6",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "cue",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "d820a1f534eec002c74f244bedaead174647a358bf238712eb11761c7ef776e5",
+        "parametersJson": "{\"binding\":\"settleT\",\"easingExpression\":\"Easing.bezier(0.3, 0, 0.25, 1.15)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"cue + 8\",\"sourceSpanSha256\":\"ad28c7f879acd256b0a2170b3a28ade01c1f1bf00aff35a2bd2d37aedce0fcfd\"},{\"expression\":\"cue + 12\",\"sourceSpanSha256\":\"05c5493b3703c2d034e5cf61d252aeae2a2c4cd5bf4ff7908e547e3e564637a3\"}],\"location\":{\"column\":25,\"line\":223},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/deck-deal-flyin.json",
+          "sha256": "a6b0f1e30bd5fca20d8a9ea86f44a8bc9d45f93bf0a6e3ad22aea965607fe62f"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/deck-deal-flyin.mp4",
+          "sha256": "8fa29aa13a4a79642aad296ee461645913f2e6a03bfcea9fdede801b0c8e2f0f"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/d5c707358374f7c930edca87.json",
+          "sha256": "dbbe17dac8a7cc528faf656cb1218abaa6b6c4de6f3fba97e7db197f42b273f2"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.settlet"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+          "sha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:deck-deal-flyin:interpolate:006",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 23,
+        "driverKind": "INTERPOLATE",
+        "line": 234,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+        "sourceSha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6",
+        "trackSignatureSha256": "cb3ea181647edbe855db59b2375116fc3c923bc0c4e3b7a45a7f56fd84f45075"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6297dae4a55b4c51a679cefe2dd38ca92b294a8eed8017001cb21ac5e7bb2749",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "HOVER_H",
+            "required": true
+          },
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "c.pz",
+            "required": true
+          },
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "diveT",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "cb3ea181647edbe855db59b2375116fc3c923bc0c4e3b7a45a7f56fd84f45075",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"diveT\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":23,\"line\":234},\"outputRange\":null,\"outputRangeExpressions\":[{\"expression\":\"c.pz\",\"sourceSpanSha256\":\"dccc01595fac6cdcc90f231898651ff5e2abad8fb07dcbf80a6bda22b04c4b6e\"},{\"expression\":\"HOVER_H\",\"sourceSpanSha256\":\"bb92aa4ee122b51706282f938ee20e17246deae1ca574b66bf5eef2eed95b4d2\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/deck-deal-flyin.json",
+          "sha256": "a6b0f1e30bd5fca20d8a9ea86f44a8bc9d45f93bf0a6e3ad22aea965607fe62f"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/deck-deal-flyin.mp4",
+          "sha256": "8fa29aa13a4a79642aad296ee461645913f2e6a03bfcea9fdede801b0c8e2f0f"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/a1dd2fbfe4b36c095b38c3b6.json",
+          "sha256": "338e17dd4817769e9d88213b54b6def7667029b08beea7e6468d7a0ef15ac247"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+          "sha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:deck-deal-flyin:interpolate:007",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "press",
+        "column": 23,
+        "driverKind": "INTERPOLATE",
+        "line": 239,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+        "sourceSha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6",
+        "trackSignatureSha256": "b604b29b0595895803ec3eae97962cf24deae20c8494d03251f088c61989f90b"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "aa82a46a325e13a01e3356a867b79aed687c0eb63db0ce95fcb43d3305467bd6",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "cue",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "b604b29b0595895803ec3eae97962cf24deae20c8494d03251f088c61989f90b",
+        "parametersJson": "{\"binding\":\"press\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"cue + 10\",\"sourceSpanSha256\":\"4bec52acc42404cf66947faceff53d5b13e029a5291da710448eba39bfe9b6fa\"},{\"expression\":\"cue + 11\",\"sourceSpanSha256\":\"493431e3862548c25bc47a258bd2ba311bc8aea618f40870bf841d1ff59c040a\"},{\"expression\":\"cue + 12\",\"sourceSpanSha256\":\"05c5493b3703c2d034e5cf61d252aeae2a2c4cd5bf4ff7908e547e3e564637a3\"}],\"location\":{\"column\":23,\"line\":239},\"outputRange\":[1,0.996,1],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0.996\",\"sourceSpanSha256\":\"608535d74367d48d12f30f312097175e03f7bb38875b310fb29fc344a628501d\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/deck-deal-flyin.json",
+          "sha256": "a6b0f1e30bd5fca20d8a9ea86f44a8bc9d45f93bf0a6e3ad22aea965607fe62f"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/deck-deal-flyin.mp4",
+          "sha256": "8fa29aa13a4a79642aad296ee461645913f2e6a03bfcea9fdede801b0c8e2f0f"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/ca9cc386dad39a67f6347e60.json",
+          "sha256": "40adb380c2238edf7e27dee69742dd6418ddcf6264c720fe6f45e4efa2d0d3d5"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.press"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+          "sha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:deck-deal-flyin:interpolate:008",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 13,
+        "driverKind": "INTERPOLATE",
+        "line": 247,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+        "sourceSha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6",
+        "trackSignatureSha256": "76868cc3cca6e5193e3b5f8ae54b3df24612efff61b184defd3298166600e8ad"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "EXIT",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "bab43e37849e4ad72dadb1e80103d0a88f15bbbbfaa13f8e9af37ff2cfbe3e21",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "76868cc3cca6e5193e3b5f8ae54b3df24612efff61b184defd3298166600e8ad",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":\"Easing.bezier(0.35, 0, 0.2, 1)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[160,170],\"inputRangeExpressions\":[{\"expression\":\"FILTER_START\",\"sourceSpanSha256\":\"e7faa1b3e8483391707e52fb8d01254ae02984a8d6981f78dd99c93422d52622\"},{\"expression\":\"FILTER_START + 10\",\"sourceSpanSha256\":\"1b2f1fd3ce5ca5759bd4521f63ae791bb14e81ac11ffb404ab5d6cfb59f3081e\"}],\"location\":{\"column\":13,\"line\":247},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/deck-deal-flyin.json",
+          "sha256": "a6b0f1e30bd5fca20d8a9ea86f44a8bc9d45f93bf0a6e3ad22aea965607fe62f"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/deck-deal-flyin.mp4",
+          "sha256": "8fa29aa13a4a79642aad296ee461645913f2e6a03bfcea9fdede801b0c8e2f0f"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/c8da7b456c3731323038aae9.json",
+          "sha256": "261bfa5c5613fb820814ebd337c9bfd9e3d5831d71f2f6a22dbfe26a2e80d268"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+          "sha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:deck-deal-flyin:interpolate:009",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 22,
+        "driverKind": "INTERPOLATE",
+        "line": 347,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+        "sourceSha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6",
+        "trackSignatureSha256": "e0a499ba99e597fea290f8a2be4a96bcfa9e0414f4241f4b7fdd2b220c31e8fe"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "SETTLE",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "bab43e37849e4ad72dadb1e80103d0a88f15bbbbfaa13f8e9af37ff2cfbe3e21",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "e0a499ba99e597fea290f8a2be4a96bcfa9e0414f4241f4b7fdd2b220c31e8fe",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[118,124],\"inputRangeExpressions\":[{\"expression\":\"118\",\"sourceSpanSha256\":\"85daaf6f7055cd5736287faed9603d712920092c4f8fd0097ec3b650bf27530e\"},{\"expression\":\"124\",\"sourceSpanSha256\":\"6affdae3b3c1aa6aa7689e9b6a7b3225a636aa1ac0025f490cca1285ceaf1487\"}],\"location\":{\"column\":22,\"line\":347},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/deck-deal-flyin.json",
+          "sha256": "a6b0f1e30bd5fca20d8a9ea86f44a8bc9d45f93bf0a6e3ad22aea965607fe62f"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/deck-deal-flyin.mp4",
+          "sha256": "8fa29aa13a4a79642aad296ee461645913f2e6a03bfcea9fdede801b0c8e2f0f"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/c99c2baedfac2baf25568213.json",
+          "sha256": "61613bedbe65b1854120cb71da4ddfc7ef01cc750f06b3227b81af61907a91b5"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+          "sha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:deck-deal-flyin:interpolate:010",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "t",
+        "column": 19,
+        "driverKind": "INTERPOLATE",
+        "line": 389,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+        "sourceSha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6",
+        "trackSignatureSha256": "7d5000a2326e42f065b78ba0590d7c7be578d106e3a81c43ad89360cb7162662"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "0966bcdc6619a05bd361c1c1ae448cf2a7f94818fb06398143d037f4be04d4c1",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "start",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "7d5000a2326e42f065b78ba0590d7c7be578d106e3a81c43ad89360cb7162662",
+        "parametersJson": "{\"binding\":\"t\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"start\",\"sourceSpanSha256\":\"cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa\"},{\"expression\":\"start + 10\",\"sourceSpanSha256\":\"de5ecfb2cd146fb6ca8c387129ff410ea188b6cdc6a9114b6759a870d4c8e80e\"}],\"location\":{\"column\":19,\"line\":389},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/deck-deal-flyin.json",
+          "sha256": "a6b0f1e30bd5fca20d8a9ea86f44a8bc9d45f93bf0a6e3ad22aea965607fe62f"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/deck-deal-flyin.mp4",
+          "sha256": "8fa29aa13a4a79642aad296ee461645913f2e6a03bfcea9fdede801b0c8e2f0f"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/26fd5a4ca0da524f2732e1e8.json",
+          "sha256": "e3c3f9b3145dafba4f8a1d90213d831b8fb826aa937772064e3454086404eba7"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.t"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+          "sha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:deck-deal-flyin:interpolate:011",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "rad",
+        "column": 21,
+        "driverKind": "INTERPOLATE",
+        "line": 392,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+        "sourceSha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6",
+        "trackSignatureSha256": "da369fa0220b1c32c1c480c8e455b9d288fd20cd0f9db7104ac538de5008e8dd"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "3c8154429f282a58dfcaf87951b5527df9f8f998697fb229793545641d3c1c87",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "r",
+            "required": true
+          },
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "t",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "da369fa0220b1c32c1c480c8e455b9d288fd20cd0f9db7104ac538de5008e8dd",
+        "parametersJson": "{\"binding\":\"rad\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"t\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":21,\"line\":392},\"outputRange\":null,\"outputRangeExpressions\":[{\"expression\":\"14\",\"sourceSpanSha256\":\"8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61\"},{\"expression\":\"r === 0 ? 54 : 78\",\"sourceSpanSha256\":\"0f55c9f03a29548af393b8274e04eaa05722ffb924de8e239296100da3a12d0e\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/deck-deal-flyin.json",
+          "sha256": "a6b0f1e30bd5fca20d8a9ea86f44a8bc9d45f93bf0a6e3ad22aea965607fe62f"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/deck-deal-flyin.mp4",
+          "sha256": "8fa29aa13a4a79642aad296ee461645913f2e6a03bfcea9fdede801b0c8e2f0f"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/599e8ebe983e3c2116f633a4.json",
+          "sha256": "dc73d42808cbf11002ec22ee559b71590869b365c84d0bd634ded3f4d0016eff"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.rad"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+          "sha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:deck-deal-flyin:interpolate:012",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 22,
+        "driverKind": "INTERPOLATE",
+        "line": 423,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+        "sourceSha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6",
+        "trackSignatureSha256": "48de4fdfb4167b66e46d709dd2ca119445b4b81903f5b3047762444ae88c54fe"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "bab43e37849e4ad72dadb1e80103d0a88f15bbbbfaa13f8e9af37ff2cfbe3e21",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "48de4fdfb4167b66e46d709dd2ca119445b4b81903f5b3047762444ae88c54fe",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[178,181],\"inputRangeExpressions\":[{\"expression\":\"178\",\"sourceSpanSha256\":\"01d54579da446ae1e75cda808cd188438834fa6249b151269db0f9123c9ddc61\"},{\"expression\":\"181\",\"sourceSpanSha256\":\"580811fa95269f3ecd4f22d176e079d36093573680b6ef66fa341e687a15b5da\"}],\"location\":{\"column\":22,\"line\":423},\"outputRange\":[0.5,1],\"outputRangeExpressions\":[{\"expression\":\"0.5\",\"sourceSpanSha256\":\"d2cbad71ff333de67d07ec676e352ab7f38248eb69c942950157220607c55e84\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/deck-deal-flyin.json",
+          "sha256": "a6b0f1e30bd5fca20d8a9ea86f44a8bc9d45f93bf0a6e3ad22aea965607fe62f"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/deck-deal-flyin.mp4",
+          "sha256": "8fa29aa13a4a79642aad296ee461645913f2e6a03bfcea9fdede801b0c8e2f0f"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/183225ac13dd97d952855574.json",
+          "sha256": "5cefcee97368c59bc6e5b3284c62d3df6fbd27e575e3e1d4b910c77151dc78eb"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/live/SceneFlyIn.tsx",
+          "sha256": "92bb75b8f29223dd9f50a4861ec57586671beab98e767da9d0079403cfc526b6"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "deck-deal-flyin",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftCollectionAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "deck-deal-flyin",
+  "effectHash": "6b957b46fc70202a4a050d83c4631b3ee20b38a409a1c48c172d42a2500e4362"
+}

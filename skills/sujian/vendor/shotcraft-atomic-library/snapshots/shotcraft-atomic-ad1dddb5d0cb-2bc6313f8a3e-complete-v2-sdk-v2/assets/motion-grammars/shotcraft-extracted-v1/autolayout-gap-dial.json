@@ -1,0 +1,279 @@
+{
+  "adapterFamilyId": "ELEMENT_FOCUS_CAMERA",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/autolayout-gap-dial.mp4",
+      "sha256": "a52730d3d81a50d0453360bc681339bada02303dfc171e78f7c34527e18c3356"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/interaction/autolayout-gap-dial.md",
+      "sha256": "35a594da44e545d2b265433f97c43541e96ed1a97409edcd6acae0f574fd4b88"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/interaction/autolayout-gap-dial/AutolayoutGapDial.tsx",
+        "sha256": "80766040683f84e3a2465b0dd3d800a4ecacd672c58f9ea4db0a63318e9c1f9c"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4,
+    "fps": 30,
+    "frameCount": 120
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame < HOLD_END",
+          "location": {
+            "column": 7,
+            "line": 25
+          }
+        },
+        {
+          "expression": "Math.abs(gap - (frame < HOLD_END ? G_MIN : G_MIN)) > 0.5",
+          "location": {
+            "column": 19,
+            "line": 56
+          }
+        },
+        {
+          "expression": "frame < HOLD_END",
+          "location": {
+            "column": 35,
+            "line": 56
+          }
+        },
+        {
+          "expression": "frame >= GROW_START",
+          "location": {
+            "column": 80,
+            "line": 56
+          }
+        },
+        {
+          "expression": "ticking",
+          "location": {
+            "column": 21,
+            "line": 57
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "25599c88aba1c293578a5346f7f439cb97f0a621de4b0831bac03f8087c07405",
+          "location": {
+            "column": 8,
+            "line": 139
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/autolayout-gap-dial/AutolayoutGapDial.tsx#4388:5896"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 20
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            14,
+            52
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "GROW_START",
+              "sourceSpanSha256": "ba3e9a1c2582c098ea9d987b36e45c065ed36696e98c704c4765d4415292582b"
+            },
+            {
+              "expression": "GROW_END",
+              "sourceSpanSha256": "e6d266911cc7e9b89a493882943a1e93fcdce1e9ffbb0be69fb13c6e5356f1f3"
+            }
+          ],
+          "location": {
+            "column": 11,
+            "line": 26
+          },
+          "outputRange": [
+            12,
+            110
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "G_MIN",
+              "sourceSpanSha256": "ec3ad0681995a4443cbdc413a31d16ad88fe99f8cd465a4a1a319dcbb309632b"
+            },
+            {
+              "expression": "G_MAX",
+              "sourceSpanSha256": "1b33d68ed9bf8198bb3cc85afaaa65f62e4d9fb3eb8e1f42096fcf96de90f114"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "badgeOp",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            8,
+            16
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "8",
+              "sourceSpanSha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+            },
+            {
+              "expression": "16",
+              "sourceSpanSha256": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9"
+            }
+          ],
+          "location": {
+            "column": 25,
+            "line": 142
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "span",
+          "location": {
+            "column": 9,
+            "line": 71
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${tickPulse})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/autolayout-gap-dial/AutolayoutGapDial.tsx#2439"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 77
+          },
+          "motionProperties": [
+            {
+              "expression": "selIn",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/autolayout-gap-dial/AutolayoutGapDial.tsx#2742"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 144
+          },
+          "motionProperties": [
+            {
+              "expression": "badgeOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/autolayout-gap-dial/AutolayoutGapDial.tsx#4658"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 151
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(-50%) scale(${tickPulse})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/autolayout-gap-dial/AutolayoutGapDial.tsx#5271"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/interaction/autolayout-gap-dial/AutolayoutGapDial.tsx",
+        "sha256": "80766040683f84e3a2465b0dd3d800a4ecacd672c58f9ea4db0a63318e9c1f9c"
+      },
+      "springTracks": [
+        {
+          "binding": "s",
+          "config": {
+            "damping": 9,
+            "mass": 1.1,
+            "stiffness": 80
+          },
+          "durationInFrames": null,
+          "fpsExpression": "fps",
+          "frameExpression": "frame - HOLD_END",
+          "implicitDefaults": [],
+          "location": {
+            "column": 15,
+            "line": 32
+          }
+        },
+        {
+          "binding": "selIn",
+          "config": {
+            "damping": 14,
+            "mass": 1,
+            "stiffness": 130
+          },
+          "durationInFrames": null,
+          "fpsExpression": "fps",
+          "frameExpression": "frame - 2",
+          "implicitDefaults": [
+            "mass"
+          ],
+          "location": {
+            "column": 17,
+            "line": 48
+          }
+        }
+      ]
+    }
+  ],
+  "styleId": "autolayout-gap-dial",
+  "extractionHash": "641244bca51de8a74238418d207837caea298212d1e83a22d7f4113ca9224095"
+}

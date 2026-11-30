@@ -1,0 +1,182 @@
+{
+  "adapterFamilyId": "BRAND_REVEAL",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/neon-triple-marquee.mp4",
+      "sha256": "df8e2cb59d5c0c16a2606f87e0e3e9f854cb086f5ed6389ab99cdcc75b8f9b08"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/outro/neon-triple-marquee.md",
+      "sha256": "5e15f43be56a4f3dc9e784c9cc45e42823a859c45a0065e5141be1e843450b2a"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/outro/neon-triple-marquee/NeonTripleMarquee.tsx",
+        "sha256": "990ff41bf447308d6dab8b0d9d84320ed1515df6c71ab848830c173c45847df5"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "t < 1 / 3",
+          "location": {
+            "column": 9,
+            "line": 76
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "a23a48acd0ac482c8b8ef1aaeda9ee3dec6c9c65cf6066005a2d22ef5d8f2e7c",
+          "location": {
+            "column": 10,
+            "line": 95
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/neon-triple-marquee/NeonTripleMarquee.tsx#2961:3270"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 69
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "groupOpacity",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            0,
+            10,
+            128,
+            148
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "10",
+              "sourceSpanSha256": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+            },
+            {
+              "expression": "128",
+              "sourceSpanSha256": "2747b7c718564ba5f066f0523b03e17f6a496b06851333d2d59ab6d863225848"
+            },
+            {
+              "expression": "148",
+              "sourceSpanSha256": "ec2e990b934dde55cb87300629cedfc21b15cd28bbcf77d8bbdc55359d7689da"
+            }
+          ],
+          "location": {
+            "column": 24,
+            "line": 81
+          },
+          "outputRange": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 17,
+            "line": 72
+          },
+          "name": "pulse",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/neon-triple-marquee/NeonTripleMarquee.tsx#2122:2355",
+          "sourceSpanSha256": "d47576c984bc10890970a56a3694bd9c4bfd9d7a34708dbc1b3ea231eb57dc36"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 94
+          },
+          "motionProperties": [
+            {
+              "expression": "groupOpacity",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/neon-triple-marquee/NeonTripleMarquee.tsx#2880"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 96
+          },
+          "motionProperties": [
+            {
+              "expression": "f",
+              "property": "attribute:frame"
+            },
+            {
+              "expression": "pulse(i)",
+              "property": "attribute:brightness"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/outro/neon-triple-marquee/NeonTripleMarquee.tsx#2992"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/outro/neon-triple-marquee/NeonTripleMarquee.tsx",
+        "sha256": "990ff41bf447308d6dab8b0d9d84320ed1515df6c71ab848830c173c45847df5"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "neon-triple-marquee",
+  "extractionHash": "11e909d0c5694b2cfc6eb61b496acb4a2223bbce4aa36401c8b19329d73ab26b"
+}

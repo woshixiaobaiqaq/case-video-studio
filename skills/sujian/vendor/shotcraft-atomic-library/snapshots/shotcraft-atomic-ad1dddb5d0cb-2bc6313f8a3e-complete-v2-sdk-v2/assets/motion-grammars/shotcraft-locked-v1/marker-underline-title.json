@@ -1,0 +1,161 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "kind": "shotcraft-locked-motion-grammar",
+  "layers": [
+    {
+      "contentRef": {
+        "chromeKind": null,
+        "kind": "FIELD_NAME",
+        "ref": "APPROVED_TEXT"
+      },
+      "geometryRef": "APPROVED_TEXT_BOX",
+      "layerId": "approved-text",
+      "parentLayerId": null,
+      "staggerFrames": 0,
+      "temporalBlur": null,
+      "tracks": [
+        {
+          "driver": {
+            "damping": null,
+            "kind": "KEYFRAMES",
+            "mass": null,
+            "stiffness": null
+          },
+          "keyframes": [
+            {
+              "easing": "linear",
+              "frame": 0,
+              "value": 1
+            },
+            {
+              "easing": "linear",
+              "frame": 99,
+              "value": 1
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "visual": {
+        "fit": "contain",
+        "fontSize": null,
+        "fontToken": "MEMEX_SANS",
+        "fontWeight": null,
+        "lineHeight": null,
+        "overflow": "hidden",
+        "paletteToken": "MEMEX_INK",
+        "textAlign": "center",
+        "textMaskAssetRole": null,
+        "transformOriginUnit": "PERCENT",
+        "transformOriginX": 50,
+        "transformOriginY": 50
+      }
+    }
+  ],
+  "source": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx",
+    "sha256": "84a7d49531511ec07d14fcc05887a672d8b449f9e9fdae5d1845e2f444248212"
+  },
+  "sourceDurationFrames": 99,
+  "sourceFps": 30,
+  "styleId": "marker-underline-title",
+  "textCapacity": {
+    "geometryRef": "APPROVED_TEXT_BOX",
+    "maxGraphemes": 24,
+    "maxLines": 2,
+    "maxWords": 8,
+    "metrics": {
+      "fontSizeField": "fontSize",
+      "fontWeightField": "fontWeight",
+      "graphemeCountField": "graphemeCount",
+      "lineCountField": "lineCount",
+      "lineHeightField": "lineHeight",
+      "measuredHeightField": "measuredHeight",
+      "measuredWidthField": "measuredWidth"
+    },
+    "minGraphemes": 1
+  },
+  "typographyProgram": {
+    "alternateContentField": null,
+    "contentField": "APPROVED_TEXT",
+    "kind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+    "parameters": [
+      {
+        "name": "enterDistancePx",
+        "value": 36
+      },
+      {
+        "name": "enterFrames",
+        "value": 22
+      },
+      {
+        "name": "entryStartFrame",
+        "value": 0
+      },
+      {
+        "name": "motionPeakFrame",
+        "value": 32
+      },
+      {
+        "name": "proofFontSize",
+        "value": 104
+      },
+      {
+        "name": "readableHoldFrame",
+        "value": 42
+      },
+      {
+        "name": "settleFrame",
+        "value": 42
+      },
+      {
+        "name": "staggerFrames",
+        "value": 0
+      },
+      {
+        "name": "underlineEndFrame",
+        "value": 42
+      },
+      {
+        "name": "underlineSeed",
+        "value": 77
+      },
+      {
+        "name": "underlineStartFrame",
+        "value": 32
+      }
+    ],
+    "programId": "marker-underline-title",
+    "sourceExpressionRefs": [
+      {
+        "sha256": "84a7d49531511ec07d14fcc05887a672d8b449f9e9fdae5d1845e2f444248212",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx"
+      },
+      {
+        "sha256": "51f760188518d05b36241a38f8e57c1463a4a1d1b4cccb985dfa6fb9adba2dc8",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx#2910:3012"
+      },
+      {
+        "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx#range:0"
+      },
+      {
+        "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx#range:1"
+      },
+      {
+        "sha256": "785f3ec7eb32f30b90cd0fcf3657d388b5ff4297f2f9716ff66e9b69c05ddd09",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx#range:22"
+      },
+      {
+        "sha256": "e29c9c180c6279b0b02abd6a1801c7c04082cf486ec027aa13515e4f3884bb6b",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx#range:32"
+      },
+      {
+        "sha256": "73475cb40a568e8da8a045ced110137e159f890ac4da883b6b17dc651b3a8049",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx#range:42"
+      }
+    ]
+  },
+  "grammarHash": "ee6dfa9fa6a50311ea6b7e92e98136f68d3956d397dd30952d170c3f5740006a"
+}

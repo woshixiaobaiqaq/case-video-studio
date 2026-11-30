@@ -1,0 +1,254 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/domino-cascade.mp4",
+      "sha256": "0863ec3868cc2de65cc476cf9e84da72247ed1c6a9ded18fb0e4aaea4e4f9ab0"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/rhythm/montage-rhythm-moves.md",
+      "sha256": "d573edbbc8198ec29391784ea4f1720df930684ed51b92c7b3b8babf5383f5ea"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DominoCascade.tsx",
+        "sha256": "9f9bb2d3bda0766bab3f8c19c82c2c7bd7588d2b2d61e53461e74c436dd00323"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame < IMPACT_2",
+          "location": {
+            "column": 7,
+            "line": 68
+          }
+        },
+        {
+          "expression": "frame < SIDE_END",
+          "location": {
+            "column": 14,
+            "line": 70
+          }
+        },
+        {
+          "expression": "frame < SIDE_SETTLE",
+          "location": {
+            "column": 14,
+            "line": 73
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "5c54b1cd57ca44645e3cf87f8957bc8dd01f594a072dcaf83b3394e9369a1e72",
+          "location": {
+            "column": 10,
+            "line": 93
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DominoCascade.tsx#3235:3687"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 40
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "titleTop",
+          "easingExpression": "Easing.in(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            36,
+            51
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "TITLE_START",
+              "sourceSpanSha256": "e36aa46bbd18cf54ef74ed60e5bb5f2d16ae2e34a8a0cdc32f8d5d94b7fc96b9"
+            },
+            {
+              "expression": "IMPACT_1",
+              "sourceSpanSha256": "e5792eb6cb7b9b21e1256f578d281dad389abb282730c75b2d763e66adedeff2"
+            }
+          ],
+          "location": {
+            "column": 20,
+            "line": 43
+          },
+          "outputRange": [
+            -260,
+            240
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "-260",
+              "sourceSpanSha256": "2953ae49674e31f1cbf70ba7c99f629816d713ae55e4e3ded9da3278bb1e0d9c"
+            },
+            {
+              "expression": "240",
+              "sourceSpanSha256": "6af1f692e9496c6d0b668316eccb93276ae6b6774fa728aac31ff40a38318760"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "lastCardRot",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            69,
+            78,
+            92
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "IMPACT_2 - 9",
+              "sourceSpanSha256": "c9f22f120d82ef18677e94ada745ac7fa9f955967945ceca456715439738e8ea"
+            },
+            {
+              "expression": "IMPACT_2",
+              "sourceSpanSha256": "1b931e56c6a953f68915aac45d5bb1044530b2efd4f5a64ef390f89fdd291763"
+            },
+            {
+              "expression": "SIDE_END",
+              "sourceSpanSha256": "aa94441a5e398afd184e8b1411de3495a3355c521dba878d24756e8198d22383"
+            }
+          ],
+          "location": {
+            "column": 23,
+            "line": 59
+          },
+          "outputRange": [
+            0,
+            -3,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "-3",
+              "sourceSpanSha256": "615bdd17c2556f82f384392ea8557f8cc88b03501c759e23093ab0b2a9b5cd48"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 15,
+            "line": 25
+          },
+          "name": "shake",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DominoCascade.tsx#954:1117",
+          "sourceSpanSha256": "799f159c75a073f795e6792d4124de39783edaf3000567003c27a9086b6ecec7"
+        },
+        {
+          "location": {
+            "column": 22,
+            "line": 13
+          },
+          "name": "easeOutCubic",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DominoCascade.tsx#580:604",
+          "sourceSpanSha256": "84a28b1231bc7e6ce7526fa2e66c109dffb89abc49472b28de58b8c0b2927af5"
+        },
+        {
+          "location": {
+            "column": 18,
+            "line": 53
+          },
+          "name": "cardDy",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DominoCascade.tsx#1772:1933",
+          "sourceSpanSha256": "26d4dbdf778a355004db40e80d410a62f46c4a943926db22e3179c97a274be61"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 83
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateY(${shakeY}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DominoCascade.tsx#2710"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 88
+          },
+          "motionProperties": [
+            {
+              "expression": "titleTop",
+              "property": "top"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DominoCascade.tsx#3001"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 94
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateY(${cardDy(i)}px)${i === 3 ? ` rotate(${lastCardRot}deg)` : ''}`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DominoCascade.tsx#3271"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DominoCascade.tsx",
+        "sha256": "9f9bb2d3bda0766bab3f8c19c82c2c7bd7588d2b2d61e53461e74c436dd00323"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "domino-cascade",
+  "extractionHash": "1b017ca7a695b7e0ea68ce6376ecac2e8912128ed1c8db907527fa56e97f76b6"
+}

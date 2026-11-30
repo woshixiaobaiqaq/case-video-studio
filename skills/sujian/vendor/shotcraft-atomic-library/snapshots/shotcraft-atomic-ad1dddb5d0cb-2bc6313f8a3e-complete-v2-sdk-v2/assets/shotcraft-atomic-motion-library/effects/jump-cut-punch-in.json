@@ -1,0 +1,107 @@
+{
+  "adapterFamilyId": "EDIT_RHYTHM_SEQUENCE",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:jump-cut-punch-in:keyframes:000",
+      "capability": "FOCUS_SCALE",
+      "codeRef": {
+        "binding": "transform.scale",
+        "column": 1,
+        "driverKind": "KEYFRAMES",
+        "line": 52,
+        "sourcePath": "apps/remotion-runtime-renderer/src/components/shotcraft/SourceCloneBatch4.tsx",
+        "sourceSha256": "51b2e623d628492ab1cb7cb5187b42c864f2f406ce631629210312b9673c5a1e",
+        "trackSignatureSha256": "bb4188cdebc944e9b17a2058ae6760663bc8eded8e96608571c1909e46d8e6a8"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "3459728f9c6ef38e355e70484d9fbc2b5d2f13234d2854c7f5e9e44038da2d1c",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftEditRhythmAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "bb4188cdebc944e9b17a2058ae6760663bc8eded8e96608571c1909e46d8e6a8",
+        "parametersJson": "{\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":1,\"value\":1},{\"easing\":\"linear\",\"frame\":2,\"value\":1},{\"easing\":\"linear\",\"frame\":3,\"value\":1},{\"easing\":\"linear\",\"frame\":4,\"value\":1},{\"easing\":\"linear\",\"frame\":5,\"value\":1},{\"easing\":\"linear\",\"frame\":6,\"value\":1},{\"easing\":\"linear\",\"frame\":7,\"value\":1},{\"easing\":\"linear\",\"frame\":8,\"value\":1},{\"easing\":\"linear\",\"frame\":9,\"value\":1},{\"easing\":\"linear\",\"frame\":10,\"value\":1},{\"easing\":\"linear\",\"frame\":11,\"value\":1},{\"easing\":\"linear\",\"frame\":12,\"value\":1},{\"easing\":\"linear\",\"frame\":13,\"value\":1},{\"easing\":\"linear\",\"frame\":14,\"value\":1},{\"easing\":\"linear\",\"frame\":15,\"value\":1},{\"easing\":\"linear\",\"frame\":16,\"value\":1},{\"easing\":\"linear\",\"frame\":17,\"value\":1},{\"easing\":\"linear\",\"frame\":18,\"value\":1},{\"easing\":\"linear\",\"frame\":19,\"value\":1},{\"easing\":\"linear\",\"frame\":20,\"value\":1},{\"easing\":\"linear\",\"frame\":21,\"value\":1},{\"easing\":\"linear\",\"frame\":22,\"value\":1},{\"easing\":\"linear\",\"frame\":23,\"value\":1},{\"easing\":\"linear\",\"frame\":24,\"value\":1},{\"easing\":\"linear\",\"frame\":25,\"value\":1},{\"easing\":\"linear\",\"frame\":26,\"value\":1},{\"easing\":\"linear\",\"frame\":27,\"value\":1},{\"easing\":\"linear\",\"frame\":28,\"value\":1},{\"easing\":\"linear\",\"frame\":29,\"value\":1},{\"easing\":\"linear\",\"frame\":30,\"value\":1},{\"easing\":\"linear\",\"frame\":31,\"value\":1},{\"easing\":\"linear\",\"frame\":32,\"value\":1},{\"easing\":\"linear\",\"frame\":33,\"value\":1},{\"easing\":\"linear\",\"frame\":34,\"value\":1},{\"easing\":\"linear\",\"frame\":35,\"value\":1.6},{\"easing\":\"linear\",\"frame\":36,\"value\":1.6},{\"easing\":\"linear\",\"frame\":37,\"value\":1.6},{\"easing\":\"linear\",\"frame\":38,\"value\":1.6},{\"easing\":\"linear\",\"frame\":39,\"value\":1.6},{\"easing\":\"linear\",\"frame\":40,\"value\":1.6},{\"easing\":\"linear\",\"frame\":41,\"value\":1.6},{\"easing\":\"linear\",\"frame\":42,\"value\":1.6},{\"easing\":\"linear\",\"frame\":43,\"value\":1.6},{\"easing\":\"linear\",\"frame\":44,\"value\":1.6},{\"easing\":\"linear\",\"frame\":45,\"value\":1.6},{\"easing\":\"linear\",\"frame\":46,\"value\":1.6},{\"easing\":\"linear\",\"frame\":47,\"value\":1.6},{\"easing\":\"linear\",\"frame\":48,\"value\":1.6},{\"easing\":\"linear\",\"frame\":49,\"value\":1.6},{\"easing\":\"linear\",\"frame\":50,\"value\":1.6},{\"easing\":\"linear\",\"frame\":51,\"value\":1.6},{\"easing\":\"linear\",\"frame\":52,\"value\":1.6},{\"easing\":\"linear\",\"frame\":53,\"value\":1.6},{\"easing\":\"linear\",\"frame\":54,\"value\":1.6},{\"easing\":\"linear\",\"frame\":55,\"value\":1.6},{\"easing\":\"linear\",\"frame\":56,\"value\":1.6},{\"easing\":\"linear\",\"frame\":57,\"value\":1.6},{\"easing\":\"linear\",\"frame\":58,\"value\":1.6},{\"easing\":\"linear\",\"frame\":59,\"value\":1.6},{\"easing\":\"linear\",\"frame\":60,\"value\":1.6},{\"easing\":\"linear\",\"frame\":61,\"value\":1.6},{\"easing\":\"linear\",\"frame\":62,\"value\":1.6},{\"easing\":\"linear\",\"frame\":63,\"value\":1.6},{\"easing\":\"linear\",\"frame\":64,\"value\":1.6},{\"easing\":\"linear\",\"frame\":65,\"value\":1.6},{\"easing\":\"linear\",\"frame\":66,\"value\":1.6},{\"easing\":\"linear\",\"frame\":67,\"value\":1.6},{\"easing\":\"linear\",\"frame\":68,\"value\":1.6},{\"easing\":\"linear\",\"frame\":69,\"value\":1.6},{\"easing\":\"linear\",\"frame\":70,\"value\":2.6},{\"easing\":\"linear\",\"frame\":71,\"value\":2.6},{\"easing\":\"linear\",\"frame\":72,\"value\":2.6},{\"easing\":\"linear\",\"frame\":73,\"value\":2.6},{\"easing\":\"linear\",\"frame\":74,\"value\":2.6},{\"easing\":\"linear\",\"frame\":75,\"value\":2.6},{\"easing\":\"linear\",\"frame\":76,\"value\":2.6},{\"easing\":\"linear\",\"frame\":77,\"value\":2.6},{\"easing\":\"linear\",\"frame\":78,\"value\":2.6},{\"easing\":\"linear\",\"frame\":79,\"value\":2.6},{\"easing\":\"linear\",\"frame\":80,\"value\":2.6},{\"easing\":\"linear\",\"frame\":81,\"value\":2.6},{\"easing\":\"linear\",\"frame\":82,\"value\":2.6},{\"easing\":\"linear\",\"frame\":83,\"value\":2.6},{\"easing\":\"linear\",\"frame\":84,\"value\":2.6},{\"easing\":\"linear\",\"frame\":85,\"value\":2.6},{\"easing\":\"linear\",\"frame\":86,\"value\":2.6},{\"easing\":\"linear\",\"frame\":87,\"value\":2.6},{\"easing\":\"linear\",\"frame\":88,\"value\":2.6},{\"easing\":\"linear\",\"frame\":89,\"value\":2.6},{\"easing\":\"linear\",\"frame\":90,\"value\":2.6},{\"easing\":\"linear\",\"frame\":91,\"value\":2.6},{\"easing\":\"linear\",\"frame\":92,\"value\":2.6},{\"easing\":\"linear\",\"frame\":93,\"value\":2.6},{\"easing\":\"linear\",\"frame\":94,\"value\":2.6},{\"easing\":\"linear\",\"frame\":95,\"value\":2.6},{\"easing\":\"linear\",\"frame\":96,\"value\":2.6},{\"easing\":\"linear\",\"frame\":97,\"value\":2.6},{\"easing\":\"linear\",\"frame\":98,\"value\":2.6},{\"easing\":\"linear\",\"frame\":99,\"value\":2.6},{\"easing\":\"linear\",\"frame\":100,\"value\":2.6},{\"easing\":\"linear\",\"frame\":101,\"value\":2.6},{\"easing\":\"linear\",\"frame\":102,\"value\":2.6},{\"easing\":\"linear\",\"frame\":103,\"value\":2.6},{\"easing\":\"linear\",\"frame\":104,\"value\":2.6},{\"easing\":\"linear\",\"frame\":105,\"value\":2.6},{\"easing\":\"linear\",\"frame\":106,\"value\":2.6},{\"easing\":\"linear\",\"frame\":107,\"value\":2.6},{\"easing\":\"linear\",\"frame\":108,\"value\":2.6},{\"easing\":\"linear\",\"frame\":109,\"value\":2.6},{\"easing\":\"linear\",\"frame\":110,\"value\":2.6},{\"easing\":\"linear\",\"frame\":111,\"value\":2.6},{\"easing\":\"linear\",\"frame\":112,\"value\":2.6},{\"easing\":\"linear\",\"frame\":113,\"value\":2.6},{\"easing\":\"linear\",\"frame\":114,\"value\":2.6},{\"easing\":\"linear\",\"frame\":115,\"value\":2.6},{\"easing\":\"linear\",\"frame\":116,\"value\":2.6},{\"easing\":\"linear\",\"frame\":117,\"value\":2.6},{\"easing\":\"linear\",\"frame\":118,\"value\":2.6},{\"easing\":\"linear\",\"frame\":119,\"value\":2.6},{\"easing\":\"linear\",\"frame\":120,\"value\":2.6},{\"easing\":\"linear\",\"frame\":121,\"value\":2.6},{\"easing\":\"linear\",\"frame\":122,\"value\":2.6},{\"easing\":\"linear\",\"frame\":123,\"value\":2.6},{\"easing\":\"linear\",\"frame\":124,\"value\":2.6},{\"easing\":\"linear\",\"frame\":125,\"value\":2.6},{\"easing\":\"linear\",\"frame\":126,\"value\":2.6},{\"easing\":\"linear\",\"frame\":127,\"value\":2.6},{\"easing\":\"linear\",\"frame\":128,\"value\":2.6},{\"easing\":\"linear\",\"frame\":129,\"value\":2.6},{\"easing\":\"linear\",\"frame\":130,\"value\":2.6},{\"easing\":\"linear\",\"frame\":131,\"value\":2.6},{\"easing\":\"linear\",\"frame\":132,\"value\":2.6},{\"easing\":\"linear\",\"frame\":133,\"value\":2.6},{\"easing\":\"linear\",\"frame\":134,\"value\":2.6}],\"property\":\"transform.scale\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/f0f188c325d6e1f64fd8b1f0.json",
+          "sha256": "9fd91b51b59452d08b7e687e46c24f88a4610a981dc1bea736b8e8b69bc886af"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.transform.scale"
+      ],
+      "rendererAdapter": "ShotcraftEditRhythmAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "apps/remotion-runtime-renderer/src/components/shotcraft/SourceCloneBatch4.tsx",
+          "sha256": "51b2e623d628492ab1cb7cb5187b42c864f2f406ce631629210312b9673c5a1e"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "rhythm-interrupt-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftEditRhythmAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "jump-cut-punch-in",
+  "effectHash": "6b1d04d7231af2daaab46705d777377701318b8b7cd0dc525bbe1ace29064a72"
+}

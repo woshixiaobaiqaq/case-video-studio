@@ -1,0 +1,322 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:popup-book-rise:interpolate:000",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "rx",
+        "column": 14,
+        "driverKind": "INTERPOLATE",
+        "line": 44,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/paper-craft-moves/PopupBookRise.tsx",
+        "sourceSha256": "f1baa230ff76c80de5a60ed52e7c667b7f24acca0ac5971c7ed90a8da3cbbf11",
+        "trackSignatureSha256": "a7d0b957fcfd2b34d17af76bb49c58a1691b9bc4481cdedef4161cb4ce8aeda7"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "3aea1654049574233841ccd859d39e13505ecc4e45ec79e0ebc20a949d539c3a",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "s",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.translate",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "a7d0b957fcfd2b34d17af76bb49c58a1691b9bc4481cdedef4161cb4ce8aeda7",
+        "parametersJson": "{\"binding\":\"rx\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"s\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":14,\"line\":44},\"outputRange\":[0,-90],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"-90\",\"sourceSpanSha256\":\"24368442272dc5f3202b781776989fd947e98b86418d7ee95908d03091f54f57\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/popup-book-rise.json",
+          "sha256": "7ec6ba9f40d1bb2c840a88a179e13f9179e5da7de0dbc94b59ede00fc379e69b"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/popup-book-rise.mp4",
+          "sha256": "93a624edab3febccfca1febcc10a2c68153006414d9e0023fc66821b6389ea88"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/392a4b5b883c5e451f2d938b.json",
+          "sha256": "15330bd4eebcecf652e9b1aa12b4cafeb86c9351f920a97b7616c190784e57df"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.rx"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/ui-entrance/paper-craft-moves/PopupBookRise.tsx",
+          "sha256": "f1baa230ff76c80de5a60ed52e7c667b7f24acca0ac5971c7ed90a8da3cbbf11"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:popup-book-rise:interpolate:001",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "sceneRx",
+        "column": 19,
+        "driverKind": "INTERPOLATE",
+        "line": 94,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/paper-craft-moves/PopupBookRise.tsx",
+        "sourceSha256": "f1baa230ff76c80de5a60ed52e7c667b7f24acca0ac5971c7ed90a8da3cbbf11",
+        "trackSignatureSha256": "dc7918ec66d211df3ce9e6b5f32c9f84a73f82c314a0db3876494bbd4eee2602"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "0ef4d57b2010b19ac3003eaf4c41ac6f0f088bce20421354a323cd34450b01e3",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.translate",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "dc7918ec66d211df3ce9e6b5f32c9f84a73f82c314a0db3876494bbd4eee2602",
+        "parametersJson": "{\"binding\":\"sceneRx\",\"easingExpression\":\"Easing.inOut(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[83,108],\"inputRangeExpressions\":[{\"expression\":\"SETTLE\",\"sourceSpanSha256\":\"1a070fdcde5b1b1075d1fd8119f2baddc493eb20e9a1827243b4a4c6eca5dab8\"},{\"expression\":\"REST\",\"sourceSpanSha256\":\"fecd5681dc5dc6e2f413b28ce95e50f6aa2ce9fbef201fa3c11844af5799b2e3\"}],\"location\":{\"column\":19,\"line\":94},\"outputRange\":[75,68],\"outputRangeExpressions\":[{\"expression\":\"75\",\"sourceSpanSha256\":\"f369cb89fc627e668987007d121ed1eacdc01db9e28f8bb26f358b7d8c4f08ac\"},{\"expression\":\"68\",\"sourceSpanSha256\":\"a21855da08cb102d1d217c53dc5824a3a795c1c1a44e971bf01ab9da3a2acbbf\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/popup-book-rise.json",
+          "sha256": "7ec6ba9f40d1bb2c840a88a179e13f9179e5da7de0dbc94b59ede00fc379e69b"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/popup-book-rise.mp4",
+          "sha256": "93a624edab3febccfca1febcc10a2c68153006414d9e0023fc66821b6389ea88"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/c8958a5f31bc2c29a98e45b6.json",
+          "sha256": "a3b383101a190774123f7244f7e0d87235c7784b9a6f79e0ef8643941ec2f260"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.scenerx"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/ui-entrance/paper-craft-moves/PopupBookRise.tsx",
+          "sha256": "f1baa230ff76c80de5a60ed52e7c667b7f24acca0ac5971c7ed90a8da3cbbf11"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:popup-book-rise:spring:002",
+      "capability": "SPRING_IMPACT",
+      "codeRef": {
+        "binding": "s",
+        "column": 13,
+        "driverKind": "SPRING",
+        "line": 35,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/paper-craft-moves/PopupBookRise.tsx",
+        "sourceSha256": "f1baa230ff76c80de5a60ed52e7c667b7f24acca0ac5971c7ed90a8da3cbbf11",
+        "trackSignatureSha256": "1e38aa8dc88f2fe66d62196ba31a71f6e2b524bb9a0d7d5ee6778d7c36d9107e"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SPRING",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "668c45fff6b486733486cd91b081d6bb12cd36f1cfa6b88e07a1165d2aecc56b",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "start",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "1e38aa8dc88f2fe66d62196ba31a71f6e2b524bb9a0d7d5ee6778d7c36d9107e",
+        "parametersJson": "{\"binding\":\"s\",\"config\":{\"damping\":11,\"mass\":0.9,\"stiffness\":130},\"durationInFrames\":34,\"fpsExpression\":\"FPS\",\"frameExpression\":\"frame - start\",\"implicitDefaults\":[],\"location\":{\"column\":13,\"line\":35}}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/popup-book-rise.json",
+          "sha256": "7ec6ba9f40d1bb2c840a88a179e13f9179e5da7de0dbc94b59ede00fc379e69b"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/popup-book-rise.mp4",
+          "sha256": "93a624edab3febccfca1febcc10a2c68153006414d9e0023fc66821b6389ea88"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/266c0ec9bf442311004214f6.json",
+          "sha256": "cf026dd5c559437407a3fc6d5f0266cab4a1fda1fb26b4ed496d1ccfc3e5ea58"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.s"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/ui-entrance/paper-craft-moves/PopupBookRise.tsx",
+          "sha256": "f1baa230ff76c80de5a60ed52e7c667b7f24acca0ac5971c7ed90a8da3cbbf11"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "paper-craft-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftCollectionAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "popup-book-rise",
+  "effectHash": "498f24dbf6f17e86bfcae80eadc99799d2dbe9e9880a2a96493bd461fcd1b930"
+}

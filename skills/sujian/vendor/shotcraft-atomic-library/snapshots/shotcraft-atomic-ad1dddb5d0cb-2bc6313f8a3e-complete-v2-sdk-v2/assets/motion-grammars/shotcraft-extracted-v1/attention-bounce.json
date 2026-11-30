@@ -1,0 +1,248 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/attention-bounce.mp4",
+      "sha256": "382cd2c15e1986b0af8924a0def33e31544ec0a7180a580f4ea28a18344a8562"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/effects/icon-performance-moves.md",
+      "sha256": "e643217134fe454c5049a4bf02ece3a2c0d066a4bf7f2c92e3d2c17daed351fe"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/AttentionBounce.tsx",
+        "sha256": "c467057383f91a4433be617db40d92d03f5f53f47e4cbcedb66091492f50cb87"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "t > 0 && t < 1",
+          "location": {
+            "column": 9,
+            "line": 34
+          }
+        },
+        {
+          "expression": "t > 0",
+          "location": {
+            "column": 9,
+            "line": 34
+          }
+        },
+        {
+          "expression": "f >= land && f < land + 6",
+          "location": {
+            "column": 9,
+            "line": 40
+          }
+        },
+        {
+          "expression": "f >= land",
+          "location": {
+            "column": 9,
+            "line": 40
+          }
+        },
+        {
+          "expression": "f >= 9 && f < 12",
+          "location": {
+            "column": 7,
+            "line": 45
+          }
+        },
+        {
+          "expression": "f >= 9",
+          "location": {
+            "column": 7,
+            "line": 45
+          }
+        },
+        {
+          "expression": "life <= 0 || life >= 1",
+          "location": {
+            "column": 9,
+            "line": 63
+          }
+        },
+        {
+          "expression": "life <= 0",
+          "location": {
+            "column": 9,
+            "line": 63
+          }
+        },
+        {
+          "expression": "panelT > 0",
+          "location": {
+            "column": 10,
+            "line": 160
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "d21bbd4217075b06c2b0dbb2cadec901b12b17f110c86d803c05b67d7cd0cdaf",
+          "location": {
+            "column": 10,
+            "line": 160
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/AttentionBounce.tsx#5133:5999"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 26
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "zoomT",
+          "easingExpression": "Easing.inOut(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            72,
+            88
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "72",
+              "sourceSpanSha256": "8722616204217eddb39e7df969e0698aed8e599ba62ed2de1ce49b03ade0fede"
+            },
+            {
+              "expression": "88",
+              "sourceSpanSha256": "8b940be7fb78aaa6b6567dd7a3987996947460df1c668e698eb92ca77e425349"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 51
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "panelT",
+          "easingExpression": "Easing.out(Easing.back(1.8))",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            98,
+            110
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "98",
+              "sourceSpanSha256": "29db0c6782dbd5000559ef4d9e953e300e2b479eed26d887ef3f92b921c06a67"
+            },
+            {
+              "expression": "110",
+              "sourceSpanSha256": "9bdb2af6799204a299c603994b8e400e4b1fd625efdb74066cc869fee42c9df3"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 79
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 90
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${zoom})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/AttentionBounce.tsx#3006"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 161
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${panelT})`",
+              "property": "transform"
+            },
+            {
+              "expression": "Math.min(1, panelT * 1.5)",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/AttentionBounce.tsx#5159"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/effects/icon-performance-moves/AttentionBounce.tsx",
+        "sha256": "c467057383f91a4433be617db40d92d03f5f53f47e4cbcedb66091492f50cb87"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "attention-bounce",
+  "extractionHash": "380f36309e2f2e4bfe0866f4b7ea8ee80817fa6a5aed2a93581f559d9968043c"
+}

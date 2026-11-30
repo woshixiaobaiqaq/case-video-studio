@@ -1,0 +1,552 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/impact-burst-kit.mp4",
+      "sha256": "5319a16414940c31fe600f0038433cfd0f6c12ad30ea66a134882aaffa33e872"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/effects/slam-entrance-moves.md",
+      "sha256": "69ae6548395c30d1fe45266da594af8e241655914f7395a361c73772a5092cb7"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ImpactBurstKit.tsx",
+        "sha256": "ae207afed57e5a634528e908da438a58d6734845424f6a96ce0d94b80751aba7"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame >= IMPACT && frame < IMPACT + 14",
+          "location": {
+            "column": 18,
+            "line": 74
+          }
+        },
+        {
+          "expression": "frame >= IMPACT",
+          "location": {
+            "column": 18,
+            "line": 74
+          }
+        },
+        {
+          "expression": "frame >= IMPACT",
+          "location": {
+            "column": 26,
+            "line": 82
+          }
+        },
+        {
+          "expression": "frame >= IMPACT && frame < IMPACT + 4",
+          "location": {
+            "column": 7,
+            "line": 92
+          }
+        },
+        {
+          "expression": "frame >= IMPACT",
+          "location": {
+            "column": 7,
+            "line": 92
+          }
+        },
+        {
+          "expression": "particlesAlive",
+          "location": {
+            "column": 10,
+            "line": 143
+          }
+        },
+        {
+          "expression": "s < 0.5",
+          "location": {
+            "column": 17,
+            "line": 148
+          }
+        },
+        {
+          "expression": "ringOp > 0",
+          "location": {
+            "column": 10,
+            "line": 167
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "3f54428fb855d75773574df993b9b2fcadc3995444f8382185100f39f329ba34",
+          "location": {
+            "column": 10,
+            "line": 143
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ImpactBurstKit.tsx#4686:5392"
+        },
+        {
+          "expressionSha256": "e92b27231d49102fc2c988745b013bc2fc434c6b2865f84dcf36ad0ac64999dc",
+          "location": {
+            "column": 10,
+            "line": 167
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ImpactBurstKit.tsx#5436:5838"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 48
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "dropP",
+          "easingExpression": "Easing.in(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            14,
+            20
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "14",
+              "sourceSpanSha256": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+            },
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 51
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "mainScale",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "dropP",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 56
+          },
+          "outputRange": [
+            1.8,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1.8",
+              "sourceSpanSha256": "a97b042d7bd59d92a46e8ab17f7dff7326067c74b938e6f6daabf1768932330d"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "mainDy",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "dropP",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 57
+          },
+          "outputRange": [
+            -120,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "-120",
+              "sourceSpanSha256": "818cc17d93efa1cc6bf9e29be063ae436999e91d2feefab8fce93c5f7ea64901"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "sq",
+          "easingExpression": "Easing.out(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            20,
+            23,
+            26
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            },
+            {
+              "expression": "IMPACT + 3",
+              "sourceSpanSha256": "b298bfa8d31937ccfc261d383d0c87b3d276c2fcb5f891045301079734eccb0e"
+            },
+            {
+              "expression": "IMPACT + 6",
+              "sourceSpanSha256": "5606dcfea10b73ccf7b6458f3e62b1d4b0c45d5c080c29b81faefb684908b161"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 59
+          },
+          "outputRange": [
+            0,
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "ringP",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            20,
+            34
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            },
+            {
+              "expression": "IMPACT + 14",
+              "sourceSpanSha256": "b3f2017e0fe8c82e2403da3857847aba210824958c74341457d56055da8fada2"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 68
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "ringR",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "ringP",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 73
+          },
+          "outputRange": [
+            80,
+            900
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "80",
+              "sourceSpanSha256": "48449a14a4ff7d79bb7a1b6f3d488eba397c36ef25634c111b49baf362511afc"
+            },
+            {
+              "expression": "900",
+              "sourceSpanSha256": "bdc5d8a48c23897906b09a9a3680bd2e9c8b3121edbda36f949800f0959c8d55"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "pT",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            20,
+            42
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            },
+            {
+              "expression": "IMPACT + 22",
+              "sourceSpanSha256": "2b80263dd3ba89284774c9983f989d5dba83ff006037bb2afec77060d7204501"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 77
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 11,
+            "line": 14
+          },
+          "name": "h",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ImpactBurstKit.tsx#620:720",
+          "sourceSpanSha256": "b93000b063832b46170ee4f7836de5eb568e7cf0cd9373dc04e59d5f235f4853"
+        },
+        {
+          "location": {
+            "column": 17,
+            "line": 41
+          },
+          "name": "pushEnv",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ImpactBurstKit.tsx#1417:1554",
+          "sourceSpanSha256": "43a7276b86e045f74b810d1b3e6f977b10d854384a3ea618800dcab28faa1743"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 106
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${-pushX}px) rotate(${-pushRot}deg)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ImpactBurstKit.tsx#3705"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 118
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${pushX}px) rotate(${pushRot}deg)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ImpactBurstKit.tsx#3988"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 130
+          },
+          "motionProperties": [
+            {
+              "expression": "Y + mainDy",
+              "property": "top"
+            },
+            {
+              "expression": "`scale(${mainSx}, ${mainSy})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ImpactBurstKit.tsx#4297"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 15,
+            "line": 150
+          },
+          "motionProperties": [
+            {
+              "expression": "px - s / 2",
+              "property": "left"
+            },
+            {
+              "expression": "py - s / 2",
+              "property": "top"
+            },
+            {
+              "expression": "s",
+              "property": "width"
+            },
+            {
+              "expression": "s",
+              "property": "height"
+            },
+            {
+              "expression": "1 - pT * pT",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ImpactBurstKit.tsx#4976"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 168
+          },
+          "motionProperties": [
+            {
+              "expression": "CX - ringR",
+              "property": "left"
+            },
+            {
+              "expression": "CY - ringR",
+              "property": "top"
+            },
+            {
+              "expression": "ringR * 2",
+              "property": "width"
+            },
+            {
+              "expression": "ringR * 2",
+              "property": "height"
+            },
+            {
+              "expression": "ringOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ImpactBurstKit.tsx#5462"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/ImpactBurstKit.tsx",
+        "sha256": "ae207afed57e5a634528e908da438a58d6734845424f6a96ce0d94b80751aba7"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "impact-burst-kit",
+  "extractionHash": "ced2680b70d8ccbedfc78159583037f0b534e24c0cd218eac6d6ba31a49c200f"
+}

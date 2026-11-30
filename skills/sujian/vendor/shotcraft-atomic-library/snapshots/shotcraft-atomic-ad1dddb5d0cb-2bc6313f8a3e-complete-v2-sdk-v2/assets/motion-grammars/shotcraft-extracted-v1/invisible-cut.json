@@ -1,0 +1,300 @@
+{
+  "adapterFamilyId": "SCENE_PAIR_TRANSITION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/invisible-cut.mp4",
+      "sha256": "2451252d4c206cc96d148ea8d5dfcb5df9fb5f69a641c7244dd0a7866f9d13f4"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/transition/transition-hidden-cut.md",
+      "sha256": "3e6b872df779eef27a4ec0304d04a02d49ba5a3ad7bf6744020c1de94c64d22e"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/InvisibleCut.tsx",
+        "sha256": "41e68ca391f37c1ca10288407283c38f71844ab7f796b36a37056d7c56f43ad5"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4,
+    "fps": 30,
+    "frameCount": 120
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame > SW_START - 2",
+          "location": {
+            "column": 20,
+            "line": 28
+          }
+        },
+        {
+          "expression": "frame < CUT",
+          "location": {
+            "column": 5,
+            "line": 31
+          }
+        },
+        {
+          "expression": "frame < CUT",
+          "location": {
+            "column": 10,
+            "line": 46
+          }
+        },
+        {
+          "expression": "sweeping",
+          "location": {
+            "column": 8,
+            "line": 49
+          }
+        },
+        {
+          "expression": "sweeping",
+          "location": {
+            "column": 8,
+            "line": 68
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "031fc301e87b186e2c500d9cac5963d0fa96ab35aacfa54b4c5b4e5e45c458d0",
+          "location": {
+            "column": 10,
+            "line": 46
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/InvisibleCut.tsx#1676:1751"
+        },
+        {
+          "expressionSha256": "b14356029881f0ee861596ef88d7fa9e8e44ec493cc3a1a213ab312860e20d1d",
+          "location": {
+            "column": 8,
+            "line": 49
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/InvisibleCut.tsx#1816:2349"
+        },
+        {
+          "expressionSha256": "d73e37ea93816f8c4aa8614d6d7709b3b8a4034f1b7f9821b4ab4a108a75eef6",
+          "location": {
+            "column": 8,
+            "line": 68
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/InvisibleCut.tsx#2423:2907"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 24
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.bezier(0.3, 0, 0.7, 1)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            40,
+            54
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SW_START",
+              "sourceSpanSha256": "4366f8437b4bd02d534502f613868ea496323f02ec08d73fbe3f06fd5c86b1e3"
+            },
+            {
+              "expression": "SW_END",
+              "sourceSpanSha256": "8f0340ad99d283b292825841f7ae67c83b004145696970237ce54d88494d842e"
+            }
+          ],
+          "location": {
+            "column": 3,
+            "line": 17
+          },
+          "outputRange": [
+            -2200,
+            2600
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "-2200",
+              "sourceSpanSha256": "b4771086e790233e4665ecb72f470332fb4b18c1341df6858e8cbe98a61f3f34"
+            },
+            {
+              "expression": "2600",
+              "sourceSpanSha256": "3a0e14026c6b1d6b4cae899e451e9ebcbd9646c44a956440f2227b2212447be6"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.in(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            40,
+            47
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SW_START",
+              "sourceSpanSha256": "4366f8437b4bd02d534502f613868ea496323f02ec08d73fbe3f06fd5c86b1e3"
+            },
+            {
+              "expression": "CUT",
+              "sourceSpanSha256": "4d34d4803033b98f08f1ba3861e51f0881e20e4d463538beefeb185019432853"
+            }
+          ],
+          "location": {
+            "column": 9,
+            "line": 32
+          },
+          "outputRange": [
+            0,
+            -40
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "-40",
+              "sourceSpanSha256": "246f6cb901d8d0892abe5753736edd8e27a6dfdf865eb79cfa4b891d7a24ca7d"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            47,
+            60
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "CUT",
+              "sourceSpanSha256": "4d34d4803033b98f08f1ba3861e51f0881e20e4d463538beefeb185019432853"
+            },
+            {
+              "expression": "CUT + 13",
+              "sourceSpanSha256": "7d7b64f6c20b4301c060e3fb1bfe53b55ac3ffe672e981eb649434d52e2735ef"
+            }
+          ],
+          "location": {
+            "column": 9,
+            "line": 37
+          },
+          "outputRange": [
+            40,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "40",
+              "sourceSpanSha256": "d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 13,
+            "line": 14
+          },
+          "name": "xAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/InvisibleCut.tsx#524:797",
+          "sourceSpanSha256": "b3ecd74f80ad3ff54d5d37eb2976a41e5e0d7c2071eb8752a11cf1068de859c7"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 45
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${shove}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/InvisibleCut.tsx#1581"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 51
+          },
+          "motionProperties": [
+            {
+              "expression": "xAt(frame - i * 0.55)",
+              "property": "left"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/InvisibleCut.tsx#1872"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 69
+          },
+          "motionProperties": [
+            {
+              "expression": "x",
+              "property": "left"
+            },
+            {
+              "expression": "`scale(1.6) skewX(${-v * 0.018}deg)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/InvisibleCut.tsx#2445"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/InvisibleCut.tsx",
+        "sha256": "41e68ca391f37c1ca10288407283c38f71844ab7f796b36a37056d7c56f43ad5"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "invisible-cut",
+  "extractionHash": "09c9ea244548aceb68f810ead4f473c98107187e78654ca7c0d4c3bc6789c846"
+}

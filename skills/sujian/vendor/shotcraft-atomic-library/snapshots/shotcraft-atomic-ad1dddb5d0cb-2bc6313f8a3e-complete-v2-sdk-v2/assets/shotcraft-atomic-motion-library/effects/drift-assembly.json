@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:drift-assembly:keyframes:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "approved-text.opacity",
+        "column": null,
+        "driverKind": "KEYFRAMES",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/LetterformDriftAssembly.tsx",
+        "sourceSha256": "dcf5a649fff38bb56b5147b8eb8b70240421ee7b6a82e193efe6b8843c829075",
+        "trackSignatureSha256": "1ff6325db51d3a131e04ef7100670c61d9c1edbd573f8803a3cf929d1318e2d0"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6a16a56651fe3906379c68c8a62e3b8d6ad2793afa7120fb2c53a8169079ab1d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "1ff6325db51d3a131e04ef7100670c61d9c1edbd573f8803a3cf929d1318e2d0",
+        "parametersJson": "{\"driver\":{\"damping\":null,\"kind\":\"KEYFRAMES\",\"mass\":null,\"stiffness\":null},\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":149,\"value\":1}],\"property\":\"opacity\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/drift-assembly.json",
+          "sha256": "71d649917d0a3a01033ed60363536c236ac5dd624c2dca9022718d400fa0ffa8"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/drift-assembly.mp4",
+          "sha256": "a7a821032a27748c2a05783941a6797d62a717bd7de9bcb731237ae382e35425"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/860b4ba05791677a1ab37768.json",
+          "sha256": "b27927fa9c7e183033d45f6537a745a921dc49728577341f08eacdffecfef9d1"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/LetterformDriftAssembly.tsx",
+          "sha256": "dcf5a649fff38bb56b5147b8eb8b70240421ee7b6a82e193efe6b8843c829075"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:drift-assembly:typography-program",
+      "capability": "APPROVED_TEXT_PROGRAM",
+      "codeRef": {
+        "binding": "drift-assembly",
+        "column": null,
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/LetterformDriftAssembly.tsx",
+        "sourceSha256": "dcf5a649fff38bb56b5147b8eb8b70240421ee7b6a82e193efe6b8843c829075",
+        "trackSignatureSha256": "5577b275e558365b835ae75e8771a14977c9278257a19120609a4cf03f102aa7"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "HOLD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "executorKind": "TEXT_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "APPROVED_TEXT_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableTextHost",
+        "programHash": "75b40ac68885046758544757b2c3d5c6c448679583eb5fd6587423f9ce505dbb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "text.program",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableTextHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "5577b275e558365b835ae75e8771a14977c9278257a19120609a4cf03f102aa7",
+        "parametersJson": "{\"alternateContentField\":null,\"contentField\":\"APPROVED_TEXT\",\"kind\":\"SOURCE_LOCKED_TYPOGRAPHY_V1\",\"parameters\":[{\"name\":\"breathScale\",\"value\":1.04},{\"name\":\"driftAmplitudePx\",\"value\":360},{\"name\":\"entryStartFrame\",\"value\":0},{\"name\":\"motionPeakFrame\",\"value\":69},{\"name\":\"proofFontSize\",\"value\":132},{\"name\":\"pulseFrames\",\"value\":8},{\"name\":\"readableHoldFrame\",\"value\":104},{\"name\":\"settleFrame\",\"value\":104},{\"name\":\"staggerFrames\",\"value\":3},{\"name\":\"startBlurPx\",\"value\":8},{\"name\":\"startOpacity\",\"value\":0.35},{\"name\":\"travelFrames\",\"value\":45}],\"programId\":\"drift-assembly\",\"sourceExpressionRefs\":[{\"sha256\":\"dcf5a649fff38bb56b5147b8eb8b70240421ee7b6a82e193efe6b8843c829075\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/LetterformDriftAssembly.tsx\"},{\"sha256\":\"8f3043b26cccf7f22d524e37550ddb522ef7ccb94f2043cbad5b8a9fa42dea1b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/LetterformDriftAssembly.tsx#1935:3627\"},{\"sha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/LetterformDriftAssembly.tsx#range:0\"},{\"sha256\":\"a976726b1d1bda3e1f271287f3aa7229ca3204ff8bf9cb2b581c610b9c811bef\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/LetterformDriftAssembly.tsx#range:0.35\"},{\"sha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/LetterformDriftAssembly.tsx#range:1\"},{\"sha256\":\"dd024733e8e4a8a7c7837a72855fd7a61db0a20ef0f706d3b6588a958f2fa735\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/LetterformDriftAssembly.tsx#range:1.04\"},{\"sha256\":\"5ef6fdf32513aa7cd11f72beccf132b9224d33f271471fff402742887a171edf\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/LetterformDriftAssembly.tsx#range:104\"},{\"sha256\":\"48449a14a4ff7d79bb7a1b6f3d488eba397c36ef25634c111b49baf362511afc\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/LetterformDriftAssembly.tsx#range:80\"},{\"sha256\":\"8241649609f88ccd2a0a5b233a07a538ec313ff6adf695aa44a969dbca39f67d\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/LetterformDriftAssembly.tsx#range:92\"},{\"sha256\":\"0c030586945fe504b604ecc2e875c38ede400cd5cd73da9730302162e6b02c6f\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/LetterformDriftAssembly.tsx#range:lock\"},{\"sha256\":\"cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/LetterformDriftAssembly.tsx#range:start\"}]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/drift-assembly.json",
+          "sha256": "71d649917d0a3a01033ed60363536c236ac5dd624c2dca9022718d400fa0ffa8"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/drift-assembly.mp4",
+          "sha256": "a7a821032a27748c2a05783941a6797d62a717bd7de9bcb731237ae382e35425"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/c5323843b2d4ef25722cc244.json",
+          "sha256": "164492787b17ca779fa6e7a779320bc548225f46f88efeb45ec47a1af75392b8"
+        }
+      ],
+      "propertyDomains": [
+        "text.registered-program"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/LetterformDriftAssembly.tsx",
+          "sha256": "dcf5a649fff38bb56b5147b8eb8b70240421ee7b6a82e193efe6b8843c829075"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "type-assembly-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "drift-assembly",
+  "effectHash": "e2f89cfbb5d107da6e5156eda3351d5fbff6f514f4655bee05d40b9b3dda5bb3"
+}

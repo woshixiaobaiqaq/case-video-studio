@@ -1,0 +1,114 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:misregistration-hit:interpolate:000",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "slideX",
+        "column": 18,
+        "driverKind": "INTERPOLATE",
+        "line": 55,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/riso-print-hits/RisoMisregistrationHit.tsx",
+        "sourceSha256": "55b63608168db7c56b2e4abbe4b8dd7252a61447dd46c364deaaa325d86641df",
+        "trackSignatureSha256": "69855999c6c82e40e01bd7343ec346c59ebad2fe100960b846e8f157c830f0cb"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "8636a68d0e9f8a4084b33f8c185ce21cea45dbee3d1b901e7d7e2a4c5a67898f",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.translate",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "69855999c6c82e40e01bd7343ec346c59ebad2fe100960b846e8f157c830f0cb",
+        "parametersJson": "{\"binding\":\"slideX\",\"easingExpression\":\"Easing.in(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[20,28],\"inputRangeExpressions\":[{\"expression\":\"20\",\"sourceSpanSha256\":\"f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b\"},{\"expression\":\"HIT\",\"sourceSpanSha256\":\"52d5e72d08fd23a7f77d846c2139b9ecec31eae32c59171d8391ed5d14edba56\"}],\"location\":{\"column\":18,\"line\":55},\"outputRange\":[1400,0],\"outputRangeExpressions\":[{\"expression\":\"1400\",\"sourceSpanSha256\":\"55fdec963805de594b61b2c1692cadc2c1dfb844d6ac10c5bfed33c842087b2e\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/misregistration-hit.json",
+          "sha256": "746920fedcec9de764ffe307727bb7fcbecb74ffa1f8d16f9c4e5651299392df"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/misregistration-hit.mp4",
+          "sha256": "b6722f7672c761de61f2d31919ee90187dc36c466b44bf639741a2fccd263626"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/51e613a3a15b96d3c0982e0c.json",
+          "sha256": "8ee3604edc5eac891049b2e95faf0942e16a419a76122d7a4ee9018e135192b8"
+        }
+      ],
+      "propertyDomains": [
+        "text.slidex"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/riso-print-hits/RisoMisregistrationHit.tsx",
+          "sha256": "55b63608168db7c56b2e4abbe4b8dd7252a61447dd46c364deaaa325d86641df"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "riso-print-hits",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "misregistration-hit",
+  "effectHash": "01abdbabeebeae831edff441b96d482f9b2b48cc7bf609033c7ebc3afbf0d14a"
+}

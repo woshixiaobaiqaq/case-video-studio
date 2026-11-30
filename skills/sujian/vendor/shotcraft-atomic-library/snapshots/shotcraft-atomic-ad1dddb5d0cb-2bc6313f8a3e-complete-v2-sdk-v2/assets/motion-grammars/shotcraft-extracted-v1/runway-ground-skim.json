@@ -1,0 +1,612 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/runway-ground-skim.mp4",
+      "sha256": "1f54bc580b53a3cdeec4335e026a6a8b741df8e0659b005f70b69e5956e77ad8"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/ui-entrance/runway-ground-skim.md",
+      "sha256": "f236a0d24d05e58f44ceb6680085daf99dd4da864fa7b6fec287b610b4af05a2"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx",
+        "sha256": "e2197acf61a4fbfd29faa912ef7354a1d13c8f2662256aa9757ab7c1f1415a8d"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 3.933333,
+    "fps": 30,
+    "frameCount": 118
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "t <= 0",
+          "location": {
+            "column": 9,
+            "line": 154
+          }
+        },
+        {
+          "expression": "p < 1",
+          "location": {
+            "column": 9,
+            "line": 156
+          }
+        },
+        {
+          "expression": "h < 2",
+          "location": {
+            "column": 13,
+            "line": 194
+          }
+        },
+        {
+          "expression": "h > 2",
+          "location": {
+            "column": 24,
+            "line": 211
+          }
+        },
+        {
+          "expression": "h > 2",
+          "location": {
+            "column": 24,
+            "line": 217
+          }
+        },
+        {
+          "expression": "airOp > 0.02",
+          "location": {
+            "column": 8,
+            "line": 237
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "d2d85e8631383e336097eea3475587b9e2fa6d3987861a5aa1aaa115e3b3be17",
+          "location": {
+            "column": 10,
+            "line": 65
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#3190:3735"
+        },
+        {
+          "expressionSha256": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8",
+          "location": {
+            "column": 107,
+            "line": 71
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#3699:3700"
+        },
+        {
+          "expressionSha256": "9bed70e64f42eb45090f5b295e1f8f5ddd96de26d4d767fb98fa084df8527a46",
+          "location": {
+            "column": 10,
+            "line": 77
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#3957:4368"
+        },
+        {
+          "expressionSha256": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8",
+          "location": {
+            "column": 74,
+            "line": 80
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#4332:4333"
+        },
+        {
+          "expressionSha256": "7ef556e482d3c05fbb19ce7d42cdf1d275d0d56ae3e6a57624164b72391f3980",
+          "location": {
+            "column": 10,
+            "line": 119
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#6389:6996"
+        },
+        {
+          "expressionSha256": "e3b98a4da31a127d4bde6e43033f66ba274cab0eb7eb1c70ec41402bf6273dd8",
+          "location": {
+            "column": 91,
+            "line": 125
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#6845:6846"
+        },
+        {
+          "expressionSha256": "e8f57249bf5ea01ff59e6a2e66b60d5f9e849953388d5b56cbc500b7c303b48a",
+          "location": {
+            "column": 8,
+            "line": 192
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#9448:10034"
+        },
+        {
+          "expressionSha256": "e963165538fb206deec4d6ad0e413d7dd565171e0763286c4aad5c29469b8e8e",
+          "location": {
+            "column": 8,
+            "line": 208
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#10127:10705"
+        },
+        {
+          "expressionSha256": "7150f8982ea0460b01af4d702cc2013ca6ae0bc230dc671b7f117a3f43d0f197",
+          "location": {
+            "column": 8,
+            "line": 235
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#11065:11075"
+        },
+        {
+          "expressionSha256": "a396f0101e98c02e949d8e28e3cf14461cf290147d37322ef3b3de3c3bebe75e",
+          "location": {
+            "column": 8,
+            "line": 237
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#11110:11490"
+        },
+        {
+          "expressionSha256": "7150f8982ea0460b01af4d702cc2013ca6ae0bc230dc671b7f117a3f43d0f197",
+          "location": {
+            "column": 12,
+            "line": 243
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#11447:11457"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 135
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "riseP",
+          "easingExpression": "Easing.bezier(0.42, 0, 0.16, 1)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            38,
+            94
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "38",
+              "sourceSpanSha256": "aea92132c4cbeb263e6ac2bf6c183b5d81737f179f21efdc5863739672f0f470"
+            },
+            {
+              "expression": "94",
+              "sourceSpanSha256": "e3d6c4d4599e00882384ca981ee287ed961fa5f3828e2adb5e9ea890ab0d0525"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 161
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "landP",
+          "easingExpression": "Easing.bezier(0.3, 0.1, 0.6, 0.9)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            34
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "34",
+              "sourceSpanSha256": "86e50149658661312a9e0b35558d84f6c6d3da797f552a9657fe0558ca40cdef"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 164
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "landP",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 165
+          },
+          "outputRange": [
+            72,
+            66
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "72",
+              "sourceSpanSha256": "8722616204217eddb39e7df969e0698aed8e599ba62ed2de1ce49b03ade0fede"
+            },
+            {
+              "expression": "66",
+              "sourceSpanSha256": "3ada92f28b4ceda38562ebf047c6ff05400d4c572352a1142eedfef67d21e662"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "landP",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 166
+          },
+          "outputRange": [
+            -620,
+            -320
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "-620",
+              "sourceSpanSha256": "a073e678baf675ded7569907f2020b216c97aa7d0627fc6fcba494f98ec40b26"
+            },
+            {
+              "expression": "-320",
+              "sourceSpanSha256": "6e6cca7aec928f84d4c3946d9e74813bf16a79d6b2260bea6caf515c98f5a1ba"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "bright",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            32,
+            86
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "32",
+              "sourceSpanSha256": "e29c9c180c6279b0b02abd6a1801c7c04082cf486ec027aa13515e4f3884bb6b"
+            },
+            {
+              "expression": "86",
+              "sourceSpanSha256": "434c9b5ae514646bbd91b50032ca579efec8f22bf0b4aac12e65997c418e0dd6"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 167
+          },
+          "outputRange": [
+            0.32,
+            0.8,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.32",
+              "sourceSpanSha256": "60bb8f6c52a2aca85b1a3ae08e71f97dd3fa8603b55abefb09ebb0edfe5294d1"
+            },
+            {
+              "expression": "0.8",
+              "sourceSpanSha256": "1e9d7c27c8bbc8ddf0055c93e064a62fa995d177fee28cc8fa949bc8a4db06f4"
+            },
+            {
+              "expression": "1.0",
+              "sourceSpanSha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 20,
+            "line": 18
+          },
+          "name": "mulberry32",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#611:834",
+          "sourceSpanSha256": "7a6e3dfddf26fc287ead5bc508ab099071aaae59b70a0aada746367d0c99b775"
+        },
+        {
+          "location": {
+            "column": 15,
+            "line": 173
+          },
+          "name": "cam",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#8725:9152",
+          "sourceSpanSha256": "d4ab63e106213e8d67b46e917ac0aed8f2a3e1e5df45578745b50a3c5ff2cad8"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 5,
+            "line": 174
+          },
+          "motionProperties": [
+            {
+              "expression": "sha256:4d00477bb1716511b26e601250b355e54d6356fc75972d0edc0b631fd969f44a",
+              "property": "SOURCE_STYLE_OBJECT"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#8791"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 175
+          },
+          "motionProperties": [
+            {
+              "expression": "`${anchorTop}%`",
+              "property": "top"
+            },
+            {
+              "expression": "`translateZ(${z}px) rotateX(${rx}deg)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#8889"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 188
+          },
+          "motionProperties": [
+            {
+              "expression": "`brightness(${bright})`",
+              "property": "filter"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#9312"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 197
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateZ(1px) translate(${h * 0.08}px, ${h * 0.12}px) scale(${1 + h * 0.0004})`",
+              "property": "transform"
+            },
+            {
+              "expression": "`blur(${10 + h * 0.03}px)`",
+              "property": "filter"
+            },
+            {
+              "expression": "Math.max(0.12, 0.38 - h * 0.0003)",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#9598"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 213
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateZ(${h}px)`",
+              "property": "transform"
+            },
+            {
+              "expression": "`brightness(${airLit})`",
+              "property": "filter"
+            },
+            {
+              "expression": "h > 2 ? `0 0 ${30 + h * 0.05}px rgba(240,235,255,${Math.min(0.3, h * 0.0004)})` : 'none'",
+              "property": "boxShadow"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#10309"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 232
+          },
+          "motionProperties": [
+            {
+              "expression": "`radial-gradient(ellipse 60% 14% at 50% 40%, rgba(190,170,255,${(0.16 + landP * 0.1) * airOp}), transparent 75%)`",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#10888"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 238
+          },
+          "motionProperties": [
+            {
+              "expression": "airOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#11136"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 247
+          },
+          "motionProperties": [
+            {
+              "expression": "airOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#11526"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 252
+          },
+          "motionProperties": [
+            {
+              "expression": "1 - riseP * 0.55",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#11747"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 66
+          },
+          "motionProperties": [
+            {
+              "expression": "t",
+              "property": "attribute:key"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#3288"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 78
+          },
+          "motionProperties": [
+            {
+              "expression": "t",
+              "property": "attribute:key"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#4062"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 120
+          },
+          "motionProperties": [
+            {
+              "expression": "t",
+              "property": "attribute:key"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx#6492"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/runway-ground-skim/RunwayGroundSkim.tsx",
+        "sha256": "e2197acf61a4fbfd29faa912ef7354a1d13c8f2662256aa9757ab7c1f1415a8d"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "runway-ground-skim",
+  "extractionHash": "db9c15c752903414433f1159c6eab749e9a770ea0945b27ade3042df42103767"
+}

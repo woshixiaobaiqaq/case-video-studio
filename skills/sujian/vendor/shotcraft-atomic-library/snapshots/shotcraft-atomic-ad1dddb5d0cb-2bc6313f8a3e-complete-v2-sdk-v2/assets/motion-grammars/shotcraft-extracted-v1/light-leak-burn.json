@@ -1,0 +1,367 @@
+{
+  "adapterFamilyId": "SCENE_PAIR_TRANSITION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/light-leak-burn.mp4",
+      "sha256": "0c391e004eef74ccd0fa91ce6c9d77eff884f8de18eea492f5ff63e76154aba2"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/transition/transition-hidden-cut.md",
+      "sha256": "3e6b872df779eef27a4ec0304d04a02d49ba5a3ad7bf6744020c1de94c64d22e"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/LightLeakBurn.tsx",
+        "sha256": "31e4be432a84e13d6fa233ef3aff4a40646d67b949e16e9a5bea2a8f7b62b5fb"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.333333,
+    "fps": 30,
+    "frameCount": 130
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame <= PEAK",
+          "location": {
+            "column": 21,
+            "line": 34
+          }
+        },
+        {
+          "expression": "frame <= PEAK",
+          "location": {
+            "column": 10,
+            "line": 63
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "4d847ca04f557466eafa8663c1de0bde505ba66bc69f5f86a1a406a3ed9a26a1",
+          "location": {
+            "column": 10,
+            "line": 63
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/LightLeakBurn.tsx#2085:2382"
+        },
+        {
+          "expressionSha256": "f336e1ce01b8b7e9b2dbeb74ad96562a86ceb5c3eb41050aac30bd07b6124b02",
+          "location": {
+            "column": 10,
+            "line": 87
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/LightLeakBurn.tsx#2751:3293"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 14
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "sweep",
+          "easingExpression": "Easing.bezier(0.4, 0, 0.3, 1)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            25,
+            95
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "25",
+              "sourceSpanSha256": "b7a56873cd771f2c446d369b649430b65a756ba278ff97ec81bb6f55b2e73569"
+            },
+            {
+              "expression": "95",
+              "sourceSpanSha256": "ad48ff99415b2f007dc35b7eb553fd1eb35ebfa2f2f308acd9488eeb86f71fa8"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 17
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "rise",
+          "easingExpression": "Easing.in(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            25,
+            52
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "25",
+              "sourceSpanSha256": "b7a56873cd771f2c446d369b649430b65a756ba278ff97ec81bb6f55b2e73569"
+            },
+            {
+              "expression": "PEAK",
+              "sourceSpanSha256": "c797f4a5fc3c93dab055db693993a21283e118c3cf7fb759fb11a6933bbec143"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 24
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "fall",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            52,
+            95
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "PEAK",
+              "sourceSpanSha256": "c797f4a5fc3c93dab055db693993a21283e118c3cf7fb759fb11a6933bbec143"
+            },
+            {
+              "expression": "95",
+              "sourceSpanSha256": "ad48ff99415b2f007dc35b7eb553fd1eb35ebfa2f2f308acd9488eeb86f71fa8"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 29
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "cx",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "sweep",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 37
+          },
+          "outputRange": [
+            2350,
+            -650
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "2350",
+              "sourceSpanSha256": "8c0b66d905f165b50e3b6c9e0e29961c5bd9c3083cde920bf5a74c8e8dc45d59"
+            },
+            {
+              "expression": "-650",
+              "sourceSpanSha256": "50f9de0d940acdc3ce8e79e56e907f7aee41c0fe8178606141c1584b1f055fe8"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "cy",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "sweep",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 38
+          },
+          "outputRange": [
+            -500,
+            1500
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "-500",
+              "sourceSpanSha256": "a567500e75572b9fa5229b52db96cd7004ce21abf26622d9ee7eef0b00c4877c"
+            },
+            {
+              "expression": "1500",
+              "sourceSpanSha256": "9f69998560dcfd8016442e0a32e959191df095817a164ce844c64ec5a8b0cc1b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 62
+          },
+          "motionProperties": [
+            {
+              "expression": "pageFilter",
+              "property": "filter"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/LightLeakBurn.tsx#2030"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 76
+          },
+          "motionProperties": [
+            {
+              "expression": "warmWash",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/LightLeakBurn.tsx#2448"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 88
+          },
+          "motionProperties": [
+            {
+              "expression": "cx + b.dx - b.d / 2",
+              "property": "left"
+            },
+            {
+              "expression": "cy + b.dy - b.d / 2",
+              "property": "top"
+            },
+            {
+              "expression": "b.alpha * intensity",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/LightLeakBurn.tsx#2783"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 105
+          },
+          "motionProperties": [
+            {
+              "expression": "cx - 550",
+              "property": "left"
+            },
+            {
+              "expression": "cy - 550",
+              "property": "top"
+            },
+            {
+              "expression": "intensity * intensity",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/LightLeakBurn.tsx#3349"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/LightLeakBurn.tsx",
+        "sha256": "31e4be432a84e13d6fa233ef3aff4a40646d67b949e16e9a5bea2a8f7b62b5fb"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "light-leak-burn",
+  "extractionHash": "689d0dacccec2857713c9e952ffdf1e1919bb0d2ef910024b3c6a805e382fdb1"
+}

@@ -1,0 +1,211 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/stroke-segment-build.mp4",
+      "sha256": "2c9ac51b5ca68048556ba2ffbb25c9549746cc913ec289f0898002d445c6cb6c"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/opening/stroke-segment-build.md",
+      "sha256": "05cbabf125c1ff573d2f5f7b3899fa98cfb5cb880fa9683ab3180f2e0f7e5b9b"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/opening/stroke-segment-build/StrokeSegmentBuild.tsx",
+        "sha256": "56847499d68a79584b039701ed4236194b5c2ebcdf322364e75c1e21ebce73dc"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame < start",
+          "location": {
+            "column": 15,
+            "line": 96
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "ed2f5637eae15b3daf61e83e7fc86b7d3199c396db4cf7abcab5ade6465831c5",
+          "location": {
+            "column": 10,
+            "line": 93
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/stroke-segment-build/StrokeSegmentBuild.tsx#3266:4275"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 61
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "pulse",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            110,
+            113,
+            118
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "LAST_LAND",
+              "sourceSpanSha256": "d4e2942b9dd4a930df6e7183d6d0db034f7684d51d1a26de33ad601d99f7b63e"
+            },
+            {
+              "expression": "LAST_LAND + 3",
+              "sourceSpanSha256": "d512236048af74de913ddff1ec897e15cbdddecfc1fbd6623ce5c711f99793bf"
+            },
+            {
+              "expression": "PULSE_END",
+              "sourceSpanSha256": "fe21fb9b40aa2df6fc083b830b10534a0e4e3d5ffb81083d6a276f69996fdddf"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 64
+          },
+          "outputRange": [
+            1,
+            1.06,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.06",
+              "sourceSpanSha256": "89e0e9d0a617da9caa29fe12a267c23041bc2b92ffb0ca592ce4dfa4ca32b5da"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "t",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start",
+              "sourceSpanSha256": "cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa"
+            },
+            {
+              "expression": "start + SEG_IN",
+              "sourceSpanSha256": "38dfd3307d672972054c47ea4313a9e5af809cc58d063ae2b7bd77492e2833b4"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 97
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "svg",
+          "location": {
+            "column": 7,
+            "line": 88
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${pulse})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/stroke-segment-build/StrokeSegmentBuild.tsx#3085"
+        },
+        {
+          "jsxTag": "line",
+          "location": {
+            "column": 13,
+            "line": 110
+          },
+          "motionProperties": [
+            {
+              "expression": "OX + seg.x1 + ox",
+              "property": "attribute:x1"
+            },
+            {
+              "expression": "OY + seg.y1 + oy",
+              "property": "attribute:y1"
+            },
+            {
+              "expression": "OX + seg.x2 + ox",
+              "property": "attribute:x2"
+            },
+            {
+              "expression": "OY + seg.y2 + oy",
+              "property": "attribute:y2"
+            },
+            {
+              "expression": "t",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/stroke-segment-build/StrokeSegmentBuild.tsx#3942"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/opening/stroke-segment-build/StrokeSegmentBuild.tsx",
+        "sha256": "56847499d68a79584b039701ed4236194b5c2ebcdf322364e75c1e21ebce73dc"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "stroke-segment-build",
+  "extractionHash": "50b20018c78b13871464fc785888a6935dab4ed5063b61fb483533ebb6ad0c55"
+}

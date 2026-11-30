@@ -1,0 +1,296 @@
+{
+  "adapterFamilyId": "SCENE_PAIR_TRANSITION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/glitch-displace.mp4",
+      "sha256": "9b293e3829add3f59c893666fbb2c820eb1d29af5eb6a2159984e971167e816f"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/transition/tear-streak-transitions.md",
+      "sha256": "440ebe46abf0894f5b0f380cfcaa5825cec5c20e8a58715b264a2434e806fcdd"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/transition/tear-streak-transitions/GlitchDisplace.tsx",
+        "sha256": "4115ff91755da2c21f58962141dbbce3f6318a71d21b9cea8dc67be5f7cc93c6"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.5,
+    "fps": 30,
+    "frameCount": 135
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame >= 45",
+          "location": {
+            "column": 19,
+            "line": 27
+          }
+        },
+        {
+          "expression": "frame >= 58",
+          "location": {
+            "column": 30,
+            "line": 28
+          }
+        },
+        {
+          "expression": "!tearing",
+          "location": {
+            "column": 7,
+            "line": 30
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "ea10ae7e762c43dd9cb9d5ab6c0b4062f79bb1e15e69cd4eb0ffbf77fb88fe46",
+          "location": {
+            "column": 8,
+            "line": 79
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/tear-streak-transitions/GlitchDisplace.tsx#2360:3065"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 25
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "rise",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            45,
+            48
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "45",
+              "sourceSpanSha256": "811786ad1ae74adfdd20dd0372abaaebc6246e343aebd01da0bfc4c02bf0106c"
+            },
+            {
+              "expression": "48",
+              "sourceSpanSha256": "98010bd9270f9b100b6214a21754fd33bdc8d41b2bc9f9dd16ff54d3c34ffd71"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 40
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "decay",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            56,
+            62
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "56",
+              "sourceSpanSha256": "7688b6ef52555962d008fff894223582c484517cea7da49ee67800adc7fc8866"
+            },
+            {
+              "expression": "62",
+              "sourceSpanSha256": "81b8a03f97e8787c53fe1a86bda042b6f0de9b0ec9c09357e107c99ba4d6948a"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 45
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 11,
+            "line": 19
+          },
+          "name": "h",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/tear-streak-transitions/GlitchDisplace.tsx#707:799",
+          "sourceSpanSha256": "ccc86d56608ac205e0d69f073538c774fceb6d63b7c3d25f1d2e9c716a029b6c"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 59
+          },
+          "motionProperties": [
+            {
+              "expression": "0.35 * env",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/tear-streak-transitions/GlitchDisplace.tsx#1842"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 68
+          },
+          "motionProperties": [
+            {
+              "expression": "0.28 * env",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/tear-streak-transitions/GlitchDisplace.tsx#2074"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 93
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(${dx.toFixed(2)}px, ${-i * STRIP_H}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/tear-streak-transitions/GlitchDisplace.tsx#2766"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 34
+          },
+          "motionProperties": [
+            {
+              "expression": "variant",
+              "property": "attribute:variant"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/tear-streak-transitions/GlitchDisplace.tsx#1134"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 55
+          },
+          "motionProperties": [
+            {
+              "expression": "variant",
+              "property": "attribute:variant"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/tear-streak-transitions/GlitchDisplace.tsx#1722"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 66
+          },
+          "motionProperties": [
+            {
+              "expression": "variant",
+              "property": "attribute:variant"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/tear-streak-transitions/GlitchDisplace.tsx#2010"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 75
+          },
+          "motionProperties": [
+            {
+              "expression": "variant",
+              "property": "attribute:variant"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/tear-streak-transitions/GlitchDisplace.tsx#2236"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 15,
+            "line": 100
+          },
+          "motionProperties": [
+            {
+              "expression": "variant",
+              "property": "attribute:variant"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/tear-streak-transitions/GlitchDisplace.tsx#2974"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/transition/tear-streak-transitions/GlitchDisplace.tsx",
+        "sha256": "4115ff91755da2c21f58962141dbbce3f6318a71d21b9cea8dc67be5f7cc93c6"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "glitch-displace",
+  "extractionHash": "df2db51187ab066fa143766cc52f1b76b7d2c5904016af952b1de896543286d8"
+}

@@ -1,0 +1,568 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:flip-grid-reflow:interpolate:000",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "x",
+        "column": 13,
+        "driverKind": "INTERPOLATE",
+        "line": 57,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/FlipGridReflow.tsx",
+        "sourceSha256": "b6b4edd123fadc47fa948590f4589dbe19f70b168115222dc48f52f3669aef91",
+        "trackSignatureSha256": "7c251b5a3ede6d3da2d01ac6a9641019943c1179fe5670693b8e61be9957a86e"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "3e321da073b76e2cb5a17d662f2a150c41a999ca276c42b79c6b03566495c598",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "REGISTERED_TIMING_CONSTANT",
+            "name": "MOVE",
+            "required": true
+          },
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "t0",
+            "required": true
+          },
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "x0",
+            "required": true
+          },
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "x1",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.x",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "7c251b5a3ede6d3da2d01ac6a9641019943c1179fe5670693b8e61be9957a86e",
+        "parametersJson": "{\"binding\":\"x\",\"easingExpression\":\"Easing.inOut(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"t0\",\"sourceSpanSha256\":\"512f26ada3c3d634ac3c6b12b7b33cb50bb0963c3f6d9924241619c84ec78ff2\"},{\"expression\":\"t0 + MOVE\",\"sourceSpanSha256\":\"14a04d4c57d9103d8d589bda9d6e293734c1ec4862b2cc0fae22432d953a06d5\"}],\"location\":{\"column\":13,\"line\":57},\"outputRange\":null,\"outputRangeExpressions\":[{\"expression\":\"x0\",\"sourceSpanSha256\":\"b70a14ee1e15d7aa94bd810ec06f4cb77a346e8f33aef6bfeae3d7c4442d7a93\"},{\"expression\":\"x1\",\"sourceSpanSha256\":\"ec31682fde561917952ff78a7a8adeffd0febc372dd26871916c46c630381b45\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/flip-grid-reflow.json",
+          "sha256": "701e28edca4c9bdf0cea95fc84386a7cdcd167bda9986abfa4917fc5eb2a4b06"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/flip-grid-reflow.mp4",
+          "sha256": "e86616943a9c81bafc5f840b9d0e459112047be26f4c24b59b11e28f1304c8ab"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/e288c6594134ce4c0a2c8bd9.json",
+          "sha256": "4b9d340b32c10db388d3cdc6c00a2754ea0038bc762f19e4f28184ede01b4276"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.x"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/FlipGridReflow.tsx",
+          "sha256": "b6b4edd123fadc47fa948590f4589dbe19f70b168115222dc48f52f3669aef91"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:flip-grid-reflow:interpolate:001",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "y",
+        "column": 13,
+        "driverKind": "INTERPOLATE",
+        "line": 60,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/FlipGridReflow.tsx",
+        "sourceSha256": "b6b4edd123fadc47fa948590f4589dbe19f70b168115222dc48f52f3669aef91",
+        "trackSignatureSha256": "b66a9ca316ca5c8d05645a60ed33a1909441d62a8fc97510862e65a29c83a811"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "372887a96350fcd3d9443604da10fe8fd9eac4c41026e3c36a133ce22634607d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "REGISTERED_TIMING_CONSTANT",
+            "name": "MOVE",
+            "required": true
+          },
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "t0",
+            "required": true
+          },
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "y0",
+            "required": true
+          },
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "y1",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.y",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "b66a9ca316ca5c8d05645a60ed33a1909441d62a8fc97510862e65a29c83a811",
+        "parametersJson": "{\"binding\":\"y\",\"easingExpression\":\"Easing.inOut(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"t0\",\"sourceSpanSha256\":\"512f26ada3c3d634ac3c6b12b7b33cb50bb0963c3f6d9924241619c84ec78ff2\"},{\"expression\":\"t0 + MOVE\",\"sourceSpanSha256\":\"14a04d4c57d9103d8d589bda9d6e293734c1ec4862b2cc0fae22432d953a06d5\"}],\"location\":{\"column\":13,\"line\":60},\"outputRange\":null,\"outputRangeExpressions\":[{\"expression\":\"y0\",\"sourceSpanSha256\":\"ea29aff4f763a1dbbe46bc514fcb1b30a3242b07a477117fc79e2e476c94e449\"},{\"expression\":\"y1\",\"sourceSpanSha256\":\"03e0769b10886aef0ff2170851dd67d41755c87037c4319d9901e7fdf518c485\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/flip-grid-reflow.json",
+          "sha256": "701e28edca4c9bdf0cea95fc84386a7cdcd167bda9986abfa4917fc5eb2a4b06"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/flip-grid-reflow.mp4",
+          "sha256": "e86616943a9c81bafc5f840b9d0e459112047be26f4c24b59b11e28f1304c8ab"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/5e4ade96c8270fb2e4108283.json",
+          "sha256": "5119a190f7558a164638db32a753d04d12f0ef9778970c3fd7196c436830d3ef"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.y"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/FlipGridReflow.tsx",
+          "sha256": "b6b4edd123fadc47fa948590f4589dbe19f70b168115222dc48f52f3669aef91"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:flip-grid-reflow:interpolate:002",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "sUp",
+        "column": 15,
+        "driverKind": "INTERPOLATE",
+        "line": 65,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/FlipGridReflow.tsx",
+        "sourceSha256": "b6b4edd123fadc47fa948590f4589dbe19f70b168115222dc48f52f3669aef91",
+        "trackSignatureSha256": "2ec758ee72b7af16f9bfbb2ae097938a9d294f1e1e80c42778742d5ad1bb5100"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "788eeea0b23be2f5b5ba6e93e8a3a8019ea7917d7ab8211a7d3658bfad51b289",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "REGISTERED_TIMING_CONSTANT",
+            "name": "MOVE",
+            "required": true
+          },
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "t0",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "2ec758ee72b7af16f9bfbb2ae097938a9d294f1e1e80c42778742d5ad1bb5100",
+        "parametersJson": "{\"binding\":\"sUp\",\"easingExpression\":\"Easing.inOut(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"t0\",\"sourceSpanSha256\":\"512f26ada3c3d634ac3c6b12b7b33cb50bb0963c3f6d9924241619c84ec78ff2\"},{\"expression\":\"t0 + MOVE\",\"sourceSpanSha256\":\"14a04d4c57d9103d8d589bda9d6e293734c1ec4862b2cc0fae22432d953a06d5\"}],\"location\":{\"column\":15,\"line\":65},\"outputRange\":[1,1.3056],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"SCALE_END * OVERSHOOT\",\"sourceSpanSha256\":\"b5fc2754f8407b564d4a696a3b67a97077d055c980b3c6e390c1e068e18dec97\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/flip-grid-reflow.json",
+          "sha256": "701e28edca4c9bdf0cea95fc84386a7cdcd167bda9986abfa4917fc5eb2a4b06"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/flip-grid-reflow.mp4",
+          "sha256": "e86616943a9c81bafc5f840b9d0e459112047be26f4c24b59b11e28f1304c8ab"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/14008e505a0802f909ab1bf1.json",
+          "sha256": "97432e7ee9a9c9d41925b3a039698bcc18d53727436b3068c199153a1274e7f4"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.sup"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/FlipGridReflow.tsx",
+          "sha256": "b6b4edd123fadc47fa948590f4589dbe19f70b168115222dc48f52f3669aef91"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:flip-grid-reflow:interpolate:003",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "sBack",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 68,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/FlipGridReflow.tsx",
+        "sourceSha256": "b6b4edd123fadc47fa948590f4589dbe19f70b168115222dc48f52f3669aef91",
+        "trackSignatureSha256": "ea194a9ea13140308b214ab6b3509f005cf2e33fe8691629c56ce7a4822c8c8e"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "23d29095a982f25a052a15f959083bc7eed74a51fe8bdcdd6ac2093030c20a46",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "REGISTERED_TIMING_CONSTANT",
+            "name": "MOVE",
+            "required": true
+          },
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "SETTLE",
+            "required": true
+          },
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "t0",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "ea194a9ea13140308b214ab6b3509f005cf2e33fe8691629c56ce7a4822c8c8e",
+        "parametersJson": "{\"binding\":\"sBack\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"t0 + MOVE\",\"sourceSpanSha256\":\"14a04d4c57d9103d8d589bda9d6e293734c1ec4862b2cc0fae22432d953a06d5\"},{\"expression\":\"t0 + MOVE + SETTLE\",\"sourceSpanSha256\":\"326d2f3f867ead179660e1ec7788104fde88275b1439e2463b9a655da5130eaf\"}],\"location\":{\"column\":17,\"line\":68},\"outputRange\":[1.3056,1.28],\"outputRangeExpressions\":[{\"expression\":\"SCALE_END * OVERSHOOT\",\"sourceSpanSha256\":\"b5fc2754f8407b564d4a696a3b67a97077d055c980b3c6e390c1e068e18dec97\"},{\"expression\":\"SCALE_END\",\"sourceSpanSha256\":\"c8d4944abbcabcfdb72ba19c484752cece8ec55edc29b898994e7965305a7995\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/flip-grid-reflow.json",
+          "sha256": "701e28edca4c9bdf0cea95fc84386a7cdcd167bda9986abfa4917fc5eb2a4b06"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/flip-grid-reflow.mp4",
+          "sha256": "e86616943a9c81bafc5f840b9d0e459112047be26f4c24b59b11e28f1304c8ab"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/d78d0f5acfcfdbfff5026690.json",
+          "sha256": "ff9e28e82e6d2a86aaf639e433aee9f2b31246de5f0d2773db2c38cbb91f9b4d"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.sback"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/FlipGridReflow.tsx",
+          "sha256": "b6b4edd123fadc47fa948590f4589dbe19f70b168115222dc48f52f3669aef91"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:flip-grid-reflow:interpolate:004",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 7,
+        "driverKind": "INTERPOLATE",
+        "line": 97,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/FlipGridReflow.tsx",
+        "sourceSha256": "b6b4edd123fadc47fa948590f4589dbe19f70b168115222dc48f52f3669aef91",
+        "trackSignatureSha256": "55e1657836a949e1e184346fbed4e1b274bbd6cb2e97d87c7c32549b018f165a"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "bab43e37849e4ad72dadb1e80103d0a88f15bbbbfaa13f8e9af37ff2cfbe3e21",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "55e1657836a949e1e184346fbed4e1b274bbd6cb2e97d87c7c32549b018f165a",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[58,61,64],\"inputRangeExpressions\":[{\"expression\":\"PULSE_IN\",\"sourceSpanSha256\":\"24295bf8cf8fa50d221863d17b29a9624608deeafe7cd438d4945ce249a3d5dd\"},{\"expression\":\"PULSE_MID\",\"sourceSpanSha256\":\"5ff6f5d09bf231cb38fdc67330854e81d415b549d2f56edfabfcb1c1ea8d5424\"},{\"expression\":\"PULSE_OUT\",\"sourceSpanSha256\":\"b1e837cc2959bb3d3cfd5c123810fe5d2eb0ca1f1a179c515febc01e54c482c4\"}],\"location\":{\"column\":7,\"line\":97},\"outputRange\":[1,0.78,1],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0.78\",\"sourceSpanSha256\":\"5ee92f21d3c61bf71992119e116c4770aafb5a14f78c0516037dd41f8f6746f8\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/flip-grid-reflow.json",
+          "sha256": "701e28edca4c9bdf0cea95fc84386a7cdcd167bda9986abfa4917fc5eb2a4b06"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/flip-grid-reflow.mp4",
+          "sha256": "e86616943a9c81bafc5f840b9d0e459112047be26f4c24b59b11e28f1304c8ab"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/511c3d8e03a9ca6c2c40463a.json",
+          "sha256": "ec778b4c323abe2efdf67a14353378b9583574efd3a66a1ccd105a26638dc001"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/FlipGridReflow.tsx",
+          "sha256": "b6b4edd123fadc47fa948590f4589dbe19f70b168115222dc48f52f3669aef91"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "panel-grid-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftCollectionAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "flip-grid-reflow",
+  "effectHash": "afdd114c6b46f9539fb78fc1410c63b61892731e04609e0df31ed8a03b09d652"
+}

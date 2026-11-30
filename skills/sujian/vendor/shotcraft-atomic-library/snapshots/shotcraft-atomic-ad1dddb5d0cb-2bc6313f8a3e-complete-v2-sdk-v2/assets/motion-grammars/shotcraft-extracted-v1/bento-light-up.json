@@ -1,0 +1,419 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/bento-light-up.mp4",
+      "sha256": "dd3d041c884cda97c9c02eb1e8f0ea8a49fd71c538e4e3cf1d3efd7ba2738441"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/ui-entrance/wall-reveal-moves.md",
+      "sha256": "e0783733037425ca97c48fce97fd10fbd1c104855d59faf8b50115f54f72d91d"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/BentoLightUp.tsx",
+        "sha256": "eccb4c2211af30cb26b391ea734c326599958906411e9a3c019acfeceb87fd69"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "lit > 0.5",
+          "location": {
+            "column": 22,
+            "line": 64
+          }
+        },
+        {
+          "expression": "draw > 0",
+          "location": {
+            "column": 8,
+            "line": 71
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "2b674c8c34e74b5dc53128d5a6e87a70a064fc290aa88acee73ef497af91bf63",
+          "location": {
+            "column": 8,
+            "line": 71
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/BentoLightUp.tsx#2453:3142"
+        },
+        {
+          "expressionSha256": "96105bfc4fd4ad2ea01ac481b073f36658aad48a9b5252d84c76b0cb755edac0",
+          "location": {
+            "column": 10,
+            "line": 129
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/BentoLightUp.tsx#4114:4213"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 100
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "draw",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start",
+              "sourceSpanSha256": "cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa"
+            },
+            {
+              "expression": "start + 8",
+              "sourceSpanSha256": "8175f4d143e9cd12bdf8c7e1e7e3a8a22260c035d3a348deb22968682becff0c"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 28
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "strokeFade",
+          "easingExpression": "Easing.out(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start + 12",
+              "sourceSpanSha256": "079e08c74747618ba2dcc9c9cf2ddab1bb32357376138aaeed823c082e9048cf"
+            },
+            {
+              "expression": "start + 26",
+              "sourceSpanSha256": "73bbbd67307d269f74f952bbc2e47eb6129b6b76b103aefb56a757ad0e1191eb"
+            }
+          ],
+          "location": {
+            "column": 22,
+            "line": 34
+          },
+          "outputRange": [
+            1,
+            0.4
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.4",
+              "sourceSpanSha256": "f3e360d89952f40d3b79d0b07dd0b94f1cbf9017cba5d2a5f8128e4146d6e3c1"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "lit",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start + 6",
+              "sourceSpanSha256": "fde95b359637a96f850adff0c3da51c5d3c590b417b63196a0e367befc40826e"
+            },
+            {
+              "expression": "start + 14",
+              "sourceSpanSha256": "c7007e2dfdd051b5f279d63593555e5d10bb9aa77718ee3acea1d52f38b09a0e"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 41
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "rise",
+          "easingExpression": "Easing.bezier(0.3, 1.4, 0.5, 1)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start + 6",
+              "sourceSpanSha256": "fde95b359637a96f850adff0c3da51c5d3c590b417b63196a0e367befc40826e"
+            },
+            {
+              "expression": "start + 14",
+              "sourceSpanSha256": "c7007e2dfdd051b5f279d63593555e5d10bb9aa77718ee3acea1d52f38b09a0e"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 46
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "push",
+          "easingExpression": "Easing.bezier(0.33, 0, 0.2, 1)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            96,
+            121
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "96",
+              "sourceSpanSha256": "7b1a278f5abe8e9da907fc9c29dfd432d60dc76e17b0fabab659d2a508bc65c4"
+            },
+            {
+              "expression": "121",
+              "sourceSpanSha256": "89aa1e580023722db67646e8149eb246c748e180e34a1cf679ab0b41a416d904"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 103
+          },
+          "outputRange": [
+            1,
+            1.04
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.04",
+              "sourceSpanSha256": "dd024733e8e4a8a7c7837a72855fd7a61db0a20ef0f706d3b6588a958f2fa735"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "titleLit",
+          "easingExpression": "Easing.out(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            20,
+            40
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "FIRST",
+              "sourceSpanSha256": "267d3b81a9dcd937f3b46a17a57fc0ca2133373389336861142673a73fc17bc6"
+            },
+            {
+              "expression": "FIRST + 20",
+              "sourceSpanSha256": "795b63e5e1223c762856fa3718de59e1dee68c0a1c5e380129546a5011c65d51"
+            }
+          ],
+          "location": {
+            "column": 20,
+            "line": 110
+          },
+          "outputRange": [
+            0.25,
+            0.75
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.25",
+              "sourceSpanSha256": "a30a043314fa89294fa2c1c989a01fbb5329e5c085a5c5a8d27317656de24ae0"
+            },
+            {
+              "expression": "0.75",
+              "sourceSpanSha256": "ce5d3aa79ae56155078af52e8fac68eb2d0a78489f82bc26c1e1bbc667ba9fde"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 60
+          },
+          "motionProperties": [
+            {
+              "expression": "0.18 + 0.82 * lit",
+              "property": "opacity"
+            },
+            {
+              "expression": "`translateY(${ty}px)`",
+              "property": "transform"
+            },
+            {
+              "expression": "lit > 0.5 ? `0 0 ${glow}px rgba(232,180,94,${0.35 * lit * (1 - lit) * 4})` : 'none'",
+              "property": "boxShadow"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/BentoLightUp.tsx#2110"
+        },
+        {
+          "jsxTag": "svg",
+          "location": {
+            "column": 9,
+            "line": 72
+          },
+          "motionProperties": [
+            {
+              "expression": "ty",
+              "property": "top"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/BentoLightUp.tsx#2475"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 118
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${push})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/BentoLightUp.tsx#3750"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 126
+          },
+          "motionProperties": [
+            {
+              "expression": "titleLit",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/BentoLightUp.tsx#3932"
+        },
+        {
+          "jsxTag": "rect",
+          "location": {
+            "column": 11,
+            "line": 78
+          },
+          "motionProperties": [
+            {
+              "expression": "100 * (1 - draw)",
+              "property": "attribute:strokeDashoffset"
+            },
+            {
+              "expression": "strokeFade",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/BentoLightUp.tsx#2679"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 130
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/BentoLightUp.tsx#4166"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/wall-reveal-moves/BentoLightUp.tsx",
+        "sha256": "eccb4c2211af30cb26b391ea734c326599958906411e9a3c019acfeceb87fd69"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "bento-light-up",
+  "extractionHash": "743d7dc2fe71091b37c1f6a8208263af34bf8e5bb383f18c096e77509590b865"
+}

@@ -1,0 +1,570 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/wright-triple-cut.mp4",
+      "sha256": "74a0bbc5f11cf276a52e2d0a74707c9b3daed86fd3769d98bb639816666fff1d"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/rhythm/montage-rhythm-moves.md",
+      "sha256": "d573edbbc8198ec29391784ea4f1720df930684ed51b92c7b3b8babf5383f5ea"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx",
+        "sha256": "ed71ad7e2081a78876b043601a14b793c0b2637ff33cc1034e2ba93f820a76cf"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.333333,
+    "fps": 30,
+    "frameCount": 130
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "f < HOLD_END",
+          "location": {
+            "column": 7,
+            "line": 37
+          }
+        },
+        {
+          "expression": "f < C2",
+          "location": {
+            "column": 7,
+            "line": 42
+          }
+        },
+        {
+          "expression": "p < 0.5",
+          "location": {
+            "column": 19,
+            "line": 48
+          }
+        },
+        {
+          "expression": "p < 0.5",
+          "location": {
+            "column": 81,
+            "line": 59
+          }
+        },
+        {
+          "expression": "f < C3",
+          "location": {
+            "column": 7,
+            "line": 75
+          }
+        },
+        {
+          "expression": "p < 0.5",
+          "location": {
+            "column": 21,
+            "line": 82
+          }
+        },
+        {
+          "expression": "f < WHIP",
+          "location": {
+            "column": 7,
+            "line": 100
+          }
+        },
+        {
+          "expression": "showOne",
+          "location": {
+            "column": 19,
+            "line": 106
+          }
+        },
+        {
+          "expression": "showOne",
+          "location": {
+            "column": 19,
+            "line": 107
+          }
+        },
+        {
+          "expression": "t >= 6",
+          "location": {
+            "column": 17,
+            "line": 132
+          }
+        },
+        {
+          "expression": "f >= 64",
+          "location": {
+            "column": 15,
+            "line": 139
+          }
+        },
+        {
+          "expression": "speeding",
+          "location": {
+            "column": 8,
+            "line": 151
+          }
+        },
+        {
+          "expression": "speeding",
+          "location": {
+            "column": 8,
+            "line": 152
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "95ff34cf19e6f49f080cb88e71901292a9beaa6db1d031a031341e86993cafb3",
+          "location": {
+            "column": 16,
+            "line": 121
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx#4800:4805"
+        },
+        {
+          "expressionSha256": "6e8e330beec19ee72ed79a495ec644342ed9fa9d97f342329646e08be9c68574",
+          "location": {
+            "column": 8,
+            "line": 151
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx#5902:5946"
+        },
+        {
+          "expressionSha256": "e081a8584c7c72130eb83c8ba0d4bd11c9e831aff1edc647a214b76499a8586a",
+          "location": {
+            "column": 8,
+            "line": 152
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx#5955:5999"
+        },
+        {
+          "expressionSha256": "1bfe0d567e0010aa54c5f18889fd453a9662917b64f0239bd7487329ddaa0715",
+          "location": {
+            "column": 8,
+            "line": 153
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx#6008:6030"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 34
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "p",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "t",
+          "inputRange": [
+            4,
+            7
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "4",
+              "sourceSpanSha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+            },
+            {
+              "expression": "7",
+              "sourceSpanSha256": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 44
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "p",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "t",
+          "inputRange": [
+            4,
+            7
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "4",
+              "sourceSpanSha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+            },
+            {
+              "expression": "7",
+              "sourceSpanSha256": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 77
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "p",
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "t",
+          "inputRange": [
+            4,
+            7
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "4",
+              "sourceSpanSha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+            },
+            {
+              "expression": "7",
+              "sourceSpanSha256": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 102
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.poly(5))",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            6
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "6",
+              "sourceSpanSha256": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683"
+            }
+          ],
+          "location": {
+            "column": 30,
+            "line": 132
+          },
+          "outputRange": [
+            900,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "900",
+              "sourceSpanSha256": "bdc5d8a48c23897906b09a9a3680bd2e9c8b3121edbda36f949800f0959c8d55"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "glow",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            57,
+            84
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "57",
+              "sourceSpanSha256": "c837649cce43f2729138e72cc315207057ac82599a59be72765a477f22d14a54"
+            },
+            {
+              "expression": "84",
+              "sourceSpanSha256": "44c8031cb036a7350d8b9b8603af662a4b9cdbd2f96e8d5de5af435c9c35da69"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 138
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            57,
+            60,
+            64
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "57",
+              "sourceSpanSha256": "c837649cce43f2729138e72cc315207057ac82599a59be72765a477f22d14a54"
+            },
+            {
+              "expression": "60",
+              "sourceSpanSha256": "39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9"
+            },
+            {
+              "expression": "64",
+              "sourceSpanSha256": "a68b412c4282555f15546cf6e1fc42893b7e07f271557ceb021821098dd66c1b"
+            }
+          ],
+          "location": {
+            "column": 29,
+            "line": 139
+          },
+          "outputRange": [
+            1,
+            1.07,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.07",
+              "sourceSpanSha256": "1fedb9c592f8dc6e7c5316ba43da17271a42fa78ad4ddb63bd8dda326464f948"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 16,
+            "line": 143
+          },
+          "name": "dash",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx#5564:5773",
+          "sourceSpanSha256": "bfb5e1649fd6acaba73baee1f5d56738e075d8a990636d9e63729eba3a0289eb"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 53
+          },
+          "motionProperties": [
+            {
+              "expression": "btnBg",
+              "property": "background"
+            },
+            {
+              "expression": "`translateY(${btnY}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx#2018"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 59
+          },
+          "motionProperties": [
+            {
+              "expression": "p < 0.5 ? G.card : G.line",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx#2333"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 62
+          },
+          "motionProperties": [
+            {
+              "expression": "-48 + btnY",
+              "property": "marginTop"
+            },
+            {
+              "expression": "`scale(${cursorScale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx#2498"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 85
+          },
+          "motionProperties": [
+            {
+              "expression": "trackBg",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx#3366"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 89
+          },
+          "motionProperties": [
+            {
+              "expression": "knobX",
+              "property": "left"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx#3547"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 111
+          },
+          "motionProperties": [
+            {
+              "expression": "`rotateX(${angle}deg)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx#4296"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 155
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${whipX}px) scale(${pop})`",
+              "property": "transform"
+            },
+            {
+              "expression": "`rgba(255,255,255,${0.72 * glow})`",
+              "property": "background"
+            },
+            {
+              "expression": "`5px solid rgba(47,47,47,${glow})`",
+              "property": "border"
+            },
+            {
+              "expression": "`0 0 ${70 * glow}px rgba(255,255,255,${0.95 * glow}), 0 0 ${26 * glow}px rgba(47,47,47,${0.28 * glow})`",
+              "property": "boxShadow"
+            },
+            {
+              "expression": "glow",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx#6061"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/WrightTripleCut.tsx",
+        "sha256": "ed71ad7e2081a78876b043601a14b793c0b2637ff33cc1034e2ba93f820a76cf"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "wright-triple-cut",
+  "extractionHash": "7f7c66d08182db61fc4e099b7febb31da21c7d8e903752a0b1a5568b0df6254a"
+}

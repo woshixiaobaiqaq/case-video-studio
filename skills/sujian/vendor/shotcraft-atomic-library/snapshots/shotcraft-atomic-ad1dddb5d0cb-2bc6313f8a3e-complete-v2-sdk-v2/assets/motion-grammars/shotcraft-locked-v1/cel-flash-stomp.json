@@ -1,0 +1,173 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "kind": "shotcraft-locked-motion-grammar",
+  "layers": [
+    {
+      "contentRef": {
+        "chromeKind": null,
+        "kind": "FIELD_NAME",
+        "ref": "APPROVED_TEXT"
+      },
+      "geometryRef": "APPROVED_TEXT_BOX",
+      "layerId": "approved-text",
+      "parentLayerId": null,
+      "staggerFrames": 30,
+      "temporalBlur": null,
+      "tracks": [
+        {
+          "driver": {
+            "damping": null,
+            "kind": "KEYFRAMES",
+            "mass": null,
+            "stiffness": null
+          },
+          "keyframes": [
+            {
+              "easing": "linear",
+              "frame": 0,
+              "value": 1
+            },
+            {
+              "easing": "linear",
+              "frame": 144,
+              "value": 1
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "visual": {
+        "fit": "contain",
+        "fontSize": null,
+        "fontToken": "MEMEX_SANS",
+        "fontWeight": null,
+        "lineHeight": null,
+        "overflow": "hidden",
+        "paletteToken": "MEMEX_INK",
+        "textAlign": "center",
+        "textMaskAssetRole": null,
+        "transformOriginUnit": "PERCENT",
+        "transformOriginX": 50,
+        "transformOriginY": 50
+      }
+    }
+  ],
+  "source": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx",
+    "sha256": "f165ca8da06930e0211e34ad52c269023b3303f89dbb08495e5ebf092d7ed6a6"
+  },
+  "sourceDurationFrames": 144,
+  "sourceFps": 30,
+  "styleId": "cel-flash-stomp",
+  "textCapacity": {
+    "geometryRef": "APPROVED_TEXT_BOX",
+    "maxGraphemes": 18,
+    "maxLines": 1,
+    "maxWords": 3,
+    "metrics": {
+      "fontSizeField": "fontSize",
+      "fontWeightField": "fontWeight",
+      "graphemeCountField": "graphemeCount",
+      "lineCountField": "lineCount",
+      "lineHeightField": "lineHeight",
+      "measuredHeightField": "measuredHeight",
+      "measuredWidthField": "measuredWidth"
+    },
+    "minGraphemes": 1
+  },
+  "typographyProgram": {
+    "alternateContentField": null,
+    "contentField": "APPROVED_TEXT",
+    "kind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+    "parameters": [
+      {
+        "name": "entryStartFrame",
+        "value": 0
+      },
+      {
+        "name": "flashStepFrames",
+        "value": 2
+      },
+      {
+        "name": "landFrames",
+        "value": 6
+      },
+      {
+        "name": "motionPeakFrame",
+        "value": 66
+      },
+      {
+        "name": "proofFontSize",
+        "value": 160
+      },
+      {
+        "name": "readableHoldFrame",
+        "value": 80
+      },
+      {
+        "name": "rotationDegrees",
+        "value": 2.5
+      },
+      {
+        "name": "settleFrame",
+        "value": 80
+      },
+      {
+        "name": "staggerFrames",
+        "value": 30
+      },
+      {
+        "name": "startScale",
+        "value": 1.18
+      },
+      {
+        "name": "undershootScale",
+        "value": 0.98
+      }
+    ],
+    "programId": "cel-flash-stomp",
+    "sourceExpressionRefs": [
+      {
+        "sha256": "f165ca8da06930e0211e34ad52c269023b3303f89dbb08495e5ebf092d7ed6a6",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx"
+      },
+      {
+        "sha256": "9f5cdc63fd34c60f056b5eb7b914df9cdca1bb1f3e82a31054d8a859f9e0f47f",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx#2898:2907"
+      },
+      {
+        "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx#range:0"
+      },
+      {
+        "sha256": "b8cbc38948375ba9789be4c7b4da56d790594cd5f488169fee62dd03cf39c9c3",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx#range:0.98"
+      },
+      {
+        "sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx#range:1"
+      },
+      {
+        "sha256": "c851818da2c4baa901131d0263d782fe6a0439f636cbc559f2fb4f54ffa04c8a",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx#range:1.18"
+      },
+      {
+        "sha256": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx#range:4"
+      },
+      {
+        "sha256": "3ada92f28b4ceda38562ebf047c6ff05400d4c572352a1142eedfef67d21e662",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx#range:66"
+      },
+      {
+        "sha256": "48449a14a4ff7d79bb7a1b6f3d488eba397c36ef25634c111b49baf362511afc",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx#range:80"
+      },
+      {
+        "sha256": "10d4ae679adf6e1f1835d40be65068ae4c1c0b5bef99522abd8884affcb2a095",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/cel-flash-stomp/CelFlashStomp.tsx#range:LAND"
+      }
+    ]
+  },
+  "grammarHash": "de4b07b315b3b6b09a875abb86b1b70b2bdbccf3e1d359d751698ea600f2386d"
+}

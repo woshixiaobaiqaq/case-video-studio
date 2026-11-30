@@ -1,0 +1,232 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/glow-orb-ambient.mp4",
+      "sha256": "760918b16074f1877053621b9d9a8d713fca35c7ccf47a5b69c41a201aedda22"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/effects/glow-flyline-moves.md",
+      "sha256": "e6e11ac3659debfc8918c956c4a3c5ccb202c76f89d5d3b09717fb240be6f8be"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/GlowOrbAmbient.tsx",
+        "sha256": "ae443fcbf79de1fd63b1219c2073830b47115c168d03aea2ef501154fd09fa60"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "f <= 90",
+          "location": {
+            "column": 5,
+            "line": 52
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "dd471aa26901bf2a5e3436877795e88e05d9f54f602501749b0c190e09b0f134",
+          "location": {
+            "column": 8,
+            "line": 86
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/GlowOrbAmbient.tsx#2684:3213"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 47
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.sin)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            90,
+            120
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "90",
+              "sourceSpanSha256": "69f59c273b6e669ac32a6dd5e1b2cb63333d8b004f9696447aee2d422ce63763"
+            },
+            {
+              "expression": "120",
+              "sourceSpanSha256": "2abaca4911e68fa9bfbf3482ee797fd5b9045b841fdff7253557c5fe15de6477"
+            }
+          ],
+          "location": {
+            "column": 9,
+            "line": 55
+          },
+          "outputRange": [
+            0,
+            18
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "18",
+              "sourceSpanSha256": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "fadeIn",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            0,
+            20
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "20",
+              "sourceSpanSha256": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 62
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "p",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "d",
+          "inputRange": [
+            180,
+            720
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "180",
+              "sourceSpanSha256": "7b69759630f869f2723875f873935fed29d2d12b10ef763c1c33b8e0004cb405"
+            },
+            {
+              "expression": "720",
+              "sourceSpanSha256": "d829857eb1366e70be857a69886d1555af0d32681beab068afb93492c2e2b843"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 74
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 16,
+            "line": 36
+          },
+          "name": "orbPos",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/GlowOrbAmbient.tsx#1121:1522",
+          "sourceSpanSha256": "e1c2724511f2a472a3e62597e4aae675c58e8ad269cb0a33f5c5850eaa3da1f6"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 87
+          },
+          "motionProperties": [
+            {
+              "expression": "positions[i].x - o.size / 2",
+              "property": "left"
+            },
+            {
+              "expression": "positions[i].y - o.size / 2",
+              "property": "top"
+            },
+            {
+              "expression": "fadeIn",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/GlowOrbAmbient.tsx#2713"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/GlowOrbAmbient.tsx",
+        "sha256": "ae443fcbf79de1fd63b1219c2073830b47115c168d03aea2ef501154fd09fa60"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "glow-orb-ambient",
+  "extractionHash": "a64c16d87ebbc7e3bc2bae47337391c9acbc33fd34d32480af9f9d3ac299674b"
+}

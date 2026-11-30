@@ -1,0 +1,145 @@
+{
+  "adapterFamilyId": "LAYERED_MEDIA_CAMERA",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/multiplane.mp4",
+      "sha256": "34fc6f5c979a0da8b02bd4cd3a1af4f0f1dcd2c90eef68bc599a15f1b7d55071"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/camera/depth-layer-moves.md",
+      "sha256": "3caa8ebc9c5ae5af8dfe3932f43bc88c1f1bd5d4e6980a0c0461be121bcf1acc"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/camera/depth-layer-moves/MultiplaneReal.tsx",
+        "sha256": "b67c6ab37f02f1df6033b54fdb08d1fa0aa85300404578be50715285d16d2124"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.5,
+    "fps": 30,
+    "frameCount": 135
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [],
+      "dynamicContentBindings": [],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 13
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "drive",
+          "easingExpression": "Easing.bezier(0.35, 0, 0.25, 1)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            10,
+            125
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "10",
+              "sourceSpanSha256": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+            },
+            {
+              "expression": "125",
+              "sourceSpanSha256": "0f8ef3377b30fc47f96b48247f463a726a802f62f3faa03d56403751d2f66c67"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 14
+          },
+          "outputRange": [
+            0,
+            1000
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1000",
+              "sourceSpanSha256": "40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 21
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${-drive * 0.35}px) scale(1.05)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/depth-layer-moves/MultiplaneReal.tsx#771"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 25
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${-drive * 0.7}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/depth-layer-moves/MultiplaneReal.tsx#1117"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 39
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${-drive * 1.4}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/depth-layer-moves/MultiplaneReal.tsx#1648"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/camera/depth-layer-moves/MultiplaneReal.tsx",
+        "sha256": "b67c6ab37f02f1df6033b54fdb08d1fa0aa85300404578be50715285d16d2124"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "multiplane",
+  "extractionHash": "d4d998f76f10cc4bf7940cbbaaa272592fe502f1b0169378baf94d9978251771"
+}

@@ -1,0 +1,244 @@
+{
+  "adapterFamilyId": "EDIT_RHYTHM_SEQUENCE",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/paparazzi-flash.mp4",
+      "sha256": "62e2b8a90418a454610d58d9e1fde78106d0723c512293ea4960d2af17e005ee"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/rhythm/beat-cut-moves.md",
+      "sha256": "8ddffa6bffa58ce9bd7573211e0decd7182e4719b3772a48e9b27085b325d8e7"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/beat-cut-moves/PaparazziFlash.tsx",
+        "sha256": "a3f622be9af943c752f7ac2ae293a7fac762c51a29d6e9812e8896cd706888f3"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.333333,
+    "fps": 30,
+    "frameCount": 130
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame >= FLASHES[i]",
+          "location": {
+            "column": 9,
+            "line": 43
+          }
+        },
+        {
+          "expression": "frame >= f && frame < f + DECAY + 1",
+          "location": {
+            "column": 9,
+            "line": 80
+          }
+        },
+        {
+          "expression": "frame >= f",
+          "location": {
+            "column": 9,
+            "line": 80
+          }
+        },
+        {
+          "expression": "frame >= f",
+          "location": {
+            "column": 39,
+            "line": 84
+          }
+        },
+        {
+          "expression": "inFlash",
+          "location": {
+            "column": 14,
+            "line": 85
+          }
+        },
+        {
+          "expression": "inFlash",
+          "location": {
+            "column": 14,
+            "line": 86
+          }
+        }
+      ],
+      "dynamicContentBindings": [],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 38
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.inOut(Easing.quad)",
+          "extrapolateLeft": null,
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            30
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "F1",
+              "sourceSpanSha256": "deae2d4d75857c1081f113bcfc950dca567dd5a2e14e6ac8fb8e5785ff4dd5ec"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 54
+          },
+          "outputRange": [
+            1.16,
+            1.2
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1.16",
+              "sourceSpanSha256": "16ffcff2eb9b46c0e9f4eca8c9725dd5bc64f18b39cc98a56dc7f35c5174954d"
+            },
+            {
+              "expression": "1.2",
+              "sourceSpanSha256": "77ac319bfe1979e2d799d9e6987e65feb54f61511c03552ebae990826c208590"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "t",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "FLASHES[seg]",
+              "sourceSpanSha256": "97c2ff5577b9745fee327ebc14989ef7f6240e31da94927f45860b1b326aaa48"
+            },
+            {
+              "expression": "FLASHES[seg] + SETTLE",
+              "sourceSpanSha256": "cb04935e98c336d7ed4c29085896da3445742082ba0b5322fa7b1446b78fbfb6"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 63
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "o",
+          "easingExpression": "Easing.out(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "f",
+              "sourceSpanSha256": "252f10c83610ebca1a059c0bae8255eba2f95be4d1d7bcfa89d7248a82d9f111"
+            },
+            {
+              "expression": "f + DECAY",
+              "sourceSpanSha256": "9f06add36e2e960f9d892f6a132b582cfe021684fa61858e2f1aca5866c3974f"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 75
+          },
+          "outputRange": [
+            0.95,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.95",
+              "sourceSpanSha256": "22fa3ce4995af8d96fcd771f0e1f5d74d8a98f36c3eec8e95bdf7524926b0141"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 14,
+            "line": 16
+          },
+          "name": "hash",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/beat-cut-moves/PaparazziFlash.tsx#538:640",
+          "sourceSpanSha256": "dfc8c7db3c96ae594d8629cb102069f37647c368b30fac48c32c638869f526c1"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 90
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(${jx}px, ${jy + settleY}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/beat-cut-moves/PaparazziFlash.tsx#2845"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/beat-cut-moves/PaparazziFlash.tsx",
+        "sha256": "a3f622be9af943c752f7ac2ae293a7fac762c51a29d6e9812e8896cd706888f3"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "paparazzi-flash",
+  "extractionHash": "220b96c284401c25db79943a0d7f90edd5eaa6b962aa221feeadb3f03fff5902"
+}

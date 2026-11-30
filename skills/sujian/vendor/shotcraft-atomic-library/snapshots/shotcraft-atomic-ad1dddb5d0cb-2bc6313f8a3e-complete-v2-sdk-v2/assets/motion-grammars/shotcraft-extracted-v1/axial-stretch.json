@@ -1,0 +1,290 @@
+{
+  "adapterFamilyId": "ELEMENT_FOCUS_CAMERA",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/axial-stretch.mp4",
+      "sha256": "7fa92fd9c8d3b888a0feb2174d2452e394056f4870c4db328d2f6ca556385a92"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/ui-entrance/element-body-moves.md",
+      "sha256": "d3cbcb1401dcfc8f6206d8a332b3092e212dc146d8ee1d7655c0619c0c0e0317"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/element-body-moves/AxialStretch.tsx",
+        "sha256": "90979985198b44c1fc620e2a8eaad86c09b2d013533d6528ef8892919c86c259"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "ad742d395c43bf43aed44e3a069d2b139b2ba81822f252dadd7a375332798845",
+          "location": {
+            "column": 8,
+            "line": 107
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/element-body-moves/AxialStretch.tsx#3416:3495"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 80
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.inOut(Easing.poly(4))",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start",
+              "sourceSpanSha256": "cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa"
+            },
+            {
+              "expression": "start + FLIGHT",
+              "sourceSpanSha256": "a6cd844cba8d7d05c7a075fce22c8e3c61325398d1299810c3602fb507234283"
+            }
+          ],
+          "location": {
+            "column": 3,
+            "line": 32
+          },
+          "outputRange": null,
+          "outputRangeExpressions": [
+            {
+              "expression": "START_X",
+              "sourceSpanSha256": "8b1d5e734f488b0d2b37223ab7b8d143e62d4147f0b286f5eccb06363a3c62a6"
+            },
+            {
+              "expression": "targetX",
+              "sourceSpanSha256": "3eb18ffea5ee9b3ae8b260fedbf3d774095e36cd00e8875b9e300d9606c37611"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "sqX",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "land",
+              "sourceSpanSha256": "90eae63487cae2df5b793b07c622680d2df6c9a024891c8a9bd98d08d5bc3d92"
+            },
+            {
+              "expression": "land + SQUASH / 2",
+              "sourceSpanSha256": "f087089aeefbeea8582600179fa91e59a19beec8d8be3d3c231857198536bb56"
+            },
+            {
+              "expression": "land + SQUASH",
+              "sourceSpanSha256": "45eb4f211defb855f0f6d98e8130745c4e1d405a1b70cdcf405259ac54c2781a"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 52
+          },
+          "outputRange": [
+            1,
+            0.85,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.85",
+              "sourceSpanSha256": "1e181f0934d441445f03ff51c972ef44275b830c10a80401e53b27bf5baf327a"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "sqY",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "land",
+              "sourceSpanSha256": "90eae63487cae2df5b793b07c622680d2df6c9a024891c8a9bd98d08d5bc3d92"
+            },
+            {
+              "expression": "land + SQUASH / 2",
+              "sourceSpanSha256": "f087089aeefbeea8582600179fa91e59a19beec8d8be3d3c231857198536bb56"
+            },
+            {
+              "expression": "land + SQUASH",
+              "sourceSpanSha256": "45eb4f211defb855f0f6d98e8130745c4e1d405a1b70cdcf405259ac54c2781a"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 57
+          },
+          "outputRange": [
+            1,
+            1.1,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.1",
+              "sourceSpanSha256": "b05e244762b1e472be89a93800cc3ee326743cecb55984bf12813addb8de66d0"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "titleOp",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            10
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "10",
+              "sourceSpanSha256": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 81
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 15,
+            "line": 31
+          },
+          "name": "posAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/element-body-moves/AxialStretch.tsx#953:1161",
+          "sourceSpanSha256": "d7dc1885d2e90f71fd5d5414e528aa1d0ee08d1fcf44aa4d213f2ab44397a289"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 5,
+            "line": 64
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${x}px) scaleX(${stretchX * sqX}) scaleY(${stretchY * sqY})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/element-body-moves/AxialStretch.tsx#2120"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 88
+          },
+          "motionProperties": [
+            {
+              "expression": "titleOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/element-body-moves/AxialStretch.tsx#2818"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 108
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/element-body-moves/AxialStretch.tsx#3447"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/element-body-moves/AxialStretch.tsx",
+        "sha256": "90979985198b44c1fc620e2a8eaad86c09b2d013533d6528ef8892919c86c259"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "axial-stretch",
+  "extractionHash": "f0add1fab4fe2cc16fdc5001a81a9a4ab04d1273de05a8995819981bdc6d6a2a"
+}

@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:karaoke-fill-sync:keyframes:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "approved-text.opacity",
+        "column": null,
+        "driverKind": "KEYFRAMES",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-rhythm-sync/KaraokeFillSync.tsx",
+        "sourceSha256": "eddd5a37905bbc7be54066a349dec2c48ebc1e856b30b9f6de906b6c6a374579",
+        "trackSignatureSha256": "1ff6325db51d3a131e04ef7100670c61d9c1edbd573f8803a3cf929d1318e2d0"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6a16a56651fe3906379c68c8a62e3b8d6ad2793afa7120fb2c53a8169079ab1d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "1ff6325db51d3a131e04ef7100670c61d9c1edbd573f8803a3cf929d1318e2d0",
+        "parametersJson": "{\"driver\":{\"damping\":null,\"kind\":\"KEYFRAMES\",\"mass\":null,\"stiffness\":null},\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":149,\"value\":1}],\"property\":\"opacity\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/karaoke-fill-sync.json",
+          "sha256": "77c569a968a9cacc6d60c4776c23bed1694964fe9d7a8a4e4fdd477482ed9bbe"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/karaoke-fill-sync.mp4",
+          "sha256": "2974dd64293f6515d6173451af102abe2ff473cced5c9306aa3c27b0ace16fcd"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/92fac47a6e31d0befe88a6ac.json",
+          "sha256": "10e591039958541c4712145bf0e1aad7991d820df6bd92413e60d40a094d6d6e"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/type-rhythm-sync/KaraokeFillSync.tsx",
+          "sha256": "eddd5a37905bbc7be54066a349dec2c48ebc1e856b30b9f6de906b6c6a374579"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:karaoke-fill-sync:typography-program",
+      "capability": "APPROVED_TEXT_PROGRAM",
+      "codeRef": {
+        "binding": "karaoke-fill-sync",
+        "column": null,
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-rhythm-sync/KaraokeFillSync.tsx",
+        "sourceSha256": "eddd5a37905bbc7be54066a349dec2c48ebc1e856b30b9f6de906b6c6a374579",
+        "trackSignatureSha256": "99b3430c12c5b6aceaf327edc1f6b46565f0c38b34f7c8b2a185397c672c1c6b"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "HOLD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "executorKind": "TEXT_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "APPROVED_TEXT_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableTextHost",
+        "programHash": "75b40ac68885046758544757b2c3d5c6c448679583eb5fd6587423f9ce505dbb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "text.program",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableTextHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "99b3430c12c5b6aceaf327edc1f6b46565f0c38b34f7c8b2a185397c672c1c6b",
+        "parametersJson": "{\"alternateContentField\":null,\"contentField\":\"APPROVED_TEXT\",\"kind\":\"SOURCE_LOCKED_TYPOGRAPHY_V1\",\"parameters\":[{\"name\":\"entryStartFrame\",\"value\":20},{\"name\":\"firstWordStartFrame\",\"value\":20},{\"name\":\"lastWordEndFrame\",\"value\":130},{\"name\":\"motionPeakFrame\",\"value\":85},{\"name\":\"proofFontSize\",\"value\":112},{\"name\":\"readableHoldFrame\",\"value\":130},{\"name\":\"settleFrame\",\"value\":130},{\"name\":\"staggerFrames\",\"value\":4},{\"name\":\"underlineHeightPx\",\"value\":8}],\"programId\":\"karaoke-fill-sync\",\"sourceExpressionRefs\":[{\"sha256\":\"eddd5a37905bbc7be54066a349dec2c48ebc1e856b30b9f6de906b6c6a374579\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-rhythm-sync/KaraokeFillSync.tsx\"},{\"sha256\":\"4d970285238413b0e962791da893e566f7cbae408b11e2814e9e5c8469daef13\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-rhythm-sync/KaraokeFillSync.tsx#1526:1770\"},{\"sha256\":\"777c99d7e40ddd53dd877a8939d0c633beef057a17e8f6ce1d233c4004a51c82\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-rhythm-sync/KaraokeFillSync.tsx#2334:2552\"},{\"sha256\":\"486233ce02fae67b09dc2fb36901a1d120a7aa8f1c2bac99dc4ff2383a12e62f\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-rhythm-sync/KaraokeFillSync.tsx#2432:2527\"},{\"sha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-rhythm-sync/KaraokeFillSync.tsx#range:0\"},{\"sha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-rhythm-sync/KaraokeFillSync.tsx#range:1\"},{\"sha256\":\"a379cc566850a976f78f286ec8931c8fa073a8ad0a56efd476c19896eb9b5f46\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-rhythm-sync/KaraokeFillSync.tsx#range:word.end\"},{\"sha256\":\"bc6e191a36bb76661080dc0f83f36c293583fe4dbcfa03c067cf8dd105902c76\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-rhythm-sync/KaraokeFillSync.tsx#range:word.start\"}]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/karaoke-fill-sync.json",
+          "sha256": "77c569a968a9cacc6d60c4776c23bed1694964fe9d7a8a4e4fdd477482ed9bbe"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/karaoke-fill-sync.mp4",
+          "sha256": "2974dd64293f6515d6173451af102abe2ff473cced5c9306aa3c27b0ace16fcd"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/9ea3b57a6455245558741575.json",
+          "sha256": "9901684ffecff614af71c2bc9260cef2e150186f4fee68561d22f2f66789ca1f"
+        }
+      ],
+      "propertyDomains": [
+        "text.registered-program"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/type-rhythm-sync/KaraokeFillSync.tsx",
+          "sha256": "eddd5a37905bbc7be54066a349dec2c48ebc1e856b30b9f6de906b6c6a374579"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "type-rhythm-sync",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "karaoke-fill-sync",
+  "effectHash": "ae63e3ecce5d2460ce452312bf037f7444668e87b18852297325cfadc27023b8"
+}

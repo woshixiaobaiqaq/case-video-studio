@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:marker-underline-title:keyframes:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "approved-text.opacity",
+        "column": null,
+        "driverKind": "KEYFRAMES",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx",
+        "sourceSha256": "84a7d49531511ec07d14fcc05887a672d8b449f9e9fdae5d1845e2f444248212",
+        "trackSignatureSha256": "877f1f08c980885df42f6cc7d79b0b0cd8d9bb9ab046618163c70d177ba7e95d"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6a16a56651fe3906379c68c8a62e3b8d6ad2793afa7120fb2c53a8169079ab1d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "877f1f08c980885df42f6cc7d79b0b0cd8d9bb9ab046618163c70d177ba7e95d",
+        "parametersJson": "{\"driver\":{\"damping\":null,\"kind\":\"KEYFRAMES\",\"mass\":null,\"stiffness\":null},\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":99,\"value\":1}],\"property\":\"opacity\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/marker-underline-title.json",
+          "sha256": "1ece2c190fa28b9ddfcb0ee6551fd082c7f0a1c1327d280d1b574e5896dc6d37"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/marker-underline-title.mp4",
+          "sha256": "7cb86073819218757817cabbc4fb336facc37ae4ce5046fc940506fcd41469b7"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/d15963c476b779e4b43df3d7.json",
+          "sha256": "793ab969e369105e9b643066b06e7b35299d765e8eea51e891141f71d49e98f9"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "low"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx",
+          "sha256": "84a7d49531511ec07d14fcc05887a672d8b449f9e9fdae5d1845e2f444248212"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:marker-underline-title:typography-program",
+      "capability": "APPROVED_TEXT_PROGRAM",
+      "codeRef": {
+        "binding": "marker-underline-title",
+        "column": null,
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx",
+        "sourceSha256": "84a7d49531511ec07d14fcc05887a672d8b449f9e9fdae5d1845e2f444248212",
+        "trackSignatureSha256": "321c0b1743b5da3b3868c26f8b9e49b8b4f73e42ce8f6e1e2bbe784a421ead9f"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "HOLD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "executorKind": "TEXT_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "APPROVED_TEXT_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableTextHost",
+        "programHash": "75b40ac68885046758544757b2c3d5c6c448679583eb5fd6587423f9ce505dbb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "text.program",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableTextHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "321c0b1743b5da3b3868c26f8b9e49b8b4f73e42ce8f6e1e2bbe784a421ead9f",
+        "parametersJson": "{\"alternateContentField\":null,\"contentField\":\"APPROVED_TEXT\",\"kind\":\"SOURCE_LOCKED_TYPOGRAPHY_V1\",\"parameters\":[{\"name\":\"enterDistancePx\",\"value\":36},{\"name\":\"enterFrames\",\"value\":22},{\"name\":\"entryStartFrame\",\"value\":0},{\"name\":\"motionPeakFrame\",\"value\":32},{\"name\":\"proofFontSize\",\"value\":104},{\"name\":\"readableHoldFrame\",\"value\":42},{\"name\":\"settleFrame\",\"value\":42},{\"name\":\"staggerFrames\",\"value\":0},{\"name\":\"underlineEndFrame\",\"value\":42},{\"name\":\"underlineSeed\",\"value\":77},{\"name\":\"underlineStartFrame\",\"value\":32}],\"programId\":\"marker-underline-title\",\"sourceExpressionRefs\":[{\"sha256\":\"84a7d49531511ec07d14fcc05887a672d8b449f9e9fdae5d1845e2f444248212\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx\"},{\"sha256\":\"51f760188518d05b36241a38f8e57c1463a4a1d1b4cccb985dfa6fb9adba2dc8\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx#2910:3012\"},{\"sha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx#range:0\"},{\"sha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx#range:1\"},{\"sha256\":\"785f3ec7eb32f30b90cd0fcf3657d388b5ff4297f2f9716ff66e9b69c05ddd09\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx#range:22\"},{\"sha256\":\"e29c9c180c6279b0b02abd6a1801c7c04082cf486ec027aa13515e4f3884bb6b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx#range:32\"},{\"sha256\":\"73475cb40a568e8da8a045ced110137e159f890ac4da883b6b17dc651b3a8049\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx#range:42\"}]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/marker-underline-title.json",
+          "sha256": "1ece2c190fa28b9ddfcb0ee6551fd082c7f0a1c1327d280d1b574e5896dc6d37"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/marker-underline-title.mp4",
+          "sha256": "7cb86073819218757817cabbc4fb336facc37ae4ce5046fc940506fcd41469b7"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/1633cf5248c68b85312ac94a.json",
+          "sha256": "b50fc516a51e69b784ffe70b347bad0509009d813c8c0fb9d689bd97adfcdcaa"
+        }
+      ],
+      "propertyDomains": [
+        "text.registered-program"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "low"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/marker-underline-title/MarkerUnderlineTitle.tsx",
+          "sha256": "84a7d49531511ec07d14fcc05887a672d8b449f9e9fdae5d1845e2f444248212"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "marker-underline-title",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "marker-underline-title",
+  "effectHash": "c3fea7ba7b3544cdbc709bf30f3d81c5aea3f8361dc3cba63d505a7530eca806"
+}

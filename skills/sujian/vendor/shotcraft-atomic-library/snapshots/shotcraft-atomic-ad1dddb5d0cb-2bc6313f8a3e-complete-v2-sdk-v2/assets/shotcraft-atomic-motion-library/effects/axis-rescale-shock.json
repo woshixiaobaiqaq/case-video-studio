@@ -1,0 +1,704 @@
+{
+  "adapterFamilyId": "DATA_CHART_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:axis-rescale-shock:interpolate:000",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "range",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 44,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+        "sourceSha256": "13ad5232884e4ad2a3439c4949f7237136ef98d98de17efd7fd261852ebb7313",
+        "trackSignatureSha256": "c7d83329a4e2e93b1fe38126dc6f04e9ee853ce8e353515214d540827bf5b19d"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "ca30a9ebfb85da2972a55c8c569d87fb951302dc0a372403653c237c891a6134",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftDataChartAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "c7d83329a4e2e93b1fe38126dc6f04e9ee853ce8e353515214d540827bf5b19d",
+        "parametersJson": "{\"binding\":\"range\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[78,90],\"inputRangeExpressions\":[{\"expression\":\"BEAT\",\"sourceSpanSha256\":\"4ed89036519dd8e3d6ae46802a62885a8a3679e946e2fb445acab85f58e31572\"},{\"expression\":\"RESCALE_END\",\"sourceSpanSha256\":\"67071eba0524694d32246136e62748a5e54897b966a2ee450b1f10906cd41346\"}],\"location\":{\"column\":17,\"line\":44},\"outputRange\":[100,400],\"outputRangeExpressions\":[{\"expression\":\"100\",\"sourceSpanSha256\":\"ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306\"},{\"expression\":\"400\",\"sourceSpanSha256\":\"26d228663f13a88592a12d16cf9587caab0388b262d6d9f126ed62f9333aca94\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/axis-rescale-shock.json",
+          "sha256": "a68c4ed255626949249ce0763334fe9cd4edad64b492a66f19047f3ddeb4aa74"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/axis-rescale-shock.mp4",
+          "sha256": "ae667829cc194ad6c0fdbea82e08bacc9fcf0ed34323ef5c3255b8e1af6674aa"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/c10736ecade3764ca7c92b35.json",
+          "sha256": "f96514550b1366b7bf83fa27b1db9ad809dc9e9d9772796a7b1891006af3ecfa"
+        }
+      ],
+      "propertyDomains": [
+        "data.range"
+      ],
+      "rendererAdapter": "ShotcraftDataChartAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "before-after-images",
+          "chart",
+          "numeric-result"
+        ],
+        "semanticActions": [
+          "reveal-difference",
+          "show-growth",
+          "verify-result"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "compare",
+          "read",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+          "sha256": "13ad5232884e4ad2a3439c4949f7237136ef98d98de17efd7fd261852ebb7313"
+        }
+      ],
+      "targetLayer": "DATA"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:axis-rescale-shock:interpolate:001",
+      "capability": "PATH_PROGRESS",
+      "codeRef": {
+        "binding": "drawT",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 51,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+        "sourceSha256": "13ad5232884e4ad2a3439c4949f7237136ef98d98de17efd7fd261852ebb7313",
+        "trackSignatureSha256": "987d6136a6c345b41a970371ab80d6124266d25229d62e982c2107a0be5a3920"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "PATH_STROKE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "7eb404f4d135d63b69925fd59a1ca2016a314bbf577cabb4f7af9dcd5b2a4f89",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "CURRENT_COLLECTION",
+            "name": "N",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftDataChartAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "path.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "987d6136a6c345b41a970371ab80d6124266d25229d62e982c2107a0be5a3920",
+        "parametersJson": "{\"binding\":\"drawT\",\"easingExpression\":\"Easing.inOut(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[12,46],\"inputRangeExpressions\":[{\"expression\":\"HOLD\",\"sourceSpanSha256\":\"aacf94b7be62f4948e03aa845eeab5649eed97292900c2b9d9c934fc852d23e4\"},{\"expression\":\"DRAW_END\",\"sourceSpanSha256\":\"e4346088b106af1548f684e3f0ff481a2111eee9a24ebdf5b4dd4e3a0bddfca3\"}],\"location\":{\"column\":17,\"line\":51},\"outputRange\":null,\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"N - 2\",\"sourceSpanSha256\":\"bd85b86882f3a3fa275bb7c4ffbc7112eea1d5c364543d207b6e99c6a9411ed1\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/axis-rescale-shock.json",
+          "sha256": "a68c4ed255626949249ce0763334fe9cd4edad64b492a66f19047f3ddeb4aa74"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/axis-rescale-shock.mp4",
+          "sha256": "ae667829cc194ad6c0fdbea82e08bacc9fcf0ed34323ef5c3255b8e1af6674aa"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/d9a49dc3aa63b2b576111116.json",
+          "sha256": "e9e3d966a5757c1afb4dfb29324ab22c2518b04aad3bf8055bbfa04e766be36b"
+        }
+      ],
+      "propertyDomains": [
+        "data.drawt"
+      ],
+      "rendererAdapter": "ShotcraftDataChartAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "before-after-images",
+          "chart",
+          "numeric-result"
+        ],
+        "semanticActions": [
+          "reveal-difference",
+          "show-growth",
+          "verify-result"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "compare",
+          "read",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+          "sha256": "13ad5232884e4ad2a3439c4949f7237136ef98d98de17efd7fd261852ebb7313"
+        }
+      ],
+      "targetLayer": "DATA"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:axis-rescale-shock:interpolate:002",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "shockT",
+        "column": 18,
+        "driverKind": "INTERPOLATE",
+        "line": 56,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+        "sourceSha256": "13ad5232884e4ad2a3439c4949f7237136ef98d98de17efd7fd261852ebb7313",
+        "trackSignatureSha256": "d275a1468cefb3c381aafb93a12afe625e1f9ffba821b57e06a8f6030a5a1589"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "ca30a9ebfb85da2972a55c8c569d87fb951302dc0a372403653c237c891a6134",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftDataChartAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "d275a1468cefb3c381aafb93a12afe625e1f9ffba821b57e06a8f6030a5a1589",
+        "parametersJson": "{\"binding\":\"shockT\",\"easingExpression\":\"Easing.in(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[48,62],\"inputRangeExpressions\":[{\"expression\":\"DRAW_END + 2\",\"sourceSpanSha256\":\"3142ba7bcecf932599135cd292a528ecf94ecdd0ab4f1c512775fdc037934f4c\"},{\"expression\":\"SHOCK_END\",\"sourceSpanSha256\":\"bbba63aaa42647b921d22f0faf87683230a076f724d1afb83dc854434b9ea5cc\"}],\"location\":{\"column\":18,\"line\":56},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/axis-rescale-shock.json",
+          "sha256": "a68c4ed255626949249ce0763334fe9cd4edad64b492a66f19047f3ddeb4aa74"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/axis-rescale-shock.mp4",
+          "sha256": "ae667829cc194ad6c0fdbea82e08bacc9fcf0ed34323ef5c3255b8e1af6674aa"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/3941ffc6c75572604a56f127.json",
+          "sha256": "be94956392ab90230ca768e37bba2dbb589fa221d783107fd84bb833f3b36964"
+        }
+      ],
+      "propertyDomains": [
+        "data.shockt"
+      ],
+      "rendererAdapter": "ShotcraftDataChartAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "before-after-images",
+          "chart",
+          "numeric-result"
+        ],
+        "semanticActions": [
+          "reveal-difference",
+          "show-growth",
+          "verify-result"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "compare",
+          "read",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+          "sha256": "13ad5232884e4ad2a3439c4949f7237136ef98d98de17efd7fd261852ebb7313"
+        }
+      ],
+      "targetLayer": "DATA"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:axis-rescale-shock:interpolate:003",
+      "capability": "FOCUS_SCALE",
+      "codeRef": {
+        "binding": "rescaleP",
+        "column": 20,
+        "driverKind": "INTERPOLATE",
+        "line": 64,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+        "sourceSha256": "13ad5232884e4ad2a3439c4949f7237136ef98d98de17efd7fd261852ebb7313",
+        "trackSignatureSha256": "1ef10b6db6eac28080ae8b1ed29c4af2a466a74e5b359a0e86daa4dc2372938f"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "29f5e96fd63fdac79f88b9abc432421f5b0fc07999b050003c247f310fce6bb4",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftDataChartAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "1ef10b6db6eac28080ae8b1ed29c4af2a466a74e5b359a0e86daa4dc2372938f",
+        "parametersJson": "{\"binding\":\"rescaleP\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[78,90],\"inputRangeExpressions\":[{\"expression\":\"BEAT\",\"sourceSpanSha256\":\"4ed89036519dd8e3d6ae46802a62885a8a3679e946e2fb445acab85f58e31572\"},{\"expression\":\"RESCALE_END\",\"sourceSpanSha256\":\"67071eba0524694d32246136e62748a5e54897b966a2ee450b1f10906cd41346\"}],\"location\":{\"column\":20,\"line\":64},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/axis-rescale-shock.json",
+          "sha256": "a68c4ed255626949249ce0763334fe9cd4edad64b492a66f19047f3ddeb4aa74"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/axis-rescale-shock.mp4",
+          "sha256": "ae667829cc194ad6c0fdbea82e08bacc9fcf0ed34323ef5c3255b8e1af6674aa"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/2693e74e44c215c45bbc1f52.json",
+          "sha256": "53d688263d857ae98f1a3e06094796965d92d1d05e9085302c6b76898a769199"
+        }
+      ],
+      "propertyDomains": [
+        "data.rescalep"
+      ],
+      "rendererAdapter": "ShotcraftDataChartAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "before-after-images",
+          "chart",
+          "numeric-result"
+        ],
+        "semanticActions": [
+          "reveal-difference",
+          "show-growth",
+          "verify-result"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "compare",
+          "read",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+          "sha256": "13ad5232884e4ad2a3439c4949f7237136ef98d98de17efd7fd261852ebb7313"
+        }
+      ],
+      "targetLayer": "DATA"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:axis-rescale-shock:interpolate:004",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "swap",
+        "column": 16,
+        "driverKind": "INTERPOLATE",
+        "line": 100,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+        "sourceSha256": "13ad5232884e4ad2a3439c4949f7237136ef98d98de17efd7fd261852ebb7313",
+        "trackSignatureSha256": "c205c77dc5875c8506190b8f7dca6edc40da7b53a110ff441eb3b336efaaef24"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "ca30a9ebfb85da2972a55c8c569d87fb951302dc0a372403653c237c891a6134",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftDataChartAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "c205c77dc5875c8506190b8f7dca6edc40da7b53a110ff441eb3b336efaaef24",
+        "parametersJson": "{\"binding\":\"swap\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[78,88],\"inputRangeExpressions\":[{\"expression\":\"BEAT\",\"sourceSpanSha256\":\"4ed89036519dd8e3d6ae46802a62885a8a3679e946e2fb445acab85f58e31572\"},{\"expression\":\"BEAT + 10\",\"sourceSpanSha256\":\"a19d5247e348d9b7fab1595e7bcb4b7022248a23ea9eadac9fe52655bc6057bc\"}],\"location\":{\"column\":16,\"line\":100},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/axis-rescale-shock.json",
+          "sha256": "a68c4ed255626949249ce0763334fe9cd4edad64b492a66f19047f3ddeb4aa74"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/axis-rescale-shock.mp4",
+          "sha256": "ae667829cc194ad6c0fdbea82e08bacc9fcf0ed34323ef5c3255b8e1af6674aa"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/49971cd84f6f747ba571f26f.json",
+          "sha256": "306bc7b3f2171d1aa5b59e2a4fc9d0a12ef9c253d0a5524856ba24442741c7a0"
+        }
+      ],
+      "propertyDomains": [
+        "data.swap"
+      ],
+      "rendererAdapter": "ShotcraftDataChartAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "before-after-images",
+          "chart",
+          "numeric-result"
+        ],
+        "semanticActions": [
+          "reveal-difference",
+          "show-growth",
+          "verify-result"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "compare",
+          "read",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+          "sha256": "13ad5232884e4ad2a3439c4949f7237136ef98d98de17efd7fd261852ebb7313"
+        }
+      ],
+      "targetLayer": "DATA"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:axis-rescale-shock:interpolate:005",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "markS",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 111,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+        "sourceSha256": "13ad5232884e4ad2a3439c4949f7237136ef98d98de17efd7fd261852ebb7313",
+        "trackSignatureSha256": "ab233d1da10e218d914b0c38fa6c0fca99ae2046746eaeb826d68bc392f7e45d"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "SETTLE",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "ca30a9ebfb85da2972a55c8c569d87fb951302dc0a372403653c237c891a6134",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftDataChartAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "ab233d1da10e218d914b0c38fa6c0fca99ae2046746eaeb826d68bc392f7e45d",
+        "parametersJson": "{\"binding\":\"markS\",\"easingExpression\":\"Easing.out(Easing.back(2.2))\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[90,98],\"inputRangeExpressions\":[{\"expression\":\"RESCALE_END\",\"sourceSpanSha256\":\"67071eba0524694d32246136e62748a5e54897b966a2ee450b1f10906cd41346\"},{\"expression\":\"MARK_END\",\"sourceSpanSha256\":\"a04f1ba8bdb531d7e876c350f6635355d879cc9e8c51e07670d4a5f9eb9b00a2\"}],\"location\":{\"column\":17,\"line\":111},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/axis-rescale-shock.json",
+          "sha256": "a68c4ed255626949249ce0763334fe9cd4edad64b492a66f19047f3ddeb4aa74"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/axis-rescale-shock.mp4",
+          "sha256": "ae667829cc194ad6c0fdbea82e08bacc9fcf0ed34323ef5c3255b8e1af6674aa"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/af3382550bc35321d77928eb.json",
+          "sha256": "c1213ec9b15eb176bf561a9064a647a086cd9ce9be684cf24e6f0369f5b3786e"
+        }
+      ],
+      "propertyDomains": [
+        "data.marks"
+      ],
+      "rendererAdapter": "ShotcraftDataChartAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "before-after-images",
+          "chart",
+          "numeric-result"
+        ],
+        "semanticActions": [
+          "reveal-difference",
+          "show-growth",
+          "verify-result"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "compare",
+          "read",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+          "sha256": "13ad5232884e4ad2a3439c4949f7237136ef98d98de17efd7fd261852ebb7313"
+        }
+      ],
+      "targetLayer": "DATA"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:axis-rescale-shock:interpolate:006",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "valS",
+        "column": 16,
+        "driverKind": "INTERPOLATE",
+        "line": 116,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+        "sourceSha256": "13ad5232884e4ad2a3439c4949f7237136ef98d98de17efd7fd261852ebb7313",
+        "trackSignatureSha256": "7da190490f33cbec500b0e577a765693a8d5264ac41b00be28f10d25978235aa"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "SETTLE",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "ca30a9ebfb85da2972a55c8c569d87fb951302dc0a372403653c237c891a6134",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftDataChartAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "7da190490f33cbec500b0e577a765693a8d5264ac41b00be28f10d25978235aa",
+        "parametersJson": "{\"binding\":\"valS\",\"easingExpression\":\"Easing.out(Easing.back(1.8))\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[98,108],\"inputRangeExpressions\":[{\"expression\":\"MARK_END\",\"sourceSpanSha256\":\"a04f1ba8bdb531d7e876c350f6635355d879cc9e8c51e07670d4a5f9eb9b00a2\"},{\"expression\":\"VAL_END\",\"sourceSpanSha256\":\"013dc1406550b2f82e2d38a70553e74b4a12030e7c41903e7cbaa5004e10bb83\"}],\"location\":{\"column\":16,\"line\":116},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/axis-rescale-shock.json",
+          "sha256": "a68c4ed255626949249ce0763334fe9cd4edad64b492a66f19047f3ddeb4aa74"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/axis-rescale-shock.mp4",
+          "sha256": "ae667829cc194ad6c0fdbea82e08bacc9fcf0ed34323ef5c3255b8e1af6674aa"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/2c3a11294e3585f02f61a712.json",
+          "sha256": "94cc34b78c5e44e6d37eba04bbab71799b97b656b59706e22f9394b69e3fb687"
+        }
+      ],
+      "propertyDomains": [
+        "data.vals"
+      ],
+      "rendererAdapter": "ShotcraftDataChartAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "before-after-images",
+          "chart",
+          "numeric-result"
+        ],
+        "semanticActions": [
+          "reveal-difference",
+          "show-growth",
+          "verify-result"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "compare",
+          "read",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/data/chart-live-moves/AxisRescaleShockV2.tsx",
+          "sha256": "13ad5232884e4ad2a3439c4949f7237136ef98d98de17efd7fd261852ebb7313"
+        }
+      ],
+      "targetLayer": "DATA"
+    }
+  ],
+  "blockers": [],
+  "cardId": "chart-live-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftDataChartAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "axis-rescale-shock",
+  "effectHash": "5afef23d9cb88de117b00676e4c6833702498e67e12294dd046e76edf5b72f53"
+}

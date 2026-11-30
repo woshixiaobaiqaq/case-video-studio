@@ -1,0 +1,318 @@
+{
+  "adapterFamilyId": "EDIT_RHYTHM_SEQUENCE",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:smash-cut:interpolate:000",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "p",
+        "column": 13,
+        "driverKind": "INTERPOLATE",
+        "line": 50,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/SmashCut.tsx",
+        "sourceSha256": "f4ceb69ef80212c21ad14fa9857d31bdb68970812764625da05be6dfecc889ee",
+        "trackSignatureSha256": "e804b4a8e0c18e37fc5fd873e9c1b77a3749b116dfc73ce84ec9dd9572559be1"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "cc44f41c2a1f1080b2ff7e9ef9bdf38adfab03f9eb2a5cd4eb47f96875a996fc",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "e",
+            "required": true
+          },
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "s",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftEditRhythmAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "e804b4a8e0c18e37fc5fd873e9c1b77a3749b116dfc73ce84ec9dd9572559be1",
+        "parametersJson": "{\"binding\":\"p\",\"easingExpression\":\"Easing.in(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"s\",\"sourceSpanSha256\":\"043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89\"},{\"expression\":\"e\",\"sourceSpanSha256\":\"3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea\"}],\"location\":{\"column\":13,\"line\":50},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/smash-cut.json",
+          "sha256": "ae8e99384fcaeeefc2c5f84252b3fe4de0c788ff93e714cd3d880ab37a3c215b"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/smash-cut.mp4",
+          "sha256": "fb7032e0aeeafbb036165e2d7a180f62662d27ece88182fcd3769d82d91020f6"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/abf3d0e6234be2bb8d0d5f86.json",
+          "sha256": "ac126ff80025beeb7299f7ca5050afac4ad6b7a203284aad652a34daeb407cfd"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.p"
+      ],
+      "rendererAdapter": "ShotcraftEditRhythmAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/SmashCut.tsx",
+          "sha256": "f4ceb69ef80212c21ad14fa9857d31bdb68970812764625da05be6dfecc889ee"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:smash-cut:interpolate:001",
+      "capability": "FOCUS_SCALE",
+      "codeRef": {
+        "binding": "bgScale",
+        "column": 19,
+        "driverKind": "INTERPOLATE",
+        "line": 81,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/SmashCut.tsx",
+        "sourceSha256": "f4ceb69ef80212c21ad14fa9857d31bdb68970812764625da05be6dfecc889ee",
+        "trackSignatureSha256": "2952926f1c661d73daf710de3399ed2219690aa7f0b7355395caa715701ae7aa"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "c7fedbfccb4f48dea5fc72299ad1efe7c9b24d2e5617496659025da92894f2dc",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftEditRhythmAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "2952926f1c661d73daf710de3399ed2219690aa7f0b7355395caa715701ae7aa",
+        "parametersJson": "{\"binding\":\"bgScale\",\"easingExpression\":\"Easing.in(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[0,42],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"CUT\",\"sourceSpanSha256\":\"4d34d4803033b98f08f1ba3861e51f0881e20e4d463538beefeb185019432853\"}],\"location\":{\"column\":19,\"line\":81},\"outputRange\":[1,1.55],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"1.55\",\"sourceSpanSha256\":\"9e0b4cf4674e99f35cee887f39a536d7eec76952c7ad0dac343845eae33337ea\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/smash-cut.json",
+          "sha256": "ae8e99384fcaeeefc2c5f84252b3fe4de0c788ff93e714cd3d880ab37a3c215b"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/smash-cut.mp4",
+          "sha256": "fb7032e0aeeafbb036165e2d7a180f62662d27ece88182fcd3769d82d91020f6"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/dff075f91a4a8348279fa0db.json",
+          "sha256": "7a7cc8ebbe83fb69c5671c972e097e44cd35861df8bf064448077c8a6e8ed194"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.bgscale"
+      ],
+      "rendererAdapter": "ShotcraftEditRhythmAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/SmashCut.tsx",
+          "sha256": "f4ceb69ef80212c21ad14fa9857d31bdb68970812764625da05be6dfecc889ee"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:smash-cut:interpolate:002",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "bgRot",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 85,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/SmashCut.tsx",
+        "sourceSha256": "f4ceb69ef80212c21ad14fa9857d31bdb68970812764625da05be6dfecc889ee",
+        "trackSignatureSha256": "ea36cbce3e5ff69f6ba6eb06e94ee585e5de630c5766062590f900d2cf3f04f6"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "140002698077bd9cdff1d8e1e4189d17aaefe63e0d37e5b5681c98d6d79a1dc4",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftEditRhythmAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "ea36cbce3e5ff69f6ba6eb06e94ee585e5de630c5766062590f900d2cf3f04f6",
+        "parametersJson": "{\"binding\":\"bgRot\",\"easingExpression\":\"Easing.in(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[0,42],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"CUT\",\"sourceSpanSha256\":\"4d34d4803033b98f08f1ba3861e51f0881e20e4d463538beefeb185019432853\"}],\"location\":{\"column\":17,\"line\":85},\"outputRange\":[0,1.8],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1.8\",\"sourceSpanSha256\":\"a97b042d7bd59d92a46e8ab17f7dff7326067c74b938e6f6daabf1768932330d\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/smash-cut.json",
+          "sha256": "ae8e99384fcaeeefc2c5f84252b3fe4de0c788ff93e714cd3d880ab37a3c215b"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/smash-cut.mp4",
+          "sha256": "fb7032e0aeeafbb036165e2d7a180f62662d27ece88182fcd3769d82d91020f6"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/801ede596599e2018d2a5ccb.json",
+          "sha256": "56f5c3a7a811378de9580c2ca9cf31c0603724696ed58a954f81a7c78e7ddae7"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.bgrot"
+      ],
+      "rendererAdapter": "ShotcraftEditRhythmAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/SmashCut.tsx",
+          "sha256": "f4ceb69ef80212c21ad14fa9857d31bdb68970812764625da05be6dfecc889ee"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "trailer-grammar-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftEditRhythmAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "smash-cut",
+  "effectHash": "3460717c3d8b1778c8183e5e3af9bc6d1f88a7f2f85d07945569e1cbb577ec48"
+}

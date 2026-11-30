@@ -1,0 +1,313 @@
+{
+  "adapterFamilyId": "ELEMENT_FOCUS_CAMERA",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "CAMERA",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:crash-zoom-punch:interpolate:000",
+      "capability": "FOCUS_SCALE",
+      "codeRef": {
+        "binding": "zoom",
+        "column": 16,
+        "driverKind": "INTERPOLATE",
+        "line": 17,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/camera/crash-zoom-punch/CrashZoomReal.tsx",
+        "sourceSha256": "495a5afc91a4c93424d15edf35c8767d1ff90f4d9515bb9194f68d7f355a181f",
+        "trackSignatureSha256": "5a67594cb88d78c148084b3884ae9f87a05508937a7c8df215c9131bcbb2e658"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "d94a70d5235ddeb10c53ee68ccf025455412eadecb4192fcf302cefd43790a4f",
+        "requiredGeometry": "VERIFIED_DESTINATION",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftElementFocusAdapter",
+        "targetCardinality": "SOURCE_AND_DESTINATION",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "5a67594cb88d78c148084b3884ae9f87a05508937a7c8df215c9131bcbb2e658",
+        "parametersJson": "{\"binding\":\"zoom\",\"easingExpression\":\"Easing.bezier(0.55, 0, 0.7, 1)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[40,46,51],\"inputRangeExpressions\":[{\"expression\":\"40\",\"sourceSpanSha256\":\"d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103\"},{\"expression\":\"46\",\"sourceSpanSha256\":\"25fc0e7096fc653718202dc30b0c580b8ab87eac11a700cba03a7c021bc35b0c\"},{\"expression\":\"51\",\"sourceSpanSha256\":\"031b4af5197ec30a926f48cf40e11a7dbc470048a21e4003b7a3c07c5dab1baa\"}],\"location\":{\"column\":16,\"line\":17},\"outputRange\":[1,2.6,2.45],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"2.6\",\"sourceSpanSha256\":\"af3266e6d0f3bba206c2e954c21ff72182e440557702a3f79f4c6bdfb577fed5\"},{\"expression\":\"2.45\",\"sourceSpanSha256\":\"0be838584e0bb2d91b88cd607e07af75c480506ee612a8143233b6a13672ec6c\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/crash-zoom-punch.json",
+          "sha256": "c7d82cb57481c928df4f2969c38918deed5c51fedf2367b27bd156e88b4866b3"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/crash-zoom-punch.mp4",
+          "sha256": "041ee7c5ccab47bfae7ce85a2bbb7b575d487e9dfda1b473fd1a8d1b1c61577e"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/8829051cac151a6dc73b8e6b.json",
+          "sha256": "f6f3676bff737e8cdae2f3ac37c3d0f032934ca373c3d976a013b03d9380894c"
+        }
+      ],
+      "propertyDomains": [
+        "composition.zoom"
+      ],
+      "rendererAdapter": "ShotcraftElementFocusAdapter",
+      "requiredGeometry": "VERIFIED_DESTINATION",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "full-page-capture",
+          "image",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "focus",
+          "inspect",
+          "reveal"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/camera/crash-zoom-punch/CrashZoomReal.tsx",
+          "sha256": "495a5afc91a4c93424d15edf35c8767d1ff90f4d9515bb9194f68d7f355a181f"
+        }
+      ],
+      "targetLayer": "COMPOSITION"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "CAMERA",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:crash-zoom-punch:interpolate:001",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "cx",
+        "column": 14,
+        "driverKind": "INTERPOLATE",
+        "line": 21,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/camera/crash-zoom-punch/CrashZoomReal.tsx",
+        "sourceSha256": "495a5afc91a4c93424d15edf35c8767d1ff90f4d9515bb9194f68d7f355a181f",
+        "trackSignatureSha256": "69305552c0146c416fa62ed1728e5f109248515f4a68fee4b253b2544bcd398c"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "e4bbbdf5f23da34f3b6519e156fd36e35e8db613f084ff25014e2ad7193fadcd",
+        "requiredGeometry": "VERIFIED_DESTINATION",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftElementFocusAdapter",
+        "targetCardinality": "SOURCE_AND_DESTINATION",
+        "targetChannel": "transform.translate",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "69305552c0146c416fa62ed1728e5f109248515f4a68fee4b253b2544bcd398c",
+        "parametersJson": "{\"binding\":\"cx\",\"easingExpression\":\"Easing.in(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[40,46],\"inputRangeExpressions\":[{\"expression\":\"40\",\"sourceSpanSha256\":\"d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103\"},{\"expression\":\"46\",\"sourceSpanSha256\":\"25fc0e7096fc653718202dc30b0c580b8ab87eac11a700cba03a7c021bc35b0c\"}],\"location\":{\"column\":14,\"line\":21},\"outputRange\":[960,960],\"outputRangeExpressions\":[{\"expression\":\"960\",\"sourceSpanSha256\":\"7f5642cd0c851c48e5dfbd492e1cdee9a93cba81b38677376437c6587b3af95e\"},{\"expression\":\"TARGET.cx\",\"sourceSpanSha256\":\"0ca1ae8edb085b0b0528b0e64c223132ca451c5ebdede9b625e52f75ed4e7146\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/crash-zoom-punch.json",
+          "sha256": "c7d82cb57481c928df4f2969c38918deed5c51fedf2367b27bd156e88b4866b3"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/crash-zoom-punch.mp4",
+          "sha256": "041ee7c5ccab47bfae7ce85a2bbb7b575d487e9dfda1b473fd1a8d1b1c61577e"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/ea908af2b339659bee498f31.json",
+          "sha256": "6f6fb8b6f8ea01d3c928d173eb08a98cbe37edd9d54e721e659766accbe696f0"
+        }
+      ],
+      "propertyDomains": [
+        "composition.cx"
+      ],
+      "rendererAdapter": "ShotcraftElementFocusAdapter",
+      "requiredGeometry": "VERIFIED_DESTINATION",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "full-page-capture",
+          "image",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "focus",
+          "inspect",
+          "reveal"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/camera/crash-zoom-punch/CrashZoomReal.tsx",
+          "sha256": "495a5afc91a4c93424d15edf35c8767d1ff90f4d9515bb9194f68d7f355a181f"
+        }
+      ],
+      "targetLayer": "COMPOSITION"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "CAMERA",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:crash-zoom-punch:interpolate:002",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "cy",
+        "column": 14,
+        "driverKind": "INTERPOLATE",
+        "line": 24,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/camera/crash-zoom-punch/CrashZoomReal.tsx",
+        "sourceSha256": "495a5afc91a4c93424d15edf35c8767d1ff90f4d9515bb9194f68d7f355a181f",
+        "trackSignatureSha256": "d777d54a6b17c075f90a01fd2ed10b1287ed08ae7cd274b526135d7a266de9fa"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "e4bbbdf5f23da34f3b6519e156fd36e35e8db613f084ff25014e2ad7193fadcd",
+        "requiredGeometry": "VERIFIED_DESTINATION",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftElementFocusAdapter",
+        "targetCardinality": "SOURCE_AND_DESTINATION",
+        "targetChannel": "transform.translate",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "d777d54a6b17c075f90a01fd2ed10b1287ed08ae7cd274b526135d7a266de9fa",
+        "parametersJson": "{\"binding\":\"cy\",\"easingExpression\":\"Easing.in(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[40,46],\"inputRangeExpressions\":[{\"expression\":\"40\",\"sourceSpanSha256\":\"d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103\"},{\"expression\":\"46\",\"sourceSpanSha256\":\"25fc0e7096fc653718202dc30b0c580b8ab87eac11a700cba03a7c021bc35b0c\"}],\"location\":{\"column\":14,\"line\":24},\"outputRange\":[720,772],\"outputRangeExpressions\":[{\"expression\":\"VIEW_Y + 540\",\"sourceSpanSha256\":\"7c9b04e8bb929067530ed01ac979cf93e9c6a0400ef2f9b66b8ec9b98f800b04\"},{\"expression\":\"TARGET.cy\",\"sourceSpanSha256\":\"89052b3fcd85c6a43d6737a45fc032df83c3fc60db0d14e4fe8cfdb64ab0ff9a\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/crash-zoom-punch.json",
+          "sha256": "c7d82cb57481c928df4f2969c38918deed5c51fedf2367b27bd156e88b4866b3"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/crash-zoom-punch.mp4",
+          "sha256": "041ee7c5ccab47bfae7ce85a2bbb7b575d487e9dfda1b473fd1a8d1b1c61577e"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/729852cc143dce1ed1941b87.json",
+          "sha256": "7b5e50795e233a6123ca48e2bac2fd21539066f76aa6e5b29fbfeca8146bded9"
+        }
+      ],
+      "propertyDomains": [
+        "composition.cy"
+      ],
+      "rendererAdapter": "ShotcraftElementFocusAdapter",
+      "requiredGeometry": "VERIFIED_DESTINATION",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "full-page-capture",
+          "image",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "focus",
+          "inspect",
+          "reveal"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/camera/crash-zoom-punch/CrashZoomReal.tsx",
+          "sha256": "495a5afc91a4c93424d15edf35c8767d1ff90f4d9515bb9194f68d7f355a181f"
+        }
+      ],
+      "targetLayer": "COMPOSITION"
+    }
+  ],
+  "blockers": [],
+  "cardId": "crash-zoom-punch",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftElementFocusAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "crash-zoom-punch",
+  "effectHash": "8ad0e5e1bdaab0c729eff9385f1b1d46871b1a9e69f0afb775192cc120347583"
+}

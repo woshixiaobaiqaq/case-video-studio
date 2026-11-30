@@ -1,0 +1,1009 @@
+{
+  "adapterFamilyId": "ELEMENT_FOCUS_CAMERA",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:segmented-thumb-hero:interpolate:000",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "ctrlY",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 67,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+        "sourceSha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41",
+        "trackSignatureSha256": "3c916cec21cd207cd255290b1edf7840f00de626b95fa99b40f105c43389c5f1"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "09daf63d1b579745c10f3b2f3f8395afd5a16bf97c9797ce1a70e2fc06a1047f",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "floatT",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftElementFocusAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.translate",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "3c916cec21cd207cd255290b1edf7840f00de626b95fa99b40f105c43389c5f1",
+        "parametersJson": "{\"binding\":\"ctrlY\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"floatT\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":17,\"line\":67},\"outputRange\":[200,0],\"outputRangeExpressions\":[{\"expression\":\"200\",\"sourceSpanSha256\":\"27badc983df1780b60c2b3fa9d3a19a00e46aac798451f0febdca52920faaddf\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/segmented-thumb-hero.json",
+          "sha256": "282b272d53723130896969b911f5b0391017eaae131bef974a3c61ea4351d145"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/segmented-thumb-hero.mp4",
+          "sha256": "e5c617fba850e67d2400927a5b8185d4f6197c2a0ab5d780f21bd97c7312c4d3"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/150a5ea4351a9040b059c424.json",
+          "sha256": "f2113080ea0ea4edcf92fd660b452ccdb09dfefd51ee53b2bdd3e8ef02e516ec"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.ctrly"
+      ],
+      "rendererAdapter": "ShotcraftElementFocusAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+          "sha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:segmented-thumb-hero:interpolate:001",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "curT",
+        "column": 16,
+        "driverKind": "INTERPOLATE",
+        "line": 76,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+        "sourceSha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41",
+        "trackSignatureSha256": "1b9ddacc7c4115161209c2bf440a9e0564c03fb125472ff3dfc8140d6da61b3d"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "602bda83fc007c48bd8efe5992df8d6ee0edf7f2586cc0d266c1411c73d11cb8",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftElementFocusAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "1b9ddacc7c4115161209c2bf440a9e0564c03fb125472ff3dfc8140d6da61b3d",
+        "parametersJson": "{\"binding\":\"curT\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[20,44],\"inputRangeExpressions\":[{\"expression\":\"CURSOR_IN\",\"sourceSpanSha256\":\"764ca0a631764bcace18e0790677df16ae47c15e0f928d8bce5aea805af9057b\"},{\"expression\":\"CURSOR_IN + 24\",\"sourceSpanSha256\":\"03d7f1fef2a7e317f8c64f8f498ee53c6be22795fea90dc39ed17e49920a212d\"}],\"location\":{\"column\":16,\"line\":76},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/segmented-thumb-hero.json",
+          "sha256": "282b272d53723130896969b911f5b0391017eaae131bef974a3c61ea4351d145"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/segmented-thumb-hero.mp4",
+          "sha256": "e5c617fba850e67d2400927a5b8185d4f6197c2a0ab5d780f21bd97c7312c4d3"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/811c57a576a8c45b8e32e831.json",
+          "sha256": "2dc256b041ab1335df6ab443f3aba2f4f3f726be47b73f97ebcd4ebac6f40416"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.curt"
+      ],
+      "rendererAdapter": "ShotcraftElementFocusAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+          "sha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:segmented-thumb-hero:interpolate:002",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "curX",
+        "column": 16,
+        "driverKind": "INTERPOLATE",
+        "line": 81,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+        "sourceSha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41",
+        "trackSignatureSha256": "578dbca12e67928e4bb7d7b3700579716b35b1b61e95a4c7d18e666ee522e4cf"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "65d221d33c89a18515823dbecd18c555fe840312fa7362e33095659876e3948e",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "curT",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftElementFocusAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.translate",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "578dbca12e67928e4bb7d7b3700579716b35b1b61e95a4c7d18e666ee522e4cf",
+        "parametersJson": "{\"binding\":\"curX\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"curT\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":16,\"line\":81},\"outputRange\":[1780,1210],\"outputRangeExpressions\":[{\"expression\":\"1780\",\"sourceSpanSha256\":\"d8d0dedb4bda4204d0b5e1de5a990a00757aa2d80a64bd97699cad3b3d6fbf5f\"},{\"expression\":\"1210\",\"sourceSpanSha256\":\"45297c633d331e6ac35169ebaaf75bc7fafd206ebb59ba4efd80566936e46eb0\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/segmented-thumb-hero.json",
+          "sha256": "282b272d53723130896969b911f5b0391017eaae131bef974a3c61ea4351d145"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/segmented-thumb-hero.mp4",
+          "sha256": "e5c617fba850e67d2400927a5b8185d4f6197c2a0ab5d780f21bd97c7312c4d3"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/d87c028e83f1b0820e6cbf81.json",
+          "sha256": "e86fdf13b22e90422ed85171694c0b2857c5aedfe2b06dc4dc580e6e70c395c7"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.curx"
+      ],
+      "rendererAdapter": "ShotcraftElementFocusAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+          "sha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:segmented-thumb-hero:interpolate:003",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "curY",
+        "column": 16,
+        "driverKind": "INTERPOLATE",
+        "line": 82,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+        "sourceSha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41",
+        "trackSignatureSha256": "c831495a5aea6fa3f7324b25840038e6d0df7da5c7d1dd8974c9f5ab18561b65"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "65d221d33c89a18515823dbecd18c555fe840312fa7362e33095659876e3948e",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "curT",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftElementFocusAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.translate",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "c831495a5aea6fa3f7324b25840038e6d0df7da5c7d1dd8974c9f5ab18561b65",
+        "parametersJson": "{\"binding\":\"curY\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"curT\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":16,\"line\":82},\"outputRange\":[1020,620],\"outputRangeExpressions\":[{\"expression\":\"1020\",\"sourceSpanSha256\":\"f296867839c8befafed32b55a7c11ab4ad14387d2434b970a55237d537bc9353\"},{\"expression\":\"620\",\"sourceSpanSha256\":\"524148f24802f8c68974c2e1ecc8b8f47d0d60b7a0d1948951c050a25b5a8e59\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/segmented-thumb-hero.json",
+          "sha256": "282b272d53723130896969b911f5b0391017eaae131bef974a3c61ea4351d145"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/segmented-thumb-hero.mp4",
+          "sha256": "e5c617fba850e67d2400927a5b8185d4f6197c2a0ab5d780f21bd97c7312c4d3"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/d656a277dfef1d3858cba262.json",
+          "sha256": "40dbff4496e97c65a1e2278ba93c90cf6ebea2b1ef12beb1d8913ccc26594703"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.cury"
+      ],
+      "rendererAdapter": "ShotcraftElementFocusAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+          "sha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:segmented-thumb-hero:interpolate:004",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "press",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 84,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+        "sourceSha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41",
+        "trackSignatureSha256": "f9282144078560ec209d806c4c3e0fbcd943b01a133617ce0eea296237f6b133"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "602bda83fc007c48bd8efe5992df8d6ee0edf7f2586cc0d266c1411c73d11cb8",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftElementFocusAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "f9282144078560ec209d806c4c3e0fbcd943b01a133617ce0eea296237f6b133",
+        "parametersJson": "{\"binding\":\"press\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[48,51,55],\"inputRangeExpressions\":[{\"expression\":\"CLICK\",\"sourceSpanSha256\":\"1bc1974b76b6c44bb92ccd36e5bac02712b835c17d4309e3f6f8cfb1594c35b5\"},{\"expression\":\"CLICK + 3\",\"sourceSpanSha256\":\"e41da6d0fd2cc7f2609b3e9f14e756ea90de95f98288c36e9411be78eb751466\"},{\"expression\":\"CLICK + 7\",\"sourceSpanSha256\":\"9aa90fd4df3c357085692ec95a5c663f7e4798bee647454d148a6fb2780ebe68\"}],\"location\":{\"column\":17,\"line\":84},\"outputRange\":[0,1,0],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/segmented-thumb-hero.json",
+          "sha256": "282b272d53723130896969b911f5b0391017eaae131bef974a3c61ea4351d145"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/segmented-thumb-hero.mp4",
+          "sha256": "e5c617fba850e67d2400927a5b8185d4f6197c2a0ab5d780f21bd97c7312c4d3"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/f0254d7e9ec4a611fe6fc53e.json",
+          "sha256": "654682309ab33da3844fdce4ec93f6ca1229ba44093db8892d5b5687cfc52493"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.press"
+      ],
+      "rendererAdapter": "ShotcraftElementFocusAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+          "sha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:segmented-thumb-hero:interpolate:005",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "thumbT",
+        "column": 18,
+        "driverKind": "INTERPOLATE",
+        "line": 90,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+        "sourceSha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41",
+        "trackSignatureSha256": "53cbc4b4fda59097d750704fbe2695fb7510b0bb8a875f289b9c5db4fcfe7827"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "602bda83fc007c48bd8efe5992df8d6ee0edf7f2586cc0d266c1411c73d11cb8",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftElementFocusAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "53cbc4b4fda59097d750704fbe2695fb7510b0bb8a875f289b9c5db4fcfe7827",
+        "parametersJson": "{\"binding\":\"thumbT\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[52,60],\"inputRangeExpressions\":[{\"expression\":\"SLIDE\",\"sourceSpanSha256\":\"046b55fa8a955f3b7cdd68f8d3f996353490eb1f2c3f13fd84f9b9f95e600053\"},{\"expression\":\"SLIDE_END\",\"sourceSpanSha256\":\"ce2f379338045c113d593429cec92b08b586d49d81b0c28f6af41ae0492636f9\"}],\"location\":{\"column\":18,\"line\":90},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/segmented-thumb-hero.json",
+          "sha256": "282b272d53723130896969b911f5b0391017eaae131bef974a3c61ea4351d145"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/segmented-thumb-hero.mp4",
+          "sha256": "e5c617fba850e67d2400927a5b8185d4f6197c2a0ab5d780f21bd97c7312c4d3"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/38a85d0999fddfe23b8be610.json",
+          "sha256": "9a11d1b229035486241119ce0dc4a88b492b695d6c5ef605c38a6795aa123686"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.thumbt"
+      ],
+      "rendererAdapter": "ShotcraftElementFocusAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+          "sha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:segmented-thumb-hero:interpolate:006",
+      "capability": "FOCUS_SCALE",
+      "codeRef": {
+        "binding": "askScale",
+        "column": 20,
+        "driverKind": "INTERPOLATE",
+        "line": 100,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+        "sourceSha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41",
+        "trackSignatureSha256": "fe675a81993077d329aaa7fab4ae7eabf59be9e3dd8a60b340a7fcec8f202652"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "0476e060fb52687c84f9864c96c5ea150f0b8cc419bdff4c4714f853ccd33fcb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftElementFocusAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "fe675a81993077d329aaa7fab4ae7eabf59be9e3dd8a60b340a7fcec8f202652",
+        "parametersJson": "{\"binding\":\"askScale\",\"easingExpression\":\"Easing.in(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[52,58],\"inputRangeExpressions\":[{\"expression\":\"SLIDE\",\"sourceSpanSha256\":\"046b55fa8a955f3b7cdd68f8d3f996353490eb1f2c3f13fd84f9b9f95e600053\"},{\"expression\":\"SLIDE + 6\",\"sourceSpanSha256\":\"bdc695b91e2810fef08b0bf36e41a4037fc1c8231deb69846670713d53e63d0e\"}],\"location\":{\"column\":20,\"line\":100},\"outputRange\":[1,0],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/segmented-thumb-hero.json",
+          "sha256": "282b272d53723130896969b911f5b0391017eaae131bef974a3c61ea4351d145"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/segmented-thumb-hero.mp4",
+          "sha256": "e5c617fba850e67d2400927a5b8185d4f6197c2a0ab5d780f21bd97c7312c4d3"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/e4851265a457caf5748f78d0.json",
+          "sha256": "cb3c44bae6825dda79bcb7d5cb94574b1452edbccc4d11b1c3679baa48dfa7c2"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.askscale"
+      ],
+      "rendererAdapter": "ShotcraftElementFocusAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+          "sha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:segmented-thumb-hero:interpolate:007",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "rippleT",
+        "column": 19,
+        "driverKind": "INTERPOLATE",
+        "line": 107,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+        "sourceSha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41",
+        "trackSignatureSha256": "8920d5152a86258fcb4a6d579c41b7e53bb45a4f24582e8dbad5fc61661fe339"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "602bda83fc007c48bd8efe5992df8d6ee0edf7f2586cc0d266c1411c73d11cb8",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftElementFocusAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "8920d5152a86258fcb4a6d579c41b7e53bb45a4f24582e8dbad5fc61661fe339",
+        "parametersJson": "{\"binding\":\"rippleT\",\"easingExpression\":\"Easing.out(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[48,60],\"inputRangeExpressions\":[{\"expression\":\"CLICK\",\"sourceSpanSha256\":\"1bc1974b76b6c44bb92ccd36e5bac02712b835c17d4309e3f6f8cfb1594c35b5\"},{\"expression\":\"CLICK + 12\",\"sourceSpanSha256\":\"43fd754dd5e4b8136b9d6419461455ee0109f0cd48b0d1725131d26de2dd7db1\"}],\"location\":{\"column\":19,\"line\":107},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/segmented-thumb-hero.json",
+          "sha256": "282b272d53723130896969b911f5b0391017eaae131bef974a3c61ea4351d145"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/segmented-thumb-hero.mp4",
+          "sha256": "e5c617fba850e67d2400927a5b8185d4f6197c2a0ab5d780f21bd97c7312c4d3"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/d12a827e7f04dfba3f399cba.json",
+          "sha256": "73ce4fd3c9127c69b739c9721d9791979c4747ef28f2f706f82e35531b7dfb90"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.ripplet"
+      ],
+      "rendererAdapter": "ShotcraftElementFocusAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+          "sha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:segmented-thumb-hero:spring:008",
+      "capability": "SPRING_IMPACT",
+      "codeRef": {
+        "binding": "floatT",
+        "column": 18,
+        "driverKind": "SPRING",
+        "line": 66,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+        "sourceSha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41",
+        "trackSignatureSha256": "6c0b7ae8d561b4bd3d29e0dda34388769d2f9e1a56304ffb6dfa234661e22512"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SPRING",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "03d2c06a6d527f5852ea7276b235a001acd1b38fcd950768c901c598ebddd599",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "FLOAT_IN",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftElementFocusAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "6c0b7ae8d561b4bd3d29e0dda34388769d2f9e1a56304ffb6dfa234661e22512",
+        "parametersJson": "{\"binding\":\"floatT\",\"config\":{\"damping\":14,\"mass\":0.9,\"stiffness\":120},\"durationInFrames\":null,\"fpsExpression\":\"fps\",\"frameExpression\":\"frame - FLOAT_IN\",\"implicitDefaults\":[],\"location\":{\"column\":18,\"line\":66}}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/segmented-thumb-hero.json",
+          "sha256": "282b272d53723130896969b911f5b0391017eaae131bef974a3c61ea4351d145"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/segmented-thumb-hero.mp4",
+          "sha256": "e5c617fba850e67d2400927a5b8185d4f6197c2a0ab5d780f21bd97c7312c4d3"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/a69e6746900a7985c605479c.json",
+          "sha256": "7746a3fa7663e9227c2aa9735e576aa2a7be4df69d19fcc9ec079e415ed4a894"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.floatt"
+      ],
+      "rendererAdapter": "ShotcraftElementFocusAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+          "sha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:segmented-thumb-hero:spring:009",
+      "capability": "SPRING_IMPACT",
+      "codeRef": {
+        "binding": "iconIn",
+        "column": 18,
+        "driverKind": "SPRING",
+        "line": 98,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+        "sourceSha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41",
+        "trackSignatureSha256": "740b2ed6782806a0c624464f26bb4bcd38797140b3c0ee3bb7c8dc09f9534471"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SPRING",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "ce5486d1673a7a54c1e44a293f806afd2ac61f7efbf1a9a0b7a8c1945b2f37b3",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "SLIDE_END",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftElementFocusAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "740b2ed6782806a0c624464f26bb4bcd38797140b3c0ee3bb7c8dc09f9534471",
+        "parametersJson": "{\"binding\":\"iconIn\",\"config\":{\"damping\":10,\"mass\":0.6,\"stiffness\":220},\"durationInFrames\":null,\"fpsExpression\":\"fps\",\"frameExpression\":\"frame - SLIDE_END\",\"implicitDefaults\":[],\"location\":{\"column\":18,\"line\":98}}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/segmented-thumb-hero.json",
+          "sha256": "282b272d53723130896969b911f5b0391017eaae131bef974a3c61ea4351d145"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/segmented-thumb-hero.mp4",
+          "sha256": "e5c617fba850e67d2400927a5b8185d4f6197c2a0ab5d780f21bd97c7312c4d3"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/e1de7062a80ff0e6c851eaf2.json",
+          "sha256": "38a19d00bf107d33960f4d8c7bed2dba86fb1e1bbd7f905e272ee3fb5a29f61b"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.iconin"
+      ],
+      "rendererAdapter": "ShotcraftElementFocusAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+          "sha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "segmented-thumb-hero",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftElementFocusAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "segmented-thumb-hero",
+  "effectHash": "51cd5e60997f0a5c4518ba141e76351541f95bca6602163b976b6d519bdddfc8"
+}

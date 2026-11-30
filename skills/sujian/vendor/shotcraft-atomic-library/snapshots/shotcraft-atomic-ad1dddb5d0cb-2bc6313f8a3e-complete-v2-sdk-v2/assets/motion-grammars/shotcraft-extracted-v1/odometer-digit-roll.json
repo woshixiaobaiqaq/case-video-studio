@@ -1,0 +1,480 @@
+{
+  "adapterFamilyId": "NUMERIC_EVIDENCE_MOTION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/odometer-digit-roll.mp4",
+      "sha256": "a8ff62f483f1f90c6fb7c3c8d051a5f8342c9d0f351566fbc3cfaff46b7644b1"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/data/odometer-digit-roll.md",
+      "sha256": "8f8b356fc57d914d4b324244fe437b232fe10030d212482a31b19a932c56513c"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/data/odometer-digit-roll/OdometerDigitRoll.tsx",
+        "sha256": "e91c46c1c80f68f83fbed2c1c39e5ad22d6be5799f3541978f56b9e61ee73af2"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "gate > 0.001",
+          "location": {
+            "column": 8,
+            "line": 90
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "d13ea4098d5c5408645b04c25e6951ad926f59dcdb44692b4db32763b9e53a9e",
+          "location": {
+            "column": 8,
+            "line": 90
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/odometer-digit-roll/OdometerDigitRoll.tsx#2701:2912"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 120
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "s",
+              "sourceSpanSha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89"
+            },
+            {
+              "expression": "s + 16",
+              "sourceSpanSha256": "37217bc1cb8e0253e02cacfa175848f267771c72bc11542225e4291e270762c6"
+            }
+          ],
+          "location": {
+            "column": 12,
+            "line": 29
+          },
+          "outputRange": null,
+          "outputRangeExpressions": [
+            {
+              "expression": "p0",
+              "sourceSpanSha256": "169b5b823c62b64ca7e5f8456a13c8d5d06f4ece522a58bc2b8a784dcf3609b0"
+            },
+            {
+              "expression": "T + 0.5",
+              "sourceSpanSha256": "e82d80eb717d1573bfc608a09032d572308ff3ea877eb1155b23dd551b3ace84"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "s + 16",
+              "sourceSpanSha256": "37217bc1cb8e0253e02cacfa175848f267771c72bc11542225e4291e270762c6"
+            },
+            {
+              "expression": "s + 22",
+              "sourceSpanSha256": "bd02ba76477fbd3ccaf87dc86c42ee1e99dce154bd8124d483ff7eb39e56e6a8"
+            }
+          ],
+          "location": {
+            "column": 12,
+            "line": 35
+          },
+          "outputRange": null,
+          "outputRangeExpressions": [
+            {
+              "expression": "T + 0.5",
+              "sourceSpanSha256": "e82d80eb717d1573bfc608a09032d572308ff3ea877eb1155b23dd551b3ace84"
+            },
+            {
+              "expression": "T",
+              "sourceSpanSha256": "e632b7095b0bf32c260fa4c539e9fd7b852d0de454e9be26f24d0d6f91d069d3"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "gate",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "speed",
+          "inputRange": [
+            0.06,
+            0.5
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0.06",
+              "sourceSpanSha256": "bb1a364b44db63819dccae493a7d0cf92a7015ead0d9a92e48c643320aa064ca"
+            },
+            {
+              "expression": "0.5",
+              "sourceSpanSha256": "d2cbad71ff333de67d07ec676e352ab7f38248eb69c942950157220607c55e84"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 84
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "pulseScale",
+          "easingExpression": "Easing.inOut(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            63,
+            67,
+            71
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "63",
+              "sourceSpanSha256": "da4ea2a5506f2693eae190d9360a1f31793c98a1adade51d93533a6f520ace1c"
+            },
+            {
+              "expression": "67",
+              "sourceSpanSha256": "49d180ecf56132819571bf39d9b7b342522a2ac6d23c1418d3338251bfe469c8"
+            },
+            {
+              "expression": "71",
+              "sourceSpanSha256": "7f2253d7e228b22a08bda1f09c516f6fead81df6536eb02fa991a34bb38d9be8"
+            }
+          ],
+          "location": {
+            "column": 22,
+            "line": 123
+          },
+          "outputRange": [
+            1,
+            1.035,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.035",
+              "sourceSpanSha256": "3aa63f5c7f5545623f396a5be330c807b0b035bd470f60106fc9637f41e9d2f3"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "labelOp",
+          "easingExpression": "Easing.out(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            66,
+            84
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "66",
+              "sourceSpanSha256": "3ada92f28b4ceda38562ebf047c6ff05400d4c572352a1142eedfef67d21e662"
+            },
+            {
+              "expression": "84",
+              "sourceSpanSha256": "44c8031cb036a7350d8b9b8603af662a4b9cdbd2f96e8d5de5af435c9c35da69"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 128
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 15,
+            "line": 21
+          },
+          "name": "posAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/odometer-digit-roll/OdometerDigitRoll.tsx#872:1504",
+          "sourceSpanSha256": "2fb57275e7f9d7ea99029203004c2b3b3d86969b775515c56f65a1bae65ab88f"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 3,
+            "line": 50
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateY(${-(pos % 10) * ROW + dy}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/odometer-digit-roll/OdometerDigitRoll.tsx#1682"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 139
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${pulseScale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/odometer-digit-roll/OdometerDigitRoll.tsx#4161"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 160
+          },
+          "motionProperties": [
+            {
+              "expression": "labelOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/odometer-digit-roll/OdometerDigitRoll.tsx#4874"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 92
+          },
+          "motionProperties": [
+            {
+              "expression": "pos",
+              "property": "attribute:pos"
+            },
+            {
+              "expression": "0.25 * gate",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/odometer-digit-roll/OdometerDigitRoll.tsx#2740"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 93
+          },
+          "motionProperties": [
+            {
+              "expression": "pos",
+              "property": "attribute:pos"
+            },
+            {
+              "expression": "0.12 * gate",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/odometer-digit-roll/OdometerDigitRoll.tsx#2821"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 96
+          },
+          "motionProperties": [
+            {
+              "expression": "pos",
+              "property": "attribute:pos"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/odometer-digit-roll/OdometerDigitRoll.tsx#2920"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 152
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            },
+            {
+              "expression": "inkNow",
+              "property": "attribute:color"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/odometer-digit-roll/OdometerDigitRoll.tsx#4508"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 153
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            },
+            {
+              "expression": "inkNow",
+              "property": "attribute:color"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/odometer-digit-roll/OdometerDigitRoll.tsx#4565"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 154
+          },
+          "motionProperties": [
+            {
+              "expression": "inkNow",
+              "property": "attribute:color"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/odometer-digit-roll/OdometerDigitRoll.tsx#4622"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 155
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            },
+            {
+              "expression": "inkNow",
+              "property": "attribute:color"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/odometer-digit-roll/OdometerDigitRoll.tsx#4675"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 156
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            },
+            {
+              "expression": "inkNow",
+              "property": "attribute:color"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/odometer-digit-roll/OdometerDigitRoll.tsx#4732"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 157
+          },
+          "motionProperties": [
+            {
+              "expression": "inkNow",
+              "property": "attribute:color"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/odometer-digit-roll/OdometerDigitRoll.tsx#4789"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/data/odometer-digit-roll/OdometerDigitRoll.tsx",
+        "sha256": "e91c46c1c80f68f83fbed2c1c39e5ad22d6be5799f3541978f56b9e61ee73af2"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "odometer-digit-roll",
+  "extractionHash": "87d63c09ecf6c03203e9a660fa9f2779d038271591ce71ca0306858d538d47cc"
+}

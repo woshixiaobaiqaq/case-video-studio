@@ -1,0 +1,1403 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:kanada-perspective-snap:interpolate:000",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "p",
+        "column": 13,
+        "driverKind": "INTERPOLATE",
+        "line": 30,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+        "sourceSha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026",
+        "trackSignatureSha256": "766d92bbde7f601fc533a92a898f29cf118886a4c81ff1e2f9f55519d26d6b08"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "eebeb1776d536f0c175c38f6c663738bff84602f838b3cfca515af9558f657fe",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "766d92bbde7f601fc533a92a898f29cf118886a4c81ff1e2f9f55519d26d6b08",
+        "parametersJson": "{\"binding\":\"p\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[0,18],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"18\",\"sourceSpanSha256\":\"4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a\"}],\"location\":{\"column\":13,\"line\":30},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/kanada-perspective-snap.json",
+          "sha256": "47cca46946f67ce09efc235a8a2e1cc130bad00b0e676042b87e75aac17ffd1c"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/kanada-perspective-snap.mp4",
+          "sha256": "1dd18d969e0e1f5372af244f46d07b4d63d2e9cd85f34bcf60bf262f0139d0e8"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/6af7cc2cab45fb50b7b4fd5b.json",
+          "sha256": "f23f6b6cd136a6137c7c54a91577a72b5724ca66b93b1e9fa1dd72bd27a08a43"
+        }
+      ],
+      "propertyDomains": [
+        "text.p"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+          "sha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:kanada-perspective-snap:interpolate:001",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "persp",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 31,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+        "sourceSha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026",
+        "trackSignatureSha256": "b354c86c421c77f93fa9ac981b424c4cbee0106e86d943090220ac9fca9172db"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "df4dbcd56e32f48462ac8250bd2c4103b9c70e05837e3c437101e6856bde6610",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "p",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "b354c86c421c77f93fa9ac981b424c4cbee0106e86d943090220ac9fca9172db",
+        "parametersJson": "{\"binding\":\"persp\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"p\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":17,\"line\":31},\"outputRange\":[300,1500],\"outputRangeExpressions\":[{\"expression\":\"300\",\"sourceSpanSha256\":\"983bd614bb5afece5ab3b6023f71147cd7b6bc2314f9d27af7422541c6558389\"},{\"expression\":\"1500\",\"sourceSpanSha256\":\"9f69998560dcfd8016442e0a32e959191df095817a164ce844c64ec5a8b0cc1b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/kanada-perspective-snap.json",
+          "sha256": "47cca46946f67ce09efc235a8a2e1cc130bad00b0e676042b87e75aac17ffd1c"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/kanada-perspective-snap.mp4",
+          "sha256": "1dd18d969e0e1f5372af244f46d07b4d63d2e9cd85f34bcf60bf262f0139d0e8"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/a556c595df0922e920bc6b53.json",
+          "sha256": "812176dd75d6f4988635436fcbed1fcc1cae830fe9b1ba036ba1905659bf226a"
+        }
+      ],
+      "propertyDomains": [
+        "text.persp"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+          "sha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:kanada-perspective-snap:interpolate:002",
+      "capability": "ROTATION_ORBIT",
+      "codeRef": {
+        "binding": "angle3d",
+        "column": 19,
+        "driverKind": "INTERPOLATE",
+        "line": 32,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+        "sourceSha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026",
+        "trackSignatureSha256": "53efb917d543f0042009b034433d8c8c8cfca3e376e3b923562c44460524a82d"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "791225b7998f9ce55a4ffcfb38f6a6bff0f61dd6363ec7f1289094f4dbcbc02e",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "p",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.rotation",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "53efb917d543f0042009b034433d8c8c8cfca3e376e3b923562c44460524a82d",
+        "parametersJson": "{\"binding\":\"angle3d\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"p\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":19,\"line\":32},\"outputRange\":[58,0],\"outputRangeExpressions\":[{\"expression\":\"58\",\"sourceSpanSha256\":\"6208ef0f7750c111548cf90b6ea1d0d0a66f6bff40dbef07cb45ec436263c7d6\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/kanada-perspective-snap.json",
+          "sha256": "47cca46946f67ce09efc235a8a2e1cc130bad00b0e676042b87e75aac17ffd1c"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/kanada-perspective-snap.mp4",
+          "sha256": "1dd18d969e0e1f5372af244f46d07b4d63d2e9cd85f34bcf60bf262f0139d0e8"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/0b2d0025a3d3ab2e83bf8c64.json",
+          "sha256": "045090e006b5dc3b34e17ec35325be80d35b4971e1a06ebf2e83e393690aec2e"
+        }
+      ],
+      "propertyDomains": [
+        "text.angle3d"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+          "sha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:kanada-perspective-snap:interpolate:003",
+      "capability": "FOCUS_SCALE",
+      "codeRef": {
+        "binding": "scale",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 33,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+        "sourceSha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026",
+        "trackSignatureSha256": "6aa91f99b534280476c4b6de07f01c3260722f142697fbee8f17a906860b4a60"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "2455461fe22a502ca82f95b9cc6ffdb41cb0652c2c8012c74b22b29516ed717a",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "p",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "6aa91f99b534280476c4b6de07f01c3260722f142697fbee8f17a906860b4a60",
+        "parametersJson": "{\"binding\":\"scale\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"p\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":17,\"line\":33},\"outputRange\":[1.7,1],\"outputRangeExpressions\":[{\"expression\":\"1.7\",\"sourceSpanSha256\":\"8f65223004a75f44404f485a1e84090699acef51f39de9411d6d9b377ae859a5\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/kanada-perspective-snap.json",
+          "sha256": "47cca46946f67ce09efc235a8a2e1cc130bad00b0e676042b87e75aac17ffd1c"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/kanada-perspective-snap.mp4",
+          "sha256": "1dd18d969e0e1f5372af244f46d07b4d63d2e9cd85f34bcf60bf262f0139d0e8"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/30270d3eed6a0f63c176555f.json",
+          "sha256": "d3abf0cb5e25f59804e389bab3a448bc6f7841e7f52946f3a305cb66d3137a46"
+        }
+      ],
+      "propertyDomains": [
+        "text.scale"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+          "sha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:kanada-perspective-snap:interpolate:004",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "tx",
+        "column": 14,
+        "driverKind": "INTERPOLATE",
+        "line": 34,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+        "sourceSha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026",
+        "trackSignatureSha256": "8b672f5f31aaeee52e1b96546b915eb3e4bec2afedd88c43373e7851cd1bcde2"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "2dee3a9a48997bf6832a576c64fdb26427a71b83df137266408f8ee452ba15a2",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "p",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.translate",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "8b672f5f31aaeee52e1b96546b915eb3e4bec2afedd88c43373e7851cd1bcde2",
+        "parametersJson": "{\"binding\":\"tx\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"p\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":14,\"line\":34},\"outputRange\":[-700,0],\"outputRangeExpressions\":[{\"expression\":\"-700\",\"sourceSpanSha256\":\"6e0216d292a8ecdc5f45edfed99a6b17e5d9040f37d834b0a0e17d6b1699313a\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/kanada-perspective-snap.json",
+          "sha256": "47cca46946f67ce09efc235a8a2e1cc130bad00b0e676042b87e75aac17ffd1c"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/kanada-perspective-snap.mp4",
+          "sha256": "1dd18d969e0e1f5372af244f46d07b4d63d2e9cd85f34bcf60bf262f0139d0e8"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/1709954a874662c693f32129.json",
+          "sha256": "3f70a44d77537b5eda5e41ca0d24c67b19464a9f984a77160e19015d54720351"
+        }
+      ],
+      "propertyDomains": [
+        "text.tx"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+          "sha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:kanada-perspective-snap:interpolate:005",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 9,
+        "driverKind": "INTERPOLATE",
+        "line": 39,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+        "sourceSha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026",
+        "trackSignatureSha256": "215d6b7762cdf73423dbc5a42dff321b2cde62d8bb4844655714275906ed2fca"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "eebeb1776d536f0c175c38f6c663738bff84602f838b3cfca515af9558f657fe",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "215d6b7762cdf73423dbc5a42dff321b2cde62d8bb4844655714275906ed2fca",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[14,18],\"inputRangeExpressions\":[{\"expression\":\"14\",\"sourceSpanSha256\":\"8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61\"},{\"expression\":\"18\",\"sourceSpanSha256\":\"4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a\"}],\"location\":{\"column\":9,\"line\":39},\"outputRange\":[0,5],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"5\",\"sourceSpanSha256\":\"ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/kanada-perspective-snap.json",
+          "sha256": "47cca46946f67ce09efc235a8a2e1cc130bad00b0e676042b87e75aac17ffd1c"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/kanada-perspective-snap.mp4",
+          "sha256": "1dd18d969e0e1f5372af244f46d07b4d63d2e9cd85f34bcf60bf262f0139d0e8"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/e49065f58ceafb1b52ff5f3a.json",
+          "sha256": "797e6a15056b931c10e5fd974376b7fa68deb2e88d4cd270e0770dd027946140"
+        }
+      ],
+      "propertyDomains": [
+        "text.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+          "sha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:kanada-perspective-snap:interpolate:006",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 9,
+        "driverKind": "INTERPOLATE",
+        "line": 40,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+        "sourceSha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026",
+        "trackSignatureSha256": "6bc5032cad74f815fea5953817010797ebaf77c28d3f16a9035065929f61a81d"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "eebeb1776d536f0c175c38f6c663738bff84602f838b3cfca515af9558f657fe",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "6bc5032cad74f815fea5953817010797ebaf77c28d3f16a9035065929f61a81d",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[18,22],\"inputRangeExpressions\":[{\"expression\":\"18\",\"sourceSpanSha256\":\"4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a\"},{\"expression\":\"22\",\"sourceSpanSha256\":\"785f3ec7eb32f30b90cd0fcf3657d388b5ff4297f2f9716ff66e9b69c05ddd09\"}],\"location\":{\"column\":9,\"line\":40},\"outputRange\":[5,0],\"outputRangeExpressions\":[{\"expression\":\"5\",\"sourceSpanSha256\":\"ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/kanada-perspective-snap.json",
+          "sha256": "47cca46946f67ce09efc235a8a2e1cc130bad00b0e676042b87e75aac17ffd1c"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/kanada-perspective-snap.mp4",
+          "sha256": "1dd18d969e0e1f5372af244f46d07b4d63d2e9cd85f34bcf60bf262f0139d0e8"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/9c59cb5425f81a40a6615721.json",
+          "sha256": "47040a36e46dadf3444c4bb93536d4a9af89a4e9d6b0147c0809bd058ee85df2"
+        }
+      ],
+      "propertyDomains": [
+        "text.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+          "sha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:kanada-perspective-snap:interpolate:007",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 34,
+        "driverKind": "INTERPOLATE",
+        "line": 43,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+        "sourceSha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026",
+        "trackSignatureSha256": "1943932065a8175624a8793727569f3dc406fb799afd850d9323ad5b53331b36"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "eebeb1776d536f0c175c38f6c663738bff84602f838b3cfca515af9558f657fe",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "1943932065a8175624a8793727569f3dc406fb799afd850d9323ad5b53331b36",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[18,21],\"inputRangeExpressions\":[{\"expression\":\"18\",\"sourceSpanSha256\":\"4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a\"},{\"expression\":\"21\",\"sourceSpanSha256\":\"6f4b6612125fb3a0daecd2799dfd6c9c299424fd920f9b308110a2c1fbd8f443\"}],\"location\":{\"column\":34,\"line\":43},\"outputRange\":[6,0],\"outputRangeExpressions\":[{\"expression\":\"6\",\"sourceSpanSha256\":\"e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/kanada-perspective-snap.json",
+          "sha256": "47cca46946f67ce09efc235a8a2e1cc130bad00b0e676042b87e75aac17ffd1c"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/kanada-perspective-snap.mp4",
+          "sha256": "1dd18d969e0e1f5372af244f46d07b4d63d2e9cd85f34bcf60bf262f0139d0e8"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/dfeee535833b8d62336ad126.json",
+          "sha256": "fdf3e35e0a70739308ee459681857bcee4b31978933b10ff968c857e022001e7"
+        }
+      ],
+      "propertyDomains": [
+        "text.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+          "sha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:kanada-perspective-snap:interpolate:008",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 30,
+        "driverKind": "INTERPOLATE",
+        "line": 48,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+        "sourceSha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026",
+        "trackSignatureSha256": "58272111bc3c153e39daa4eec69c06a4c2acba0f59321518bf250551195ef990"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "df4dbcd56e32f48462ac8250bd2c4103b9c70e05837e3c437101e6856bde6610",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "p",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "58272111bc3c153e39daa4eec69c06a4c2acba0f59321518bf250551195ef990",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"p\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":30,\"line\":48},\"outputRange\":[1,0.35],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0.35\",\"sourceSpanSha256\":\"a976726b1d1bda3e1f271287f3aa7229ca3204ff8bf9cb2b581c610b9c811bef\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/kanada-perspective-snap.json",
+          "sha256": "47cca46946f67ce09efc235a8a2e1cc130bad00b0e676042b87e75aac17ffd1c"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/kanada-perspective-snap.mp4",
+          "sha256": "1dd18d969e0e1f5372af244f46d07b4d63d2e9cd85f34bcf60bf262f0139d0e8"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/cf93cde9456826d0e62b1433.json",
+          "sha256": "03c0690ec29b51becc13093448ea0135564be403c3c37c8104f2e2b474ac837c"
+        }
+      ],
+      "propertyDomains": [
+        "text.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+          "sha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:kanada-perspective-snap:interpolate:009",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 66,
+        "driverKind": "INTERPOLATE",
+        "line": 48,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+        "sourceSha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026",
+        "trackSignatureSha256": "68fe2292bd0dbbd1924dc82b05ca577bebc4f4f165a4046c6e6e7dbbdb4ddf17"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "eebeb1776d536f0c175c38f6c663738bff84602f838b3cfca515af9558f657fe",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "68fe2292bd0dbbd1924dc82b05ca577bebc4f4f165a4046c6e6e7dbbdb4ddf17",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":\"Easing.out(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[18,22],\"inputRangeExpressions\":[{\"expression\":\"18\",\"sourceSpanSha256\":\"4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a\"},{\"expression\":\"22\",\"sourceSpanSha256\":\"785f3ec7eb32f30b90cd0fcf3657d388b5ff4297f2f9716ff66e9b69c05ddd09\"}],\"location\":{\"column\":66,\"line\":48},\"outputRange\":[0.35,0],\"outputRangeExpressions\":[{\"expression\":\"0.35\",\"sourceSpanSha256\":\"a976726b1d1bda3e1f271287f3aa7229ca3204ff8bf9cb2b581c610b9c811bef\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/kanada-perspective-snap.json",
+          "sha256": "47cca46946f67ce09efc235a8a2e1cc130bad00b0e676042b87e75aac17ffd1c"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/kanada-perspective-snap.mp4",
+          "sha256": "1dd18d969e0e1f5372af244f46d07b4d63d2e9cd85f34bcf60bf262f0139d0e8"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/b2a6313f3cef07f863dca846.json",
+          "sha256": "6ccf6858134222c8757685afd5fd408f98454979f1aaa34bcf3e439f6d5d92d8"
+        }
+      ],
+      "propertyDomains": [
+        "text.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+          "sha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:kanada-perspective-snap:interpolate:010",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "shX",
+        "column": 15,
+        "driverKind": "INTERPOLATE",
+        "line": 49,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+        "sourceSha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026",
+        "trackSignatureSha256": "86f507924257b7482724212fcf26bd5ee39c0e4f8f0e09986496a94157b1c618"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "81da3c5ea9187da0c80c33768410bd1448508abe9969739d275528246252ebe9",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "shOff",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.translate",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "86f507924257b7482724212fcf26bd5ee39c0e4f8f0e09986496a94157b1c618",
+        "parametersJson": "{\"binding\":\"shX\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"shOff\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":15,\"line\":49},\"outputRange\":[0,70],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"70\",\"sourceSpanSha256\":\"ff5a1ae012afa5d4c889c50ad427aaf545d31a4fac04ffc1c4d03d403ba4250a\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/kanada-perspective-snap.json",
+          "sha256": "47cca46946f67ce09efc235a8a2e1cc130bad00b0e676042b87e75aac17ffd1c"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/kanada-perspective-snap.mp4",
+          "sha256": "1dd18d969e0e1f5372af244f46d07b4d63d2e9cd85f34bcf60bf262f0139d0e8"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/35deb6547bca757b492f664c.json",
+          "sha256": "1c2eb8760e7deecb9e2e0896061a994ff11c84cf694f8ec6eebb6c7f0a11d000"
+        }
+      ],
+      "propertyDomains": [
+        "text.shx"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+          "sha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:kanada-perspective-snap:interpolate:011",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "shY",
+        "column": 15,
+        "driverKind": "INTERPOLATE",
+        "line": 50,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+        "sourceSha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026",
+        "trackSignatureSha256": "48f0ae5e49636a5c98acedcdc1872e17dc18616ef0fbdc68e23899fa2a5d8369"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "81da3c5ea9187da0c80c33768410bd1448508abe9969739d275528246252ebe9",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "shOff",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.translate",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "48f0ae5e49636a5c98acedcdc1872e17dc18616ef0fbdc68e23899fa2a5d8369",
+        "parametersJson": "{\"binding\":\"shY\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"shOff\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":15,\"line\":50},\"outputRange\":[8,52],\"outputRangeExpressions\":[{\"expression\":\"8\",\"sourceSpanSha256\":\"2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3\"},{\"expression\":\"52\",\"sourceSpanSha256\":\"41cfc0d1f2d127b04555b7246d84019b4d27710a3f3aff6e7764375b1e06e05d\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/kanada-perspective-snap.json",
+          "sha256": "47cca46946f67ce09efc235a8a2e1cc130bad00b0e676042b87e75aac17ffd1c"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/kanada-perspective-snap.mp4",
+          "sha256": "1dd18d969e0e1f5372af244f46d07b4d63d2e9cd85f34bcf60bf262f0139d0e8"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/496d116f377531cab9249226.json",
+          "sha256": "031587913a37f2f3e32ca54c9de861b0ca8db792190a31906ddcfb6fcc3fbd5a"
+        }
+      ],
+      "propertyDomains": [
+        "text.shy"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+          "sha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:kanada-perspective-snap:interpolate:012",
+      "capability": "FOCUS_BLUR",
+      "codeRef": {
+        "binding": "shBlur",
+        "column": 18,
+        "driverKind": "INTERPOLATE",
+        "line": 51,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+        "sourceSha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026",
+        "trackSignatureSha256": "965880fe0371fa31e0a7e60ff6241dd8c33567010c9f365c674e74d5d65dfaaf"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "FILTERABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "dc745bc6b0711a63ffe24660caf9ab2fb8d719bbf73c11e537fe05795a6acdc1",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "shOff",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "filter.blur",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "965880fe0371fa31e0a7e60ff6241dd8c33567010c9f365c674e74d5d65dfaaf",
+        "parametersJson": "{\"binding\":\"shBlur\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"shOff\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":18,\"line\":51},\"outputRange\":[14,36],\"outputRangeExpressions\":[{\"expression\":\"14\",\"sourceSpanSha256\":\"8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61\"},{\"expression\":\"36\",\"sourceSpanSha256\":\"76a50887d8f1c2e9301755428990ad81479ee21c25b43215cf524541e0503269\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/kanada-perspective-snap.json",
+          "sha256": "47cca46946f67ce09efc235a8a2e1cc130bad00b0e676042b87e75aac17ffd1c"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/kanada-perspective-snap.mp4",
+          "sha256": "1dd18d969e0e1f5372af244f46d07b4d63d2e9cd85f34bcf60bf262f0139d0e8"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/549d6b3c83743932f949de27.json",
+          "sha256": "aa88a79d96873d113aaf3368fac72e4a8440e4b45874c8153d5df9110c74cefc"
+        }
+      ],
+      "propertyDomains": [
+        "text.shblur"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+          "sha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:kanada-perspective-snap:interpolate:013",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "shAlpha",
+        "column": 19,
+        "driverKind": "INTERPOLATE",
+        "line": 52,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+        "sourceSha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026",
+        "trackSignatureSha256": "575aebe5b2a39d383447c155df4b1a2d478e92cd99ce9c233d77485bb059d3a2"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "76b6db7f2a20366a9a3e2fe9775f7a50aface1bb0d81c4d59cc0c990b2eff2f4",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "shOff",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "575aebe5b2a39d383447c155df4b1a2d478e92cd99ce9c233d77485bb059d3a2",
+        "parametersJson": "{\"binding\":\"shAlpha\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"shOff\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":19,\"line\":52},\"outputRange\":[0.16,0.3],\"outputRangeExpressions\":[{\"expression\":\"0.16\",\"sourceSpanSha256\":\"9e08a62f297ef6828f0285e2c71caa63185cb5c2aa87b306f2d195f61e65f2ed\"},{\"expression\":\"0.3\",\"sourceSpanSha256\":\"221764976efe04132774d96b0253cc31434c5261737469324f222621baf34b20\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/kanada-perspective-snap.json",
+          "sha256": "47cca46946f67ce09efc235a8a2e1cc130bad00b0e676042b87e75aac17ffd1c"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/kanada-perspective-snap.mp4",
+          "sha256": "1dd18d969e0e1f5372af244f46d07b4d63d2e9cd85f34bcf60bf262f0139d0e8"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/89ff686a6052c416449477bc.json",
+          "sha256": "5cd097b2ae824dab6d27c148810df35ceb34b071e3f4d9a65358f5f92315818c"
+        }
+      ],
+      "propertyDomains": [
+        "text.shalpha"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+          "sha256": "1c768591eb775d4daab8f7f956547df26cf937f920cf0904809793fbdcade026"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "slam-entrance-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "kanada-perspective-snap",
+  "effectHash": "0a33742613b839d0ce183a535c3f1bb59842c24496ef71f79a0dcad998e25c60"
+}

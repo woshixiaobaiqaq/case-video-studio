@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:title-demote-to-label:keyframes:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "approved-text.opacity",
+        "column": null,
+        "driverKind": "KEYFRAMES",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx",
+        "sourceSha256": "ffcfee81a30bfef2ad6b579710824e0ea6086dd5dc644a42f760987011ea0b97",
+        "trackSignatureSha256": "53eb0392bd8abed4a0d91a9f3db2cbba4deb881e694dcea6a2af744d0e247591"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6a16a56651fe3906379c68c8a62e3b8d6ad2793afa7120fb2c53a8169079ab1d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "53eb0392bd8abed4a0d91a9f3db2cbba4deb881e694dcea6a2af744d0e247591",
+        "parametersJson": "{\"driver\":{\"damping\":null,\"kind\":\"KEYFRAMES\",\"mass\":null,\"stiffness\":null},\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":195,\"value\":1}],\"property\":\"opacity\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/title-demote-to-label.json",
+          "sha256": "016d2d1420090f3e7476f4cc63fe37b548d3211e0a7fc3abae24b5e510b95130"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/title-demote-to-label.mp4",
+          "sha256": "e7dc7173ab844905e11d897306817c52bac20ff632d1778c280f9e67d2d7f583"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/077578643909b2af4738eeaa.json",
+          "sha256": "279e52878c473e99d097824c2e9fe1236df177328c77e5e85def00f03cdb4e99"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "low"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx",
+          "sha256": "ffcfee81a30bfef2ad6b579710824e0ea6086dd5dc644a42f760987011ea0b97"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:title-demote-to-label:typography-program",
+      "capability": "APPROVED_TEXT_PROGRAM",
+      "codeRef": {
+        "binding": "title-demote-to-label",
+        "column": null,
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx",
+        "sourceSha256": "ffcfee81a30bfef2ad6b579710824e0ea6086dd5dc644a42f760987011ea0b97",
+        "trackSignatureSha256": "7101d7540d1387d30b912681d29368644181773c4990575aa4ef1c126ea36235"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "HOLD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "executorKind": "TEXT_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "APPROVED_TEXT_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableTextHost",
+        "programHash": "75b40ac68885046758544757b2c3d5c6c448679583eb5fd6587423f9ce505dbb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "text.program",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableTextHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "7101d7540d1387d30b912681d29368644181773c4990575aa4ef1c126ea36235",
+        "parametersJson": "{\"alternateContentField\":null,\"contentField\":\"APPROVED_TEXT\",\"kind\":\"SOURCE_LOCKED_TYPOGRAPHY_V1\",\"parameters\":[{\"name\":\"contentGrowDelayFrames\",\"value\":12},{\"name\":\"contentGrowFrames\",\"value\":40},{\"name\":\"demoteFrames\",\"value\":20},{\"name\":\"demoteStartFrame\",\"value\":32},{\"name\":\"entryStartFrame\",\"value\":0},{\"name\":\"finalScale\",\"value\":0.3},{\"name\":\"finalX\",\"value\":150},{\"name\":\"finalY\",\"value\":110},{\"name\":\"motionPeakFrame\",\"value\":44},{\"name\":\"proofFontSize\",\"value\":112},{\"name\":\"readableHoldFrame\",\"value\":84},{\"name\":\"revealFrames\",\"value\":12},{\"name\":\"settleFrame\",\"value\":52},{\"name\":\"staggerFrames\",\"value\":0},{\"name\":\"startX\",\"value\":960},{\"name\":\"startY\",\"value\":480}],\"programId\":\"title-demote-to-label\",\"sourceExpressionRefs\":[{\"sha256\":\"ffcfee81a30bfef2ad6b579710824e0ea6086dd5dc644a42f760987011ea0b97\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx\"},{\"sha256\":\"33719d72807447367da64b8c77dbbead34df7f289cb3a1383aa471219e4b6230\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#3958:4325\"},{\"sha256\":\"734b6a3ac6cdb2a2ce8cf108d475d356b5833d87218ef1a64c84f2d1cfbda9ce\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#740:1446\"},{\"sha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:0\"},{\"sha256\":\"221764976efe04132774d96b0253cc31434c5261737469324f222621baf34b20\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:0.3\"},{\"sha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:1\"},{\"sha256\":\"9bdb2af6799204a299c603994b8e400e4b1fd625efdb74066cc869fee42c9df3\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:110\"},{\"sha256\":\"9ae2bdd7beedc2e766c6b76585530e16925115707dc7a06ab5ee4aa2776b2c7b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:150\"},{\"sha256\":\"4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:4\"},{\"sha256\":\"ddfe0e8d462af661f81db36589c39882dc0f2330785b5d80cd34f2f520ad618f\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:480\"},{\"sha256\":\"7f5642cd0c851c48e5dfbd492e1cdee9a93cba81b38677376437c6587b3af95e\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:960\"},{\"sha256\":\"2e4fffb8eebebe037b6aa5999151db8774d86e4611a40d268026c75e0d625ec7\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:DEMOTE\"},{\"sha256\":\"e1b6524bd1427d11df220caeca709dd8b5253940db4714c1f4869f55e9818aac\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:DEMOTE_END\"},{\"sha256\":\"4f2e748d0d5222d4d4c216a70b2cfc016d50fdd7c817c49a89b872425136d6a2\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:GROW\"},{\"sha256\":\"ea5215603781709d2d3ecb6a52a9fd34b1c989004a00e84622ab7bf23b725fcd\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:GROW + 40\"},{\"sha256\":\"d0a36ca2d9064348453f953104914bc742dda707a176043ae8e34f5f56d858d8\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:i * 0.16\"},{\"sha256\":\"359a2bbc049f7eeaea8d948a15b12b877879a7c259cc1e18e2983a6cdb65460b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:i * 0.16 + 0.3\"},{\"sha256\":\"15e1f7d657a1d5295f2fad8aad6f12558341b06e85a2b8d83d4ca4de778c5349\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:REVEAL\"},{\"sha256\":\"bfa63286e01dd2c73774b47ddc022bf476115519088a67ec86ae0f2d4654ff52\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:REVEAL + 12\"},{\"sha256\":\"061e8dfb776930db7f67e070e5b1d1b667f5ba6751a0db712f6c4ee544e06d43\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:SEL_OFF\"},{\"sha256\":\"fe0f9ee62d0a33ca98fe5b84a5758f0158fc2f2824b898c6dedadf1266905553\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:SEL_OFF + 8\"},{\"sha256\":\"603c2995e935369a0c69297a64c2e0616146e29b55afda139d91e32d1df0a680\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:SEL_ON\"},{\"sha256\":\"7a2935b027395a14a734dcc4da92e5f8061f2d2d68ca3b58fb1108672bb0125d\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx#range:SEL_ON + 10\"}]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/title-demote-to-label.json",
+          "sha256": "016d2d1420090f3e7476f4cc63fe37b548d3211e0a7fc3abae24b5e510b95130"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/title-demote-to-label.mp4",
+          "sha256": "e7dc7173ab844905e11d897306817c52bac20ff632d1778c280f9e67d2d7f583"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/831cf492a7eabdd853de2b7f.json",
+          "sha256": "2e6dc17cfc0d0c17f3d999ee7ef236a92ff996290e798507f9fbb04789e27337"
+        }
+      ],
+      "propertyDomains": [
+        "text.registered-program"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "low"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/title-demote-to-label/TitleDemoteToLabel.tsx",
+          "sha256": "ffcfee81a30bfef2ad6b579710824e0ea6086dd5dc644a42f760987011ea0b97"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "title-demote-to-label",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "title-demote-to-label",
+  "effectHash": "3a6b0011508fcc72c41bac1c98b51bb2b761ed0ee5b619041c5569873c9949c4"
+}

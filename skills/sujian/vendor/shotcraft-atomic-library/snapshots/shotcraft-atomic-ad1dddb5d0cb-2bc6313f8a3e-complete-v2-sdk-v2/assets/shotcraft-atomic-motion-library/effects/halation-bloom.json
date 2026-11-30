@@ -1,0 +1,589 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:halation-bloom:interpolate:000",
+      "capability": "FOCUS_SCALE",
+      "codeRef": {
+        "binding": "zoomIn",
+        "column": 18,
+        "driverKind": "INTERPOLATE",
+        "line": 42,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/HalationBloom.tsx",
+        "sourceSha256": "515567c881a3b18c8ae92d001b0b656b506f3bbadea32d75a82a476c6ea47096",
+        "trackSignatureSha256": "73267581e47fff61bd3a5187ff91afdeeaedc1198ad538547faa04a2efe1c5be"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "1506ccd76ca4ceabbbdc472d07c067def6689e4a176ccb364b228e750c9d7e40",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "73267581e47fff61bd3a5187ff91afdeeaedc1198ad538547faa04a2efe1c5be",
+        "parametersJson": "{\"binding\":\"zoomIn\",\"easingExpression\":\"Easing.in(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[8,15],\"inputRangeExpressions\":[{\"expression\":\"ZOOM_START\",\"sourceSpanSha256\":\"592cc51c6c826ba8bcce56110a33354f47ed9a16ea969a40504cdc5f7b8599a0\"},{\"expression\":\"IMPACT\",\"sourceSpanSha256\":\"f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123\"}],\"location\":{\"column\":18,\"line\":42},\"outputRange\":[2.4,0.94],\"outputRangeExpressions\":[{\"expression\":\"2.4\",\"sourceSpanSha256\":\"0814305f8cfb2f14744b7c7ce9da6768802df7bdd801d62be3e0d7caa0d84c81\"},{\"expression\":\"0.94\",\"sourceSpanSha256\":\"119e73caef7730ccc4c080b14f716ece0b91fddf01b5b6bac2a57f54d3465157\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/halation-bloom.json",
+          "sha256": "bfef41ce45cde2f1248c023834d9367a0da5b07cb8b260ca34c75617942a101a"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/halation-bloom.mp4",
+          "sha256": "5547a29e0e8e17d252b68c69b6aa6ce4158434f19ad49cc190fdc877a0bed1fb"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/994ff5db69d51abc6231943e.json",
+          "sha256": "339bf97b229d1be9c3928fc36d08026150204e41c4d862e10845d92012075e41"
+        }
+      ],
+      "propertyDomains": [
+        "text.zoomin"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/HalationBloom.tsx",
+          "sha256": "515567c881a3b18c8ae92d001b0b656b506f3bbadea32d75a82a476c6ea47096"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:halation-bloom:interpolate:001",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "rebound",
+        "column": 19,
+        "driverKind": "INTERPOLATE",
+        "line": 47,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/HalationBloom.tsx",
+        "sourceSha256": "515567c881a3b18c8ae92d001b0b656b506f3bbadea32d75a82a476c6ea47096",
+        "trackSignatureSha256": "dafd20fb08d3123ef086471d1970424f3d4cbf8d8ab07234dc81fefa247083cf"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "eebeb1776d536f0c175c38f6c663738bff84602f838b3cfca515af9558f657fe",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "dafd20fb08d3123ef086471d1970424f3d4cbf8d8ab07234dc81fefa247083cf",
+        "parametersJson": "{\"binding\":\"rebound\",\"easingExpression\":\"Easing.out(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[15,17],\"inputRangeExpressions\":[{\"expression\":\"IMPACT\",\"sourceSpanSha256\":\"f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123\"},{\"expression\":\"REBOUND_END\",\"sourceSpanSha256\":\"3daa710f95cd749e0d36d4240bddcfb5d5b224e808d77d04dba5c3cf4d732e53\"}],\"location\":{\"column\":19,\"line\":47},\"outputRange\":[0.94,1],\"outputRangeExpressions\":[{\"expression\":\"0.94\",\"sourceSpanSha256\":\"119e73caef7730ccc4c080b14f716ece0b91fddf01b5b6bac2a57f54d3465157\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/halation-bloom.json",
+          "sha256": "bfef41ce45cde2f1248c023834d9367a0da5b07cb8b260ca34c75617942a101a"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/halation-bloom.mp4",
+          "sha256": "5547a29e0e8e17d252b68c69b6aa6ce4158434f19ad49cc190fdc877a0bed1fb"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/96452fb2ca11df82bc6e6bf0.json",
+          "sha256": "654ed48161caef0a2610692a95b1b3b7583c2dfba4d6c46d397461e5d0cc251a"
+        }
+      ],
+      "propertyDomains": [
+        "text.rebound"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/HalationBloom.tsx",
+          "sha256": "515567c881a3b18c8ae92d001b0b656b506f3bbadea32d75a82a476c6ea47096"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:halation-bloom:interpolate:002",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "textOpacity",
+        "column": 23,
+        "driverKind": "INTERPOLATE",
+        "line": 53,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/HalationBloom.tsx",
+        "sourceSha256": "515567c881a3b18c8ae92d001b0b656b506f3bbadea32d75a82a476c6ea47096",
+        "trackSignatureSha256": "8f99957c6a6de8d64986744a6ae36075af817902164de87266d36f466f6df57d"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "e3318eb7c5712aa2b85299d762e62164a3aa81154c24b94dfb528d84dbae8c8c",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "8f99957c6a6de8d64986744a6ae36075af817902164de87266d36f466f6df57d",
+        "parametersJson": "{\"binding\":\"textOpacity\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[8,11],\"inputRangeExpressions\":[{\"expression\":\"ZOOM_START\",\"sourceSpanSha256\":\"592cc51c6c826ba8bcce56110a33354f47ed9a16ea969a40504cdc5f7b8599a0\"},{\"expression\":\"ZOOM_START + 3\",\"sourceSpanSha256\":\"0d5f01b66662a800c1ab9207e874faba06c6c25e28a77b49d85ba753fc6179bd\"}],\"location\":{\"column\":23,\"line\":53},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/halation-bloom.json",
+          "sha256": "bfef41ce45cde2f1248c023834d9367a0da5b07cb8b260ca34c75617942a101a"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/halation-bloom.mp4",
+          "sha256": "5547a29e0e8e17d252b68c69b6aa6ce4158434f19ad49cc190fdc877a0bed1fb"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/9790a1b3b34eeec1f099ae59.json",
+          "sha256": "471d098cc518cd9008bffcf54f6652594b800b8a4d3339aa51ee2248d073dacd"
+        }
+      ],
+      "propertyDomains": [
+        "text.textopacity"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/HalationBloom.tsx",
+          "sha256": "515567c881a3b18c8ae92d001b0b656b506f3bbadea32d75a82a476c6ea47096"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:halation-bloom:interpolate:003",
+      "capability": "FOCUS_SCALE",
+      "codeRef": {
+        "binding": "bloomScale",
+        "column": 22,
+        "driverKind": "INTERPOLATE",
+        "line": 60,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/HalationBloom.tsx",
+        "sourceSha256": "515567c881a3b18c8ae92d001b0b656b506f3bbadea32d75a82a476c6ea47096",
+        "trackSignatureSha256": "c14c0c548344a57fd8687a4a094695a6e2d1434569fa873d2aaed3dfdd82245a"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "1506ccd76ca4ceabbbdc472d07c067def6689e4a176ccb364b228e750c9d7e40",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "c14c0c548344a57fd8687a4a094695a6e2d1434569fa873d2aaed3dfdd82245a",
+        "parametersJson": "{\"binding\":\"bloomScale\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[15,21],\"inputRangeExpressions\":[{\"expression\":\"IMPACT\",\"sourceSpanSha256\":\"f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123\"},{\"expression\":\"POP_END\",\"sourceSpanSha256\":\"29989aff0b965cb48bd4ac284ef2e54d239900baa6444f65c6030224176b01d7\"}],\"location\":{\"column\":22,\"line\":60},\"outputRange\":[1,1.3],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"1.3\",\"sourceSpanSha256\":\"9c193c604ad7de942961af97b39ff541f2e611fdf0b93a3044e16dfbd808f41b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/halation-bloom.json",
+          "sha256": "bfef41ce45cde2f1248c023834d9367a0da5b07cb8b260ca34c75617942a101a"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/halation-bloom.mp4",
+          "sha256": "5547a29e0e8e17d252b68c69b6aa6ce4158434f19ad49cc190fdc877a0bed1fb"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/02553ffc5d735f0a5d39958a.json",
+          "sha256": "9275a12364a50e6c1553d2a968bfa95e6a2f58387bf2d5f4c6060a045721dbde"
+        }
+      ],
+      "propertyDomains": [
+        "text.bloomscale"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/HalationBloom.tsx",
+          "sha256": "515567c881a3b18c8ae92d001b0b656b506f3bbadea32d75a82a476c6ea47096"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:halation-bloom:interpolate:004",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "bloomFall",
+        "column": 21,
+        "driverKind": "INTERPOLATE",
+        "line": 66,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/HalationBloom.tsx",
+        "sourceSha256": "515567c881a3b18c8ae92d001b0b656b506f3bbadea32d75a82a476c6ea47096",
+        "trackSignatureSha256": "7d0247cc417223d54a0c79507e8b97812d9a5e5fc9bc917d1dfe0b4c5c06a027"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "eebeb1776d536f0c175c38f6c663738bff84602f838b3cfca515af9558f657fe",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "7d0247cc417223d54a0c79507e8b97812d9a5e5fc9bc917d1dfe0b4c5c06a027",
+        "parametersJson": "{\"binding\":\"bloomFall\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[21,41],\"inputRangeExpressions\":[{\"expression\":\"POP_END\",\"sourceSpanSha256\":\"29989aff0b965cb48bd4ac284ef2e54d239900baa6444f65c6030224176b01d7\"},{\"expression\":\"FALL_END\",\"sourceSpanSha256\":\"5ead1488b32045506d6952f4d06964bf8f0ce10530892d57e7420be7bf130fa1\"}],\"location\":{\"column\":21,\"line\":66},\"outputRange\":[1,0.35],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0.35\",\"sourceSpanSha256\":\"a976726b1d1bda3e1f271287f3aa7229ca3204ff8bf9cb2b581c610b9c811bef\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/halation-bloom.json",
+          "sha256": "bfef41ce45cde2f1248c023834d9367a0da5b07cb8b260ca34c75617942a101a"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/halation-bloom.mp4",
+          "sha256": "5547a29e0e8e17d252b68c69b6aa6ce4158434f19ad49cc190fdc877a0bed1fb"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/ccd016a5b1c1fb7c6274cea8.json",
+          "sha256": "520131cf94946642692d91b6a5cb5a8448e27d3e6f212575de09bafb08e230f8"
+        }
+      ],
+      "propertyDomains": [
+        "text.bloomfall"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/HalationBloom.tsx",
+          "sha256": "515567c881a3b18c8ae92d001b0b656b506f3bbadea32d75a82a476c6ea47096"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:halation-bloom:interpolate:005",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "bloomSettle",
+        "column": 23,
+        "driverKind": "INTERPOLATE",
+        "line": 71,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/HalationBloom.tsx",
+        "sourceSha256": "515567c881a3b18c8ae92d001b0b656b506f3bbadea32d75a82a476c6ea47096",
+        "trackSignatureSha256": "2e68ff14b6188ae1ee293fe5d88b2dd3ef4da4b3fcaae433fd58c6f690f523ae"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "eebeb1776d536f0c175c38f6c663738bff84602f838b3cfca515af9558f657fe",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "2e68ff14b6188ae1ee293fe5d88b2dd3ef4da4b3fcaae433fd58c6f690f523ae",
+        "parametersJson": "{\"binding\":\"bloomSettle\",\"easingExpression\":\"Easing.out(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[41,56],\"inputRangeExpressions\":[{\"expression\":\"FALL_END\",\"sourceSpanSha256\":\"5ead1488b32045506d6952f4d06964bf8f0ce10530892d57e7420be7bf130fa1\"},{\"expression\":\"SETTLE_END\",\"sourceSpanSha256\":\"6af02641ff1d563cc04c4790b22b2c73e8ee8ad698bd8fb80ce87453151491af\"}],\"location\":{\"column\":23,\"line\":71},\"outputRange\":[0.35,0.22],\"outputRangeExpressions\":[{\"expression\":\"0.35\",\"sourceSpanSha256\":\"a976726b1d1bda3e1f271287f3aa7229ca3204ff8bf9cb2b581c610b9c811bef\"},{\"expression\":\"0.22\",\"sourceSpanSha256\":\"dc08a4e8bbdd4019572c30507de074a79e24846715cd9028fb82bda6f3f8f9d7\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/halation-bloom.json",
+          "sha256": "bfef41ce45cde2f1248c023834d9367a0da5b07cb8b260ca34c75617942a101a"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/halation-bloom.mp4",
+          "sha256": "5547a29e0e8e17d252b68c69b6aa6ce4158434f19ad49cc190fdc877a0bed1fb"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/b50f9a47b9ecc7737ece1cd5.json",
+          "sha256": "2a5187770d9def612f1a8d78599710e78239b818544c0805da098b3dd1df93b8"
+        }
+      ],
+      "propertyDomains": [
+        "text.bloomsettle"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/HalationBloom.tsx",
+          "sha256": "515567c881a3b18c8ae92d001b0b656b506f3bbadea32d75a82a476c6ea47096"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "light-play-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "halation-bloom",
+  "effectHash": "b05b8c19508b083e7c081782a8dabd007712287eec2c54e840549ad97a6fc300"
+}

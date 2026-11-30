@@ -1,0 +1,257 @@
+{
+  "adapterFamilyId": "EDIT_RHYTHM_SEQUENCE",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/smash-cut.mp4",
+      "sha256": "fb7032e0aeeafbb036165e2d7a180f62662d27ece88182fcd3769d82d91020f6"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/rhythm/trailer-grammar-moves.md",
+      "sha256": "1a898754876bc6cb5b1fa818564634df7932abf5dddaf430d492dfc72d556cdf"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/SmashCut.tsx",
+        "sha256": "f4ceb69ef80212c21ad14fa9857d31bdb68970812764625da05be6dfecc889ee"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.5,
+    "fps": 30,
+    "frameCount": 135
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame >= s && frame < e",
+          "location": {
+            "column": 9,
+            "line": 45
+          }
+        },
+        {
+          "expression": "frame >= s",
+          "location": {
+            "column": 9,
+            "line": 45
+          }
+        },
+        {
+          "expression": "frame >= CUT",
+          "location": {
+            "column": 7,
+            "line": 76
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "d123e86b7de48952bea8932bcd4b56920f195a1a364a0249c54601d44de60319",
+          "location": {
+            "column": 8,
+            "line": 100
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/SmashCut.tsx#3494:3584"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 73
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "p",
+          "easingExpression": "Easing.in(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "s",
+              "sourceSpanSha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89"
+            },
+            {
+              "expression": "e",
+              "sourceSpanSha256": "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 50
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "bgScale",
+          "easingExpression": "Easing.in(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            42
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "CUT",
+              "sourceSpanSha256": "4d34d4803033b98f08f1ba3861e51f0881e20e4d463538beefeb185019432853"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 81
+          },
+          "outputRange": [
+            1,
+            1.55
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.55",
+              "sourceSpanSha256": "9e0b4cf4674e99f35cee887f39a536d7eec76952c7ad0dac343845eae33337ea"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "bgRot",
+          "easingExpression": "Easing.in(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            42
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "CUT",
+              "sourceSpanSha256": "4d34d4803033b98f08f1ba3861e51f0881e20e4d463538beefeb185019432853"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 85
+          },
+          "outputRange": [
+            0,
+            1.8
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1.8",
+              "sourceSpanSha256": "a97b042d7bd59d92a46e8ab17f7dff7326067c74b938e6f6daabf1768932330d"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 5,
+            "line": 61
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(${x}px, ${y}px) rotate(${rot}deg) scale(${scale})`",
+              "property": "transform"
+            },
+            {
+              "expression": "`blur(${blur}px)`",
+              "property": "filter"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/SmashCut.tsx#2213"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 92
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${bgScale}) rotate(${bgRot}deg)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/SmashCut.tsx#3236"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 101
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/SmashCut.tsx#3526"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/SmashCut.tsx",
+        "sha256": "f4ceb69ef80212c21ad14fa9857d31bdb68970812764625da05be6dfecc889ee"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "smash-cut",
+  "extractionHash": "5394a34d6cfbb043054c47789fde31005f7cd2841eb73edc186e64465e73fc24"
+}

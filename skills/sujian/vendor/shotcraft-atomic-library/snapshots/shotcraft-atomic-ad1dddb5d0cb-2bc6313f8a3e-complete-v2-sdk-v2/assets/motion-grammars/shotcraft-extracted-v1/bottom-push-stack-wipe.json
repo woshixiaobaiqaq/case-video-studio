@@ -1,0 +1,167 @@
+{
+  "adapterFamilyId": "SCENE_PAIR_TRANSITION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/bottom-push-stack-wipe.mp4",
+      "sha256": "595cc42c32548cf86a290c83cbf0251c996ff946759f1d7d37196df60fe1fe7a"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/transition/bottom-push-stack-wipe.md",
+      "sha256": "f6bbe2e5462b55c354dd6843918c3a981ef3fed5281053d556593ce4f8c282f4"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/transition/bottom-push-stack-wipe/BottomPushStackWipe.tsx",
+        "sha256": "a4c70143ab37ac55a233cf73c5c00b1fd90730e842b2d48ae24410cca134c457"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "y <= -H || y >= H",
+          "location": {
+            "column": 13,
+            "line": 66
+          }
+        },
+        {
+          "expression": "y <= -H",
+          "location": {
+            "column": 13,
+            "line": 66
+          }
+        },
+        {
+          "expression": "pushedIn < 1",
+          "location": {
+            "column": 173,
+            "line": 72
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "e454ccf1ee1983ee049c4ac6491f68308d4c613cc5c81841b9b0f7632856f5c4",
+          "location": {
+            "column": 8,
+            "line": 61
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/bottom-push-stack-wipe/BottomPushStackWipe.tsx#2611:3379"
+        },
+        {
+          "expressionSha256": "5172ee315e198e485aae34a2b056c1fde61497c1e1b7d79473db8f028e57eb32",
+          "location": {
+            "column": 14,
+            "line": 71
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/bottom-push-stack-wipe/BottomPushStackWipe.tsx#3109:3332"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 52
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.bezier(0.12, 0.9, 0.2, 1)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "s",
+              "sourceSpanSha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89"
+            },
+            {
+              "expression": "s + PUSH_DUR",
+              "sourceSpanSha256": "3eec6a2a9705be0a3a356c1f01c478be940b3061ee373745e8f1625300cb3686"
+            }
+          ],
+          "location": {
+            "column": 5,
+            "line": 55
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 68
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateY(${y}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/bottom-push-stack-wipe/BottomPushStackWipe.tsx#2947"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 15,
+            "line": 72
+          },
+          "motionProperties": [
+            {
+              "expression": "pushedIn < 1 ? 1 : 0",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/bottom-push-stack-wipe/BottomPushStackWipe.tsx#3134"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/transition/bottom-push-stack-wipe/BottomPushStackWipe.tsx",
+        "sha256": "a4c70143ab37ac55a233cf73c5c00b1fd90730e842b2d48ae24410cca134c457"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "bottom-push-stack-wipe",
+  "extractionHash": "66d068b0ac3dfda846bcff2c5966c8f273b2e4a3445c423bf63b19cac7bc2a14"
+}

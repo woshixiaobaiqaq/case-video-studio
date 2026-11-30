@@ -1,0 +1,140 @@
+{
+  "adapterFamilyId": "SCENE_PAIR_TRANSITION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/flash-cut.mp4",
+      "sha256": "cbb2cab300eb42455d8035e086033fecef9065f97e7cec4da9b00c7d041f83f2"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/transition/shot-transitions.md",
+      "sha256": "c4e6093997ead518d22ecefab1983e4b66a9c09b27959fb87fc347d2739b2a5a"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/assets/lib/FlashCut.tsx",
+        "sha256": "2e8d9e6319f99970be839f05bc869467b3d580aaa40809efb04b5dc02dd84c7f"
+      },
+      {
+        "path": "assets/video-shotcraft-full-library/template/src/aifl/Main.tsx",
+        "sha256": "f358be9858738eb16d1ba3a48ade59ec4bfb58287b87ec03ca6d833d8496746e"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 1.433333,
+    "fps": 30,
+    "frameCount": 43
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [],
+      "dynamicContentBindings": [],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 6
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "o",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "duration * 0.4",
+              "sourceSpanSha256": "015175e8b5b2a0c85765e8d23230ba2db87f01efd035b0bc1a395ad754f2f21b"
+            },
+            {
+              "expression": "duration",
+              "sourceSpanSha256": "caa79af4db67695cce51988cda2f98423bb7420fbaee8968cd4aca151f55d3a2"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 7
+          },
+          "outputRange": [
+            0,
+            0.85,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "0.85",
+              "sourceSpanSha256": "1e181f0934d441445f03ff51c972ef44275b830c10a80401e53b27bf5baf327a"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 5,
+            "line": 12
+          },
+          "motionProperties": [
+            {
+              "expression": "o",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/assets/lib/FlashCut.tsx#476"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/assets/lib/FlashCut.tsx",
+        "sha256": "2e8d9e6319f99970be839f05bc869467b3d580aaa40809efb04b5dc02dd84c7f"
+      },
+      "springTracks": []
+    },
+    {
+      "conditionalEvents": [],
+      "dynamicContentBindings": [],
+      "frameBindings": [],
+      "interpolateTracks": [],
+      "localMotionHelpers": [],
+      "motionLayers": [],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/template/src/aifl/Main.tsx",
+        "sha256": "f358be9858738eb16d1ba3a48ade59ec4bfb58287b87ec03ca6d833d8496746e"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "flash-cut",
+  "extractionHash": "ff936a546a5284640ea45a81b9fc38c814892b447917ef08b8da457f3b89918b"
+}

@@ -1,0 +1,303 @@
+{
+  "adapterFamilyId": "FULL_FRAME_MEDIA_CAMERA",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "CAMERA"
+      ],
+      "atomId": "shotcraft-atom:slow-push-in:modifier",
+      "capability": "VERIFIED_FOCUS",
+      "codeRef": {
+        "binding": "shotcraft-slow-push-in-camera-v1",
+        "column": null,
+        "driverKind": "SLOW_PUSH_IN",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/SlowPushIn.tsx",
+        "sourceSha256": "db43d1d0d52b27cba3a97f17bf2999bcbb8750f5c4aee460889285d7c2647446",
+        "trackSignatureSha256": "f6151b2339b28f19c90c73a75eca8f6ec3fb0b5b7ab140acfcb1de195760c1cc"
+      },
+      "combinationMode": "LAYER_COMPOSABLE",
+      "executionScope": "LAYER_COMPOSABLE",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SLOW_PUSH_IN",
+        "executorKind": "LAYER_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableLayerHost",
+        "programHash": "b5ed9801ea670d0aa8371ef48d0f2ab6a0c062057ab71ad2905209a6ffad6bb1",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftFullFrameCameraAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableLayerHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "f6151b2339b28f19c90c73a75eca8f6ec3fb0b5b7ab140acfcb1de195760c1cc",
+        "parametersJson": "{\"adjacentRepeatPenalty\":50,\"allowedSlots\":[\"CAMERA\"],\"baseScore\":80,\"contentRenderer\":false,\"kind\":\"SLOW_PUSH_IN\",\"minimumDurationFrames\":53,\"parameters\":{\"easing\":\"IN_QUAD\",\"scaleFrom\":1,\"scaleTo\":1.14,\"sourceDurationFrames\":120,\"vignetteOpacityFrom\":0,\"vignetteOpacityTo\":0.5},\"programId\":\"shotcraft-slow-push-in-camera-v1\",\"propertyDomains\":[\"content-transform.scale\",\"overlay.vignette.opacity\"],\"rendererMode\":\"WRAPPER_TRACK\",\"sourceRef\":{\"extraction\":\"PHASE_CONTRIBUTION\",\"path\":\"assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/SlowPushIn.tsx\",\"sha256\":\"db43d1d0d52b27cba3a97f17bf2999bcbb8750f5c4aee460889285d7c2647446\"}}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/slow-push-in.mp4",
+          "sha256": "b2071fc9f3e2c9de93d7efe5232fa12572f93a2a2ecbfa0f4dd7f650207a3a99"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/d78ca26de58e3d7a6e9b55b9.json",
+          "sha256": "8a97d7b33bed3c74dc51689284256a0200b342332ddaf9abf5a95595676e13cd"
+        }
+      ],
+      "propertyDomains": [
+        "content-transform.scale",
+        "overlay.vignette.opacity"
+      ],
+      "rendererAdapter": "ShotcraftFullFrameCameraAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "full-page-capture",
+          "image",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "focus",
+          "inspect",
+          "reveal"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/SlowPushIn.tsx",
+          "sha256": "db43d1d0d52b27cba3a97f17bf2999bcbb8750f5c4aee460889285d7c2647446"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:slow-push-in:interpolate:000",
+      "capability": "FOCUS_SCALE",
+      "codeRef": {
+        "binding": "scale",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 23,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/SlowPushIn.tsx",
+        "sourceSha256": "db43d1d0d52b27cba3a97f17bf2999bcbb8750f5c4aee460889285d7c2647446",
+        "trackSignatureSha256": "3f1e5100c57de507450d2763e83ebf6173978ca622470309215bcf31ed681e45"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "109b05c4126cec28075a80d027318733c10f81e054955931c5d7d50fe5d5f36b",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftFullFrameCameraAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "3f1e5100c57de507450d2763e83ebf6173978ca622470309215bcf31ed681e45",
+        "parametersJson": "{\"binding\":\"scale\",\"easingExpression\":\"Easing.in(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[0,120],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"CUT\",\"sourceSpanSha256\":\"4d34d4803033b98f08f1ba3861e51f0881e20e4d463538beefeb185019432853\"}],\"location\":{\"column\":17,\"line\":23},\"outputRange\":[1,1.14],\"outputRangeExpressions\":[{\"expression\":\"1.0\",\"sourceSpanSha256\":\"d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6\"},{\"expression\":\"1.14\",\"sourceSpanSha256\":\"69828231cb667d045372606b0f30e6ba73e12649993b618487cff1813ef6f3ef\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/slow-push-in.json",
+          "sha256": "e45823fa2e2d74db9e8f3c7d2fdcd18466cde1de38a7056c51e1a3dbaa9027b3"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/slow-push-in.mp4",
+          "sha256": "b2071fc9f3e2c9de93d7efe5232fa12572f93a2a2ecbfa0f4dd7f650207a3a99"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/cef5440c3f8b0ad2ac257913.json",
+          "sha256": "82fd698dfb2a28e90e91b01b11bb5190264145235b134824220760c2dfe21968"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.scale"
+      ],
+      "rendererAdapter": "ShotcraftFullFrameCameraAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "full-page-capture",
+          "image",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "focus",
+          "inspect",
+          "reveal"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/SlowPushIn.tsx",
+          "sha256": "db43d1d0d52b27cba3a97f17bf2999bcbb8750f5c4aee460889285d7c2647446"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:slow-push-in:interpolate:001",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "vignette",
+        "column": 20,
+        "driverKind": "INTERPOLATE",
+        "line": 29,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/SlowPushIn.tsx",
+        "sourceSha256": "db43d1d0d52b27cba3a97f17bf2999bcbb8750f5c4aee460889285d7c2647446",
+        "trackSignatureSha256": "d42efce5def9ab68d06896d959fbe557db1a7e65fc871d852388b0e87acafad3"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "bc26cad705baace778b640801bdc905a4472ddb5f26053eb8e02f42f83490b70",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftFullFrameCameraAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "d42efce5def9ab68d06896d959fbe557db1a7e65fc871d852388b0e87acafad3",
+        "parametersJson": "{\"binding\":\"vignette\",\"easingExpression\":\"Easing.in(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[0,120],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"CUT\",\"sourceSpanSha256\":\"4d34d4803033b98f08f1ba3861e51f0881e20e4d463538beefeb185019432853\"}],\"location\":{\"column\":20,\"line\":29},\"outputRange\":[0,0.5],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"0.5\",\"sourceSpanSha256\":\"d2cbad71ff333de67d07ec676e352ab7f38248eb69c942950157220607c55e84\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/slow-push-in.json",
+          "sha256": "e45823fa2e2d74db9e8f3c7d2fdcd18466cde1de38a7056c51e1a3dbaa9027b3"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/slow-push-in.mp4",
+          "sha256": "b2071fc9f3e2c9de93d7efe5232fa12572f93a2a2ecbfa0f4dd7f650207a3a99"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/f95c0546e3de9a393b527cda.json",
+          "sha256": "fefa8f1616a8f07162e4349a256096af756829f9ac48edfebc69c235af32de0c"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.vignette"
+      ],
+      "rendererAdapter": "ShotcraftFullFrameCameraAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "full-page-capture",
+          "image",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "focus",
+          "inspect",
+          "reveal"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/SlowPushIn.tsx",
+          "sha256": "db43d1d0d52b27cba3a97f17bf2999bcbb8750f5c4aee460889285d7c2647446"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "tension-camera-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftFullFrameCameraAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "slow-push-in",
+  "effectHash": "c6d5285c30b7131de6c9e95d2599b5f3d6b484ac4f7918ad2b81f7dbf8f9fda8"
+}

@@ -1,0 +1,355 @@
+{
+  "adapterFamilyId": "FULL_FRAME_MEDIA_CAMERA",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/tilt-reveal.mp4",
+      "sha256": "32ca50e446a322ef0071c822fd233544d4cb86233f66a8815df9a6ece82f5fcd"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/camera/overhead-camera-moves.md",
+      "sha256": "3ae9c44dbaae7ff0bef4e6d3ea5357985e88f9813f8720f62127900d0bd4d7ce"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/camera/overhead-camera-moves/TiltReveal.tsx",
+        "sha256": "a981ba2bbe4c78e042e11bb6db9efcc63519564acaf5a60caf02237c435db20a"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.833333,
+    "fps": 30,
+    "frameCount": 145
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [],
+      "dynamicContentBindings": [],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 13
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "rotX",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            25,
+            68,
+            72,
+            76
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "HOLD",
+              "sourceSpanSha256": "aacf94b7be62f4948e03aa845eeab5649eed97292900c2b9d9c934fc852d23e4"
+            },
+            {
+              "expression": "HOLD + MOVE",
+              "sourceSpanSha256": "0fe86814446bdcc6e8cbc4832be3c43b7fbf4be1ad7eae419bb9a98c64d64c92"
+            },
+            {
+              "expression": "HOLD + MOVE + 4",
+              "sourceSpanSha256": "c6f283529a0bd78c3efcb4f05756078182a654de83833a4fb649527a25d2683b"
+            },
+            {
+              "expression": "HOLD + MOVE + 8",
+              "sourceSpanSha256": "5ebe6836fcc0083892db9a399f03a69781a0296a4e9ea6591e1cd56f20100024"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 15
+          },
+          "outputRange": [
+            -80,
+            2.6,
+            -0.9,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "-80",
+              "sourceSpanSha256": "4b35f70cb9a561c1a7436f35e6927810129b7751181050d4da7413e290f20be8"
+            },
+            {
+              "expression": "2.6",
+              "sourceSpanSha256": "af3266e6d0f3bba206c2e954c21ff72182e440557702a3f79f4c6bdfb577fed5"
+            },
+            {
+              "expression": "-0.9",
+              "sourceSpanSha256": "adad4f53cfeca7a03e20467f4311ab1d957b94e30c738047a43870b661314968"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "p",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            25,
+            68
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "HOLD",
+              "sourceSpanSha256": "aacf94b7be62f4948e03aa845eeab5649eed97292900c2b9d9c934fc852d23e4"
+            },
+            {
+              "expression": "HOLD + MOVE",
+              "sourceSpanSha256": "0fe86814446bdcc6e8cbc4832be3c43b7fbf4be1ad7eae419bb9a98c64d64c92"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 22
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "scale",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "p",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 27
+          },
+          "outputRange": [
+            3.2,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "3.2",
+              "sourceSpanSha256": "3135d2d71bff77be4838a7102bbac5b87af7fd0b9aef3d416f963a5afbb19061"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "ty",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "p",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 28
+          },
+          "outputRange": [
+            200,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "200",
+              "sourceSpanSha256": "27badc983df1780b60c2b3fa9d3a19a00e46aac798451f0febdca52920faaddf"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "persp",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "p",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 29
+          },
+          "outputRange": [
+            600,
+            1200
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "600",
+              "sourceSpanSha256": "284b7e6d788f363f910f7beb1910473e23ce9d6c871f1ce0f31f22a982d48ad4"
+            },
+            {
+              "expression": "1200",
+              "sourceSpanSha256": "15197cf7214b58e67cae565e573ffd9aa44bcb81f8ee5d7185dfe8da0a16ef43"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "perspY",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "p",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 30
+          },
+          "outputRange": [
+            5,
+            40
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "5",
+              "sourceSpanSha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"
+            },
+            {
+              "expression": "40",
+              "sourceSpanSha256": "d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 34
+          },
+          "motionProperties": [
+            {
+              "expression": "persp",
+              "property": "perspective"
+            },
+            {
+              "expression": "`50% ${perspY}%`",
+              "property": "perspectiveOrigin"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/overhead-camera-moves/TiltReveal.tsx#1142"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 42
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateY(${ty}px) scale(${scale}) rotateX(${rotX}deg)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/overhead-camera-moves/TiltReveal.tsx#1320"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/camera/overhead-camera-moves/TiltReveal.tsx",
+        "sha256": "a981ba2bbe4c78e042e11bb6db9efcc63519564acaf5a60caf02237c435db20a"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "tilt-reveal",
+  "extractionHash": "2670a78a72c7c784513ffcd9edcc0f1731209412b00cb34a0cbc968fb595bff0"
+}

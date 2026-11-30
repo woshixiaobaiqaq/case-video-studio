@@ -1,0 +1,117 @@
+{
+  "adapterFamilyId": "LAYERED_MEDIA_CAMERA",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "CAMERA",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:multiplane:interpolate:000",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "drive",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 14,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/camera/depth-layer-moves/MultiplaneReal.tsx",
+        "sourceSha256": "b67c6ab37f02f1df6033b54fdb08d1fa0aa85300404578be50715285d16d2124",
+        "trackSignatureSha256": "cf998d099e1d8b9a7d4c9db7744aa67b4b1cf21ae4993b15df3bea00e8cb701a"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "39be421e783fd06e5c023bac56526da68d370eed9b98f2f29dfc6b4e87acfe16",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftLayeredMediaAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "cf998d099e1d8b9a7d4c9db7744aa67b4b1cf21ae4993b15df3bea00e8cb701a",
+        "parametersJson": "{\"binding\":\"drive\",\"easingExpression\":\"Easing.bezier(0.35, 0, 0.25, 1)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[10,125],\"inputRangeExpressions\":[{\"expression\":\"10\",\"sourceSpanSha256\":\"4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5\"},{\"expression\":\"125\",\"sourceSpanSha256\":\"0f8ef3377b30fc47f96b48247f463a726a802f62f3faa03d56403751d2f66c67\"}],\"location\":{\"column\":17,\"line\":14},\"outputRange\":[0,1000],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1000\",\"sourceSpanSha256\":\"40510175845988f13f6162ed8526f0b09f73384467fa855e1e79b44a56562a58\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/multiplane.json",
+          "sha256": "74c82910957f899b293d9ed3b161c78c58eea7f1c61ea7bf7cafb052bdc7a893"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/multiplane.mp4",
+          "sha256": "34fc6f5c979a0da8b02bd4cd3a1af4f0f1dcd2c90eef68bc599a15f1b7d55071"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/51cdddc7c654e4e25f37f00d.json",
+          "sha256": "9a0016ab8ec4926629a42c43e39f8d4e5e39a536d1f20dac9edb17c95a3dd64b"
+        }
+      ],
+      "propertyDomains": [
+        "composition.drive"
+      ],
+      "rendererAdapter": "ShotcraftLayeredMediaAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "full-page-capture",
+          "image",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "focus",
+          "inspect",
+          "reveal"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/camera/depth-layer-moves/MultiplaneReal.tsx",
+          "sha256": "b67c6ab37f02f1df6033b54fdb08d1fa0aa85300404578be50715285d16d2124"
+        }
+      ],
+      "targetLayer": "COMPOSITION"
+    }
+  ],
+  "blockers": [],
+  "cardId": "depth-layer-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftLayeredMediaAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "multiplane",
+  "effectHash": "3408b1ac526a6fd8a2abaf1237b9163f51d75a3d41e49d276745cbc265ab323a"
+}

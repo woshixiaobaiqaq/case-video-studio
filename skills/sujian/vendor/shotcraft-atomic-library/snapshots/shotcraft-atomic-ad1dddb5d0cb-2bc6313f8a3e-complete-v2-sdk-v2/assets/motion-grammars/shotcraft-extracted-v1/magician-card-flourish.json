@@ -1,0 +1,632 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/magician-card-flourish.mp4",
+      "sha256": "79d7ea90ac00e372e5a3d388e9c85553cdad64feb9226e596ca085b7cddf356e"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/opening/magician-card-flourish.md",
+      "sha256": "9a92ef4e4c2b1256abbec0e0ec9b6dd94d46131d4b83f2e0937c10af2e3c27fd"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx",
+        "sha256": "4e2a7c0f484ee73ec2274e80e742973efc0c9ea872c675bcfe584d7cc669432b"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.2,
+    "fps": 30,
+    "frameCount": 126
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "f > FLASH_END",
+          "location": {
+            "column": 7,
+            "line": 87
+          }
+        },
+        {
+          "expression": "tEff < 0.4",
+          "location": {
+            "column": 17,
+            "line": 187
+          }
+        },
+        {
+          "expression": "tEff < 0.14",
+          "location": {
+            "column": 14,
+            "line": 196
+          }
+        },
+        {
+          "expression": "f >= SHEEN_START",
+          "location": {
+            "column": 24,
+            "line": 216
+          }
+        },
+        {
+          "expression": "sheenVisible",
+          "location": {
+            "column": 21,
+            "line": 218
+          }
+        },
+        {
+          "expression": "airborne",
+          "location": {
+            "column": 18,
+            "line": 228
+          }
+        },
+        {
+          "expression": "sheenLift > 0",
+          "location": {
+            "column": 19,
+            "line": 236
+          }
+        },
+        {
+          "expression": "facingBack",
+          "location": {
+            "column": 34,
+            "line": 239
+          }
+        },
+        {
+          "expression": "sheenVisible",
+          "location": {
+            "column": 12,
+            "line": 249
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "a1cb1ab510cfeed0fb72d1fb4be642047d0cade95d561955b8b5b53cbaedcab1",
+          "location": {
+            "column": 10,
+            "line": 132
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#6014:6365"
+        },
+        {
+          "expressionSha256": "eda726d9ab39e8103d8a2a59fd174ab847787b40000ab3edd4e80d2d5bb7b558",
+          "location": {
+            "column": 12,
+            "line": 159
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#7354:7377"
+        },
+        {
+          "expressionSha256": "3d3624eb09e4c2660e9be63fe24242c14474de2824df744742dc2e154af0c1b7",
+          "location": {
+            "column": 12,
+            "line": 162
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#7436:7458"
+        },
+        {
+          "expressionSha256": "191bc734c3bc1ce855fe853630eaf64a48cd9b5ea8cc204c468ee4814990671a",
+          "location": {
+            "column": 10,
+            "line": 164
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#7482:7504"
+        },
+        {
+          "expressionSha256": "2536416e176de5f3c6d794b1e35d4f41167369dd5dd3db67f0c0f658ca15cafd",
+          "location": {
+            "column": 12,
+            "line": 167
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#7588:7610"
+        },
+        {
+          "expressionSha256": "37c82632da80f8c579b8b314fcd8865b9e177d6ce272050c2e9edd168ce88cd5",
+          "location": {
+            "column": 12,
+            "line": 170
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#7669:7692"
+        },
+        {
+          "expressionSha256": "4db0444dbfdecc85662633afcfc0648681459139aa9061a5763460fa1c71e26a",
+          "location": {
+            "column": 10,
+            "line": 172
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#7716:7739"
+        },
+        {
+          "expressionSha256": "383f66d00b997435d7e82804f10fd18cb0dfef689c870412501ff9313c36aa10",
+          "location": {
+            "column": 12,
+            "line": 249
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#10802:11959"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 279
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "grow",
+          "easingExpression": "Easing.out(Easing.quad)",
+          "extrapolateLeft": null,
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            0,
+            2.5
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "2.5",
+              "sourceSpanSha256": "b8736b999909049671d0ea075a42b308a5fbe2df1854899123fe09eb0ee9de61"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 88
+          },
+          "outputRange": [
+            0.2,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.2",
+              "sourceSpanSha256": "44896b09365746b5f7167ee4d64988a38f7f4628803cbf86224e74eeb7c69e9d"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "shrink",
+          "easingExpression": "Easing.in(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            6,
+            9,
+            12
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "6",
+              "sourceSpanSha256": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683"
+            },
+            {
+              "expression": "TAKEOFF",
+              "sourceSpanSha256": "58e0fb1f23046269925a826753bd358a90b9dd087fd9254d671b2b86382a272b"
+            },
+            {
+              "expression": "FLASH_END",
+              "sourceSpanSha256": "2c8f390504d743a209540868468897e483ff53726ae6cc5c72a69c16574f21d1"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 91
+          },
+          "outputRange": [
+            1,
+            0.3,
+            0.05
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.3",
+              "sourceSpanSha256": "221764976efe04132774d96b0253cc31434c5261737469324f222621baf34b20"
+            },
+            {
+              "expression": "0.05",
+              "sourceSpanSha256": "0602d7c813c1f6e7351a5832730f29daf739674976caba8d9dd955be838d46ea"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            0,
+            2,
+            6,
+            12
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "2",
+              "sourceSpanSha256": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+            },
+            {
+              "expression": "6",
+              "sourceSpanSha256": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683"
+            },
+            {
+              "expression": "FLASH_END",
+              "sourceSpanSha256": "2c8f390504d743a209540868468897e483ff53726ae6cc5c72a69c16574f21d1"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 97
+          },
+          "outputRange": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "rot",
+          "easingExpression": "Easing.inOut(Easing.quad)",
+          "extrapolateLeft": null,
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            0,
+            12
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "FLASH_END",
+              "sourceSpanSha256": "2c8f390504d743a209540868468897e483ff53726ae6cc5c72a69c16574f21d1"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 101
+          },
+          "outputRange": [
+            0,
+            90
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "90",
+              "sourceSpanSha256": "69f59c273b6e669ac32a6dd5e1b2cb63333d8b004f9696447aee2d422ce63763"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "z",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "tp",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 205
+          },
+          "outputRange": [
+            14000,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "14000",
+              "sourceSpanSha256": "e1b9c8731585bef2f9226397155c207bddc584d1664772da3c66d9d07b0b042e"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "sheenP",
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            67,
+            93
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SHEEN_START",
+              "sourceSpanSha256": "15ae42b2f5422f7e65d129494f972a66e85f8181360916bac46963dc196ed21c"
+            },
+            {
+              "expression": "SHEEN_START + SHEEN_DUR",
+              "sourceSpanSha256": "6e5090b0a4d1c6dd76d01a5b7abd81b26a6ad0dad372c073fc06ac0e945a4fc8"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 212
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 18,
+            "line": 105
+          },
+          "name": "needle",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#4634:4978",
+          "sourceSpanSha256": "c875545207eea83f3600314e5b701f64949484ee92cd25acd092930f07924808"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 5,
+            "line": 112
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${s})`",
+              "property": "transform"
+            },
+            {
+              "expression": "interpolate(f, [0, 2, 6, FLASH_END], [0, 1, 1, 0], { extrapolateRight: 'clamp', }) * flicker",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#4995"
+        },
+        {
+          "jsxTag": "svg",
+          "location": {
+            "column": 7,
+            "line": 129
+          },
+          "motionProperties": [
+            {
+              "expression": "`rotate(${-rot * 0.6}deg)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#5836"
+        },
+        {
+          "jsxTag": "svg",
+          "location": {
+            "column": 7,
+            "line": 143
+          },
+          "motionProperties": [
+            {
+              "expression": "`rotate(${rot}deg)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#6474"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 223
+          },
+          "motionProperties": [
+            {
+              "expression": "cx - CARD_W / 2",
+              "property": "left"
+            },
+            {
+              "expression": "cy - CARD_H / 2",
+              "property": "top"
+            },
+            {
+              "expression": "`scale(${scale})`",
+              "property": "transform"
+            },
+            {
+              "expression": "airborne ? 1 : 0",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#9567"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 230
+          },
+          "motionProperties": [
+            {
+              "expression": "`perspective(1300px) rotate3d(${AX}, ${AY}, 0, ${theta}deg)`",
+              "property": "transform"
+            },
+            {
+              "expression": "sheenLift > 0 ? `brightness(${1 + sheenLift})` : undefined",
+              "property": "filter"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#9822"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 239
+          },
+          "motionProperties": [
+            {
+              "expression": "facingBack ? 1 : 0",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#10181"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 243
+          },
+          "motionProperties": [
+            {
+              "expression": "`linear-gradient(${115 + Math.sin((theta * Math.PI) / 180) * 30}deg, rgba(255,255,255,0) 30%, rgba(255,255,255,${0.14 + 0.14 * Math.abs(Math.sin((theta * Math.PI) / 180))}) 50%, rgba(255,255,255,0) 70%)`",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#10364"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 15,
+            "line": 254
+          },
+          "motionProperties": [
+            {
+              "expression": "`${-70 + sheenP * 215}%`",
+              "property": "left"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#10997"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 15,
+            "line": 262
+          },
+          "motionProperties": [
+            {
+              "expression": "`${-70 + sheenP * 215}%`",
+              "property": "left"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#11494"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 282
+          },
+          "motionProperties": [
+            {
+              "expression": "f",
+              "property": "attribute:f"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx#12235"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/opening/magician-card-flourish/MagicianCardFlourish.tsx",
+        "sha256": "4e2a7c0f484ee73ec2274e80e742973efc0c9ea872c675bcfe584d7cc669432b"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "magician-card-flourish",
+  "extractionHash": "086284713437afd87e5fc354a5ebe591867cdb316968b280f6034835725383db"
+}

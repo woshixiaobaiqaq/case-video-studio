@@ -1,0 +1,223 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:beat-step-list-theme-cycle:interpolate:000",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 29,
+        "driverKind": "INTERPOLATE",
+        "line": 26,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/beat-step-list-theme-cycle/BeatStepListThemeCycle.tsx",
+        "sourceSha256": "6dfe335735c21865303c3f817489b3c81578a855a2aef4f5f9e678b56e6ac434",
+        "trackSignatureSha256": "52fdb5dfc6e624eef490d1f32f8beb1b0c329f1bcd754db3ca2f64dc4c57c01b"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "d762c0c2e2b9a9a5ff8e9aab0231c43cf565461ac36394c75198e462030c6edc",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "t",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "52fdb5dfc6e624eef490d1f32f8beb1b0c329f1bcd754db3ca2f64dc4c57c01b",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":\"(x) => 1 - Math.pow(1 - x, 3.2)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"t\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":29,\"line\":26},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/beat-step-list-theme-cycle.json",
+          "sha256": "812759b600e73e0cfd282dc955c276ae673566c43c4cf9f55858a8aa177ee101"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/beat-step-list-theme-cycle.mp4",
+          "sha256": "06d75d23c1ca2103d26d57fcc40538e34dd1020605da0e8aeaf0ae6f4cadd83f"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/982e79a9bdb1256982771ffe.json",
+          "sha256": "edbba0b65695959eb66ebc73d4560890364e5bb3ff5fe0aefc6e87ec6b15f64e"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/beat-step-list-theme-cycle/BeatStepListThemeCycle.tsx",
+          "sha256": "6dfe335735c21865303c3f817489b3c81578a855a2aef4f5f9e678b56e6ac434"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:beat-step-list-theme-cycle:interpolate:001",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 32,
+        "driverKind": "INTERPOLATE",
+        "line": 59,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/beat-step-list-theme-cycle/BeatStepListThemeCycle.tsx",
+        "sourceSha256": "6dfe335735c21865303c3f817489b3c81578a855a2aef4f5f9e678b56e6ac434",
+        "trackSignatureSha256": "bdb8857db57fb300e9feea70e1b05e1121b4d63e413c8d789a5ad48f29a9eea5"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "d8c2b934fbededbecadfd0663674e611bad993d277d17c412311602fe4dd581c",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "tInBeat",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftCollectionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "bdb8857db57fb300e9feea70e1b05e1121b4d63e413c8d789a5ad48f29a9eea5",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"tInBeat\",\"inputRange\":[0,0.6,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"0.6\",\"sourceSpanSha256\":\"b4af4e0d40391d3a00179d935c63b7e15ba8cd3dfa29f218dedc270bd3eb3e79\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":32,\"line\":59},\"outputRange\":[1.12,0.97,1],\"outputRangeExpressions\":[{\"expression\":\"1.12\",\"sourceSpanSha256\":\"d72c6e9cf20da8c31ac4f040ef135702d47c889b5a520bd14a54e911d13607c4\"},{\"expression\":\"0.97\",\"sourceSpanSha256\":\"bee67f046e2fb9ad07976528ff025df841b3c449ddb82732b7ba871ae4abeb10\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/beat-step-list-theme-cycle.json",
+          "sha256": "812759b600e73e0cfd282dc955c276ae673566c43c4cf9f55858a8aa177ee101"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/beat-step-list-theme-cycle.mp4",
+          "sha256": "06d75d23c1ca2103d26d57fcc40538e34dd1020605da0e8aeaf0ae6f4cadd83f"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/2efd95d93695593509d6be5c.json",
+          "sha256": "c3c9ab6308b747bc50ca0a3b28872a467e4482170728e089a27486adce2afe52"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftCollectionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/beat-step-list-theme-cycle/BeatStepListThemeCycle.tsx",
+          "sha256": "6dfe335735c21865303c3f817489b3c81578a855a2aef4f5f9e678b56e6ac434"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "beat-step-list-theme-cycle",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftCollectionAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "beat-step-list-theme-cycle",
+  "effectHash": "f79385b43777b66444c30e3bff75d98accb9c2126913d5a6f1208e11f354102d"
+}

@@ -1,0 +1,688 @@
+{
+  "adapterFamilyId": "ELEMENT_MATERIALIZATION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:panel-to-canvas:interpolate:000",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "btnPress",
+        "column": 20,
+        "driverKind": "INTERPOLATE",
+        "line": 31,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+        "sourceSha256": "1db5d71355732e59394aaade156e7c9c588bdc1fa7f901b1bdcdaf641f52b595",
+        "trackSignatureSha256": "4269d66afd26a171630890ef3276964983230892a6e7180dc02f26d665927df1"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "cbd0a4117ca9979dbae3103c69187122e24e978dc99a48a7e6201fade8df7cef",
+        "requiredGeometry": "VERIFIED_RECT",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftPanelToCanvas",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "4269d66afd26a171630890ef3276964983230892a6e7180dc02f26d665927df1",
+        "parametersJson": "{\"binding\":\"btnPress\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[46,49,55],\"inputRangeExpressions\":[{\"expression\":\"BUTTON_FRAME\",\"sourceSpanSha256\":\"37b3fabe74f0b6ae5ef0fbf3f14fc648cceaa43e80171ee3ce06aeb092b75434\"},{\"expression\":\"BUTTON_FRAME + 3\",\"sourceSpanSha256\":\"9c8c4c562cffc6420255bd38c30f1605a372e290b402cc9fb6ed14af0cad9bba\"},{\"expression\":\"BUTTON_FRAME + 9\",\"sourceSpanSha256\":\"377aa3b55623a79adc8c34b6f9a0a21351f3ab242b66030d4ce07611f0ffba92\"}],\"location\":{\"column\":20,\"line\":31},\"outputRange\":[0,1,0],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/panel-to-canvas.json",
+          "sha256": "5ef65d53a4fd7424adb725b48af64f30a92e73142e7edb939a3b5d2e67d110c8"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/panel-to-canvas.mp4",
+          "sha256": "c689debab30ad7c12edc2342e5eda43e327332ba69e0238e30762afcc7bf2ccb"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/2c102e54e326f976b29452f7.json",
+          "sha256": "fa902d22b63f87709a53f4996e381cce1888467f492b8de85f035df99cc201e2"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.btnpress"
+      ],
+      "rendererAdapter": "ShotcraftPanelToCanvas",
+      "requiredGeometry": "VERIFIED_RECT",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "list-to-canvas",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+          "sha256": "1db5d71355732e59394aaade156e7c9c588bdc1fa7f901b1bdcdaf641f52b595"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:panel-to-canvas:interpolate:001",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "shadow",
+        "column": 18,
+        "driverKind": "INTERPOLATE",
+        "line": 184,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+        "sourceSha256": "1db5d71355732e59394aaade156e7c9c588bdc1fa7f901b1bdcdaf641f52b595",
+        "trackSignatureSha256": "8515d2eba935e841b4063380e4441ae25cc5c1900b677bab7eab2a999d82fe88"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "d4490e892fe56d34fb06a7bb1ea11170b1d7a09a21294e993c6792d0f391859c",
+        "requiredGeometry": "VERIFIED_RECT",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "u",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftPanelToCanvas",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "8515d2eba935e841b4063380e4441ae25cc5c1900b677bab7eab2a999d82fe88",
+        "parametersJson": "{\"binding\":\"shadow\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"u\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":18,\"line\":184},\"outputRange\":[0.08,0.16],\"outputRangeExpressions\":[{\"expression\":\"0.08\",\"sourceSpanSha256\":\"36819111cffb9e1e90eb1fb7c0c29b56a1bc148d41478af66a3de0e5486bb688\"},{\"expression\":\"0.16\",\"sourceSpanSha256\":\"9e08a62f297ef6828f0285e2c71caa63185cb5c2aa87b306f2d195f61e65f2ed\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/panel-to-canvas.json",
+          "sha256": "5ef65d53a4fd7424adb725b48af64f30a92e73142e7edb939a3b5d2e67d110c8"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/panel-to-canvas.mp4",
+          "sha256": "c689debab30ad7c12edc2342e5eda43e327332ba69e0238e30762afcc7bf2ccb"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/01288a3dbfd8ef08ed49d5e1.json",
+          "sha256": "46846d5e67ca1787d2ce21e3468914e62082aa4ee0aabac3f23ae259210c2304"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.shadow"
+      ],
+      "rendererAdapter": "ShotcraftPanelToCanvas",
+      "requiredGeometry": "VERIFIED_RECT",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "list-to-canvas",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+          "sha256": "1db5d71355732e59394aaade156e7c9c588bdc1fa7f901b1bdcdaf641f52b595"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:panel-to-canvas:interpolate:002",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "x",
+        "column": 13,
+        "driverKind": "INTERPOLATE",
+        "line": 230,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+        "sourceSha256": "1db5d71355732e59394aaade156e7c9c588bdc1fa7f901b1bdcdaf641f52b595",
+        "trackSignatureSha256": "1ae7573be75d1a67819c1b5258802b8e745b7b750bfc2c7ba81db3dcd7a71c79"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "55247d23b535a92ae52b0c303730afd014d7eb8a959ddb8ae681a0607afd0d2b",
+        "requiredGeometry": "VERIFIED_RECT",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftPanelToCanvas",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.x",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "1ae7573be75d1a67819c1b5258802b8e745b7b750bfc2c7ba81db3dcd7a71c79",
+        "parametersJson": "{\"binding\":\"x\",\"easingExpression\":\"Easing.inOut(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[8,42],\"inputRangeExpressions\":[{\"expression\":\"8\",\"sourceSpanSha256\":\"2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3\"},{\"expression\":\"BUTTON_FRAME - 4\",\"sourceSpanSha256\":\"3032bb31be85f1f416ea527c56dd3902cb4050d727058309a98153b50c5e8752\"}],\"location\":{\"column\":13,\"line\":230},\"outputRange\":[900,1520],\"outputRangeExpressions\":[{\"expression\":\"900\",\"sourceSpanSha256\":\"bdc5d8a48c23897906b09a9a3680bd2e9c8b3121edbda36f949800f0959c8d55\"},{\"expression\":\"bx\",\"sourceSpanSha256\":\"3ff1726cd4437f1f30e268f95c9e56d7d77ddbaa40ef94d7fb376882e9c32ada\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/panel-to-canvas.json",
+          "sha256": "5ef65d53a4fd7424adb725b48af64f30a92e73142e7edb939a3b5d2e67d110c8"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/panel-to-canvas.mp4",
+          "sha256": "c689debab30ad7c12edc2342e5eda43e327332ba69e0238e30762afcc7bf2ccb"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/6d2459f561c991cf40b83aba.json",
+          "sha256": "04635411219babc84252ef5347e10829aae09d6e444d627846b19335ca5f02bd"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.x"
+      ],
+      "rendererAdapter": "ShotcraftPanelToCanvas",
+      "requiredGeometry": "VERIFIED_RECT",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "list-to-canvas",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+          "sha256": "1db5d71355732e59394aaade156e7c9c588bdc1fa7f901b1bdcdaf641f52b595"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:panel-to-canvas:interpolate:003",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "y",
+        "column": 13,
+        "driverKind": "INTERPOLATE",
+        "line": 235,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+        "sourceSha256": "1db5d71355732e59394aaade156e7c9c588bdc1fa7f901b1bdcdaf641f52b595",
+        "trackSignatureSha256": "6b0d1211b8cb55a1bea08fc980129c0472077f106e7c240538b945ab5d374e20"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "031aff4a218b109005f19070dcb3c3c8d20293569a81979d2eee61952a4f0774",
+        "requiredGeometry": "VERIFIED_RECT",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftPanelToCanvas",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.y",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "6b0d1211b8cb55a1bea08fc980129c0472077f106e7c240538b945ab5d374e20",
+        "parametersJson": "{\"binding\":\"y\",\"easingExpression\":\"Easing.inOut(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[8,42],\"inputRangeExpressions\":[{\"expression\":\"8\",\"sourceSpanSha256\":\"2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3\"},{\"expression\":\"BUTTON_FRAME - 4\",\"sourceSpanSha256\":\"3032bb31be85f1f416ea527c56dd3902cb4050d727058309a98153b50c5e8752\"}],\"location\":{\"column\":13,\"line\":235},\"outputRange\":[560,930],\"outputRangeExpressions\":[{\"expression\":\"560\",\"sourceSpanSha256\":\"6bcaea9882504292b2f6ea37a84b215463e71ab73b824ee90ecdc10c8dde71ed\"},{\"expression\":\"by\",\"sourceSpanSha256\":\"a7e2d26e8d15814dd9c6a1bdc90585c8d0a3170dfffeb21fc42986683113041b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/panel-to-canvas.json",
+          "sha256": "5ef65d53a4fd7424adb725b48af64f30a92e73142e7edb939a3b5d2e67d110c8"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/panel-to-canvas.mp4",
+          "sha256": "c689debab30ad7c12edc2342e5eda43e327332ba69e0238e30762afcc7bf2ccb"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/241d387baf3219ab7bc90905.json",
+          "sha256": "47b610ac728565455af377a33a645b3b8f481d1b4462b06f3da98552939069fe"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.y"
+      ],
+      "rendererAdapter": "ShotcraftPanelToCanvas",
+      "requiredGeometry": "VERIFIED_RECT",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "list-to-canvas",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+          "sha256": "1db5d71355732e59394aaade156e7c9c588bdc1fa7f901b1bdcdaf641f52b595"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:panel-to-canvas:interpolate:004",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "press",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 240,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+        "sourceSha256": "1db5d71355732e59394aaade156e7c9c588bdc1fa7f901b1bdcdaf641f52b595",
+        "trackSignatureSha256": "b1f48c334f8083b5f60f4cd4a018ff14e53281483b9e67450439c75169463d4e"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "cbd0a4117ca9979dbae3103c69187122e24e978dc99a48a7e6201fade8df7cef",
+        "requiredGeometry": "VERIFIED_RECT",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftPanelToCanvas",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "b1f48c334f8083b5f60f4cd4a018ff14e53281483b9e67450439c75169463d4e",
+        "parametersJson": "{\"binding\":\"press\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[46,49,54],\"inputRangeExpressions\":[{\"expression\":\"BUTTON_FRAME\",\"sourceSpanSha256\":\"37b3fabe74f0b6ae5ef0fbf3f14fc648cceaa43e80171ee3ce06aeb092b75434\"},{\"expression\":\"BUTTON_FRAME + 3\",\"sourceSpanSha256\":\"9c8c4c562cffc6420255bd38c30f1605a372e290b402cc9fb6ed14af0cad9bba\"},{\"expression\":\"BUTTON_FRAME + 8\",\"sourceSpanSha256\":\"a53e97d7abbd8f0efe8331517f2744aa0a0e8e98bac6d9b20fcc4ff48533ace7\"}],\"location\":{\"column\":17,\"line\":240},\"outputRange\":[1,0.78,1],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0.78\",\"sourceSpanSha256\":\"5ee92f21d3c61bf71992119e116c4770aafb5a14f78c0516037dd41f8f6746f8\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/panel-to-canvas.json",
+          "sha256": "5ef65d53a4fd7424adb725b48af64f30a92e73142e7edb939a3b5d2e67d110c8"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/panel-to-canvas.mp4",
+          "sha256": "c689debab30ad7c12edc2342e5eda43e327332ba69e0238e30762afcc7bf2ccb"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/9462a58f1dee966914aa1e13.json",
+          "sha256": "e0d95d328f0ddb873a7ea57183dc9b9ad729df96d21c4ffb4d008094042e81ac"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.press"
+      ],
+      "rendererAdapter": "ShotcraftPanelToCanvas",
+      "requiredGeometry": "VERIFIED_RECT",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "list-to-canvas",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+          "sha256": "1db5d71355732e59394aaade156e7c9c588bdc1fa7f901b1bdcdaf641f52b595"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:panel-to-canvas:spring:005",
+      "capability": "SPRING_IMPACT",
+      "codeRef": {
+        "binding": "checkPop",
+        "column": 20,
+        "driverKind": "SPRING",
+        "line": 109,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+        "sourceSha256": "1db5d71355732e59394aaade156e7c9c588bdc1fa7f901b1bdcdaf641f52b595",
+        "trackSignatureSha256": "c2daa1b60da6c5aea6e7dcb60da45938c72a2c60b0d6a1e19db711ce024ed9ac"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SPRING",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "559fbf28305bcda35d218483f3b90402f021614333e2ab7217188ac359cb7c39",
+        "requiredGeometry": "VERIFIED_RECT",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "checkF",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftPanelToCanvas",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "c2daa1b60da6c5aea6e7dcb60da45938c72a2c60b0d6a1e19db711ce024ed9ac",
+        "parametersJson": "{\"binding\":\"checkPop\",\"config\":{\"damping\":10,\"mass\":1,\"stiffness\":260},\"durationInFrames\":null,\"fpsExpression\":\"fps\",\"frameExpression\":\"frame - checkF\",\"implicitDefaults\":[\"mass\"],\"location\":{\"column\":20,\"line\":109}}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/panel-to-canvas.json",
+          "sha256": "5ef65d53a4fd7424adb725b48af64f30a92e73142e7edb939a3b5d2e67d110c8"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/panel-to-canvas.mp4",
+          "sha256": "c689debab30ad7c12edc2342e5eda43e327332ba69e0238e30762afcc7bf2ccb"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/99a5403bdeeccea9b2099ea4.json",
+          "sha256": "8deaff36c33f3ab4e0b55009d0c8c04d658075d7f14e01fbdb3fc70e0023cf5a"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.checkpop"
+      ],
+      "rendererAdapter": "ShotcraftPanelToCanvas",
+      "requiredGeometry": "VERIFIED_RECT",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "list-to-canvas",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+          "sha256": "1db5d71355732e59394aaade156e7c9c588bdc1fa7f901b1bdcdaf641f52b595"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:panel-to-canvas:spring:006",
+      "capability": "SPRING_IMPACT",
+      "codeRef": {
+        "binding": "t",
+        "column": 13,
+        "driverKind": "SPRING",
+        "line": 164,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+        "sourceSha256": "1db5d71355732e59394aaade156e7c9c588bdc1fa7f901b1bdcdaf641f52b595",
+        "trackSignatureSha256": "b74675495a6d81075030709886451c2fd0e5951fafdfdbfa37552862514c3a46"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SPRING",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "bd76d49518077192a5fb6099054763569cb4bd0d7cb42e08a78bd48362e9fbb4",
+        "requiredGeometry": "VERIFIED_RECT",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "flyF",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftPanelToCanvas",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "b74675495a6d81075030709886451c2fd0e5951fafdfdbfa37552862514c3a46",
+        "parametersJson": "{\"binding\":\"t\",\"config\":{\"damping\":16,\"mass\":1,\"stiffness\":60},\"durationInFrames\":34,\"fpsExpression\":\"fps\",\"frameExpression\":\"frame - flyF\",\"implicitDefaults\":[\"mass\"],\"location\":{\"column\":13,\"line\":164}}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/panel-to-canvas.json",
+          "sha256": "5ef65d53a4fd7424adb725b48af64f30a92e73142e7edb939a3b5d2e67d110c8"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/panel-to-canvas.mp4",
+          "sha256": "c689debab30ad7c12edc2342e5eda43e327332ba69e0238e30762afcc7bf2ccb"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/d7e25059d05c2abfc8a0702c.json",
+          "sha256": "c9c998e874a19e5ebc4767ee568979ceb876d8168f88b371407dbd7fcd020054"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.t"
+      ],
+      "rendererAdapter": "ShotcraftPanelToCanvas",
+      "requiredGeometry": "VERIFIED_RECT",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "list-to-canvas",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+          "sha256": "1db5d71355732e59394aaade156e7c9c588bdc1fa7f901b1bdcdaf641f52b595"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "canvas-materialize-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftPanelToCanvas",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "panel-to-canvas",
+  "effectHash": "ea9f94493491cdf41d93a3cddedd44e374802b371beca561940fe106197c70b8"
+}

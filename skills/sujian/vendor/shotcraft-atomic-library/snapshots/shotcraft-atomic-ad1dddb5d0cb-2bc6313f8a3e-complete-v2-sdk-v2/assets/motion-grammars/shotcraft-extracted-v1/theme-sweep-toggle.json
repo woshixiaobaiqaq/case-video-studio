@@ -1,0 +1,488 @@
+{
+  "adapterFamilyId": "STATE_COMPARISON",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/theme-sweep-toggle.mp4",
+      "sha256": "407c5995fbd56da980ad526c93087ddfa916aa77f661b867608397086957f77f"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/interaction/theme-switch-moves.md",
+      "sha256": "9f6265079d04714f3636c6d1e1a58f38ca1fc0d52858b3f9add64aa84561ce47"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx",
+        "sha256": "2bc27f7ca7c358bfd3fd8e6591b1e3a5f18c48cbd842134aacaefd747598dd39"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame >= SWEEP0",
+          "location": {
+            "column": 20,
+            "line": 86
+          }
+        },
+        {
+          "expression": "sweeping",
+          "location": {
+            "column": 8,
+            "line": 105
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "d06ee597abbca50f7b4395206ccb204278fca4b38293b88a65a1c27fc1d9d3e0",
+          "location": {
+            "column": 8,
+            "line": 29
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#1321:1493"
+        },
+        {
+          "expressionSha256": "a20b9675cba7eadce060294844fea1dc3c4567737b884003c274a94134c54a40",
+          "location": {
+            "column": 10,
+            "line": 40
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#2280:3303"
+        },
+        {
+          "expressionSha256": "f91f56a42a9487030e42f3e2cbb5b39d207c0513680ac4a916a8998c39ceea82",
+          "location": {
+            "column": 16,
+            "line": 46
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#2751:2951"
+        },
+        {
+          "expressionSha256": "f573e39d050ed7214c0a855d7ab2381fbd7a1fab669de8853db21a76bd53f59c",
+          "location": {
+            "column": 8,
+            "line": 105
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#4700:5130"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 70
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "p",
+          "easingExpression": "Easing.out(Easing.poly(3))",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            14,
+            52
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SWEEP0",
+              "sourceSpanSha256": "ee274dfb42abe0d11d4cc8c5d3535c8529ac527edbc195ad9445a31a0a2a94b8"
+            },
+            {
+              "expression": "SWEEP1",
+              "sourceSpanSha256": "02333d5916a1bd95c30e2fde2960e2551b785612d5b898ae202db06642a65c0a"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 73
+          },
+          "outputRange": null,
+          "outputRangeExpressions": [
+            {
+              "expression": "-20",
+              "sourceSpanSha256": "016147bee7feb115aa3bf1aa4c1200789ceee7f046e79fe808bf2aefe58d2417"
+            },
+            {
+              "expression": "1920 + SLANT + 40",
+              "sourceSpanSha256": "e2e99d4bb2e9476282761bc4b26d870a46fc0c7a18ae7dce0590e0657ee39d1b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "settle",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            52,
+            53,
+            64
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SETTLE0",
+              "sourceSpanSha256": "2681801b3f5e601b2b96d5e693bd2d7c346eae311928891ffb5c0a912059572b"
+            },
+            {
+              "expression": "SETTLE0 + 1",
+              "sourceSpanSha256": "ce514734ca533ff5ffa6a2842ef2aca1be10780b398c78829bdefbee9c7cd29a"
+            },
+            {
+              "expression": "SETTLE1",
+              "sourceSpanSha256": "c5731dfe9b23c123e7f9599490a43a6e5392dd1834fea0f4efede7de2308ad5e"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 79
+          },
+          "outputRange": [
+            1,
+            0.995,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.995",
+              "sourceSpanSha256": "ff3f24f8dfed36ad8b6adf92ef40b534b197bf2584ab6422d0544fe3f130fd17"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "lineOp",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            14,
+            18,
+            48,
+            54
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SWEEP0",
+              "sourceSpanSha256": "ee274dfb42abe0d11d4cc8c5d3535c8529ac527edbc195ad9445a31a0a2a94b8"
+            },
+            {
+              "expression": "SWEEP0 + 4",
+              "sourceSpanSha256": "3ffc9a962543fedb2cbbeb84727ba7ded43409399ec690f13e8d0bf5efe6203b"
+            },
+            {
+              "expression": "SWEEP1 - 4",
+              "sourceSpanSha256": "770088be365bd808b45bc9a65ea64a37962b3c48c1dd855f024f5ceee5ce59c4"
+            },
+            {
+              "expression": "SWEEP1 + 2",
+              "sourceSpanSha256": "ed618fd13001ce14f7a5f3900398ce3bef02760b1d9fe44ebdb4f44689dc7a3c"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 85
+          },
+          "outputRange": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 3,
+            "line": 26
+          },
+          "motionProperties": [
+            {
+              "expression": "p.bg",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#995"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 5,
+            "line": 27
+          },
+          "motionProperties": [
+            {
+              "expression": "p.side",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#1078"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 28
+          },
+          "motionProperties": [
+            {
+              "expression": "p.sideBar",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#1231"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 30
+          },
+          "motionProperties": [
+            {
+              "expression": "p.sideBar",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#1371"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 34
+          },
+          "motionProperties": [
+            {
+              "expression": "p.panel",
+              "property": "background"
+            },
+            {
+              "expression": "`2px solid ${p.line}`",
+              "property": "borderBottom"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#1584"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 35
+          },
+          "motionProperties": [
+            {
+              "expression": "p.bar",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#1771"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 36
+          },
+          "motionProperties": [
+            {
+              "expression": "p.card",
+              "property": "background"
+            },
+            {
+              "expression": "`2px solid ${p.line}`",
+              "property": "border"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#1858"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 37
+          },
+          "motionProperties": [
+            {
+              "expression": "p.mid",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#2023"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 44
+          },
+          "motionProperties": [
+            {
+              "expression": "p.card",
+              "property": "background"
+            },
+            {
+              "expression": "`2px solid ${p.border}`",
+              "property": "border"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#2449"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 15,
+            "line": 45
+          },
+          "motionProperties": [
+            {
+              "expression": "p.bar",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#2648"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 17,
+            "line": 47
+          },
+          "motionProperties": [
+            {
+              "expression": "p.line",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#2813"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 17,
+            "line": 50
+          },
+          "motionProperties": [
+            {
+              "expression": "p.mid",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#3066"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 17,
+            "line": 51
+          },
+          "motionProperties": [
+            {
+              "expression": "p.line",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#3161"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 93
+          },
+          "motionProperties": [
+            {
+              "expression": "`polygon(0 0, ${p}px 0, ${p - SLANT}px 1080px, 0 1080px)`",
+              "property": "clipPath"
+            },
+            {
+              "expression": "`scale(${settle})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#4374"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 106
+          },
+          "motionProperties": [
+            {
+              "expression": "p - SLANT / 2 - 2",
+              "property": "left"
+            },
+            {
+              "expression": "lineOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx#4722"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/ThemeSweepToggle.tsx",
+        "sha256": "2bc27f7ca7c358bfd3fd8e6591b1e3a5f18c48cbd842134aacaefd747598dd39"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "theme-sweep-toggle",
+  "extractionHash": "52e6e3e5ebd54497b24cd27fa63e241686577e41a4a052a7aa1a2ad0731ca08e"
+}

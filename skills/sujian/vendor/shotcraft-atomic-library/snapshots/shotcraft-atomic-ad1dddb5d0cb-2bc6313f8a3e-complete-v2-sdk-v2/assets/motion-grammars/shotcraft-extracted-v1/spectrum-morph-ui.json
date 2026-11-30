@@ -1,0 +1,359 @@
+{
+  "adapterFamilyId": "AUDIO_REACTIVE_EVIDENCE",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/spectrum-morph-ui.mp4",
+      "sha256": "311f897d71278383fa70dd819064ef379210da2e8c227c5b87489e20f3c912b0"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/rhythm/spectrum-morph-ui.md",
+      "sha256": "dd375cd1335a6464e408cc154d1234575df024b0e87bc0a1d29f77ca94985bbd"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/spectrum-morph-ui/SpectrumMorphUi.tsx",
+        "sha256": "b161d9ae5240869fffb75a921d2d68a506d8cb0eec7e9fe9056ec65f91146669"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame >= SPLIT",
+          "location": {
+            "column": 22,
+            "line": 71
+          }
+        },
+        {
+          "expression": "!barsActive",
+          "location": {
+            "column": 8,
+            "line": 92
+          }
+        },
+        {
+          "expression": "barsActive",
+          "location": {
+            "column": 8,
+            "line": 106
+          }
+        },
+        {
+          "expression": "gap < 1",
+          "location": {
+            "column": 32,
+            "line": 119
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "b1b413376ac48938af37fbf38114247373bd4860b6d50a71c884613cac089491",
+          "location": {
+            "column": 8,
+            "line": 92
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/spectrum-morph-ui/SpectrumMorphUi.tsx#2806:3100"
+        },
+        {
+          "expressionSha256": "a8c0194f59fd37c4ce1889228abe73911dabfec0e96a9aa744aa7c6bcd89475a",
+          "location": {
+            "column": 8,
+            "line": 106
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/spectrum-morph-ui/SpectrumMorphUi.tsx#3110:3903"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 36
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "titleOp",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            10
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "10",
+              "sourceSpanSha256": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 38
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "rampIn",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            25,
+            33
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SPLIT",
+              "sourceSpanSha256": "6cc370d7784935f6c15a22e38727751f9ee5603420cbe5921b5a6f0530ccb5db"
+            },
+            {
+              "expression": "SPLIT + SPLIT_DUR",
+              "sourceSpanSha256": "c487e0186eca264fc91436d46ba3430790038610a6678ae6038773c473c17743"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 44
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "rampOut",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            89,
+            101
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "COLLAPSE_START",
+              "sourceSpanSha256": "adbde417adcd0fa0844ced104497158d515ebb32b5dbf6910b4d294c8356f016"
+            },
+            {
+              "expression": "COLLAPSE_END",
+              "sourceSpanSha256": "9cfb50049b554908ba7af60fce4bd2230ed83f51f4241dc54db71e77e7e2df3a"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 49
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "gapIn",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            25,
+            33
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SPLIT",
+              "sourceSpanSha256": "6cc370d7784935f6c15a22e38727751f9ee5603420cbe5921b5a6f0530ccb5db"
+            },
+            {
+              "expression": "SPLIT + SPLIT_DUR",
+              "sourceSpanSha256": "c487e0186eca264fc91436d46ba3430790038610a6678ae6038773c473c17743"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 57
+          },
+          "outputRange": [
+            0,
+            6
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "GAP_MAX",
+              "sourceSpanSha256": "d2b204f1494386306ca463e91198368c12e8e41a0b55dae50dcc268ae2ea64a9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "gapOut",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            89,
+            101
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "COLLAPSE_START",
+              "sourceSpanSha256": "adbde417adcd0fa0844ced104497158d515ebb32b5dbf6910b4d294c8356f016"
+            },
+            {
+              "expression": "COLLAPSE_END",
+              "sourceSpanSha256": "9cfb50049b554908ba7af60fce4bd2230ed83f51f4241dc54db71e77e7e2df3a"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 62
+          },
+          "outputRange": [
+            6,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "GAP_MAX",
+              "sourceSpanSha256": "d2b204f1494386306ca463e91198368c12e8e41a0b55dae50dcc268ae2ea64a9"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 11,
+            "line": 10
+          },
+          "name": "h",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/spectrum-morph-ui/SpectrumMorphUi.tsx#384:476",
+          "sourceSpanSha256": "ccc86d56608ac205e0d69f073538c774fceb6d63b7c3d25f1d2e9c716a029b6c"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 75
+          },
+          "motionProperties": [
+            {
+              "expression": "titleOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/spectrum-morph-ui/SpectrumMorphUi.tsx#2429"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 113
+          },
+          "motionProperties": [
+            {
+              "expression": "LINE_X + i * (barW + gap)",
+              "property": "left"
+            },
+            {
+              "expression": "LINE_BOTTOM - barH",
+              "property": "top"
+            },
+            {
+              "expression": "barW + (gap < 1 ? 0.5 : 0)",
+              "property": "width"
+            },
+            {
+              "expression": "barH",
+              "property": "height"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/spectrum-morph-ui/SpectrumMorphUi.tsx#3482"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/spectrum-morph-ui/SpectrumMorphUi.tsx",
+        "sha256": "b161d9ae5240869fffb75a921d2d68a506d8cb0eec7e9fe9056ec65f91146669"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "spectrum-morph-ui",
+  "extractionHash": "9c3e9f1f1921df4f488dd39fac02475bff819c519c6427bd65a099024b236d60"
+}

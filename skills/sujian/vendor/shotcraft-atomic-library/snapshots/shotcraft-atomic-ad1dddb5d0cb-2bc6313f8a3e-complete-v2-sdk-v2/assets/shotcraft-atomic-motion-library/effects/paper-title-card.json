@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:paper-title-card:keyframes:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "approved-text.opacity",
+        "column": null,
+        "driverKind": "KEYFRAMES",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx",
+        "sourceSha256": "3de80a3a0fff738084dae6101e3e5299d9137dcfe2b6dc64297c9e990c1ad7f7",
+        "trackSignatureSha256": "baa3ad0632c17b72dc992f3fb2517e165df334e7d42f84686dfacc81d8948ef3"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6a16a56651fe3906379c68c8a62e3b8d6ad2793afa7120fb2c53a8169079ab1d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "baa3ad0632c17b72dc992f3fb2517e165df334e7d42f84686dfacc81d8948ef3",
+        "parametersJson": "{\"driver\":{\"damping\":null,\"kind\":\"KEYFRAMES\",\"mass\":null,\"stiffness\":null},\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":54,\"value\":1}],\"property\":\"opacity\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/paper-title-card.json",
+          "sha256": "06e557fd0f6f11973d5330c6eb791b06e06f3fe97377452e2f16230973dfddbb"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/paper-title-card.mp4",
+          "sha256": "96cf09acb0348c043c48e0df059e5fa3cf8fa1f694471c68760674134025bf92"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/d518754ec97cf09c575c4f01.json",
+          "sha256": "535ee5a6c338d79ea1cf4956df5cb2b18b492e4e2a050d43dddd9dc0c81d6acf"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx",
+          "sha256": "3de80a3a0fff738084dae6101e3e5299d9137dcfe2b6dc64297c9e990c1ad7f7"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:paper-title-card:typography-program",
+      "capability": "APPROVED_TEXT_PROGRAM",
+      "codeRef": {
+        "binding": "paper-title-card",
+        "column": null,
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx",
+        "sourceSha256": "3de80a3a0fff738084dae6101e3e5299d9137dcfe2b6dc64297c9e990c1ad7f7",
+        "trackSignatureSha256": "8c0da86d2416adcac2c90ec745a46d7e2353c13db42b327ebb0df94574da1205"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "HOLD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "executorKind": "TEXT_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "APPROVED_TEXT_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableTextHost",
+        "programHash": "75b40ac68885046758544757b2c3d5c6c448679583eb5fd6587423f9ce505dbb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "text.program",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableTextHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "8c0da86d2416adcac2c90ec745a46d7e2353c13db42b327ebb0df94574da1205",
+        "parametersJson": "{\"alternateContentField\":null,\"contentField\":\"APPROVED_TEXT\",\"kind\":\"SOURCE_LOCKED_TYPOGRAPHY_V1\",\"parameters\":[{\"name\":\"entryStartFrame\",\"value\":4},{\"name\":\"motionPeakFrame\",\"value\":16},{\"name\":\"proofFontSize\",\"value\":104},{\"name\":\"readableHoldFrame\",\"value\":40},{\"name\":\"settleFrame\",\"value\":34},{\"name\":\"staggerFrames\",\"value\":4},{\"name\":\"underlineEndFrame\",\"value\":34},{\"name\":\"underlineStartFrame\",\"value\":16},{\"name\":\"wordEntryFrames\",\"value\":9},{\"name\":\"wordStartBlurPx\",\"value\":7},{\"name\":\"wordStartScale\",\"value\":1.28}],\"programId\":\"paper-title-card\",\"sourceExpressionRefs\":[{\"sha256\":\"3de80a3a0fff738084dae6101e3e5299d9137dcfe2b6dc64297c9e990c1ad7f7\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx\"},{\"sha256\":\"dff87cd606692a5148f15c5cba0fac3756e860f04aebd77e0f1485bf1d43fe32\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#1743:2540\"},{\"sha256\":\"86bf9b2749252c9e860a5bc4502db147dbfc1f28773c0259d24a733b4b9fb69c\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#2779:3194\"},{\"sha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:0\"},{\"sha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:1\"},{\"sha256\":\"4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:10\"},{\"sha256\":\"b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:16\"},{\"sha256\":\"785f3ec7eb32f30b90cd0fcf3657d388b5ff4297f2f9716ff66e9b69c05ddd09\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:22\"},{\"sha256\":\"86e50149658661312a9e0b35558d84f6c6d3da797f552a9657fe0558ca40cdef\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:34\"},{\"sha256\":\"6e16db102267e6e7de7f08f9c28836861561b6ac5a9aec0d26e263c37267f54e\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:delay\"},{\"sha256\":\"5ff16b57f72ac4de837f5ec9134e03158c209b7c1a71f8434f92ae9975326dec\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:delay + 9\"},{\"sha256\":\"caa79af4db67695cce51988cda2f98423bb7420fbaee8968cd4aca151f55d3a2\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:duration\"},{\"sha256\":\"c862386a7e2fb637d1879c0ed0499224e9231d534c9ec56e8d3ffa5eb8b93db3\",\"sourcePath\":\"assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx#range:duration - 8\"}]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/paper-title-card.json",
+          "sha256": "06e557fd0f6f11973d5330c6eb791b06e06f3fe97377452e2f16230973dfddbb"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/paper-title-card.mp4",
+          "sha256": "96cf09acb0348c043c48e0df059e5fa3cf8fa1f694471c68760674134025bf92"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/e0c08726c6baf7e52246cba6.json",
+          "sha256": "a9a0f326f7c7c3227636da94762396203eeab79ac6459269be96f46db9e446e3"
+        }
+      ],
+      "propertyDomains": [
+        "text.registered-program"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/template/src/aifl/PaperTitleCard.tsx",
+          "sha256": "3de80a3a0fff738084dae6101e3e5299d9137dcfe2b6dc64297c9e990c1ad7f7"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "paper-title-card",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "paper-title-card",
+  "effectHash": "e1fdea695aedbb96cae5a5f5f9f8782429011c298f642f9f5a02ae2151408519"
+}

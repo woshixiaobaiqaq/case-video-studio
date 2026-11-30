@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:split-text-stagger:keyframes:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "approved-text.opacity",
+        "column": null,
+        "driverKind": "KEYFRAMES",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx",
+        "sourceSha256": "314fae39b2cd73d031ebfb58fc65d850c9cce01924e5c926155ccfc0f84b5bd5",
+        "trackSignatureSha256": "c1f9db96fac110af4faf6593503d59261e5ab8df1d0cf7f7f8ccb03eff9056a7"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6a16a56651fe3906379c68c8a62e3b8d6ad2793afa7120fb2c53a8169079ab1d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "c1f9db96fac110af4faf6593503d59261e5ab8df1d0cf7f7f8ccb03eff9056a7",
+        "parametersJson": "{\"driver\":{\"damping\":null,\"kind\":\"KEYFRAMES\",\"mass\":null,\"stiffness\":null},\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":129,\"value\":1}],\"property\":\"opacity\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/split-text-stagger.json",
+          "sha256": "9775bc94961c84c7aca6f206010176b45a353f1884aac0802798f34860212687"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/split-text-stagger.mp4",
+          "sha256": "1b1b81178680d72a18e70f411d25f9bd50d782f1b9d29353c53577f4e307611c"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/21c1005b04bf4d509fa28205.json",
+          "sha256": "a3ca24580c27a50a04c412acc5939b35946a8998ebfae5749f5a1433ea78acc4"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx",
+          "sha256": "314fae39b2cd73d031ebfb58fc65d850c9cce01924e5c926155ccfc0f84b5bd5"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:split-text-stagger:typography-program",
+      "capability": "APPROVED_TEXT_PROGRAM",
+      "codeRef": {
+        "binding": "split-text-stagger",
+        "column": null,
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx",
+        "sourceSha256": "314fae39b2cd73d031ebfb58fc65d850c9cce01924e5c926155ccfc0f84b5bd5",
+        "trackSignatureSha256": "84483cca592ee4b28d78f0a2ddc769ffb1216d26516a51124d3f5d194d1b7faf"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "HOLD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "executorKind": "TEXT_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "APPROVED_TEXT_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableTextHost",
+        "programHash": "75b40ac68885046758544757b2c3d5c6c448679583eb5fd6587423f9ce505dbb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "text.program",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableTextHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "84483cca592ee4b28d78f0a2ddc769ffb1216d26516a51124d3f5d194d1b7faf",
+        "parametersJson": "{\"alternateContentField\":null,\"contentField\":\"APPROVED_TEXT\",\"kind\":\"SOURCE_LOCKED_TYPOGRAPHY_V1\",\"parameters\":[{\"name\":\"baselineGrowFrames\",\"value\":26},{\"name\":\"entryStartFrame\",\"value\":12},{\"name\":\"motionPeakFrame\",\"value\":38},{\"name\":\"overshootPercent\",\"value\":-10},{\"name\":\"proofFontSize\",\"value\":112},{\"name\":\"readableHoldFrame\",\"value\":56},{\"name\":\"riseFrames\",\"value\":14},{\"name\":\"settleFrame\",\"value\":56},{\"name\":\"settleFrames\",\"value\":6},{\"name\":\"staggerFrames\",\"value\":2},{\"name\":\"startOffsetPercent\",\"value\":115}],\"programId\":\"split-text-stagger\",\"sourceExpressionRefs\":[{\"sha256\":\"314fae39b2cd73d031ebfb58fc65d850c9cce01924e5c926155ccfc0f84b5bd5\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx\"},{\"sha256\":\"bfb2f6f981aa3679d8bf01fcdd40174c1eacd02c25bff2749d91bcf99d8a57c9\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#2170:2993\"},{\"sha256\":\"47c53168d3330644513b85bdcab6a741b2830b8afb1f498e658c2e8529ddf7b9\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#799:1250\"},{\"sha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#range:0\"},{\"sha256\":\"ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#range:100\"},{\"sha256\":\"28dae7c8bde2f3ca608f86d0e16a214dee74c74bee011cdfdd46bc04b655bc14\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#range:115\"},{\"sha256\":\"63faa326a66568296448a16af36d656a6044e9090e3297126a160db19a0f41b8\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#range:OVERSHOOT\"},{\"sha256\":\"39f17ec6ebcf3cec37a06d85dc61882be3898d7573f284b7b41222087b6b6a2c\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#range:START\"},{\"sha256\":\"fd1266c6c93759e4f0975613609dc11f82bff5c4b3f3f49c3c625d29cb6e166b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#range:START + 26\"},{\"sha256\":\"512f26ada3c3d634ac3c6b12b7b33cb50bb0963c3f6d9924241619c84ec78ff2\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#range:t0\"},{\"sha256\":\"0ea1757dfc78ca893a25d987c21dd49e2c82017625bc770e94358874dbd16132\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#range:t0 + RISE\"},{\"sha256\":\"abd15cacbcf55d986caaa15bcbd55238853f3f6cab8d95a855ce337aa5ab48c2\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#range:t0 + RISE + SETTLE\"}]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/split-text-stagger.json",
+          "sha256": "9775bc94961c84c7aca6f206010176b45a353f1884aac0802798f34860212687"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/split-text-stagger.mp4",
+          "sha256": "1b1b81178680d72a18e70f411d25f9bd50d782f1b9d29353c53577f4e307611c"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/d7d964ebb830682c96b11dfa.json",
+          "sha256": "4e3cee9832a927dbf984b663f599186d9827b131b73dc5a1a32392e0bdb995a1"
+        }
+      ],
+      "propertyDomains": [
+        "text.registered-program"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx",
+          "sha256": "314fae39b2cd73d031ebfb58fc65d850c9cce01924e5c926155ccfc0f84b5bd5"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "type-assembly-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "split-text-stagger",
+  "effectHash": "109c8793f60c32431b2aca1f5bda3dc7e7b1bfea9906c8d676ab7047e7a4e609"
+}

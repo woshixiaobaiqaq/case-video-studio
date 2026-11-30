@@ -1,0 +1,278 @@
+{
+  "adapterFamilyId": "SCENE_PAIR_TRANSITION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/card-flip-reveal.mp4",
+      "sha256": "35cfcec9c16a477d756dcbd3d998ca504a9414b28258b6ea24991b9cc974ff83"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/transition/card-flip-reveal.md",
+      "sha256": "02c3e077d64c5eabb31d1b62be542a95c4c8d9b65d58139eba365a26a29e5911"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/transition/card-flip-reveal/CardFlipReveal.tsx",
+        "sha256": "fcce7bee9de5a7e6ce1ac74d4a122c0b2147c1c2b3da4db0f5c92103d6e084b9"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.833333,
+    "fps": 30,
+    "frameCount": 145
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "op <= 0.004",
+          "location": {
+            "column": 7,
+            "line": 50
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "9c319cca05f9583562ff6f2fb88836e48e5a3b801150c546f2e8c0d6dacb2f66",
+          "location": {
+            "column": 8,
+            "line": 134
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flip-reveal/CardFlipReveal.tsx#4008:4088"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 128
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.bezier(0.55, 0, 0.3, 1)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "s",
+              "sourceSpanSha256": "043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89"
+            },
+            {
+              "expression": "s + FLIP_DUR",
+              "sourceSpanSha256": "c1d3e54af4a73023b1e75ac4e0d46df32eb7e0bb8d4d8928af10309e6a0ac666"
+            }
+          ],
+          "location": {
+            "column": 12,
+            "line": 30
+          },
+          "outputRange": [
+            0,
+            192
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "180 + OVERSHOOT",
+              "sourceSpanSha256": "9073ffc46f0a0f113712bdb46a60c89b113867fc7969dac4937e26b17e27d29e"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.poly(5))",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "s + FLIP_DUR",
+              "sourceSpanSha256": "c1d3e54af4a73023b1e75ac4e0d46df32eb7e0bb8d4d8928af10309e6a0ac666"
+            },
+            {
+              "expression": "s + FLIP_DUR + SETTLE",
+              "sourceSpanSha256": "3eac36aa4d6b12eebe2cd31d4705ecfa1081642c1b424ee4cdf73e714a800626"
+            }
+          ],
+          "location": {
+            "column": 10,
+            "line": 36
+          },
+          "outputRange": [
+            192,
+            180
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "180 + OVERSHOOT",
+              "sourceSpanSha256": "9073ffc46f0a0f113712bdb46a60c89b113867fc7969dac4937e26b17e27d29e"
+            },
+            {
+              "expression": "180",
+              "sourceSpanSha256": "7b69759630f869f2723875f873935fed29d2d12b10ef763c1c33b8e0004cb405"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "pos",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "angle",
+          "inputRange": [
+            35,
+            145
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "35",
+              "sourceSpanSha256": "9f14025af0065b30e47e23ebb3b491d39ae8ed17d33739e5ff3827ffb3634953"
+            },
+            {
+              "expression": "145",
+              "sourceSpanSha256": "be47addbcb8f60566a3d7fd5a36f8195798e2848b368195d9a5d20e007c59a0c"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 45
+          },
+          "outputRange": [
+            -25,
+            115
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "-25",
+              "sourceSpanSha256": "3294faa23e2599caa846715a22c31c5cac4883f80fa31ea5472c1fd58e7a2284"
+            },
+            {
+              "expression": "115",
+              "sourceSpanSha256": "28dae7c8bde2f3ca608f86d0e16a214dee74c74bee011cdfdd46bc04b655bc14"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 17,
+            "line": 27
+          },
+          "name": "angleAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flip-reveal/CardFlipReveal.tsx#906:1395",
+          "sourceSpanSha256": "d547e0022a818fa056fdeb3eae373ebebfba9215ab58471cc06b2e4395bb1d5e"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 5,
+            "line": 52
+          },
+          "motionProperties": [
+            {
+              "expression": "op",
+              "property": "opacity"
+            },
+            {
+              "expression": "`linear-gradient(105deg, rgba(0,0,0,0) ${pos - 14}%, rgba(0,0,0,0.32) ${pos}%, rgba(0,0,0,0) ${pos + 14}%)`",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flip-reveal/CardFlipReveal.tsx#1727"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 78
+          },
+          "motionProperties": [
+            {
+              "expression": "`rotateY(${angle}deg)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flip-reveal/CardFlipReveal.tsx#2342"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 90
+          },
+          "motionProperties": [
+            {
+              "expression": "angle",
+              "property": "attribute:angle"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flip-reveal/CardFlipReveal.tsx#2718"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 120
+          },
+          "motionProperties": [
+            {
+              "expression": "angle",
+              "property": "attribute:angle"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flip-reveal/CardFlipReveal.tsx#3592"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 135
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/card-flip-reveal/CardFlipReveal.tsx#4039"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/transition/card-flip-reveal/CardFlipReveal.tsx",
+        "sha256": "fcce7bee9de5a7e6ce1ac74d4a122c0b2147c1c2b3da4db0f5c92103d6e084b9"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "card-flip-reveal",
+  "extractionHash": "b80e8bdb06dc76d93571db9b532f9f705d679442e13cf13e11fa2ad7fdc176c3"
+}

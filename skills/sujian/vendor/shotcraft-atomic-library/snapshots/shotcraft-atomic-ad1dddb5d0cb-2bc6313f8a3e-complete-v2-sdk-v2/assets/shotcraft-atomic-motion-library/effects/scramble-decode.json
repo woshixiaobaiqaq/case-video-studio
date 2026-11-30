@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:scramble-decode:keyframes:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "approved-text.opacity",
+        "column": null,
+        "driverKind": "KEYFRAMES",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/ScrambleDecode.tsx",
+        "sourceSha256": "73a045306c38a5fd2b08bf505bf0226a25c3bb520bb77d5e9158d9a2c49660eb",
+        "trackSignatureSha256": "c1f9db96fac110af4faf6593503d59261e5ab8df1d0cf7f7f8ccb03eff9056a7"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6a16a56651fe3906379c68c8a62e3b8d6ad2793afa7120fb2c53a8169079ab1d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "c1f9db96fac110af4faf6593503d59261e5ab8df1d0cf7f7f8ccb03eff9056a7",
+        "parametersJson": "{\"driver\":{\"damping\":null,\"kind\":\"KEYFRAMES\",\"mass\":null,\"stiffness\":null},\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":129,\"value\":1}],\"property\":\"opacity\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/scramble-decode.json",
+          "sha256": "109085004cc558eb1d49bb1694d4b900464abf608c9129ba15f46447dfa4c66b"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/scramble-decode.mp4",
+          "sha256": "5485d50ba6aa7bfba9179749cbbe19bac7ae572aeadeafa1a55eb22bb1538fe5"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/4061e0e8a0d9775b721c9994.json",
+          "sha256": "531e68617327079256e5977ae9a9e1386917bc5a9aff0c2e870bad95c2eec448"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/ScrambleDecode.tsx",
+          "sha256": "73a045306c38a5fd2b08bf505bf0226a25c3bb520bb77d5e9158d9a2c49660eb"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:scramble-decode:typography-program",
+      "capability": "APPROVED_TEXT_PROGRAM",
+      "codeRef": {
+        "binding": "scramble-decode",
+        "column": null,
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/ScrambleDecode.tsx",
+        "sourceSha256": "73a045306c38a5fd2b08bf505bf0226a25c3bb520bb77d5e9158d9a2c49660eb",
+        "trackSignatureSha256": "3cf24d9e12a547786d096df86ba87986f444464aa1e9939988b506e90667c853"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "HOLD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "executorKind": "TEXT_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "APPROVED_TEXT_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableTextHost",
+        "programHash": "75b40ac68885046758544757b2c3d5c6c448679583eb5fd6587423f9ce505dbb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "text.program",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableTextHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "3cf24d9e12a547786d096df86ba87986f444464aa1e9939988b506e90667c853",
+        "parametersJson": "{\"alternateContentField\":null,\"contentField\":\"APPROVED_TEXT\",\"kind\":\"SOURCE_LOCKED_TYPOGRAPHY_V1\",\"parameters\":[{\"name\":\"deterministicSeed\",\"value\":431},{\"name\":\"entryStartFrame\",\"value\":0},{\"name\":\"flashFrames\",\"value\":2},{\"name\":\"lockStartFrame\",\"value\":20},{\"name\":\"lockStepFrames\",\"value\":6},{\"name\":\"motionPeakFrame\",\"value\":50},{\"name\":\"proofFontSize\",\"value\":112},{\"name\":\"readableHoldFrame\",\"value\":87},{\"name\":\"scrambleStepFrames\",\"value\":2},{\"name\":\"settleFrame\",\"value\":86},{\"name\":\"staggerFrames\",\"value\":6}],\"programId\":\"scramble-decode\",\"sourceExpressionRefs\":[{\"sha256\":\"73a045306c38a5fd2b08bf505bf0226a25c3bb520bb77d5e9158d9a2c49660eb\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/ScrambleDecode.tsx\"},{\"sha256\":\"f0630638cce665715b5304d6b0f14242984f9781967560914a246a5398da5d7b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/ScrambleDecode.tsx#1407:2369\"},{\"sha256\":\"baaf53622a51d975235f276287bdc1b64aa4640c77142cbca076877d9eac6815\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/ScrambleDecode.tsx#2319:2324\"},{\"sha256\":\"d7c771f5d282440c59980dd8f1b30aa99b8ae1f60acd2f306cb54292ade4d377\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/ScrambleDecode.tsx#558:650\"}]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/scramble-decode.json",
+          "sha256": "109085004cc558eb1d49bb1694d4b900464abf608c9129ba15f46447dfa4c66b"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/scramble-decode.mp4",
+          "sha256": "5485d50ba6aa7bfba9179749cbbe19bac7ae572aeadeafa1a55eb22bb1538fe5"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/db6bb1034acb9c66432ea480.json",
+          "sha256": "b08d9bf69412dfcc93484e3f64c919e31cd3004a00eedfc5e868f43ec48c0e4f"
+        }
+      ],
+      "propertyDomains": [
+        "text.registered-program"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/ScrambleDecode.tsx",
+          "sha256": "73a045306c38a5fd2b08bf505bf0226a25c3bb520bb77d5e9158d9a2c49660eb"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "type-entrance-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "scramble-decode",
+  "effectHash": "625c755ae5314d5c93bc95d6c3ebd004ff2eb649d9b3000dfbfe960128e84397"
+}

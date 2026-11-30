@@ -1,0 +1,513 @@
+{
+  "adapterFamilyId": "VECTOR_PATH_REVEAL",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/draw-svg-trace.mp4",
+      "sha256": "3a499a7cf617f9c22b3e3abab66f57b532e5010d36ba1e82793a8966a6459444"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/ui-entrance/draw-svg-trace.md",
+      "sha256": "efafcc9abd8cd7dee3e22036b98dc7fcc1c5d122ba7630af622f0714675a335d"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+        "sha256": "654e26eef7357c64a828a6cbbd790331f9865e0e9c18768de15de46c281aacf5"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame < 50",
+          "location": {
+            "column": 17,
+            "line": 40
+          }
+        },
+        {
+          "expression": "flash > 0.5",
+          "location": {
+            "column": 23,
+            "line": 42
+          }
+        },
+        {
+          "expression": "p > 0.02 && p < 0.985",
+          "location": {
+            "column": 17,
+            "line": 59
+          }
+        },
+        {
+          "expression": "p > 0.02",
+          "location": {
+            "column": 17,
+            "line": 59
+          }
+        },
+        {
+          "expression": "up > 0.03 && up < 0.97",
+          "location": {
+            "column": 18,
+            "line": 67
+          }
+        },
+        {
+          "expression": "up > 0.03",
+          "location": {
+            "column": 18,
+            "line": 67
+          }
+        },
+        {
+          "expression": "traceOp > 0.001",
+          "location": {
+            "column": 8,
+            "line": 123
+          }
+        },
+        {
+          "expression": "penOp > 0",
+          "location": {
+            "column": 12,
+            "line": 143
+          }
+        },
+        {
+          "expression": "up > 0.001",
+          "location": {
+            "column": 8,
+            "line": 163
+          }
+        },
+        {
+          "expression": "upenOp > 0",
+          "location": {
+            "column": 12,
+            "line": 181
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "3a440826ee73e944005b771868b13bc848a8be98b2d79100dbb6c6922acc114f",
+          "location": {
+            "column": 8,
+            "line": 123
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx#4067:5074"
+        },
+        {
+          "expressionSha256": "6345dfda15a62e0d1db926f2116822c22f457be4a5719af9afe9863d6ea7c03d",
+          "location": {
+            "column": 12,
+            "line": 143
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx#4627:5050"
+        },
+        {
+          "expressionSha256": "9b24ff789edafd19f2db97e37055eb2e48a82abc8d4ed312f2f45988ff98a63f",
+          "location": {
+            "column": 8,
+            "line": 163
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx#5121:6007"
+        },
+        {
+          "expressionSha256": "d6b9a545f1f96646bf9d1dd51ca5a353438660277e4562c01cc10bb20843387b",
+          "location": {
+            "column": 12,
+            "line": 181
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx#5608:5983"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 21
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "p",
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            8,
+            48
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "8",
+              "sourceSpanSha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+            },
+            {
+              "expression": "48",
+              "sourceSpanSha256": "98010bd9270f9b100b6214a21754fd33bdc8d41b2bc9f9dd16ff54d3c34ffd71"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 24
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "flashUp",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            48,
+            50
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "48",
+              "sourceSpanSha256": "98010bd9270f9b100b6214a21754fd33bdc8d41b2bc9f9dd16ff54d3c34ffd71"
+            },
+            {
+              "expression": "50",
+              "sourceSpanSha256": "1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 31
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "flashDown",
+          "easingExpression": "Easing.out(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            50,
+            56
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "50",
+              "sourceSpanSha256": "1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb"
+            },
+            {
+              "expression": "56",
+              "sourceSpanSha256": "7688b6ef52555962d008fff894223582c484517cea7da49ee67800adc7fc8866"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 35
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "contentOp",
+          "easingExpression": "Easing.out(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            48,
+            56
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "48",
+              "sourceSpanSha256": "98010bd9270f9b100b6214a21754fd33bdc8d41b2bc9f9dd16ff54d3c34ffd71"
+            },
+            {
+              "expression": "56",
+              "sourceSpanSha256": "7688b6ef52555962d008fff894223582c484517cea7da49ee67800adc7fc8866"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 45
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "traceOp",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            54,
+            64
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "54",
+              "sourceSpanSha256": "2fca346db656187102ce806ac732e06a62df0dbb2829e511a770556d398e1a6e"
+            },
+            {
+              "expression": "64",
+              "sourceSpanSha256": "a68b412c4282555f15546cf6e1fc42893b7e07f271557ceb021821098dd66c1b"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 52
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "up",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            68,
+            86
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "68",
+              "sourceSpanSha256": "a21855da08cb102d1d217c53dc5824a3a795c1c1a44e971bf01ab9da3a2acbbf"
+            },
+            {
+              "expression": "86",
+              "sourceSpanSha256": "434c9b5ae514646bbd91b50032ca579efec8f22bf0b4aac12e65997c418e0dd6"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 62
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 77
+          },
+          "motionProperties": [
+            {
+              "expression": "contentOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx#2513"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 108
+          },
+          "motionProperties": [
+            {
+              "expression": "borderOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx#3725"
+        },
+        {
+          "jsxTag": "svg",
+          "location": {
+            "column": 9,
+            "line": 124
+          },
+          "motionProperties": [
+            {
+              "expression": "traceOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx#4096"
+        },
+        {
+          "jsxTag": "rect",
+          "location": {
+            "column": 11,
+            "line": 129
+          },
+          "motionProperties": [
+            {
+              "expression": "strokeColor",
+              "property": "attribute:stroke"
+            },
+            {
+              "expression": "strokeW",
+              "property": "attribute:strokeWidth"
+            },
+            {
+              "expression": "1 - p",
+              "property": "attribute:strokeDashoffset"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx#4265"
+        },
+        {
+          "jsxTag": "rect",
+          "location": {
+            "column": 13,
+            "line": 144
+          },
+          "motionProperties": [
+            {
+              "expression": "PEN - p",
+              "property": "attribute:strokeDashoffset"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx#4654"
+        },
+        {
+          "jsxTag": "line",
+          "location": {
+            "column": 11,
+            "line": 169
+          },
+          "motionProperties": [
+            {
+              "expression": "1 - up",
+              "property": "attribute:strokeDashoffset"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx#5315"
+        },
+        {
+          "jsxTag": "line",
+          "location": {
+            "column": 13,
+            "line": 182
+          },
+          "motionProperties": [
+            {
+              "expression": "PEN * 2 - up",
+              "property": "attribute:strokeDashoffset"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx#5636"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+        "sha256": "654e26eef7357c64a828a6cbbd790331f9865e0e9c18768de15de46c281aacf5"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "draw-svg-trace",
+  "extractionHash": "57068e6e3fc4bae8eb6e5843f660c291d9ecf8587aa3d58c0887787b970c0503"
+}

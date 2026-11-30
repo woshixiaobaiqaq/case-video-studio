@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:terminal-typewriter:keyframes:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "approved-text.opacity",
+        "column": null,
+        "driverKind": "KEYFRAMES",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx",
+        "sourceSha256": "e589839ebf66e85c8710ddaf16f7eca4b8d994d16851345038f6cadcf6456f72",
+        "trackSignatureSha256": "2be04720892445bf176c80c2df060473f14d271108c307221bb905847650fcd4"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6a16a56651fe3906379c68c8a62e3b8d6ad2793afa7120fb2c53a8169079ab1d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "2be04720892445bf176c80c2df060473f14d271108c307221bb905847650fcd4",
+        "parametersJson": "{\"driver\":{\"damping\":null,\"kind\":\"KEYFRAMES\",\"mass\":null,\"stiffness\":null},\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":144,\"value\":1}],\"property\":\"opacity\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/terminal-typewriter.json",
+          "sha256": "2d0616b2b681819f550a5663f89943ec569c2c12423706bb52108c9e18f8e6ea"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/terminal-typewriter.mp4",
+          "sha256": "2324d56f005bd8dfcbce421c69bc3be00b539dbf3ede815d38b55f13fe838d57"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/ae7afb283766526f8022ca3e.json",
+          "sha256": "b57dd9ba2998dd08e2d50473d5002a0f1188eea78bb3f87eb4bb286b7eab4f6b"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx",
+          "sha256": "e589839ebf66e85c8710ddaf16f7eca4b8d994d16851345038f6cadcf6456f72"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:terminal-typewriter:typography-program",
+      "capability": "APPROVED_TEXT_PROGRAM",
+      "codeRef": {
+        "binding": "terminal-typewriter",
+        "column": null,
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx",
+        "sourceSha256": "e589839ebf66e85c8710ddaf16f7eca4b8d994d16851345038f6cadcf6456f72",
+        "trackSignatureSha256": "9c33b0280fe655ea389527806558b5a0f5adea31a45e3e326c6fcc4b06ce532c"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "HOLD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "executorKind": "TEXT_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "APPROVED_TEXT_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableTextHost",
+        "programHash": "75b40ac68885046758544757b2c3d5c6c448679583eb5fd6587423f9ce505dbb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "text.program",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableTextHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "9c33b0280fe655ea389527806558b5a0f5adea31a45e3e326c6fcc4b06ce532c",
+        "parametersJson": "{\"alternateContentField\":null,\"contentField\":\"APPROVED_TEXT\",\"kind\":\"SOURCE_LOCKED_TYPOGRAPHY_V1\",\"parameters\":[{\"name\":\"cursorPeriodFrames\",\"value\":12},{\"name\":\"entryStartFrame\",\"value\":10},{\"name\":\"motionPeakFrame\",\"value\":58},{\"name\":\"proofFontSize\",\"value\":70},{\"name\":\"pushBlurPx\",\"value\":10},{\"name\":\"pushEndFrame\",\"value\":64},{\"name\":\"pushScale\",\"value\":3.2},{\"name\":\"pushStartFrame\",\"value\":58},{\"name\":\"readableHoldFrame\",\"value\":68},{\"name\":\"settleEndFrame\",\"value\":68},{\"name\":\"settleFrame\",\"value\":68},{\"name\":\"staggerFrames\",\"value\":2},{\"name\":\"typeFramesPerGrapheme\",\"value\":2}],\"programId\":\"terminal-typewriter\",\"sourceExpressionRefs\":[{\"sha256\":\"e589839ebf66e85c8710ddaf16f7eca4b8d994d16851345038f6cadcf6456f72\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx\"},{\"sha256\":\"6f73f999b938e23baa4a6a01d853d9be025045733e665e488c40a40cd9c24608\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#2314:2337\"},{\"sha256\":\"f8feaa77ac3a1969840e8f7439650f2bc8cb1fab0658327fb9864f321aae989f\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#3618:4264\"},{\"sha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#range:0\"},{\"sha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#range:1\"},{\"sha256\":\"89e0e9d0a617da9caa29fe12a267c23041bc2b92ffb0ca592ce4dfa4ca32b5da\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#range:1.06\"},{\"sha256\":\"4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#range:10\"},{\"sha256\":\"3135d2d71bff77be4838a7102bbac5b87af7fd0b9aef3d416f963a5afbb19061\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#range:3.2\"},{\"sha256\":\"4e73e4cd543dcad900e25a7704ac72744e8c3e2f0cf3f104eefa6daf7738106f\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#range:T.enter\"},{\"sha256\":\"11923be94d1883931f649b3b731b6ea0b3f6422f2425f6a4f4d5584a99eee7ea\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#range:T.pushEnd\"},{\"sha256\":\"2f1a9c1d8202445a62ecd5fe4b15fe09ca51b594b05dca7e5de9750457cd1a71\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#range:T.pushEnd - 2\"},{\"sha256\":\"12fe313145a7ab72564fc884f29adc7cacc9169155f8a51159c72ea81324eac4\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx#range:T.settleEnd\"}]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/terminal-typewriter.json",
+          "sha256": "2d0616b2b681819f550a5663f89943ec569c2c12423706bb52108c9e18f8e6ea"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/terminal-typewriter.mp4",
+          "sha256": "2324d56f005bd8dfcbce421c69bc3be00b539dbf3ede815d38b55f13fe838d57"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/bc95e2a776ab6022ba664d6b.json",
+          "sha256": "4190b90a6d3e681936754c1bb9b6d05ed306a4abc3e41bd2d4cfcb691ba723c1"
+        }
+      ],
+      "propertyDomains": [
+        "text.registered-program"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TerminalTypewriter.tsx",
+          "sha256": "e589839ebf66e85c8710ddaf16f7eca4b8d994d16851345038f6cadcf6456f72"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "typewriter-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "terminal-typewriter",
+  "effectHash": "67bae6ab42ff99295fe78cb212d7ef02fcaf90ccd50abf7b6fb15891c383e535"
+}

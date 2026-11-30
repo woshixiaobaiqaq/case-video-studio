@@ -1,0 +1,289 @@
+{
+  "adapterFamilyId": "EDIT_RHYTHM_SEQUENCE",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/smear-multiples.mp4",
+      "sha256": "439fb947fa9bdc74bea1e1100b4fe64ecec88d2bed241787a9d80bb375ab1238"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/rhythm/smear-multiples.md",
+      "sha256": "07c27e3e4dc24cd648c5ca329c49f90b369294031f977bf8f4b3bace89fc33d7"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/smear-multiples/SmearMultiples.tsx",
+        "sha256": "ce3d900cb4ad5cf964997a0f5d2170a5a9749ddee3962c76cdb6e7894ce4ae49"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.333333,
+    "fps": 30,
+    "frameCount": 130
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame >= 35",
+          "location": {
+            "column": 24,
+            "line": 60
+          }
+        },
+        {
+          "expression": "op <= 0.001",
+          "location": {
+            "column": 13,
+            "line": 76
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "fe8694cbdcad8a5d69e6156311b30ec553e1a628e9b65578b33fceb858e16ee3",
+          "location": {
+            "column": 8,
+            "line": 72
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/smear-multiples/SmearMultiples.tsx#2293:2688"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 46
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            25,
+            37
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "25",
+              "sourceSpanSha256": "b7a56873cd771f2c446d369b649430b65a756ba278ff97ec81bb6f55b2e73569"
+            },
+            {
+              "expression": "37",
+              "sourceSpanSha256": "7a61b53701befdae0eeeffaecc73f14e20b537bb0f8b91ad7c2936dc63562b25"
+            }
+          ],
+          "location": {
+            "column": 7,
+            "line": 19
+          },
+          "outputRange": [
+            240,
+            1167
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "X0",
+              "sourceSpanSha256": "1a60e15b3d720d95784ec7a04cf48bffa6b430f7f30c8acd95a3cfb7f6e8739b"
+            },
+            {
+              "expression": "X1 + OVER",
+              "sourceSpanSha256": "116daa6f4eed73da9a476e360f9e9785b34c0fe51e4eb85f96c82870eddb582f"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            37,
+            43
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "37",
+              "sourceSpanSha256": "7a61b53701befdae0eeeffaecc73f14e20b537bb0f8b91ad7c2936dc63562b25"
+            },
+            {
+              "expression": "43",
+              "sourceSpanSha256": "44cb730c420480a0477b505ae68af508fb90f96cf0ec54c6ad16949dd427f13a"
+            }
+          ],
+          "location": {
+            "column": 7,
+            "line": 24
+          },
+          "outputRange": [
+            1167,
+            1140
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "X1 + OVER",
+              "sourceSpanSha256": "116daa6f4eed73da9a476e360f9e9785b34c0fe51e4eb85f96c82870eddb582f"
+            },
+            {
+              "expression": "X1",
+              "sourceSpanSha256": "ad667b78ba8ed0275868fcc1c3650f7d5c73fc6143352d3f65bbc292dc36a511"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "speedGate",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "speed",
+          "inputRange": [
+            25,
+            60
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "25",
+              "sourceSpanSha256": "b7a56873cd771f2c446d369b649430b65a756ba278ff97ec81bb6f55b2e73569"
+            },
+            {
+              "expression": "60",
+              "sourceSpanSha256": "39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 50
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "cv",
+          "easingExpression": "Easing.out(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            35,
+            38
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "35",
+              "sourceSpanSha256": "9f14025af0065b30e47e23ebb3b491d39ae8ed17d33739e5ff3827ffb3634953"
+            },
+            {
+              "expression": "38",
+              "sourceSpanSha256": "aea92132c4cbeb263e6ac2bf6c183b5d81737f179f21efdc5863739672f0f470"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 55
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 15,
+            "line": 17
+          },
+          "name": "posAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/smear-multiples/SmearMultiples.tsx#638:1011",
+          "sourceSpanSha256": "f8c4c7e55e583a37f8c97f3fb73db9183ef7b5420e0b487d62eb7c271ece5761"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 78
+          },
+          "motionProperties": [
+            {
+              "expression": "gx",
+              "property": "left"
+            },
+            {
+              "expression": "op",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/smear-multiples/SmearMultiples.tsx#2528"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 83
+          },
+          "motionProperties": [
+            {
+              "expression": "bodyX",
+              "property": "left"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/smear-multiples/SmearMultiples.tsx#2696"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/smear-multiples/SmearMultiples.tsx",
+        "sha256": "ce3d900cb4ad5cf964997a0f5d2170a5a9749ddee3962c76cdb6e7894ce4ae49"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "smear-multiples",
+  "extractionHash": "41c4400b507676f5deeda8ecd389742a9deee5ad7ea03146f581784f0e178b3f"
+}

@@ -1,0 +1,253 @@
+{
+  "adapterFamilyId": "SCENE_PAIR_TRANSITION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/barn-door-split.mp4",
+      "sha256": "357b518210b09ab488ef89f8f5ed552ece5423e38328a1fc60f2281ec9ecbb72"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/transition/page-turn-transitions.md",
+      "sha256": "7604612d8fe0af814da0b3b34e7b108a897ce994663180ad6a827c8ee664a2ff"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/BarnDoorSplit.tsx",
+        "sha256": "5d1d04f5685e9d270a68beea2c02b6ab90f208f4e3d7ded1722fe260608cfc14"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.333333,
+    "fps": 30,
+    "frameCount": 130
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "(frame >= 18 && frame < 22)",
+          "location": {
+            "column": 5,
+            "line": 32
+          }
+        },
+        {
+          "expression": "frame >= 18",
+          "location": {
+            "column": 6,
+            "line": 32
+          }
+        },
+        {
+          "expression": "frame >= 25",
+          "location": {
+            "column": 37,
+            "line": 32
+          }
+        },
+        {
+          "expression": "tornEdge",
+          "location": {
+            "column": 10,
+            "line": 89
+          }
+        },
+        {
+          "expression": "tornEdge",
+          "location": {
+            "column": 10,
+            "line": 116
+          }
+        },
+        {
+          "expression": "crackFlash",
+          "location": {
+            "column": 8,
+            "line": 120
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "dd84295327dec26fb9f08919e63706d1addbb3766ec3141fb14b8492df844dab",
+          "location": {
+            "column": 10,
+            "line": 89
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/BarnDoorSplit.tsx#2499:2544"
+        },
+        {
+          "expressionSha256": "f9fd165f02472c0f52e86c3ecc3edce0e4d55284f2a6a03b9d23acce6e01ad3f",
+          "location": {
+            "column": 10,
+            "line": 116
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/BarnDoorSplit.tsx#3145:3189"
+        },
+        {
+          "expressionSha256": "4274312616cabf6ace44555cad2349cb45d8338db29eb8fccdce4edac3ed2a15",
+          "location": {
+            "column": 8,
+            "line": 120
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/BarnDoorSplit.tsx#3245:3480"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 14
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "slide",
+          "easingExpression": "Easing.in(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            30,
+            50
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "30",
+              "sourceSpanSha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4"
+            },
+            {
+              "expression": "50",
+              "sourceSpanSha256": "1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 17
+          },
+          "outputRange": [
+            0,
+            980
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "980",
+              "sourceSpanSha256": "38879b6376fbabdc8fbfb85f6b11a296aca6de14093a54881b73528b62848d8c"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "bScale",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            30,
+            55
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "30",
+              "sourceSpanSha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4"
+            },
+            {
+              "expression": "55",
+              "sourceSpanSha256": "02d20bbd7e394ad5999a4cebabac9619732c343a4cac99470c03e23ba2bdc2bc"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 24
+          },
+          "outputRange": [
+            1.06,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1.06",
+              "sourceSpanSha256": "89e0e9d0a617da9caa29fe12a267c23041bc2b92ffb0ca592ce4dfa4ca32b5da"
+            },
+            {
+              "expression": "1.0",
+              "sourceSpanSha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 60
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${bScale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/BarnDoorSplit.tsx#1777"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 75
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${-slide}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/BarnDoorSplit.tsx#2110"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 93
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${slide}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/BarnDoorSplit.tsx#2620"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/BarnDoorSplit.tsx",
+        "sha256": "5d1d04f5685e9d270a68beea2c02b6ab90f208f4e3d7ded1722fe260608cfc14"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "barn-door-split",
+  "extractionHash": "b0a0a5f16f137de76e531319674f8c39280aa6ec2bcc989e424216689e2a02a9"
+}

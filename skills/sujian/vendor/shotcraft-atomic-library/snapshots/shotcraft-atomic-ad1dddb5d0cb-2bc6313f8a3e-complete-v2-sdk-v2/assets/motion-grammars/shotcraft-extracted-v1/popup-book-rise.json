@@ -1,0 +1,229 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/popup-book-rise.mp4",
+      "sha256": "93a624edab3febccfca1febcc10a2c68153006414d9e0023fc66821b6389ea88"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/ui-entrance/paper-craft-moves.md",
+      "sha256": "077c1bd4c3ac606eca35d2217ad606165012278a9a65f21a104e8faaef3267f8"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/paper-craft-moves/PopupBookRise.tsx",
+        "sha256": "f1baa230ff76c80de5a60ed52e7c667b7f24acca0ac5971c7ed90a8da3cbbf11"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5.333333,
+    "fps": 30,
+    "frameCount": 160
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "2b6596d533a09928f81b411773d5669f01b6ef6328b19d8d524fb6fbc5c90f7c",
+          "location": {
+            "column": 12,
+            "line": 127
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/paper-craft-moves/PopupBookRise.tsx#4766:4873"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 91
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "rx",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "s",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 44
+          },
+          "outputRange": [
+            0,
+            -90
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "-90",
+              "sourceSpanSha256": "24368442272dc5f3202b781776989fd947e98b86418d7ee95908d03091f54f57"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "sceneRx",
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            83,
+            108
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SETTLE",
+              "sourceSpanSha256": "1a070fdcde5b1b1075d1fd8119f2baddc493eb20e9a1827243b4a4c6eca5dab8"
+            },
+            {
+              "expression": "REST",
+              "sourceSpanSha256": "fecd5681dc5dc6e2f413b28ce95e50f6aa2ce9fbef201fa3c11844af5799b2e3"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 94
+          },
+          "outputRange": [
+            75,
+            68
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "75",
+              "sourceSpanSha256": "f369cb89fc627e668987007d121ed1eacdc01db9e28f8bb26f358b7d8c4f08ac"
+            },
+            {
+              "expression": "68",
+              "sourceSpanSha256": "a21855da08cb102d1d217c53dc5824a3a795c1c1a44e971bf01ab9da3a2acbbf"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 63
+          },
+          "motionProperties": [
+            {
+              "expression": "shH",
+              "property": "height"
+            },
+            {
+              "expression": "`rgba(0,0,0,${shAlpha})`",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/paper-craft-moves/PopupBookRise.tsx#2007"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 75
+          },
+          "motionProperties": [
+            {
+              "expression": "`rotateX(${rx}deg)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/paper-craft-moves/PopupBookRise.tsx#2279"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 103
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateY(-40px) rotateX(${sceneRx}deg)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/paper-craft-moves/PopupBookRise.tsx#3139"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 13,
+            "line": 128
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/paper-craft-moves/PopupBookRise.tsx#4820"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/ui-entrance/paper-craft-moves/PopupBookRise.tsx",
+        "sha256": "f1baa230ff76c80de5a60ed52e7c667b7f24acca0ac5971c7ed90a8da3cbbf11"
+      },
+      "springTracks": [
+        {
+          "binding": "s",
+          "config": {
+            "damping": 11,
+            "mass": 0.9,
+            "stiffness": 130
+          },
+          "durationInFrames": 34,
+          "fpsExpression": "FPS",
+          "frameExpression": "frame - start",
+          "implicitDefaults": [],
+          "location": {
+            "column": 13,
+            "line": 35
+          }
+        }
+      ]
+    }
+  ],
+  "styleId": "popup-book-rise",
+  "extractionHash": "3c76e8775f87cec0377ba61fd59257ef6f7d175a9c0682e43b3474884671f5e3"
+}

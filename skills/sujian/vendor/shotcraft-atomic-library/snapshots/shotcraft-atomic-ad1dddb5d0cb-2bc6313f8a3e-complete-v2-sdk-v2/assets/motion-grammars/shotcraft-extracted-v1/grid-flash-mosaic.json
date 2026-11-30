@@ -1,0 +1,265 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/grid-flash-mosaic.mp4",
+      "sha256": "e722cc4891b8db85c00c77fab196bacb304351e94270b8183d98af560a1616cf"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/rhythm/panel-grid-moves.md",
+      "sha256": "6294ff8de084ac4256a72e9fdded233996e9c91147198f0ff5e4fd8cc063a75a"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/GridFlashMosaic.tsx",
+        "sha256": "33188969b8e40ee8bf3a9bac2b794184a8884037021df774bacc06ff7ae7766e"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "f >= LAST_IN && f < HOLD_END",
+          "location": {
+            "column": 5,
+            "line": 101
+          }
+        },
+        {
+          "expression": "f >= LAST_IN",
+          "location": {
+            "column": 5,
+            "line": 101
+          }
+        },
+        {
+          "expression": "f < start",
+          "location": {
+            "column": 15,
+            "line": 132
+          }
+        },
+        {
+          "expression": "darken > 0.001",
+          "location": {
+            "column": 16,
+            "line": 166
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "863f6eb34a1a44ce9cc816c53b2efa38a61f2435fb55289f483115aa0ca3bd88",
+          "location": {
+            "column": 10,
+            "line": 130
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/GridFlashMosaic.tsx#3442:5129"
+        },
+        {
+          "expressionSha256": "132d5dded74d840cb7efa8da22891c9f64fec0428ff8c580104fa67425ec9b5e",
+          "location": {
+            "column": 16,
+            "line": 166
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/GridFlashMosaic.tsx#4813:5085"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 97
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "zoom",
+          "easingExpression": "Easing.in(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            58,
+            72
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "HOLD_END",
+              "sourceSpanSha256": "b25e5d3f68cc9b2a3662472034d4b4b8d00ecbdb9f8512aa20366321e2feb25c"
+            },
+            {
+              "expression": "ZOOM_END",
+              "sourceSpanSha256": "c2db8b220e3e2aca9087b9d9672c8a36c8684ed6eeb6b9342488cc90d8cfc18d"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 106
+          },
+          "outputRange": [
+            1,
+            3.28
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "ZOOM_SCALE",
+              "sourceSpanSha256": "76e53c39be57e45928956d32318e222357c80a5358e35244916ac0e575536a59"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "popScale",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start",
+              "sourceSpanSha256": "cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa"
+            },
+            {
+              "expression": "start + 3",
+              "sourceSpanSha256": "e6395d2ea4eae79d18a47930afeb7e0f77bce5e1b0637d73b6c4a27ec0977c7c"
+            }
+          ],
+          "location": {
+            "column": 28,
+            "line": 136
+          },
+          "outputRange": [
+            1.18,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1.18",
+              "sourceSpanSha256": "c851818da2c4baa901131d0263d782fe6a0439f636cbc559f2fb4f54ffa04c8a"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "darken",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start",
+              "sourceSpanSha256": "cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa"
+            },
+            {
+              "expression": "start + 2",
+              "sourceSpanSha256": "30d45ae64ec2e844e56a974a218a2501936e3184a80b869dadd55d521af489ba"
+            }
+          ],
+          "location": {
+            "column": 26,
+            "line": 141
+          },
+          "outputRange": [
+            0.45,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.45",
+              "sourceSpanSha256": "bffb16d6fe1445f051b3cff3025340011b817b391ffc04dcd77d1452efa10c25"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 122
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${breath})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/GridFlashMosaic.tsx#3257"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 148
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${cellScale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/GridFlashMosaic.tsx#4180"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 17,
+            "line": 167
+          },
+          "motionProperties": [
+            {
+              "expression": "darken",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/GridFlashMosaic.tsx#4849"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/GridFlashMosaic.tsx",
+        "sha256": "33188969b8e40ee8bf3a9bac2b794184a8884037021df774bacc06ff7ae7766e"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "grid-flash-mosaic",
+  "extractionHash": "64edb4c1a3084432efc9606d054522e65d4f7cbc9b90cd74ccafba11d6b3ed09"
+}

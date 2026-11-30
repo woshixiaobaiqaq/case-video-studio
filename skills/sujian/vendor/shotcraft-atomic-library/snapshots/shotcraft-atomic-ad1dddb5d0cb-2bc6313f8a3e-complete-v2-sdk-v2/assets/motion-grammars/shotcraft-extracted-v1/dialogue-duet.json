@@ -1,0 +1,425 @@
+{
+  "adapterFamilyId": "UI_INTERACTION_TRACE",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/dialogue-duet.mp4",
+      "sha256": "99fac995c469d7079edc2f19120d1c8d2fcd92df8db54f487319206411cce222"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/interaction/collab-cursor-moves.md",
+      "sha256": "5573e13795e0f0080c9a7e56d217c508d0b12d3474095f6069763e9a92338305"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/interaction/collab-cursor-moves/CursorDialogueDuet.tsx",
+        "sha256": "d7fd896d41d0ecbe0f538c241f80b1775ea575323d538cd6e69f263880e0f538"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "f > 26",
+          "location": {
+            "column": 7,
+            "line": 67
+          }
+        },
+        {
+          "expression": "f > 60",
+          "location": {
+            "column": 7,
+            "line": 73
+          }
+        },
+        {
+          "expression": "t < 0.08",
+          "location": {
+            "column": 9,
+            "line": 78
+          }
+        },
+        {
+          "expression": "f > 104",
+          "location": {
+            "column": 7,
+            "line": 85
+          }
+        },
+        {
+          "expression": "f > 30",
+          "location": {
+            "column": 7,
+            "line": 98
+          }
+        },
+        {
+          "expression": "f > 60",
+          "location": {
+            "column": 7,
+            "line": 105
+          }
+        },
+        {
+          "expression": "f > 100",
+          "location": {
+            "column": 7,
+            "line": 113
+          }
+        },
+        {
+          "expression": "f < 24",
+          "location": {
+            "column": 16,
+            "line": 122
+          }
+        },
+        {
+          "expression": "f > 26 && f < 60",
+          "location": {
+            "column": 18,
+            "line": 128
+          }
+        },
+        {
+          "expression": "f > 26",
+          "location": {
+            "column": 18,
+            "line": 128
+          }
+        },
+        {
+          "expression": "f <= 132",
+          "location": {
+            "column": 8,
+            "line": 137
+          }
+        },
+        {
+          "expression": "f > 104",
+          "location": {
+            "column": 53,
+            "line": 139
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "5702181842a70266470903ba19e8a3786acbbbb8b927a49ebb112f4b9fd85696",
+          "location": {
+            "column": 8,
+            "line": 137
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/collab-cursor-moves/CursorDialogueDuet.tsx#4931:5144"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 55
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 10,
+            "line": 87
+          },
+          "outputRange": [
+            0,
+            -320
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "dx",
+              "sourceSpanSha256": "720f6ac947ab8e448c3a7bb9109e62b72d79a388cb8e05469a6188d76b2e02b3"
+            },
+            {
+              "expression": "-320",
+              "sourceSpanSha256": "6e6cca7aec928f84d4c3946d9e74813bf16a79d6b2260bea6caf515c98f5a1ba"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 10,
+            "line": 88
+          },
+          "outputRange": [
+            0,
+            1240
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "dy",
+              "sourceSpanSha256": "aa1be933fec0f68c7d1ef42b15259b73f88c582d5f535753d9ad647394deefe8"
+            },
+            {
+              "expression": "1240",
+              "sourceSpanSha256": "1c00e16c0db1f129d7b8b87fad27646fdfc393600d20182fa7eb94682601b913"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "blow",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 10,
+            "line": 114
+          },
+          "outputRange": [
+            0,
+            -160
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "gx",
+              "sourceSpanSha256": "c1cbb8108bc8f123dd633dfa518481cb84dc00d12807b6be4915a80aab091636"
+            },
+            {
+              "expression": "-160",
+              "sourceSpanSha256": "5f431fa13fcd88f9bd57ddf39c05ee93cfc68cf548946a1b043de84209ca56db"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "blow",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 10,
+            "line": 115
+          },
+          "outputRange": [
+            0,
+            -140
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "gy",
+              "sourceSpanSha256": "a75ac051e25e3f0a0ff5ddb0ef752e77c737faf6e2e50680681ba07a870712a7"
+            },
+            {
+              "expression": "-140",
+              "sourceSpanSha256": "8d4f49b42a352f156c0fcff775c0e83dc640c5363c9fd3720ec10dc8e94d4086"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 22,
+            "line": 11
+          },
+          "name": "easeOutCubic",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/collab-cursor-moves/CursorDialogueDuet.tsx#322:359",
+          "sourceSpanSha256": "1916f210ec891bc35249ff7a6abef24db0e4462aaf4ba2aded61b5f6e3e9bc9c"
+        },
+        {
+          "location": {
+            "column": 17,
+            "line": 16
+          },
+          "name": "clamp01",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/collab-cursor-moves/CursorDialogueDuet.tsx#523:565",
+          "sourceSpanSha256": "89110908aee5d3366fa0cf59f8f38e071bb1fb4e5cca072805df5cc9b80d0847"
+        },
+        {
+          "location": {
+            "column": 13,
+            "line": 19
+          },
+          "name": "bez",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/collab-cursor-moves/CursorDialogueDuet.tsx#593:958",
+          "sourceSpanSha256": "5ab6d886b89333b9550da4273c5462d78fb9546b5eb9bcfb6f04d80ab40599de"
+        },
+        {
+          "location": {
+            "column": 24,
+            "line": 12
+          },
+          "name": "easeInOutCubic",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/collab-cursor-moves/CursorDialogueDuet.tsx#384:458",
+          "sourceSpanSha256": "e09f96da2c24cca62df6170506372918cc2e19411333e709b793c908b37c253d"
+        },
+        {
+          "location": {
+            "column": 21,
+            "line": 14
+          },
+          "name": "easeInCubic",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/collab-cursor-moves/CursorDialogueDuet.tsx#480:504",
+          "sourceSpanSha256": "20ee82c5f750bdbba07ebd15bb43511f3e4829d787f75dbb79113e19f2360515"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 3,
+            "line": 34
+          },
+          "motionProperties": [
+            {
+              "expression": "x",
+              "property": "left"
+            },
+            {
+              "expression": "y",
+              "property": "top"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/collab-cursor-moves/CursorDialogueDuet.tsx#1183"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 138
+          },
+          "motionProperties": [
+            {
+              "expression": "2.8 * dPulse",
+              "property": "attribute:scale"
+            },
+            {
+              "expression": "dLit",
+              "property": "attribute:badgeLit"
+            },
+            {
+              "expression": "dBadgeIn * (f > 104 ? 1 - easeInCubic(clamp01((f - 104) / 18)) : 1)",
+              "property": "attribute:badgeOpacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/collab-cursor-moves/CursorDialogueDuet.tsx#4953"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 141
+          },
+          "motionProperties": [
+            {
+              "expression": "gScale",
+              "property": "attribute:scale"
+            },
+            {
+              "expression": "gLit",
+              "property": "attribute:badgeLit"
+            },
+            {
+              "expression": "gBadgeIn * (1 - clamp01((f - 102) / 12))",
+              "property": "attribute:badgeOpacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/collab-cursor-moves/CursorDialogueDuet.tsx#5152"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/interaction/collab-cursor-moves/CursorDialogueDuet.tsx",
+        "sha256": "d7fd896d41d0ecbe0f538c241f80b1775ea575323d538cd6e69f263880e0f538"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "dialogue-duet",
+  "extractionHash": "a5b79c4aeaf885f7b37ef2f3b5fe3792174d671d1256a2faae1b5656126e8522"
+}

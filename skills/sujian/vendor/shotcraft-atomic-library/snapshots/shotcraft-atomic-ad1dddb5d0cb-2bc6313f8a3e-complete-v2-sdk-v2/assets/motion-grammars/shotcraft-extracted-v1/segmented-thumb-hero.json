@@ -1,0 +1,647 @@
+{
+  "adapterFamilyId": "ELEMENT_FOCUS_CAMERA",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/segmented-thumb-hero.mp4",
+      "sha256": "e5c617fba850e67d2400927a5b8185d4f6197c2a0ab5d780f21bd97c7312c4d3"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/interaction/segmented-thumb-hero.md",
+      "sha256": "709e292c24992dee4527b81e7233f2020ce391a52930c4bbb70b2cf667434a1e"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+        "sha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 3.666667,
+    "fps": 30,
+    "frameCount": 110
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame >= SLIDE_END",
+          "location": {
+            "column": 23,
+            "line": 99
+          }
+        },
+        {
+          "expression": "rippleT > 0 && rippleT < 1",
+          "location": {
+            "column": 10,
+            "line": 166
+          }
+        },
+        {
+          "expression": "rippleT > 0",
+          "location": {
+            "column": 10,
+            "line": 166
+          }
+        },
+        {
+          "expression": "askScale < 0.05",
+          "location": {
+            "column": 22,
+            "line": 187
+          }
+        },
+        {
+          "expression": "laptopScale < 0.05",
+          "location": {
+            "column": 22,
+            "line": 201
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "b01695026a41580e629be3126e542ba94fba5052b7ad04c29eccd4f37b5379f3",
+          "location": {
+            "column": 10,
+            "line": 166
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx#5287:5787"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 55
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "ctrlY",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "floatT",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 67
+          },
+          "outputRange": [
+            200,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "200",
+              "sourceSpanSha256": "27badc983df1780b60c2b3fa9d3a19a00e46aac798451f0febdca52920faaddf"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "curT",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            20,
+            44
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "CURSOR_IN",
+              "sourceSpanSha256": "764ca0a631764bcace18e0790677df16ae47c15e0f928d8bce5aea805af9057b"
+            },
+            {
+              "expression": "CURSOR_IN + 24",
+              "sourceSpanSha256": "03d7f1fef2a7e317f8c64f8f498ee53c6be22795fea90dc39ed17e49920a212d"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 76
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "curX",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "curT",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 81
+          },
+          "outputRange": [
+            1780,
+            1210
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1780",
+              "sourceSpanSha256": "d8d0dedb4bda4204d0b5e1de5a990a00757aa2d80a64bd97699cad3b3d6fbf5f"
+            },
+            {
+              "expression": "1210",
+              "sourceSpanSha256": "45297c633d331e6ac35169ebaaf75bc7fafd206ebb59ba4efd80566936e46eb0"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "curY",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "curT",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 82
+          },
+          "outputRange": [
+            1020,
+            620
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1020",
+              "sourceSpanSha256": "f296867839c8befafed32b55a7c11ab4ad14387d2434b970a55237d537bc9353"
+            },
+            {
+              "expression": "620",
+              "sourceSpanSha256": "524148f24802f8c68974c2e1ecc8b8f47d0d60b7a0d1948951c050a25b5a8e59"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "press",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            48,
+            51,
+            55
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "CLICK",
+              "sourceSpanSha256": "1bc1974b76b6c44bb92ccd36e5bac02712b835c17d4309e3f6f8cfb1594c35b5"
+            },
+            {
+              "expression": "CLICK + 3",
+              "sourceSpanSha256": "e41da6d0fd2cc7f2609b3e9f14e756ea90de95f98288c36e9411be78eb751466"
+            },
+            {
+              "expression": "CLICK + 7",
+              "sourceSpanSha256": "9aa90fd4df3c357085692ec95a5c663f7e4798bee647454d148a6fb2780ebe68"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 84
+          },
+          "outputRange": [
+            0,
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "thumbT",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            52,
+            60
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SLIDE",
+              "sourceSpanSha256": "046b55fa8a955f3b7cdd68f8d3f996353490eb1f2c3f13fd84f9b9f95e600053"
+            },
+            {
+              "expression": "SLIDE_END",
+              "sourceSpanSha256": "ce2f379338045c113d593429cec92b08b586d49d81b0c28f6af41ae0492636f9"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 90
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "askScale",
+          "easingExpression": "Easing.in(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            52,
+            58
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SLIDE",
+              "sourceSpanSha256": "046b55fa8a955f3b7cdd68f8d3f996353490eb1f2c3f13fd84f9b9f95e600053"
+            },
+            {
+              "expression": "SLIDE + 6",
+              "sourceSpanSha256": "bdc695b91e2810fef08b0bf36e41a4037fc1c8231deb69846670713d53e63d0e"
+            }
+          ],
+          "location": {
+            "column": 20,
+            "line": 100
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "rippleT",
+          "easingExpression": "Easing.out(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            48,
+            60
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "CLICK",
+              "sourceSpanSha256": "1bc1974b76b6c44bb92ccd36e5bac02712b835c17d4309e3f6f8cfb1594c35b5"
+            },
+            {
+              "expression": "CLICK + 12",
+              "sourceSpanSha256": "43fd754dd5e4b8136b9d6419461455ee0109f0cd48b0d1725131d26de2dd7db1"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 107
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 22,
+            "line": 113
+          },
+          "name": "labelStyle",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx#3845:4188",
+          "sourceSpanSha256": "2967e3983389ddaa94cabd940573cf3eb2d72092905c4312a048ee02037ef4ac"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "svg",
+          "location": {
+            "column": 3,
+            "line": 13
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${1 - press * 0.14})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx#505"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 134
+          },
+          "motionProperties": [
+            {
+              "expression": "`0 ${24 - floatT * 12}px ${70 - floatT * 20}px rgba(0,0,0,0.22)`",
+              "property": "boxShadow"
+            },
+            {
+              "expression": "`translateY(${ctrlY}px)`",
+              "property": "transform"
+            },
+            {
+              "expression": "Math.min(1, floatT * 1.5)",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx#4358"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 152
+          },
+          "motionProperties": [
+            {
+              "expression": "thumbX",
+              "property": "left"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx#4913"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 167
+          },
+          "motionProperties": [
+            {
+              "expression": "PAD + SEGW + SEGW / 2 - 130 * rippleT",
+              "property": "left"
+            },
+            {
+              "expression": "CH / 2 - PAD - 130 * rippleT + (CH - PAD * 2) / 2 - (CH / 2 - PAD)",
+              "property": "top"
+            },
+            {
+              "expression": "260 * rippleT",
+              "property": "width"
+            },
+            {
+              "expression": "260 * rippleT",
+              "property": "height"
+            },
+            {
+              "expression": "1 - rippleT",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx#5329"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 182
+          },
+          "motionProperties": [
+            {
+              "expression": "sha256:599513ccf6048461877cb4975ba375430b213c093a60b120967bafa1dd07d99b",
+              "property": "SOURCE_STYLE_OBJECT"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx#5819"
+        },
+        {
+          "jsxTag": "span",
+          "location": {
+            "column": 11,
+            "line": 183
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${askScale})`",
+              "property": "transform"
+            },
+            {
+              "expression": "askScale < 0.05 ? 0 : 78",
+              "property": "width"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx#5865"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 196
+          },
+          "motionProperties": [
+            {
+              "expression": "sha256:ae850ee8647eb617d92847dcc1f486c97ffbf9243e264c95da178fb1965741c0",
+              "property": "SOURCE_STYLE_OBJECT"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx#6202"
+        },
+        {
+          "jsxTag": "span",
+          "location": {
+            "column": 11,
+            "line": 197
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${laptopScale})`",
+              "property": "transform"
+            },
+            {
+              "expression": "laptopScale < 0.05 ? 0 : 78",
+              "property": "width"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx#6249"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 210
+          },
+          "motionProperties": [
+            {
+              "expression": "curX",
+              "property": "attribute:x"
+            },
+            {
+              "expression": "curY",
+              "property": "attribute:y"
+            },
+            {
+              "expression": "press",
+              "property": "attribute:press"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx#6585"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+        "sha256": "c55e1f2662eba198ccb0fbfba55e6ce37b5bf4cee2b310f33cfe06d44e1d3e41"
+      },
+      "springTracks": [
+        {
+          "binding": "floatT",
+          "config": {
+            "damping": 14,
+            "mass": 0.9,
+            "stiffness": 120
+          },
+          "durationInFrames": null,
+          "fpsExpression": "fps",
+          "frameExpression": "frame - FLOAT_IN",
+          "implicitDefaults": [],
+          "location": {
+            "column": 18,
+            "line": 66
+          }
+        },
+        {
+          "binding": "iconIn",
+          "config": {
+            "damping": 10,
+            "mass": 0.6,
+            "stiffness": 220
+          },
+          "durationInFrames": null,
+          "fpsExpression": "fps",
+          "frameExpression": "frame - SLIDE_END",
+          "implicitDefaults": [],
+          "location": {
+            "column": 18,
+            "line": 98
+          }
+        }
+      ]
+    }
+  ],
+  "styleId": "segmented-thumb-hero",
+  "extractionHash": "e51e6606fbde7c2bb129eaf45092b05a0a91437fec6f02fd49846125516b5bc0"
+}

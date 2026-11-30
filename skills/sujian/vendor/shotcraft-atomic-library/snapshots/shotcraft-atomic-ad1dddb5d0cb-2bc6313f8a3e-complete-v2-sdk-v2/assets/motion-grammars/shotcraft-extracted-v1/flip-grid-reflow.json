@@ -1,0 +1,343 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/flip-grid-reflow.mp4",
+      "sha256": "e86616943a9c81bafc5f840b9d0e459112047be26f4c24b59b11e28f1304c8ab"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/rhythm/panel-grid-moves.md",
+      "sha256": "6294ff8de084ac4256a72e9fdded233996e9c91147198f0ff5e4fd8cc063a75a"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/FlipGridReflow.tsx",
+        "sha256": "b6b4edd123fadc47fa948590f4589dbe19f70b168115222dc48f52f3669aef91"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.833333,
+    "fps": 30,
+    "frameCount": 145
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame < t0 + MOVE",
+          "location": {
+            "column": 13,
+            "line": 71
+          }
+        },
+        {
+          "expression": "frame >= PULSE_IN",
+          "location": {
+            "column": 19,
+            "line": 95
+          }
+        },
+        {
+          "expression": "pulsing",
+          "location": {
+            "column": 18,
+            "line": 96
+          }
+        },
+        {
+          "expression": "pulsing",
+          "location": {
+            "column": 13,
+            "line": 110
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "34e53bb96764020092244d08318c09c3ae1da29cb26b1132c27d785c3b7d8730",
+          "location": {
+            "column": 8,
+            "line": 116
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/FlipGridReflow.tsx#3645:3744"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 92
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "x",
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "t0",
+              "sourceSpanSha256": "512f26ada3c3d634ac3c6b12b7b33cb50bb0963c3f6d9924241619c84ec78ff2"
+            },
+            {
+              "expression": "t0 + MOVE",
+              "sourceSpanSha256": "14a04d4c57d9103d8d589bda9d6e293734c1ec4862b2cc0fae22432d953a06d5"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 57
+          },
+          "outputRange": null,
+          "outputRangeExpressions": [
+            {
+              "expression": "x0",
+              "sourceSpanSha256": "b70a14ee1e15d7aa94bd810ec06f4cb77a346e8f33aef6bfeae3d7c4442d7a93"
+            },
+            {
+              "expression": "x1",
+              "sourceSpanSha256": "ec31682fde561917952ff78a7a8adeffd0febc372dd26871916c46c630381b45"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "y",
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "t0",
+              "sourceSpanSha256": "512f26ada3c3d634ac3c6b12b7b33cb50bb0963c3f6d9924241619c84ec78ff2"
+            },
+            {
+              "expression": "t0 + MOVE",
+              "sourceSpanSha256": "14a04d4c57d9103d8d589bda9d6e293734c1ec4862b2cc0fae22432d953a06d5"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 60
+          },
+          "outputRange": null,
+          "outputRangeExpressions": [
+            {
+              "expression": "y0",
+              "sourceSpanSha256": "ea29aff4f763a1dbbe46bc514fcb1b30a3242b07a477117fc79e2e476c94e449"
+            },
+            {
+              "expression": "y1",
+              "sourceSpanSha256": "03e0769b10886aef0ff2170851dd67d41755c87037c4319d9901e7fdf518c485"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "sUp",
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "t0",
+              "sourceSpanSha256": "512f26ada3c3d634ac3c6b12b7b33cb50bb0963c3f6d9924241619c84ec78ff2"
+            },
+            {
+              "expression": "t0 + MOVE",
+              "sourceSpanSha256": "14a04d4c57d9103d8d589bda9d6e293734c1ec4862b2cc0fae22432d953a06d5"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 65
+          },
+          "outputRange": [
+            1,
+            1.3056
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "SCALE_END * OVERSHOOT",
+              "sourceSpanSha256": "b5fc2754f8407b564d4a696a3b67a97077d055c980b3c6e390c1e068e18dec97"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "sBack",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "t0 + MOVE",
+              "sourceSpanSha256": "14a04d4c57d9103d8d589bda9d6e293734c1ec4862b2cc0fae22432d953a06d5"
+            },
+            {
+              "expression": "t0 + MOVE + SETTLE",
+              "sourceSpanSha256": "326d2f3f867ead179660e1ec7788104fde88275b1439e2463b9a655da5130eaf"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 68
+          },
+          "outputRange": [
+            1.3056,
+            1.28
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "SCALE_END * OVERSHOOT",
+              "sourceSpanSha256": "b5fc2754f8407b564d4a696a3b67a97077d055c980b3c6e390c1e068e18dec97"
+            },
+            {
+              "expression": "SCALE_END",
+              "sourceSpanSha256": "c8d4944abbcabcfdb72ba19c484752cece8ec55edc29b898994e7965305a7995"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            58,
+            61,
+            64
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "PULSE_IN",
+              "sourceSpanSha256": "24295bf8cf8fa50d221863d17b29a9624608deeafe7cd438d4945ce249a3d5dd"
+            },
+            {
+              "expression": "PULSE_MID",
+              "sourceSpanSha256": "5ff6f5d09bf231cb38fdc67330854e81d415b549d2f56edfabfcb1c1ea8d5424"
+            },
+            {
+              "expression": "PULSE_OUT",
+              "sourceSpanSha256": "b1e837cc2959bb3d3cfd5c123810fe5d2eb0ca1f1a179c515febc01e54c482c4"
+            }
+          ],
+          "location": {
+            "column": 7,
+            "line": 97
+          },
+          "outputRange": [
+            1,
+            0.78,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.78",
+              "sourceSpanSha256": "5ee92f21d3c61bf71992119e116c4770aafb5a14f78c0516037dd41f8f6746f8"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 5,
+            "line": 74
+          },
+          "motionProperties": [
+            {
+              "expression": "x - CARD_W / 2",
+              "property": "left"
+            },
+            {
+              "expression": "y - CARD_H / 2",
+              "property": "top"
+            },
+            {
+              "expression": "`scale(${s})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/FlipGridReflow.tsx#2571"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 5,
+            "line": 103
+          },
+          "motionProperties": [
+            {
+              "expression": "sha256:cf37a4cf4ec9334b0ad0e15589369bcf3d0a5943f35603bf7b207b1f8eab8e13",
+              "property": "SOURCE_STYLE_OBJECT"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/FlipGridReflow.tsx#3277"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 117
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/FlipGridReflow.tsx#3695"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/FlipGridReflow.tsx",
+        "sha256": "b6b4edd123fadc47fa948590f4589dbe19f70b168115222dc48f52f3669aef91"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "flip-grid-reflow",
+  "extractionHash": "8e3b0ccaabe8bac34e64280d32230c12a285865a88a4f0d61f440431b179d245"
+}

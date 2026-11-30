@@ -1,0 +1,161 @@
+{
+  "adapterFamilyId": "EDIT_RHYTHM_SEQUENCE",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/speed-ramp.mp4",
+      "sha256": "d961ba1dca0a59e3d6c0c8b7c0a3aefeed1442bd552d69ee24e8ebc8e3dac54e"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/rhythm/speed-ramp-freeze.md",
+      "sha256": "7d365e36082978b66ec5bca6623b9dbe57c7898b472f031a84d2bbbd09c3f56f"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/speed-ramp-freeze/SpeedRampReal.tsx",
+        "sha256": "f3f9e54385f0920aad4071d6f85bf9c878946ddb7908894d5802ab2ecd5f11b8"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.5,
+    "fps": 30,
+    "frameCount": 135
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame < 42",
+          "location": {
+            "column": 16,
+            "line": 50
+          }
+        },
+        {
+          "expression": "fast",
+          "location": {
+            "column": 10,
+            "line": 51
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "b5047646d5789afb2692aa867a5e2b81ec8ac8e7db6f6f3b5d5eefc5c1af9366",
+          "location": {
+            "column": 10,
+            "line": 26
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/speed-ramp-freeze/SpeedRampReal.tsx#1016:1652"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 49
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "src",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            40,
+            85,
+            135
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "40",
+              "sourceSpanSha256": "d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103"
+            },
+            {
+              "expression": "85",
+              "sourceSpanSha256": "b4944c6ff08dc6f43da2e9c824669b7d927dd1fa976fadc7b456881f51bf5ccc"
+            },
+            {
+              "expression": "135",
+              "sourceSpanSha256": "13671077b66a29874a2578b5240319092ef2a1043228e433e9b006b5e53e7513"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 18
+          },
+          "outputRange": [
+            0,
+            88,
+            97,
+            207
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "88",
+              "sourceSpanSha256": "8b940be7fb78aaa6b6567dd7a3987996947460df1c668e698eb92ca77e425349"
+            },
+            {
+              "expression": "97",
+              "sourceSpanSha256": "d6d824abba4afde81129c71dea75b8100e96338da5f416d2f69088f1960cb091"
+            },
+            {
+              "expression": "207",
+              "sourceSpanSha256": "968076be2e38cf897d4d6cea3faca9c037e1a4e3b4b7744fb2533e07751bd30a"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 25
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${-dx + 717}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/speed-ramp-freeze/SpeedRampReal.tsx#917"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/speed-ramp-freeze/SpeedRampReal.tsx",
+        "sha256": "f3f9e54385f0920aad4071d6f85bf9c878946ddb7908894d5802ab2ecd5f11b8"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "speed-ramp",
+  "extractionHash": "feceb0376a19a6f0fab2a73287dec5037ceb148bd0974246b2aae35a7f95b0b5"
+}

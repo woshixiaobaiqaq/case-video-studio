@@ -1,0 +1,631 @@
+{
+  "adapterFamilyId": "STATE_COMPARISON",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/palette-theme-ripple.mp4",
+      "sha256": "62d3b3f29b6e285bd6e8ab1b00959ebe6cab5fd42b897f85fbd0386c84defe1b"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/interaction/theme-switch-moves.md",
+      "sha256": "9f6265079d04714f3636c6d1e1a58f38ca1fc0d52858b3f9add64aa84561ce47"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx",
+        "sha256": "66aa7cd97905c876cda8c0e736efe53a8b19fb1546a2f9b65aa9dea82f6d189f"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5.666667,
+    "fps": 30,
+    "frameCount": 170
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "f >= PANEL_IN",
+          "location": {
+            "column": 24,
+            "line": 90
+          }
+        },
+        {
+          "expression": "f < ENTER",
+          "location": {
+            "column": 22,
+            "line": 91
+          }
+        },
+        {
+          "expression": "f < ENTER",
+          "location": {
+            "column": 22,
+            "line": 92
+          }
+        },
+        {
+          "expression": "f >= RIPPLE",
+          "location": {
+            "column": 20,
+            "line": 107
+          }
+        },
+        {
+          "expression": "f >= ENTER + 2",
+          "location": {
+            "column": 17,
+            "line": 114
+          }
+        },
+        {
+          "expression": "!done",
+          "location": {
+            "column": 8,
+            "line": 119
+          }
+        },
+        {
+          "expression": "dim > 0",
+          "location": {
+            "column": 63,
+            "line": 120
+          }
+        },
+        {
+          "expression": "(rippling || done)",
+          "location": {
+            "column": 8,
+            "line": 126
+          }
+        },
+        {
+          "expression": "rippling",
+          "location": {
+            "column": 9,
+            "line": 126
+          }
+        },
+        {
+          "expression": "done",
+          "location": {
+            "column": 65,
+            "line": 127
+          }
+        },
+        {
+          "expression": "rippling",
+          "location": {
+            "column": 8,
+            "line": 133
+          }
+        },
+        {
+          "expression": "dotOn",
+          "location": {
+            "column": 8,
+            "line": 150
+          }
+        },
+        {
+          "expression": "panelMounted",
+          "location": {
+            "column": 8,
+            "line": 166
+          }
+        },
+        {
+          "expression": "Math.floor(f / 8) % 2 === 0",
+          "location": {
+            "column": 77,
+            "line": 194
+          }
+        },
+        {
+          "expression": "i === 0 && typedCount === 4",
+          "location": {
+            "column": 77,
+            "line": 198
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "ad10030a2c251be0a0b881d5ff513804279a19294a174f7b64320cb071f732c6",
+          "location": {
+            "column": 8,
+            "line": 119
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx#5305:5514"
+        },
+        {
+          "expressionSha256": "5ca3c2ffed4e4623ed5f7ff5658a490898b2aa8c9c93e9e64f2a21fec0f5b4ef",
+          "location": {
+            "column": 8,
+            "line": 126
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx#5572:5778"
+        },
+        {
+          "expressionSha256": "423b8c53ba590dee90e305e310f1e31fc46c998d1d71ae74ddbaac2766afa949",
+          "location": {
+            "column": 8,
+            "line": 133
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx#5809:6254"
+        },
+        {
+          "expressionSha256": "ad0a01ebe7a89f37142d9673416ceb15215c71acb335cf6393332ce340901db3",
+          "location": {
+            "column": 8,
+            "line": 150
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx#6283:6631"
+        },
+        {
+          "expressionSha256": "18686846822daa1dc6094e7d53ed3a34a33e72f0aae4b85ebedc6566f5ed480b",
+          "location": {
+            "column": 8,
+            "line": 166
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx#6663:8648"
+        },
+        {
+          "expressionSha256": "f6e536d522d8466c970fd1d9ec832667487a356c17cd6baad364f3024c014232",
+          "location": {
+            "column": 14,
+            "line": 190
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx#7732:7911"
+        },
+        {
+          "expressionSha256": "bd8c575b008321d875e4399cfd00a0a594c37cd6797eb872b2a629c037830bd2",
+          "location": {
+            "column": 12,
+            "line": 197
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx#8133:8624"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 73
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "dim",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            15,
+            22
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "DIM_START",
+              "sourceSpanSha256": "004a565b256feb739403a5274b01154f0f14c1eb68dd39009b04616f36e10d10"
+            },
+            {
+              "expression": "DIM_START + 7",
+              "sourceSpanSha256": "4e7f04c000696f997326679107ff659e3aa438a40aa905d9cf6df7382f2c8901"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 76
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "panelT",
+          "easingExpression": "Easing.out(Easing.back(1.9))",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            22,
+            30
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "PANEL_IN",
+              "sourceSpanSha256": "2e51497488a89800c324b63ecc365700c2873fe00e72d27c6340d2fce5e26adc"
+            },
+            {
+              "expression": "PANEL_IN + 8",
+              "sourceSpanSha256": "91f24a5729d7f21dc0c080a05be84b5a2a9b8cb9682ff493e2279dfe6dfe2aab"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 81
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "shrink",
+          "easingExpression": "Easing.in(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            68,
+            73
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "ENTER",
+              "sourceSpanSha256": "d50187dd170f377fe06e9b01c9995bea6c685a371c4772e73d42f5d59b021d4b"
+            },
+            {
+              "expression": "RIPPLE",
+              "sourceSpanSha256": "cc4e63ffbc821b1868b5b72877675548ad19146df3b2475dfb85c0f58d6f1020"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 86
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "panelT",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 34,
+            "line": 92
+          },
+          "outputRange": [
+            -120,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "-120",
+              "sourceSpanSha256": "818cc17d93efa1cc6bf9e29be063ae436999e91d2feefab8fce93c5f7ea64901"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.back(2.2))",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "TYPE_FRAMES[i]",
+              "sourceSpanSha256": "f0c7795ea5a87a16138e81bf3231591cd7c2fda3ca8896f31559fb49f00f2d75"
+            },
+            {
+              "expression": "TYPE_FRAMES[i] + 4",
+              "sourceSpanSha256": "76fe66802722619a5be4d29b43af5524db4ea42dd51b86320fd17b398de8a1fb"
+            }
+          ],
+          "location": {
+            "column": 5,
+            "line": 96
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "r",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            73,
+            95
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "RIPPLE",
+              "sourceSpanSha256": "cc4e63ffbc821b1868b5b72877675548ad19146df3b2475dfb85c0f58d6f1020"
+            },
+            {
+              "expression": "RIPPLE_END",
+              "sourceSpanSha256": "4612ab0729e2fd561f0b3efea8437ee3ff76f0e390a0fd1a53a1f78d311d0dd7"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 103
+          },
+          "outputRange": [
+            12,
+            1250
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "12",
+              "sourceSpanSha256": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+            },
+            {
+              "expression": "MAX_R",
+              "sourceSpanSha256": "82a3b0442df5cefcbf8373cf37270b80260412a8ae0aaa628d57dab193ac0c7e"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "ringOpacity",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            73,
+            95
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "RIPPLE",
+              "sourceSpanSha256": "cc4e63ffbc821b1868b5b72877675548ad19146df3b2475dfb85c0f58d6f1020"
+            },
+            {
+              "expression": "RIPPLE_END",
+              "sourceSpanSha256": "4612ab0729e2fd561f0b3efea8437ee3ff76f0e390a0fd1a53a1f78d311d0dd7"
+            }
+          ],
+          "location": {
+            "column": 23,
+            "line": 109
+          },
+          "outputRange": [
+            0.95,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.95",
+              "sourceSpanSha256": "22fa3ce4995af8d96fcd771f0e1f5d74d8a98f36c3eec8e95bdf7524926b0141"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 21,
+            "line": 95
+          },
+          "name": "charScale",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx#4376:4567",
+          "sourceSpanSha256": "25ac0f4d1c65fdd6a96ef0684c9ea4297e412641883296dfd86e48784042f1d4"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 120
+          },
+          "motionProperties": [
+            {
+              "expression": "dim > 0 ? `brightness(${1 - dim * 0.45}) blur(${dim * 6}px)` : 'none'",
+              "property": "filter"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx#5324"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 127
+          },
+          "motionProperties": [
+            {
+              "expression": "done ? 'none' : `circle(${r}px at ${ORIGIN.x}px ${ORIGIN.y}px)`",
+              "property": "clipPath"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx#5604"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 134
+          },
+          "motionProperties": [
+            {
+              "expression": "ORIGIN.x - r",
+              "property": "left"
+            },
+            {
+              "expression": "ORIGIN.y - r",
+              "property": "top"
+            },
+            {
+              "expression": "r * 2",
+              "property": "width"
+            },
+            {
+              "expression": "r * 2",
+              "property": "height"
+            },
+            {
+              "expression": "ringOpacity",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx#5831"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 167
+          },
+          "motionProperties": [
+            {
+              "expression": "ORIGIN.y - 130 + panelDropY",
+              "property": "top"
+            },
+            {
+              "expression": "`scale(${Math.max(panelScale, 0.001)})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx#6689"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 15,
+            "line": 191
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${charScale(i)})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx#7774"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 194
+          },
+          "motionProperties": [
+            {
+              "expression": "Math.floor(f / 8) % 2 === 0 ? 1 : 0",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx#7963"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 198
+          },
+          "motionProperties": [
+            {
+              "expression": "i === 0 && typedCount === 4 ? G.line : G.panel",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx#8187"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/interaction/theme-switch-moves/PaletteThemeRipple.tsx",
+        "sha256": "66aa7cd97905c876cda8c0e736efe53a8b19fb1546a2f9b65aa9dea82f6d189f"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "palette-theme-ripple",
+  "extractionHash": "a7f0ae210349213d562b0094c9331315c283166ea83ee88233b5932a833e269a"
+}

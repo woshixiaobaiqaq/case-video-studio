@@ -1,0 +1,313 @@
+{
+  "adapterFamilyId": "EDIT_RHYTHM_SEQUENCE",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:trailer-bumper:interpolate:000",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 3,
+        "driverKind": "INTERPOLATE",
+        "line": 19,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/TrailerBumper.tsx",
+        "sourceSha256": "b91f352e150d02ee286e8ed1169496503d50fed911c34381fc84195757d9b31d",
+        "trackSignatureSha256": "a3a844a448a10d0a54c8bb322a2b6f6c198d929bef9caf97b73c54932e72bd02"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "bf5fab69a37125fd15cc680a5aa2b45067e026b26b2c2c2a444b1b9c3b0aa757",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "PHASE_TIMING",
+            "name": "start",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftEditRhythmAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "a3a844a448a10d0a54c8bb322a2b6f6c198d929bef9caf97b73c54932e72bd02",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"start\",\"sourceSpanSha256\":\"cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa\"},{\"expression\":\"start + 9\",\"sourceSpanSha256\":\"bb8de77a1a14ee0633429aa97f48afb6d0347a308c549609b31f69842a176492\"}],\"location\":{\"column\":3,\"line\":19},\"outputRange\":[1,1.04],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"1.04\",\"sourceSpanSha256\":\"dd024733e8e4a8a7c7837a72855fd7a61db0a20ef0f706d3b6588a958f2fa735\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/trailer-bumper.json",
+          "sha256": "a41c9469e486f574d30f7b0e84f71c141d0d4c9a99556adb7ebc0f458cb7527e"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/trailer-bumper.mp4",
+          "sha256": "2a08f5853d40882d16e02940c562443c752dc7cf31f6aaba9eea758e824b4759"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/c5fa6b732290ebda81f879e8.json",
+          "sha256": "baf7fd7f0873ee4e114313e552ffc233427c504f8c392e6746e922761eb29048"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftEditRhythmAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/TrailerBumper.tsx",
+          "sha256": "b91f352e150d02ee286e8ed1169496503d50fed911c34381fc84195757d9b31d"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:trailer-bumper:interpolate:001",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "opacity",
+        "column": 19,
+        "driverKind": "INTERPOLATE",
+        "line": 66,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/TrailerBumper.tsx",
+        "sourceSha256": "b91f352e150d02ee286e8ed1169496503d50fed911c34381fc84195757d9b31d",
+        "trackSignatureSha256": "935b45603847249be8ce964aa1fd16ab73f8e66fb2d3f335925e92a6b187a571"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "e63801e7192dcd588a8ee097b0d8c194f989922fc6df3c0dc550641b41e47943",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftEditRhythmAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "935b45603847249be8ce964aa1fd16ab73f8e66fb2d3f335925e92a6b187a571",
+        "parametersJson": "{\"binding\":\"opacity\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[33,49],\"inputRangeExpressions\":[{\"expression\":\"TITLE\",\"sourceSpanSha256\":\"5d106b1ed4249f057bd208354edc50e8e9648964def4c892003eadfdc94cdf8b\"},{\"expression\":\"TITLE + TITLE_IN\",\"sourceSpanSha256\":\"c94eb650fcc8f17c392b5369535250a46527953749b55012f0c6c6ed2523869b\"}],\"location\":{\"column\":19,\"line\":66},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/trailer-bumper.json",
+          "sha256": "a41c9469e486f574d30f7b0e84f71c141d0d4c9a99556adb7ebc0f458cb7527e"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/trailer-bumper.mp4",
+          "sha256": "2a08f5853d40882d16e02940c562443c752dc7cf31f6aaba9eea758e824b4759"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/5ddfba4095c72ed3f83c958d.json",
+          "sha256": "69748bd444dc8cac91725e3c7346982d591fd46317c36f2954422edd3d22a6bb"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.opacity"
+      ],
+      "rendererAdapter": "ShotcraftEditRhythmAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/TrailerBumper.tsx",
+          "sha256": "b91f352e150d02ee286e8ed1169496503d50fed911c34381fc84195757d9b31d"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:trailer-bumper:interpolate:002",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "rise",
+        "column": 16,
+        "driverKind": "INTERPOLATE",
+        "line": 70,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/TrailerBumper.tsx",
+        "sourceSha256": "b91f352e150d02ee286e8ed1169496503d50fed911c34381fc84195757d9b31d",
+        "trackSignatureSha256": "26f8ce400f32d3aeba59df8e7fdca085dbdffd1716432a8bc09ae63627a1c441"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "140002698077bd9cdff1d8e1e4189d17aaefe63e0d37e5b5681c98d6d79a1dc4",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftEditRhythmAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "26f8ce400f32d3aeba59df8e7fdca085dbdffd1716432a8bc09ae63627a1c441",
+        "parametersJson": "{\"binding\":\"rise\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[33,49],\"inputRangeExpressions\":[{\"expression\":\"TITLE\",\"sourceSpanSha256\":\"5d106b1ed4249f057bd208354edc50e8e9648964def4c892003eadfdc94cdf8b\"},{\"expression\":\"TITLE + TITLE_IN\",\"sourceSpanSha256\":\"c94eb650fcc8f17c392b5369535250a46527953749b55012f0c6c6ed2523869b\"}],\"location\":{\"column\":16,\"line\":70},\"outputRange\":[44,0],\"outputRangeExpressions\":[{\"expression\":\"44\",\"sourceSpanSha256\":\"71ee45a3c0db9a9865f7313dd3372cf60dca6479d46261f3542eb9346e4a04d6\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/trailer-bumper.json",
+          "sha256": "a41c9469e486f574d30f7b0e84f71c141d0d4c9a99556adb7ebc0f458cb7527e"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/trailer-bumper.mp4",
+          "sha256": "2a08f5853d40882d16e02940c562443c752dc7cf31f6aaba9eea758e824b4759"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/cb62091df3d34582acccac8a.json",
+          "sha256": "060e8ee2b12aa1b7e1ded42c7918a2df7c0d582ed356347574f50f4dc0196377"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.rise"
+      ],
+      "rendererAdapter": "ShotcraftEditRhythmAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/trailer-grammar-moves/TrailerBumper.tsx",
+          "sha256": "b91f352e150d02ee286e8ed1169496503d50fed911c34381fc84195757d9b31d"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "trailer-grammar-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftEditRhythmAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "trailer-bumper",
+  "effectHash": "95bf2f0b8203758142a91089708c60ae95037c0b66386d746eb0a4a3631d485a"
+}

@@ -1,0 +1,149 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "kind": "shotcraft-locked-motion-grammar",
+  "layers": [
+    {
+      "contentRef": {
+        "chromeKind": null,
+        "kind": "FIELD_NAME",
+        "ref": "APPROVED_TEXT"
+      },
+      "geometryRef": "APPROVED_TEXT_BOX",
+      "layerId": "approved-text",
+      "parentLayerId": null,
+      "staggerFrames": 6,
+      "temporalBlur": null,
+      "tracks": [
+        {
+          "driver": {
+            "damping": null,
+            "kind": "KEYFRAMES",
+            "mass": null,
+            "stiffness": null
+          },
+          "keyframes": [
+            {
+              "easing": "linear",
+              "frame": 0,
+              "value": 1
+            },
+            {
+              "easing": "linear",
+              "frame": 129,
+              "value": 1
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "visual": {
+        "fit": "contain",
+        "fontSize": null,
+        "fontToken": "MEMEX_MONO",
+        "fontWeight": null,
+        "lineHeight": null,
+        "overflow": "hidden",
+        "paletteToken": "MEMEX_INK",
+        "textAlign": "center",
+        "textMaskAssetRole": null,
+        "transformOriginUnit": "PERCENT",
+        "transformOriginX": 50,
+        "transformOriginY": 50
+      }
+    }
+  ],
+  "source": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/ScrambleDecode.tsx",
+    "sha256": "73a045306c38a5fd2b08bf505bf0226a25c3bb520bb77d5e9158d9a2c49660eb"
+  },
+  "sourceDurationFrames": 129,
+  "sourceFps": 30,
+  "styleId": "scramble-decode",
+  "textCapacity": {
+    "geometryRef": "APPROVED_TEXT_BOX",
+    "maxGraphemes": 20,
+    "maxLines": 1,
+    "maxWords": 4,
+    "metrics": {
+      "fontSizeField": "fontSize",
+      "fontWeightField": "fontWeight",
+      "graphemeCountField": "graphemeCount",
+      "lineCountField": "lineCount",
+      "lineHeightField": "lineHeight",
+      "measuredHeightField": "measuredHeight",
+      "measuredWidthField": "measuredWidth"
+    },
+    "minGraphemes": 1
+  },
+  "typographyProgram": {
+    "alternateContentField": null,
+    "contentField": "APPROVED_TEXT",
+    "kind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+    "parameters": [
+      {
+        "name": "deterministicSeed",
+        "value": 431
+      },
+      {
+        "name": "entryStartFrame",
+        "value": 0
+      },
+      {
+        "name": "flashFrames",
+        "value": 2
+      },
+      {
+        "name": "lockStartFrame",
+        "value": 20
+      },
+      {
+        "name": "lockStepFrames",
+        "value": 6
+      },
+      {
+        "name": "motionPeakFrame",
+        "value": 50
+      },
+      {
+        "name": "proofFontSize",
+        "value": 112
+      },
+      {
+        "name": "readableHoldFrame",
+        "value": 87
+      },
+      {
+        "name": "scrambleStepFrames",
+        "value": 2
+      },
+      {
+        "name": "settleFrame",
+        "value": 86
+      },
+      {
+        "name": "staggerFrames",
+        "value": 6
+      }
+    ],
+    "programId": "scramble-decode",
+    "sourceExpressionRefs": [
+      {
+        "sha256": "73a045306c38a5fd2b08bf505bf0226a25c3bb520bb77d5e9158d9a2c49660eb",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/ScrambleDecode.tsx"
+      },
+      {
+        "sha256": "f0630638cce665715b5304d6b0f14242984f9781967560914a246a5398da5d7b",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/ScrambleDecode.tsx#1407:2369"
+      },
+      {
+        "sha256": "baaf53622a51d975235f276287bdc1b64aa4640c77142cbca076877d9eac6815",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/ScrambleDecode.tsx#2319:2324"
+      },
+      {
+        "sha256": "d7c771f5d282440c59980dd8f1b30aa99b8ae1f60acd2f306cb54292ade4d377",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-entrance-moves/ScrambleDecode.tsx#558:650"
+      }
+    ]
+  },
+  "grammarHash": "00e858be638a92870bcb3529306aaaa843ea1f64deb608b765ec50a38fe3246d"
+}

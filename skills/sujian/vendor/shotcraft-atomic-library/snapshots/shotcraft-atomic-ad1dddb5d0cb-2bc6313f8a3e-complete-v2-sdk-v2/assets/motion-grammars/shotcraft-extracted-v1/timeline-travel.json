@@ -1,0 +1,315 @@
+{
+  "adapterFamilyId": "SCROLL_TIMELINE_EVIDENCE",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/timeline-travel.mp4",
+      "sha256": "7a1220e6b1c38dd6dde11c81229ef547ade0e6bcee710ffd0aa9984f2328d9be"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/data/timeline-travel.md",
+      "sha256": "724840cde4d7bd72374da2a943ac94aee0255a4d1bef055dda6ddf4a6764e227"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/data/timeline-travel/TimelineTravel.tsx",
+        "sha256": "be4399cdbf8ea9b4e27d61471328d508c725158b75ad75124f194e3d83b4a8fc"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5.333333,
+    "fps": 30,
+    "frameCount": 160
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "appeared",
+          "location": {
+            "column": 8,
+            "line": 72
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "950cbd4b0febbcc543dc444f84d540ea6a8429bbbec7a28a18286033c91016d3",
+          "location": {
+            "column": 8,
+            "line": 72
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/timeline-travel/TimelineTravel.tsx#2442:2837"
+        },
+        {
+          "expressionSha256": "114be062baaea497407809d7ca57fecf903fa9eaf64f1361989543b67e28df4b",
+          "location": {
+            "column": 12,
+            "line": 113
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/timeline-travel/TimelineTravel.tsx#4064:4151"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 91
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "t",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            12,
+            104
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "TRAVEL_START",
+              "sourceSpanSha256": "c712c023595e867cafcdf6734fff3a3d92ced946f3f90b6ed7f4af979eb3251e"
+            },
+            {
+              "expression": "TRAVEL_END",
+              "sourceSpanSha256": "b2099dd76f3867538ba2a14a5318758fb9fe517cd37d1b7f6d10681fe08ef8ee"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 29
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "eased",
+          "easingExpression": "Easing.inOut(Easing.quad)",
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            0.15,
+            0.88,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "0.15",
+              "sourceSpanSha256": "7932a07a8cbc0885919d30c43799f0247ef96badbc79ba5427e6306232508c78"
+            },
+            {
+              "expression": "0.88",
+              "sourceSpanSha256": "e2819fbe22224ae04f453ed6e908e2f66e42d761b045db7c5f8b213411e68f9f"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 34
+          },
+          "outputRange": [
+            0,
+            0.055,
+            0.9,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "0.055",
+              "sourceSpanSha256": "c945fbec264791e3d9a0d8ee5595e2a8627b1ea189302445232c97bfce50a3fc"
+            },
+            {
+              "expression": "0.9",
+              "sourceSpanSha256": "8139b33952401b3ee0e2ca84651cb9a1d7f66d442bf908f9cf1f53ea746e5801"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "zoom",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            104,
+            114
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "TRAVEL_END",
+              "sourceSpanSha256": "b2099dd76f3867538ba2a14a5318758fb9fe517cd37d1b7f6d10681fe08ef8ee"
+            },
+            {
+              "expression": "ZOOM_END",
+              "sourceSpanSha256": "c2db8b220e3e2aca9087b9d9672c8a36c8684ed6eeb6b9342488cc90d8cfc18d"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 95
+          },
+          "outputRange": [
+            1,
+            1.28
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.28",
+              "sourceSpanSha256": "88db5eba87d794489bf4870e2b9cb586941dbc8f9d3d9142e0a276ec0be5b483"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 16,
+            "line": 27
+          },
+          "name": "camXAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/timeline-travel/TimelineTravel.tsx#866:1259",
+          "sourceSpanSha256": "fafd3638c091e5c8f315fc0f53ec6c79c7a8be1bd2ca6079cc15b65253ae6bb3"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 73
+          },
+          "motionProperties": [
+            {
+              "expression": "`scaleY(${s}) scaleX(${0.6 + 0.4 * s})`",
+              "property": "transform"
+            },
+            {
+              "expression": "Math.min(1, s * 2)",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/timeline-travel/TimelineTravel.tsx#2464"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 104
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${zoom})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/timeline-travel/TimelineTravel.tsx#3353"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 106
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${-camX}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/timeline-travel/TimelineTravel.tsx#3487"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 13,
+            "line": 114
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/timeline-travel/TimelineTravel.tsx#4098"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/data/timeline-travel/TimelineTravel.tsx",
+        "sha256": "be4399cdbf8ea9b4e27d61471328d508c725158b75ad75124f194e3d83b4a8fc"
+      },
+      "springTracks": [
+        {
+          "binding": "s",
+          "config": {
+            "damping": 11,
+            "mass": 0.9,
+            "stiffness": 160
+          },
+          "durationInFrames": 26,
+          "fpsExpression": "30",
+          "frameExpression": "frame - pop",
+          "implicitDefaults": [],
+          "location": {
+            "column": 13,
+            "line": 55
+          }
+        }
+      ]
+    }
+  ],
+  "styleId": "timeline-travel",
+  "extractionHash": "6ba1b5b6263dd9f757e9c95e404594dbb641189521aba509ed410bdac30d44f3"
+}

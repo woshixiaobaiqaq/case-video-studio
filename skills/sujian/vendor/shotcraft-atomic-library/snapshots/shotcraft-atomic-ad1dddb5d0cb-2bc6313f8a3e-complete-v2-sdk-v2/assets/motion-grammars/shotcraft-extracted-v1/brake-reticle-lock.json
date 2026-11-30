@@ -1,0 +1,517 @@
+{
+  "adapterFamilyId": "SCROLL_TIMELINE_EVIDENCE",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/brake-reticle-lock.mp4",
+      "sha256": "a3f96e0937e6d6d52467532ecf70728e7283157217d183dea0930d83af5f03bf"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/data/scroll-brake-moves.md",
+      "sha256": "7ee15612aaa1539653a144939f571ef5e0d71252f46610ce6bb6b9a872c8f0c6"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx",
+        "sha256": "a46716c0f5bac8e2967c7c094b71fbe1e46746e42a7c4b871acfe8402cec5be9"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "f <= SCROLL_START",
+          "location": {
+            "column": 7,
+            "line": 27
+          }
+        },
+        {
+          "expression": "f <= 50",
+          "location": {
+            "column": 7,
+            "line": 28
+          }
+        },
+        {
+          "expression": "f <= BRAKE",
+          "location": {
+            "column": 7,
+            "line": 33
+          }
+        },
+        {
+          "expression": "highlight > 0",
+          "location": {
+            "column": 19,
+            "line": 53
+          }
+        },
+        {
+          "expression": "highlight > 0",
+          "location": {
+            "column": 18,
+            "line": 54
+          }
+        },
+        {
+          "expression": "highlight > 0",
+          "location": {
+            "column": 51,
+            "line": 54
+          }
+        },
+        {
+          "expression": "highlight > 0",
+          "location": {
+            "column": 18,
+            "line": 61
+          }
+        },
+        {
+          "expression": "blur > 0.5",
+          "location": {
+            "column": 102,
+            "line": 129
+          }
+        },
+        {
+          "expression": "f >= BRAKE",
+          "location": {
+            "column": 8,
+            "line": 138
+          }
+        },
+        {
+          "expression": "f >= BRAKE + 4",
+          "location": {
+            "column": 8,
+            "line": 148
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "4e4c26d83059935fa361fca53b6e144e4d59e9b70c6dfc9fd103e364b2034c0e",
+          "location": {
+            "column": 12,
+            "line": 131
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx#5320:5454"
+        },
+        {
+          "expressionSha256": "ae7fd7f1565dbd48838d1e264c33c4a691144dfaa92340f449681a2d0cedbd5c",
+          "location": {
+            "column": 8,
+            "line": 138
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx#5533:5782"
+        },
+        {
+          "expressionSha256": "2f11024ae7ab45a2dc687cb782c8bfe4405fd5b7ac38d4c5af8d42e987f95755",
+          "location": {
+            "column": 8,
+            "line": 148
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx#5812:6395"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 80
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.in(Easing.sin)",
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "f",
+          "inputRange": [
+            12,
+            50
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SCROLL_START",
+              "sourceSpanSha256": "d45f0325e68a4427641af16542e866ade5f8b6884cbe1931a221dff28b2af171"
+            },
+            {
+              "expression": "50",
+              "sourceSpanSha256": "1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb"
+            }
+          ],
+          "location": {
+            "column": 12,
+            "line": 29
+          },
+          "outputRange": [
+            0,
+            3770
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "FINAL_SCROLL - 430",
+              "sourceSpanSha256": "636badce4d447b03d29c42e206da7ba71fce7125c2e3fe88a830e46836b83aad"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "f",
+          "inputRange": [
+            50,
+            59
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "50",
+              "sourceSpanSha256": "1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb"
+            },
+            {
+              "expression": "BRAKE",
+              "sourceSpanSha256": "8bcf4c19ef2def0b96b4f2ba5a9e9b920819decce48e76d0b7c5a2665afef48b"
+            }
+          ],
+          "location": {
+            "column": 12,
+            "line": 34
+          },
+          "outputRange": [
+            3770,
+            4230
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "FINAL_SCROLL - 430",
+              "sourceSpanSha256": "636badce4d447b03d29c42e206da7ba71fce7125c2e3fe88a830e46836b83aad"
+            },
+            {
+              "expression": "FINAL_SCROLL + 30",
+              "sourceSpanSha256": "d0186a93deb5fefaff3482faaf9fe715fe24005b61713ca0da8e20db1e56f989"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.quad)",
+          "extrapolateLeft": null,
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            59,
+            63
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "BRAKE",
+              "sourceSpanSha256": "8bcf4c19ef2def0b96b4f2ba5a9e9b920819decce48e76d0b7c5a2665afef48b"
+            },
+            {
+              "expression": "BRAKE + 4",
+              "sourceSpanSha256": "befaf927cd7345e0ef8ea87fc5a3219209c9df08535520b1c7936ef28fbf0823"
+            }
+          ],
+          "location": {
+            "column": 10,
+            "line": 38
+          },
+          "outputRange": [
+            4230,
+            4200
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "FINAL_SCROLL + 30",
+              "sourceSpanSha256": "d0186a93deb5fefaff3482faaf9fe715fe24005b61713ca0da8e20db1e56f989"
+            },
+            {
+              "expression": "FINAL_SCROLL",
+              "sourceSpanSha256": "b6ed52edbdd3a93be981f3932c0b437a597a9ddfcda084929e64f9d92db8b13a"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "highlight",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            59,
+            65
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "BRAKE",
+              "sourceSpanSha256": "8bcf4c19ef2def0b96b4f2ba5a9e9b920819decce48e76d0b7c5a2665afef48b"
+            },
+            {
+              "expression": "BRAKE + 6",
+              "sourceSpanSha256": "dd774c6f1d8b6b47763d4dea5eeb7f9e5231d767bf0d57e8ed7f55fcbe41b820"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 88
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "lockT",
+          "easingExpression": "Easing.out(Easing.back(2.4))",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            59,
+            68
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "BRAKE",
+              "sourceSpanSha256": "8bcf4c19ef2def0b96b4f2ba5a9e9b920819decce48e76d0b7c5a2665afef48b"
+            },
+            {
+              "expression": "BRAKE + 9",
+              "sourceSpanSha256": "55e5bacbc070a06306aae8f6337566a924711dddc1901ae636892a627e798abe"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 94
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "tagT",
+          "easingExpression": "Easing.out(Easing.back(2.6))",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            63,
+            71
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "BRAKE + 4",
+              "sourceSpanSha256": "befaf927cd7345e0ef8ea87fc5a3219209c9df08535520b1c7936ef28fbf0823"
+            },
+            {
+              "expression": "BRAKE + 12",
+              "sourceSpanSha256": "71803b26df20ea750d82c0b4614d71127a28fe0f46c89a8b5c44acbae2c05387"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 114
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 18,
+            "line": 26
+          },
+          "name": "scrollAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx#826:1335",
+          "sourceSpanSha256": "106f18f9e957eede4639b982a40ae886feab75958f9028487c03e516bacc209c"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 3,
+            "line": 46
+          },
+          "motionProperties": [
+            {
+              "expression": "highlight > 0 ? '#ffffff' : G.card",
+              "property": "background"
+            },
+            {
+              "expression": "`${highlight > 0 ? 3 : 2}px solid ${highlight > 0 ? G.ink : G.border}`",
+              "property": "border"
+            },
+            {
+              "expression": "highlight > 0 ? `0 10px 34px rgba(0,0,0,${0.2 * highlight})` : 'none'",
+              "property": "boxShadow"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx#1467"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 129
+          },
+          "motionProperties": [
+            {
+              "expression": "blur > 0.5 ? `blur(${blur}px)` : 'none'",
+              "property": "filter"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx#5065"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 130
+          },
+          "motionProperties": [
+            {
+              "expression": "-scroll",
+              "property": "top"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx#5212"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 140
+          },
+          "motionProperties": [
+            {
+              "expression": "c.x + c.fromX * fly",
+              "property": "left"
+            },
+            {
+              "expression": "c.y + c.fromY * fly",
+              "property": "top"
+            },
+            {
+              "expression": "Math.min(1, lockT * 3 + 0.35)",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx#5589"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 149
+          },
+          "motionProperties": [
+            {
+              "expression": "rect.x + rect.w + 28",
+              "property": "left"
+            },
+            {
+              "expression": "rect.y + rect.h / 2 - 27",
+              "property": "top"
+            },
+            {
+              "expression": "`scale(${tagT})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx#5840"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 13,
+            "line": 132
+          },
+          "motionProperties": [
+            {
+              "expression": "i === TARGET_ROW ? highlight : 0",
+              "property": "attribute:highlight"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx#5375"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx",
+        "sha256": "a46716c0f5bac8e2967c7c094b71fbe1e46746e42a7c4b871acfe8402cec5be9"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "brake-reticle-lock",
+  "extractionHash": "df22477ace46dd83251104e58e9c21c9ccf7a7f596dc2a16d4bc378c6a5cf28e"
+}

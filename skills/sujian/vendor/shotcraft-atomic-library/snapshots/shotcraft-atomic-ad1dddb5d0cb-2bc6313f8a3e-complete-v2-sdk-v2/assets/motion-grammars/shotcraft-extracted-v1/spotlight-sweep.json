@@ -1,0 +1,239 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/spotlight-sweep.mp4",
+      "sha256": "7a146cfee821efc28595f0f276e16e20967514596365f20ff760c6cd65b352ee"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/effects/light-play-moves.md",
+      "sha256": "e45f10c67bca8d9bf20af879f60328182ba71a67fa0f90c082f8c8feedb42328"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/SpotlightSweepReveal.tsx",
+        "sha256": "2abd85f00e8221f6a6b67c89d0be24fea3dc661a1f00d68e3dc954567cb4b438"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5.333333,
+    "fps": 30,
+    "frameCount": 160
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "sweepAlive",
+          "location": {
+            "column": 8,
+            "line": 65
+          }
+        },
+        {
+          "expression": "fadeOut === 1",
+          "location": {
+            "column": 24,
+            "line": 86
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "8d34b258abe323eed306a06dbf170ceec83ccb5452bc1fd91f22e3afeaf2aee9",
+          "location": {
+            "column": 8,
+            "line": 65
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/SpotlightSweepReveal.tsx#1873:2932"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 37
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "brighten",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            110,
+            125
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SWEEP_END",
+              "sourceSpanSha256": "a331880dd1c649987a3d9812c4d59870c2a0c8c970be2823cb16826193391378"
+            },
+            {
+              "expression": "REVEAL_END",
+              "sourceSpanSha256": "b85adce1ee39ca05e19747f1b2ed333b2fc16d41edbfeb09ce610c81edd9bde0"
+            }
+          ],
+          "location": {
+            "column": 20,
+            "line": 44
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "fadeOut",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            110,
+            125
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SWEEP_END",
+              "sourceSpanSha256": "a331880dd1c649987a3d9812c4d59870c2a0c8c970be2823cb16826193391378"
+            },
+            {
+              "expression": "REVEAL_END",
+              "sourceSpanSha256": "b85adce1ee39ca05e19747f1b2ed333b2fc16d41edbfeb09ce610c81edd9bde0"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 50
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 68
+          },
+          "motionProperties": [
+            {
+              "expression": "fadeOut",
+              "property": "opacity"
+            },
+            {
+              "expression": "`polygon(${CX - 70}px -40px, ${CX + 70}px -40px, ${x + 420}px ${CY + 230}px, ${x - 420}px ${CY + 230}px)`",
+              "property": "clipPath"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/SpotlightSweepReveal.tsx#1940"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 77
+          },
+          "motionProperties": [
+            {
+              "expression": "fadeOut",
+              "property": "opacity"
+            },
+            {
+              "expression": "`radial-gradient(circle 460px at ${x}px ${CY}px, rgba(245,245,243,0.22) 0%, rgba(245,245,243,0.08) 55%, rgba(245,245,243,0) 100%)`",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/SpotlightSweepReveal.tsx#2354"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 84
+          },
+          "motionProperties": [
+            {
+              "expression": "fadeOut === 1 ? 1 : Math.max(fadeOut, 0)",
+              "property": "opacity"
+            },
+            {
+              "expression": "maskGrad",
+              "property": "WebkitMaskImage"
+            },
+            {
+              "expression": "maskGrad",
+              "property": "maskImage"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/SpotlightSweepReveal.tsx#2658"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 97
+          },
+          "motionProperties": [
+            {
+              "expression": "brighten",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/SpotlightSweepReveal.tsx#2961"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/SpotlightSweepReveal.tsx",
+        "sha256": "2abd85f00e8221f6a6b67c89d0be24fea3dc661a1f00d68e3dc954567cb4b438"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "spotlight-sweep",
+  "extractionHash": "cedae7010d643d5a1e843ad65bbea8f65bffbf2b0c3adb4377b40515663ee593"
+}

@@ -1,0 +1,207 @@
+{
+  "adapterFamilyId": "NUMERIC_EVIDENCE_MOTION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/counter-tick-sparks.mp4",
+      "sha256": "44c3eea8e5de670f54d430e43b4091b9dee9a81bcabb18cc1be94c0d8189e4bc"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/data/particle-celebrate-hits.md",
+      "sha256": "8b26015c0ca9cd1f4a4ea43534ce7e4e5931795ee57357f228aac0d9fd7613cb"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/data/particle-celebrate-hits/CounterTickSparks.tsx",
+        "sha256": "c03d41ef49c1d0c919834c037b59d1aed772a555847631bf56a5b3b8736b9aca"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "age <= 0 || age >= SPARK_LIFE",
+          "location": {
+            "column": 13,
+            "line": 80
+          }
+        },
+        {
+          "expression": "age <= 0",
+          "location": {
+            "column": 13,
+            "line": 80
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "c589dccedc9546e7fd90fdbd707efb0595ce6fa31b58fdccb4865c6e7c960726",
+          "location": {
+            "column": 12,
+            "line": 72
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/particle-celebrate-hits/CounterTickSparks.tsx#2684:2713"
+        },
+        {
+          "expressionSha256": "b87597b316d949b3cf164a1ccea0c067e9076f95149071fcb6b2b25d4bd9c12e",
+          "location": {
+            "column": 8,
+            "line": 78
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/particle-celebrate-hits/CounterTickSparks.tsx#2876:3941"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 37
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            78,
+            83,
+            94
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "COUNT_END",
+              "sourceSpanSha256": "621cdc69d6862245d232312efedbc82bcdba7f9d709ce8aec37ec8df72f3f1fb"
+            },
+            {
+              "expression": "COUNT_END + 5",
+              "sourceSpanSha256": "28c3386d7b8453857f631aaca8f8150b857f793bfecf34d05f3f58aaad3ff1bd"
+            },
+            {
+              "expression": "COUNT_END + 16",
+              "sourceSpanSha256": "828873fc3cb7abb5f21e7f85f6b666888c335bfba9b8f9539e0702f4b28f747e"
+            }
+          ],
+          "location": {
+            "column": 7,
+            "line": 44
+          },
+          "outputRange": [
+            0,
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 17,
+            "line": 15
+          },
+          "name": "valueAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/particle-celebrate-hits/CounterTickSparks.tsx#556:645",
+          "sourceSpanSha256": "f9b38e801b8cb1a8417aebc63851d808f1c5e4a537689873b1575d26766f736f"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 67
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${popScale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/particle-celebrate-hits/CounterTickSparks.tsx#2424"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 93
+          },
+          "motionProperties": [
+            {
+              "expression": "x",
+              "property": "left"
+            },
+            {
+              "expression": "y",
+              "property": "top"
+            },
+            {
+              "expression": "size",
+              "property": "width"
+            },
+            {
+              "expression": "size",
+              "property": "height"
+            },
+            {
+              "expression": "size / 2",
+              "property": "borderRadius"
+            },
+            {
+              "expression": "life",
+              "property": "opacity"
+            },
+            {
+              "expression": "`0 0 ${6 * life}px ${AMBER}`",
+              "property": "boxShadow"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/particle-celebrate-hits/CounterTickSparks.tsx#3651"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/data/particle-celebrate-hits/CounterTickSparks.tsx",
+        "sha256": "c03d41ef49c1d0c919834c037b59d1aed772a555847631bf56a5b3b8736b9aca"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "counter-tick-sparks",
+  "extractionHash": "12cd942d5bc4e52e9522875937fde752c068921d54dcc7863905a84c55e26e86"
+}

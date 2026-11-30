@@ -1,0 +1,255 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/misregistration-hit.mp4",
+      "sha256": "b6722f7672c761de61f2d31919ee90187dc36c466b44bf639741a2fccd263626"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/effects/riso-print-hits.md",
+      "sha256": "aa97fa4a3d0c097563bd409c80c37e714fea534b88bfe66dd6eccd375200a227"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/effects/riso-print-hits/RisoMisregistrationHit.tsx",
+        "sha256": "55b63608168db7c56b2e4abbe4b8dd7252a61447dd46c364deaaa325d86641df"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4,
+    "fps": 30,
+    "frameCount": 120
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame >= 20",
+          "location": {
+            "column": 20,
+            "line": 50
+          }
+        },
+        {
+          "expression": "frame >= HIT",
+          "location": {
+            "column": 17,
+            "line": 51
+          }
+        },
+        {
+          "expression": "frame < HIT",
+          "location": {
+            "column": 22,
+            "line": 52
+          }
+        },
+        {
+          "expression": "split",
+          "location": {
+            "column": 13,
+            "line": 63
+          }
+        },
+        {
+          "expression": "frame >= SNAP && frame < SNAP + 4",
+          "location": {
+            "column": 5,
+            "line": 69
+          }
+        },
+        {
+          "expression": "frame >= SNAP",
+          "location": {
+            "column": 5,
+            "line": 69
+          }
+        },
+        {
+          "expression": "showSingle",
+          "location": {
+            "column": 8,
+            "line": 95
+          }
+        },
+        {
+          "expression": "entering || frame < 20",
+          "location": {
+            "column": 38,
+            "line": 103
+          }
+        },
+        {
+          "expression": "entering",
+          "location": {
+            "column": 38,
+            "line": 103
+          }
+        },
+        {
+          "expression": "split",
+          "location": {
+            "column": 8,
+            "line": 112
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "df4f46e138427ac94152e545899ffcafdbedff527a311e00e844230e9cf9906f",
+          "location": {
+            "column": 8,
+            "line": 95
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/riso-print-hits/RisoMisregistrationHit.tsx#2692:3133"
+        },
+        {
+          "expressionSha256": "62dbfce292859ffeb1dd2acfd27bd678bdf1532816e933c859305c2f27c0f521",
+          "location": {
+            "column": 8,
+            "line": 112
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/riso-print-hits/RisoMisregistrationHit.tsx#3193:3336"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 47
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "slideX",
+          "easingExpression": "Easing.in(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            20,
+            28
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "20",
+              "sourceSpanSha256": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b"
+            },
+            {
+              "expression": "HIT",
+              "sourceSpanSha256": "52d5e72d08fd23a7f77d846c2139b9ecec31eae32c59171d8391ed5d14edba56"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 55
+          },
+          "outputRange": [
+            1400,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1400",
+              "sourceSpanSha256": "55fdec963805de594b61b2c1692cadc2c1dfb844d6ac10c5bfed33c842087b2e"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 3,
+            "line": 20
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(${dx}px, ${dy}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/riso-print-hits/RisoMisregistrationHit.tsx#886"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 96
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${entering || frame < 20 ? slideX : 0}px) scale(${pulse})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/riso-print-hits/RisoMisregistrationHit.tsx#2716"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 114
+          },
+          "motionProperties": [
+            {
+              "expression": "-dx",
+              "property": "attribute:dx"
+            },
+            {
+              "expression": "dy",
+              "property": "attribute:dy"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/riso-print-hits/RisoMisregistrationHit.tsx#3225"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 115
+          },
+          "motionProperties": [
+            {
+              "expression": "dx",
+              "property": "attribute:dx"
+            },
+            {
+              "expression": "-dy",
+              "property": "attribute:dy"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/riso-print-hits/RisoMisregistrationHit.tsx#3276"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/effects/riso-print-hits/RisoMisregistrationHit.tsx",
+        "sha256": "55b63608168db7c56b2e4abbe4b8dd7252a61447dd46c364deaaa325d86641df"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "misregistration-hit",
+  "extractionHash": "1dd922a7e895f5c32d0b879ed76aaf30eac64a903b935f02dc659796c61261c0"
+}

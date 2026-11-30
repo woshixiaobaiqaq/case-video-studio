@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:tracking-expand:keyframes:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "approved-text.opacity",
+        "column": null,
+        "driverKind": "KEYFRAMES",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx",
+        "sourceSha256": "86880648f010b1b39a0500152d3ac0bfb10622f17c0dbf6dd243af64dbe11732",
+        "trackSignatureSha256": "c1f9db96fac110af4faf6593503d59261e5ab8df1d0cf7f7f8ccb03eff9056a7"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6a16a56651fe3906379c68c8a62e3b8d6ad2793afa7120fb2c53a8169079ab1d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "c1f9db96fac110af4faf6593503d59261e5ab8df1d0cf7f7f8ccb03eff9056a7",
+        "parametersJson": "{\"driver\":{\"damping\":null,\"kind\":\"KEYFRAMES\",\"mass\":null,\"stiffness\":null},\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":129,\"value\":1}],\"property\":\"opacity\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/tracking-expand.json",
+          "sha256": "b5fbe65b8e72789fd7934a4f4e40dfe473b519203fa5d3b1986f61dc456fa14c"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/tracking-expand.mp4",
+          "sha256": "68b61c74840bdbb47eafaa5e800b7416280ab25e1de3f12c6648a1306cd30658"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/a00d9607c2151932096ff588.json",
+          "sha256": "bb803e2a8cd12d0b2929bb180a8bcd01148edb9944b5c35525455d653c1cfd1a"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx",
+          "sha256": "86880648f010b1b39a0500152d3ac0bfb10622f17c0dbf6dd243af64dbe11732"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:tracking-expand:typography-program",
+      "capability": "APPROVED_TEXT_PROGRAM",
+      "codeRef": {
+        "binding": "tracking-expand",
+        "column": null,
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx",
+        "sourceSha256": "86880648f010b1b39a0500152d3ac0bfb10622f17c0dbf6dd243af64dbe11732",
+        "trackSignatureSha256": "e5178d3371475cea65bd1b1b80519f3379c17936c7f2e7ab29f3d4dd32612344"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "HOLD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "executorKind": "TEXT_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "APPROVED_TEXT_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableTextHost",
+        "programHash": "75b40ac68885046758544757b2c3d5c6c448679583eb5fd6587423f9ce505dbb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "text.program",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableTextHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "e5178d3371475cea65bd1b1b80519f3379c17936c7f2e7ab29f3d4dd32612344",
+        "parametersJson": "{\"alternateContentField\":null,\"contentField\":\"APPROVED_TEXT\",\"kind\":\"SOURCE_LOCKED_TYPOGRAPHY_V1\",\"parameters\":[{\"name\":\"endTrackingEm\",\"value\":0.14},{\"name\":\"entryStartFrame\",\"value\":0},{\"name\":\"expandFrames\",\"value\":50},{\"name\":\"motionPeakFrame\",\"value\":35},{\"name\":\"proofFontSize\",\"value\":136},{\"name\":\"readableHoldFrame\",\"value\":58},{\"name\":\"settleFrame\",\"value\":58},{\"name\":\"staggerFrames\",\"value\":0},{\"name\":\"startBlurPx\",\"value\":10},{\"name\":\"startOpacity\",\"value\":0.6},{\"name\":\"startScaleX\",\"value\":0.92},{\"name\":\"startTrackingEm\",\"value\":-0.42}],\"programId\":\"tracking-expand\",\"sourceExpressionRefs\":[{\"sha256\":\"86880648f010b1b39a0500152d3ac0bfb10622f17c0dbf6dd243af64dbe11732\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx\"},{\"sha256\":\"f58cc8084c59c85cea0af7352f630d3888c0986db9b12df67dcad0c9c4df8023\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx#2492:2895\"},{\"sha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx#range:0\"},{\"sha256\":\"b4af4e0d40391d3a00179d935c63b7e15ba8cd3dfa29f218dedc270bd3eb3e79\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx#range:0.6\"},{\"sha256\":\"0f06ac7db8e6851dd14cc47c4a331528b73aa262bb3e762571551095d8b0ad4e\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx#range:0.92\"},{\"sha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx#range:1\"},{\"sha256\":\"9f14025af0065b30e47e23ebb3b491d39ae8ed17d33739e5ff3827ffb3634953\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx#range:35\"},{\"sha256\":\"1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx#range:50\"},{\"sha256\":\"6208ef0f7750c111548cf90b6ea1d0d0a66f6bff40dbef07cb45ec436263c7d6\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx#range:58\"}]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/tracking-expand.json",
+          "sha256": "b5fbe65b8e72789fd7934a4f4e40dfe473b519203fa5d3b1986f61dc456fa14c"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/tracking-expand.mp4",
+          "sha256": "68b61c74840bdbb47eafaa5e800b7416280ab25e1de3f12c6648a1306cd30658"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/0187796741e3eeedcbb2043a.json",
+          "sha256": "46c35d2e5de82d1e60796ca5527fa7f1e488eeda56aca30f353651aebe627343"
+        }
+      ],
+      "propertyDomains": [
+        "text.registered-program"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/TrackingExpandReveal.tsx",
+          "sha256": "86880648f010b1b39a0500152d3ac0bfb10622f17c0dbf6dd243af64dbe11732"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "type-assembly-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "tracking-expand",
+  "effectHash": "a36ca20d7383ca054b54fc68bfd5d175a85aee3feba99be826dbffe3c2dcde8d"
+}

@@ -1,0 +1,239 @@
+{
+  "adapterFamilyId": "STATE_COMPARISON",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/before-after-slider-scrub.mp4",
+      "sha256": "37b2fed87cb4c0f6261a9d1b0afb2a584bda166d0d0ed46e9a3565797cbadf8f"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/data/before-after-slider-scrub.md",
+      "sha256": "32b23cedd2529e9b51ea2061f1eecfbee391bb4dc56bcd420fc48426af54d278"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/data/before-after-slider-scrub/BeforeAfterSliderScrub.tsx",
+        "sha256": "69096e8839be16b7818d3ac375ad170828cb08fa7fcd4fd826d4cc1b4cdf7f69"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [],
+      "dynamicContentBindings": [],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 29
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            14,
+            26
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "T0",
+              "sourceSpanSha256": "c9c2be9fdb0b42d17fb5b7a60ddc455109781682f15af87e2943c53a2a9973fa"
+            },
+            {
+              "expression": "FLING",
+              "sourceSpanSha256": "a28bd15b418854a28fa35792ac638bd143cdbecef999a816f454d13b373b710e"
+            }
+          ],
+          "location": {
+            "column": 12,
+            "line": 21
+          },
+          "outputRange": [
+            8,
+            76
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "8",
+              "sourceSpanSha256": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+            },
+            {
+              "expression": "76",
+              "sourceSpanSha256": "f74efabef12ea619e30b79bddef89cffa9dda494761681ca862cff2871a85980"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            26,
+            38
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "FLING",
+              "sourceSpanSha256": "a28bd15b418854a28fa35792ac638bd143cdbecef999a816f454d13b373b710e"
+            },
+            {
+              "expression": "BOUNCE",
+              "sourceSpanSha256": "078d8c39c170527409a0c98b59a9bd53053c7c478839c39d74d31aa2db7b2948"
+            }
+          ],
+          "location": {
+            "column": 12,
+            "line": 23
+          },
+          "outputRange": [
+            76,
+            70
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "76",
+              "sourceSpanSha256": "f74efabef12ea619e30b79bddef89cffa9dda494761681ca862cff2871a85980"
+            },
+            {
+              "expression": "70",
+              "sourceSpanSha256": "ff5a1ae012afa5d4c889c50ad427aaf545d31a4fac04ffc1c4d03d403ba4250a"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.inOut(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            56,
+            104
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "HOLD",
+              "sourceSpanSha256": "aacf94b7be62f4948e03aa845eeab5649eed97292900c2b9d9c934fc852d23e4"
+            },
+            {
+              "expression": "SCRUB",
+              "sourceSpanSha256": "b82195dbe958f59e17a928a6a23694504413ef5d3792f17de80604d2153bd599"
+            }
+          ],
+          "location": {
+            "column": 10,
+            "line": 25
+          },
+          "outputRange": [
+            70,
+            40
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "70",
+              "sourceSpanSha256": "ff5a1ae012afa5d4c889c50ad427aaf545d31a4fac04ffc1c4d03d403ba4250a"
+            },
+            {
+              "expression": "40",
+              "sourceSpanSha256": "d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 15,
+            "line": 19
+          },
+          "name": "posAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/before-after-slider-scrub/BeforeAfterSliderScrub.tsx#705:1084",
+          "sourceSpanSha256": "8fd443e2d278bed009aec9ddf129321a06609b1402c13f9fc1d9dca3b1404844"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 46
+          },
+          "motionProperties": [
+            {
+              "expression": "`inset(0 ${1920 - x}px 0 0)`",
+              "property": "clipPath"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/before-after-slider-scrub/BeforeAfterSliderScrub.tsx#1842"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 51
+          },
+          "motionProperties": [
+            {
+              "expression": "x - 3",
+              "property": "left"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/before-after-slider-scrub/BeforeAfterSliderScrub.tsx#2013"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 62
+          },
+          "motionProperties": [
+            {
+              "expression": "x - 44",
+              "property": "left"
+            },
+            {
+              "expression": "`scaleX(${squish})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/before-after-slider-scrub/BeforeAfterSliderScrub.tsx#2261"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/data/before-after-slider-scrub/BeforeAfterSliderScrub.tsx",
+        "sha256": "69096e8839be16b7818d3ac375ad170828cb08fa7fcd4fd826d4cc1b4cdf7f69"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "before-after-slider-scrub",
+  "extractionHash": "0c593ecc392d46bcf4f43987d45d17f5602f23df22c3b532f2dada3daef7bdb0"
+}

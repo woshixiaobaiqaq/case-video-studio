@@ -1,0 +1,209 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:text-column-converge:keyframes:000",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "approved-text.opacity",
+        "column": null,
+        "driverKind": "KEYFRAMES",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/text-column-converge/TextColumnConverge.tsx",
+        "sourceSha256": "786fbf0226ab8e8e4c38f2635a4e9a3368adcf04c0fe00195f54a018486fdf23",
+        "trackSignatureSha256": "e2c3e5de531b5ef8ce6378d517b4c4c9f2dcecd0db490d06c22c2342962968c8"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "KEYFRAMES",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "6a16a56651fe3906379c68c8a62e3b8d6ad2793afa7120fb2c53a8169079ab1d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "e2c3e5de531b5ef8ce6378d517b4c4c9f2dcecd0db490d06c22c2342962968c8",
+        "parametersJson": "{\"driver\":{\"damping\":null,\"kind\":\"KEYFRAMES\",\"mass\":null,\"stiffness\":null},\"keyframes\":[{\"easing\":\"linear\",\"frame\":0,\"value\":1},{\"easing\":\"linear\",\"frame\":199,\"value\":1}],\"property\":\"opacity\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/text-column-converge.json",
+          "sha256": "270c2c07ffe3aaf110dbfdee80209be0f2717750c1bc762d53ed368f1707e711"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/text-column-converge.mp4",
+          "sha256": "805bbded049e5cc723a9456e84f11a1fe8b5b2e96d332fe8ef0f0021e411023d"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/e1b911dfbd45872aab0ec4ba.json",
+          "sha256": "95a8a91e406ba7b2f347242369d6c458c6e3042925c3c822664367d6d1753598"
+        }
+      ],
+      "propertyDomains": [
+        "text.opacity"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "low"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/text-column-converge/TextColumnConverge.tsx",
+          "sha256": "786fbf0226ab8e8e4c38f2635a4e9a3368adcf04c0fe00195f54a018486fdf23"
+        }
+      ],
+      "targetLayer": "TEXT"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:text-column-converge:typography-program",
+      "capability": "APPROVED_TEXT_PROGRAM",
+      "codeRef": {
+        "binding": "text-column-converge",
+        "column": null,
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "line": null,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/text-column-converge/TextColumnConverge.tsx",
+        "sourceSha256": "786fbf0226ab8e8e4c38f2635a4e9a3368adcf04c0fe00195f54a018486fdf23",
+        "trackSignatureSha256": "5aa32197813684261015b9f44783f7a78110beac0825349724a27a9a42dbed37"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "HOLD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+        "executorKind": "TEXT_HOST_PROGRAM",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "APPROVED_TEXT_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableTextHost",
+        "programHash": "75b40ac68885046758544757b2c3d5c6c448679583eb5fd6587423f9ce505dbb",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftApprovedTextAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "text.program",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableTextHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "5aa32197813684261015b9f44783f7a78110beac0825349724a27a9a42dbed37",
+        "parametersJson": "{\"alternateContentField\":null,\"contentField\":\"APPROVED_TEXT\",\"kind\":\"SOURCE_LOCKED_TYPOGRAPHY_V1\",\"parameters\":[{\"name\":\"convergeDelayFrames\",\"value\":10},{\"name\":\"convergeFrames\",\"value\":36},{\"name\":\"cycleDurationsCsv\",\"value\":\"16,12,9,8,7,8,10,12\"},{\"name\":\"entryStartFrame\",\"value\":8},{\"name\":\"motionPeakFrame\",\"value\":118},{\"name\":\"proofFontSize\",\"value\":42},{\"name\":\"readableHoldFrame\",\"value\":176},{\"name\":\"settleFrame\",\"value\":154},{\"name\":\"staggerFrames\",\"value\":0},{\"name\":\"subtitleDelayFrames\",\"value\":18},{\"name\":\"subtitleFadeFrames\",\"value\":4}],\"programId\":\"text-column-converge\",\"sourceExpressionRefs\":[{\"sha256\":\"786fbf0226ab8e8e4c38f2635a4e9a3368adcf04c0fe00195f54a018486fdf23\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/text-column-converge/TextColumnConverge.tsx\"},{\"sha256\":\"3186829bd558aaf3b7e55287ff1d1f911686221d8948e494519e434d1466074e\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/text-column-converge/TextColumnConverge.tsx#3015:3825\"},{\"sha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/text-column-converge/TextColumnConverge.tsx#range:0\"},{\"sha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/text-column-converge/TextColumnConverge.tsx#range:1\"},{\"sha256\":\"4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/text-column-converge/TextColumnConverge.tsx#range:4\"},{\"sha256\":\"54b8840d04b1820461bba360d06881631054111abe3f0226b1a391c1a0c4f09b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/text-column-converge/TextColumnConverge.tsx#range:CONVERGE_DUR\"},{\"sha256\":\"87f294d8251c0f7a9c6c3abed495192024f10c9787aad7fc55d49e64aab30596\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/text-column-converge/TextColumnConverge.tsx#range:MERGED_LEFT\"},{\"sha256\":\"091486371e54a2a071663c9afd8b28d9419c4d951c3f586a9daa247bf1a9600b\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/text-column-converge/TextColumnConverge.tsx#range:MERGED_RIGHT\"},{\"sha256\":\"0fe3e2ded85182e12574c2520cc7e755270a122b3b2db551f2086d3204179f5e\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/text-column-converge/TextColumnConverge.tsx#range:NEW_LEFT_EDGE\"},{\"sha256\":\"81687e556786781ec057d1ad82dc748589a723a64d1e459ff58f7c1d7e5ab787\",\"sourcePath\":\"assets/video-shotcraft-full-library/demos/typography/text-column-converge/TextColumnConverge.tsx#range:WORD_RIGHT_EDGE\"}]}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-locked-v1/text-column-converge.json",
+          "sha256": "270c2c07ffe3aaf110dbfdee80209be0f2717750c1bc762d53ed368f1707e711"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/text-column-converge.mp4",
+          "sha256": "805bbded049e5cc723a9456e84f11a1fe8b5b2e96d332fe8ef0f0021e411023d"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/5c0c177e2b997f87aa91167c.json",
+          "sha256": "0c2e7a3387d7ca49ce20e2fbdf1db0fe18f1117e6b7347e073df508f31977341"
+        }
+      ],
+      "propertyDomains": [
+        "text.registered-program"
+      ],
+      "rendererAdapter": "ShotcraftApprovedTextAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "low"
+        ],
+        "materialTypes": [
+          "document",
+          "text"
+        ],
+        "semanticActions": [
+          "emphasize",
+          "introduce",
+          "read"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "evidence"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/typography/text-column-converge/TextColumnConverge.tsx",
+          "sha256": "786fbf0226ab8e8e4c38f2635a4e9a3368adcf04c0fe00195f54a018486fdf23"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "text-column-converge",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftApprovedTextAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "text-column-converge",
+  "effectHash": "0342663f209192564858e35e24960025aef52be3e7bc01fc761dde822eadacfa"
+}

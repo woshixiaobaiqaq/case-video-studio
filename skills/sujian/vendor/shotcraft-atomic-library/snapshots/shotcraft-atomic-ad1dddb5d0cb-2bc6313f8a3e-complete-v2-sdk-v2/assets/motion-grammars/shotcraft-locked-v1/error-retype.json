@@ -1,0 +1,153 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "kind": "shotcraft-locked-motion-grammar",
+  "layers": [
+    {
+      "contentRef": {
+        "chromeKind": null,
+        "kind": "FIELD_NAME",
+        "ref": "APPROVED_TEXT"
+      },
+      "geometryRef": "APPROVED_TEXT_BOX",
+      "layerId": "approved-text",
+      "parentLayerId": null,
+      "staggerFrames": 2,
+      "temporalBlur": null,
+      "tracks": [
+        {
+          "driver": {
+            "damping": null,
+            "kind": "KEYFRAMES",
+            "mass": null,
+            "stiffness": null
+          },
+          "keyframes": [
+            {
+              "easing": "linear",
+              "frame": 0,
+              "value": 1
+            },
+            {
+              "easing": "linear",
+              "frame": 159,
+              "value": 1
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "visual": {
+        "fit": "contain",
+        "fontSize": null,
+        "fontToken": "MEMEX_SANS",
+        "fontWeight": null,
+        "lineHeight": null,
+        "overflow": "hidden",
+        "paletteToken": "MEMEX_INK",
+        "textAlign": "center",
+        "textMaskAssetRole": null,
+        "transformOriginUnit": "PERCENT",
+        "transformOriginX": 50,
+        "transformOriginY": 50
+      }
+    }
+  ],
+  "source": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TypewriterErrorRetype.tsx",
+    "sha256": "5af87340386005641592173da47d049a53b965db7bb7c2bc8a9a0f77d3821560"
+  },
+  "sourceDurationFrames": 159,
+  "sourceFps": 30,
+  "styleId": "error-retype",
+  "textCapacity": {
+    "geometryRef": "APPROVED_TEXT_BOX",
+    "maxGraphemes": 36,
+    "maxLines": 1,
+    "maxWords": 8,
+    "metrics": {
+      "fontSizeField": "fontSize",
+      "fontWeightField": "fontWeight",
+      "graphemeCountField": "graphemeCount",
+      "lineCountField": "lineCount",
+      "lineHeightField": "lineHeight",
+      "measuredHeightField": "measuredHeight",
+      "measuredWidthField": "measuredWidth"
+    },
+    "minGraphemes": 1
+  },
+  "typographyProgram": {
+    "alternateContentField": "APPROVED_TEXT_ALTERNATE",
+    "contentField": "APPROVED_TEXT",
+    "kind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+    "parameters": [
+      {
+        "name": "cursorOffFrame",
+        "value": 115
+      },
+      {
+        "name": "deleteFramesPerGrapheme",
+        "value": 1.5
+      },
+      {
+        "name": "entryStartFrame",
+        "value": 2
+      },
+      {
+        "name": "firstTypeFramesPerGrapheme",
+        "value": 2
+      },
+      {
+        "name": "motionPeakFrame",
+        "value": 68
+      },
+      {
+        "name": "pauseFrames",
+        "value": 16
+      },
+      {
+        "name": "proofFontSize",
+        "value": 84
+      },
+      {
+        "name": "readableHoldFrame",
+        "value": 115
+      },
+      {
+        "name": "retypeFramesPerGrapheme",
+        "value": 1.5
+      },
+      {
+        "name": "retypeStartFrame",
+        "value": 68
+      },
+      {
+        "name": "settleFrame",
+        "value": 115
+      },
+      {
+        "name": "staggerFrames",
+        "value": 2
+      }
+    ],
+    "programId": "error-retype",
+    "sourceExpressionRefs": [
+      {
+        "sha256": "5af87340386005641592173da47d049a53b965db7bb7c2bc8a9a0f77d3821560",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TypewriterErrorRetype.tsx"
+      },
+      {
+        "sha256": "0316819c6762ac369bee68488be3df8e2e68c259ec4e98256ec331dfaec107a6",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TypewriterErrorRetype.tsx#1072:1499"
+      },
+      {
+        "sha256": "494361027f2aab879cc6b09d20c6b3b0ceb7b6c1b4177d429ec1424928ada31e",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TypewriterErrorRetype.tsx#2433:2885"
+      },
+      {
+        "sha256": "0d877fb8652c5c92e0adbdc12fee2d7fc292fdd594f654b0c875fa01822d3ba7",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/typewriter-moves/TypewriterErrorRetype.tsx#2935:3178"
+      }
+    ]
+  },
+  "grammarHash": "59d64bc2033bc8d5921e9250711ad25bd6427afe97f3f5555b51d01efcdee676"
+}

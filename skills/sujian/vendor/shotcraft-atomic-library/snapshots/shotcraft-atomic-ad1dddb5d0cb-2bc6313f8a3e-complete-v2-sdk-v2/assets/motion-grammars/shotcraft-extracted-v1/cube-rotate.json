@@ -1,0 +1,205 @@
+{
+  "adapterFamilyId": "SCENE_PAIR_TRANSITION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/cube-rotate.mp4",
+      "sha256": "6c33f7836d24cd53c56ac3c4c48103fb713abb9965c7b7e30ec11e4f917c8ef9"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/transition/page-turn-transitions.md",
+      "sha256": "7604612d8fe0af814da0b3b34e7b108a897ce994663180ad6a827c8ee664a2ff"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/CubeRotate.tsx",
+        "sha256": "5270e37dd065f5646254ea7c3607ec93e623636486815079b6a5e23157a91f1f"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "seam > 0.01",
+          "location": {
+            "column": 6,
+            "line": 40
+          }
+        },
+        {
+          "expression": "blur > 0.02",
+          "location": {
+            "column": 19,
+            "line": 81
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "c39b6d72e82967b37becdeb3fff16d6f577e9e37247db7b3bb43244d9cd39723",
+          "location": {
+            "column": 6,
+            "line": 40
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/CubeRotate.tsx#1388:1810"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 60
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "p",
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            30,
+            68
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "30",
+              "sourceSpanSha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4"
+            },
+            {
+              "expression": "68",
+              "sourceSpanSha256": "a21855da08cb102d1d217c53dc5824a3a795c1c1a44e971bf01ab9da3a2acbbf"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 62
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 41
+          },
+          "motionProperties": [
+            {
+              "expression": "seam",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/CubeRotate.tsx#1411"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 77
+          },
+          "motionProperties": [
+            {
+              "expression": "blur > 0.02 ? `blur(${blur}px)` : undefined",
+              "property": "filter"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/CubeRotate.tsx#2523"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 94
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateZ(${-W / 2}px) rotateY(${theta}deg)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/CubeRotate.tsx#2921"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 13,
+            "line": 103
+          },
+          "motionProperties": [
+            {
+              "expression": "brightA",
+              "property": "attribute:brightness"
+            },
+            {
+              "expression": "seam",
+              "property": "attribute:seam"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/CubeRotate.tsx#3206"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 13,
+            "line": 105
+          },
+          "motionProperties": [
+            {
+              "expression": "brightB",
+              "property": "attribute:brightness"
+            },
+            {
+              "expression": "seam",
+              "property": "attribute:seam"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/CubeRotate.tsx#3342"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/transition/page-turn-transitions/CubeRotate.tsx",
+        "sha256": "5270e37dd065f5646254ea7c3607ec93e623636486815079b6a5e23157a91f1f"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "cube-rotate",
+  "extractionHash": "361945ae1e7e933333fa53c33bfbb8daad4daabcf7e3dcbde870f9368f73170b"
+}

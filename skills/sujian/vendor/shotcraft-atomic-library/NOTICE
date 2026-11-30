@@ -1,0 +1,36 @@
+Shotcraft Atomic Library (snapshot)
+===================================
+
+This directory contains a derived snapshot of the "video-shotcraft" project.
+
+  Original project : video-shotcraft
+  Original author  : Vincentwei1021 (GitHub) and video-shotcraft contributors
+  Source           : https://github.com/Vincentwei1021/video-shotcraft
+  License          : Apache License 2.0 (full text in ./LICENSE)
+
+Snapshot id: shotcraft-atomic-ad1dddb5d0cb-2bc6313f8a3e-complete-v2-sdk-v2
+(see ./current.json and snapshots/<id>/standalone-manifest.json for file hashes)
+
+What was changed relative to the original project
+-------------------------------------------------
+This is NOT an unmodified copy. The 161 upstream styles were reorganised into
+an "atomic" library for deterministic, HyperFrames-compatible use:
+
+  * Each upstream style was decomposed into portable motion atoms
+    (758 atoms in total) with a motion registry, compatibility matrix,
+    object taxonomy, content-slot registry and portrait (9:16) compatibility
+    data (assets/shotcraft-atomic-*.json).
+  * A per-atom catalog, capability/style indexes and a semantic-request
+    schema were added (catalog/), plus calling and composition rules (docs/).
+  * A deterministic resolver, composer, HyperFrames binding compiler and a
+    template-lock module were added (src/), with launchers (cli.mjs,
+    verify.mjs) and an immutable per-file SHA-256 manifest.
+  * Upstream demo sources, gallery preview media and the Remotion template
+    are kept as reference material under
+    assets/video-shotcraft-full-library/; an optional Remotion runtime
+    renderer is under apps/.
+  * Project-specific facts, assets, approvals and QC records were excluded.
+
+Snapshot files are immutable: verify.mjs fails if any file hash drifts.
+All original copyright notices remain with their respective authors.
+Modifications are provided under the same Apache License 2.0.

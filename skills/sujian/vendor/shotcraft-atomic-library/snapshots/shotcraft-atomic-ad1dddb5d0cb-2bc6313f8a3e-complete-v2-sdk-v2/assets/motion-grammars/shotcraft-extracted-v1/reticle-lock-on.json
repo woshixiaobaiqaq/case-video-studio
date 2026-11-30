@@ -1,0 +1,362 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/reticle-lock-on.mp4",
+      "sha256": "ecb2d920f595abf693c0f255ee509dfd8a832d55a134ed8305a46b52f67b834f"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/effects/fui-hud-moves.md",
+      "sha256": "480e920e376e8f18529142d06c4de84544406b0e5f2dd37062dfe274b3f51305"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/effects/fui-hud-moves/ReticleLockOn.tsx",
+        "sha256": "46bf287a5de1fde17d34e3725ed6cf66d443a90cff63ebcc907293cf0c31fdf5"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "locked",
+          "location": {
+            "column": 8,
+            "line": 79
+          }
+        },
+        {
+          "expression": "showReticle",
+          "location": {
+            "column": 8,
+            "line": 94
+          }
+        },
+        {
+          "expression": "frame >= LOCK_END + 2",
+          "location": {
+            "column": 12,
+            "line": 113
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "b65815bbc6191f545532e55d12b64f0d14c26c104015c49f019825c2b0bb7efc",
+          "location": {
+            "column": 8,
+            "line": 79
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/fui-hud-moves/ReticleLockOn.tsx#2501:2843"
+        },
+        {
+          "expressionSha256": "1b97b5d4fcb440bd930a0e51abaf7537de9ae95a40368a9e3f357e19fdade73a",
+          "location": {
+            "column": 8,
+            "line": 94
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/fui-hud-moves/ReticleLockOn.tsx#2852:4373"
+        },
+        {
+          "expressionSha256": "8f5d2172a5122553e5aa7028861f606e53d4d9794347e390c300f3e706452b72",
+          "location": {
+            "column": 12,
+            "line": 96
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/fui-hud-moves/ReticleLockOn.tsx#2992:3597"
+        },
+        {
+          "expressionSha256": "c4a5d91fdfaa8160383bd2919dafd4a1bb2c55b278c2100db9d9f4f7f8ade718",
+          "location": {
+            "column": 12,
+            "line": 113
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/fui-hud-moves/ReticleLockOn.tsx#3641:4349"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 35
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "flyT",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            14,
+            24
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "FLY_IN",
+              "sourceSpanSha256": "8737e5ad9068d20226da189dc649c22b2927f436ccac20f7190a98349ea3c3a8"
+            },
+            {
+              "expression": "FLY_END",
+              "sourceSpanSha256": "5041a15d6240c0272adf8c91ea55eba38605ace236ceaafe80d01c3eea6a6452"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 38
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "shrink",
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            24,
+            38,
+            43,
+            46
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "FLY_END",
+              "sourceSpanSha256": "5041a15d6240c0272adf8c91ea55eba38605ace236ceaafe80d01c3eea6a6452"
+            },
+            {
+              "expression": "LOCK_END - 8",
+              "sourceSpanSha256": "00cac22d7fd8d266cb733cfea432d2bf728def40af172155d3836c74f58d3d84"
+            },
+            {
+              "expression": "LOCK_END - 3",
+              "sourceSpanSha256": "98621cef29bae13fa2d4de299de715ed23bd93ec02bdb85a3b4ee19fb3d51392"
+            },
+            {
+              "expression": "LOCK_END",
+              "sourceSpanSha256": "dd7776c721b3e616992e4824354724d9871d42fb0ec97139e0570187cf612518"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 46
+          },
+          "outputRange": [
+            2.2,
+            1.06,
+            0.94,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "2.2",
+              "sourceSpanSha256": "914204c25f3f144ddec3469c61a6faea695c87590ab78a5eb25b0f3904cf84e0"
+            },
+            {
+              "expression": "1.06",
+              "sourceSpanSha256": "89e0e9d0a617da9caa29fe12a267c23041bc2b92ffb0ca592ce4dfa4ca32b5da"
+            },
+            {
+              "expression": "0.94",
+              "sourceSpanSha256": "119e73caef7730ccc4c080b14f716ece0b91fddf01b5b6bac2a57f54d3465157"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "glow",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            46,
+            49,
+            56
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "LOCK_END",
+              "sourceSpanSha256": "dd7776c721b3e616992e4824354724d9871d42fb0ec97139e0570187cf612518"
+            },
+            {
+              "expression": "LOCK_END + 3",
+              "sourceSpanSha256": "0c8ce815034b4ebd4f0363f3719a68476d12b4b5489fae4982712f86d6a67281"
+            },
+            {
+              "expression": "LOCK_END + 10",
+              "sourceSpanSha256": "ab117121b6845643c18004c296efe213ac8826f68f8c2742c20c512bf1d32578"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 56
+          },
+          "outputRange": [
+            0,
+            0.55,
+            0.28
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "0.55",
+              "sourceSpanSha256": "a2cffa866c48b997372a62104161ba89e68fb439c418fc2559e2a32c44987ce8"
+            },
+            {
+              "expression": "0.28",
+              "sourceSpanSha256": "76a5b6c6329b03ab1103eae583af61f6c8191f10dc05012b0a90d74a15d806f7"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "labelT",
+          "easingExpression": "Easing.out(Easing.back(1.8))",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            48,
+            56
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "LOCK_END + 2",
+              "sourceSpanSha256": "2eba8a1bc89afebc8150f7b4ee26fc7359cea383cd08b8864abb2dc53b979275"
+            },
+            {
+              "expression": "LABEL_END",
+              "sourceSpanSha256": "a4973a381384f00ad1d5657e7726063a3bb7db5614b6302f0c07e443b203f9bc"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 59
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 80
+          },
+          "motionProperties": [
+            {
+              "expression": "glow",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/fui-hud-moves/ReticleLockOn.tsx#2521"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 95
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(${flyDX}px, ${flyDY}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/fui-hud-moves/ReticleLockOn.tsx#2877"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 114
+          },
+          "motionProperties": [
+            {
+              "expression": "TCX + hw + 18",
+              "property": "left"
+            },
+            {
+              "expression": "TCY - hh - 6",
+              "property": "top"
+            },
+            {
+              "expression": "`scale(${labelT})`",
+              "property": "transform"
+            },
+            {
+              "expression": "Math.min(1, labelT * 1.5)",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/fui-hud-moves/ReticleLockOn.tsx#3680"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/effects/fui-hud-moves/ReticleLockOn.tsx",
+        "sha256": "46bf287a5de1fde17d34e3725ed6cf66d443a90cff63ebcc907293cf0c31fdf5"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "reticle-lock-on",
+  "extractionHash": "b3c2f8ec79b530ec886ae4e8e90ba282d577d948893796c85d6b4a286cc59e29"
+}

@@ -1,0 +1,115 @@
+{
+  "adapterFamilyId": "EDIT_RHYTHM_SEQUENCE",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:beat-cut-accelerando:interpolate:000",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 7,
+        "driverKind": "INTERPOLATE",
+        "line": 55,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/beat-cut-moves/BeatCutAccelerando.tsx",
+        "sourceSha256": "e84aa85acb422b851c1a65182538a6e23501878a0d64f143a611174832a25b1b",
+        "trackSignatureSha256": "7d427bfd4783844f44b9a4bce8502a311aa23dd78569b11568dd8817623ca5c3"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "SETTLE",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "140002698077bd9cdff1d8e1e4189d17aaefe63e0d37e5b5681c98d6d79a1dc4",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftEditRhythmAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "7d427bfd4783844f44b9a4bce8502a311aa23dd78569b11568dd8817623ca5c3",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[95,115],\"inputRangeExpressions\":[{\"expression\":\"FINAL\",\"sourceSpanSha256\":\"e37811fce6143132da65f180c6ed004b85a766374681bded89cff588a3f49f5f\"},{\"expression\":\"FINAL + 20\",\"sourceSpanSha256\":\"239ec6d74394eaee91f79266b5db15b31f9f915c5f7d36f99dceb51cd35e3397\"}],\"location\":{\"column\":7,\"line\":55},\"outputRange\":[1,1.06],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"1.06\",\"sourceSpanSha256\":\"89e0e9d0a617da9caa29fe12a267c23041bc2b92ffb0ca592ce4dfa4ca32b5da\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/beat-cut-accelerando.json",
+          "sha256": "011f1a4b4b950e3df3a4a4621006a5616ddec0d432cb1ead7c4f27d77bdf3072"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/beat-cut-accelerando.mp4",
+          "sha256": "4c2af7e631f0348dcd96321a062cf5421dbe64db32781705d1be6b2e0c867025"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/10e2de9fb8008eda1e7472d3.json",
+          "sha256": "a25c49105c43664d3e6f0f9fb4566c7ff359d7dbf1c2c302a828c462c59af4d9"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftEditRhythmAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image-sequence",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "accelerate",
+          "compare",
+          "sequence"
+        ],
+        "timelineRoles": [
+          "implementation-path",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "compare",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/rhythm/beat-cut-moves/BeatCutAccelerando.tsx",
+          "sha256": "e84aa85acb422b851c1a65182538a6e23501878a0d64f143a611174832a25b1b"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "beat-cut-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftEditRhythmAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "beat-cut-accelerando",
+  "effectHash": "86e2121b18777b735c76be4d7d07a051926c12e2166212a9a8c4a39ec6d19c35"
+}

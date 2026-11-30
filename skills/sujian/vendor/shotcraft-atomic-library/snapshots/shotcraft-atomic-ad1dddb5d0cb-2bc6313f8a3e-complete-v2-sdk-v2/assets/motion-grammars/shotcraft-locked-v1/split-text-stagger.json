@@ -1,0 +1,181 @@
+{
+  "adapterFamilyId": "APPROVED_TEXT_MOTION",
+  "kind": "shotcraft-locked-motion-grammar",
+  "layers": [
+    {
+      "contentRef": {
+        "chromeKind": null,
+        "kind": "FIELD_NAME",
+        "ref": "APPROVED_TEXT"
+      },
+      "geometryRef": "APPROVED_TEXT_BOX",
+      "layerId": "approved-text",
+      "parentLayerId": null,
+      "staggerFrames": 2,
+      "temporalBlur": null,
+      "tracks": [
+        {
+          "driver": {
+            "damping": null,
+            "kind": "KEYFRAMES",
+            "mass": null,
+            "stiffness": null
+          },
+          "keyframes": [
+            {
+              "easing": "linear",
+              "frame": 0,
+              "value": 1
+            },
+            {
+              "easing": "linear",
+              "frame": 129,
+              "value": 1
+            }
+          ],
+          "property": "opacity"
+        }
+      ],
+      "visual": {
+        "fit": "contain",
+        "fontSize": null,
+        "fontToken": "MEMEX_SANS",
+        "fontWeight": null,
+        "lineHeight": null,
+        "overflow": "hidden",
+        "paletteToken": "MEMEX_INK",
+        "textAlign": "center",
+        "textMaskAssetRole": null,
+        "transformOriginUnit": "PERCENT",
+        "transformOriginX": 50,
+        "transformOriginY": 50
+      }
+    }
+  ],
+  "source": {
+    "path": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx",
+    "sha256": "314fae39b2cd73d031ebfb58fc65d850c9cce01924e5c926155ccfc0f84b5bd5"
+  },
+  "sourceDurationFrames": 129,
+  "sourceFps": 30,
+  "styleId": "split-text-stagger",
+  "textCapacity": {
+    "geometryRef": "APPROVED_TEXT_BOX",
+    "maxGraphemes": 20,
+    "maxLines": 1,
+    "maxWords": 4,
+    "metrics": {
+      "fontSizeField": "fontSize",
+      "fontWeightField": "fontWeight",
+      "graphemeCountField": "graphemeCount",
+      "lineCountField": "lineCount",
+      "lineHeightField": "lineHeight",
+      "measuredHeightField": "measuredHeight",
+      "measuredWidthField": "measuredWidth"
+    },
+    "minGraphemes": 1
+  },
+  "typographyProgram": {
+    "alternateContentField": null,
+    "contentField": "APPROVED_TEXT",
+    "kind": "SOURCE_LOCKED_TYPOGRAPHY_V1",
+    "parameters": [
+      {
+        "name": "baselineGrowFrames",
+        "value": 26
+      },
+      {
+        "name": "entryStartFrame",
+        "value": 12
+      },
+      {
+        "name": "motionPeakFrame",
+        "value": 38
+      },
+      {
+        "name": "overshootPercent",
+        "value": -10
+      },
+      {
+        "name": "proofFontSize",
+        "value": 112
+      },
+      {
+        "name": "readableHoldFrame",
+        "value": 56
+      },
+      {
+        "name": "riseFrames",
+        "value": 14
+      },
+      {
+        "name": "settleFrame",
+        "value": 56
+      },
+      {
+        "name": "settleFrames",
+        "value": 6
+      },
+      {
+        "name": "staggerFrames",
+        "value": 2
+      },
+      {
+        "name": "startOffsetPercent",
+        "value": 115
+      }
+    ],
+    "programId": "split-text-stagger",
+    "sourceExpressionRefs": [
+      {
+        "sha256": "314fae39b2cd73d031ebfb58fc65d850c9cce01924e5c926155ccfc0f84b5bd5",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx"
+      },
+      {
+        "sha256": "bfb2f6f981aa3679d8bf01fcdd40174c1eacd02c25bff2749d91bcf99d8a57c9",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#2170:2993"
+      },
+      {
+        "sha256": "47c53168d3330644513b85bdcab6a741b2830b8afb1f498e658c2e8529ddf7b9",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#799:1250"
+      },
+      {
+        "sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#range:0"
+      },
+      {
+        "sha256": "ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#range:100"
+      },
+      {
+        "sha256": "28dae7c8bde2f3ca608f86d0e16a214dee74c74bee011cdfdd46bc04b655bc14",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#range:115"
+      },
+      {
+        "sha256": "63faa326a66568296448a16af36d656a6044e9090e3297126a160db19a0f41b8",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#range:OVERSHOOT"
+      },
+      {
+        "sha256": "39f17ec6ebcf3cec37a06d85dc61882be3898d7573f284b7b41222087b6b6a2c",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#range:START"
+      },
+      {
+        "sha256": "fd1266c6c93759e4f0975613609dc11f82bff5c4b3f3f49c3c625d29cb6e166b",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#range:START + 26"
+      },
+      {
+        "sha256": "512f26ada3c3d634ac3c6b12b7b33cb50bb0963c3f6d9924241619c84ec78ff2",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#range:t0"
+      },
+      {
+        "sha256": "0ea1757dfc78ca893a25d987c21dd49e2c82017625bc770e94358874dbd16132",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#range:t0 + RISE"
+      },
+      {
+        "sha256": "abd15cacbcf55d986caaa15bcbd55238853f3f6cab8d95a855ce337aa5ab48c2",
+        "sourcePath": "assets/video-shotcraft-full-library/demos/typography/type-assembly-moves/SplitTextStagger.tsx#range:t0 + RISE + SETTLE"
+      }
+    ]
+  },
+  "grammarHash": "66f2446c10ec6e79f28e48b1942b2292e1a5221f77199cce101505f85ea1a218"
+}

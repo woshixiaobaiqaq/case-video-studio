@@ -1,0 +1,351 @@
+{
+  "adapterFamilyId": "SCENE_PAIR_TRANSITION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/versus-slam.mp4",
+      "sha256": "dbefa884a195aff4bc713d9669e1da3efb049912a49d31be8ada487422cd7f4f"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/transition/transition-hidden-cut.md",
+      "sha256": "3e6b872df779eef27a4ec0304d04a02d49ba5a3ad7bf6744020c1de94c64d22e"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/VersusSlam.tsx",
+        "sha256": "ec0f28e508e4c3706a642798ed8516d90ef1b39c7350e1af15e0f5e9f4cb481a"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4,
+    "fps": 30,
+    "frameCount": 120
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "since >= 0",
+          "location": {
+            "column": 15,
+            "line": 28
+          }
+        },
+        {
+          "expression": "!impacted",
+          "location": {
+            "column": 10,
+            "line": 55
+          }
+        },
+        {
+          "expression": "impacted",
+          "location": {
+            "column": 10,
+            "line": 80
+          }
+        },
+        {
+          "expression": "impacted",
+          "location": {
+            "column": 10,
+            "line": 88
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "d94651534f0a48168d8e0951d540b1593d75aa6773b3f55cef54d1536493cd31",
+          "location": {
+            "column": 10,
+            "line": 55
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/VersusSlam.tsx#1940:2232"
+        },
+        {
+          "expressionSha256": "804e7803d29b099c1d1d5c7b1cf9d2e87a6e359226c1e0629598a78725f7afed",
+          "location": {
+            "column": 10,
+            "line": 80
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/VersusSlam.tsx#2913:3146"
+        },
+        {
+          "expressionSha256": "a30114b16ba6cd76b2bb77270fad051b771cd0637c87eb0f8e5794dc28b8794c",
+          "location": {
+            "column": 10,
+            "line": 88
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/VersusSlam.tsx#3191:3650"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 16
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "leftX",
+          "easingExpression": "Easing.in(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            20,
+            30
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "20",
+              "sourceSpanSha256": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b"
+            },
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 19
+          },
+          "outputRange": [
+            -1200,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "-1200",
+              "sourceSpanSha256": "2c92928ac055821c64d52ceecbaf5f35ebb20aee1dbc583aa85b7d0b13518c0f"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "flash",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            30,
+            33
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            },
+            {
+              "expression": "IMPACT + 3",
+              "sourceSpanSha256": "b298bfa8d31937ccfc261d383d0c87b3d276c2fcb5f891045301079734eccb0e"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 33
+          },
+          "outputRange": [
+            0.9,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.9",
+              "sourceSpanSha256": "8139b33952401b3ee0e2ca84651cb9a1d7f66d442bf908f9cf1f53ea746e5801"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "vsScale",
+          "easingExpression": "Easing.out(Easing.back(2.6))",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            30,
+            36
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            },
+            {
+              "expression": "IMPACT + 6",
+              "sourceSpanSha256": "5606dcfea10b73ccf7b6458f3e62b1d4b0c45d5c080c29b81faefb684908b161"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 39
+          },
+          "outputRange": [
+            1.6,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1.6",
+              "sourceSpanSha256": "ec6c168f4411ec8fa9ab8d47dd25954ce53728404fed0e7a9bc7f29dab38c30d"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "vsOpacity",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            30,
+            32
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "IMPACT",
+              "sourceSpanSha256": "f09ab558c79d4ada7b0f1ba987010b4f365edf0253767ce07a4efe7c16d3f123"
+            },
+            {
+              "expression": "IMPACT + 2",
+              "sourceSpanSha256": "845b917d1263ee222a2c36e43a9458acc553185aaf06f233bc00116700893208"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 44
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 53
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(${shakeX}px, ${shakeY}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/VersusSlam.tsx#1795"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 64
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${leftX}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/VersusSlam.tsx#2289"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 72
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${rightX}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/VersusSlam.tsx#2604"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 89
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(-50%, -50%) rotate(${SEAM_DEG}deg) scale(${vsScale})`",
+              "property": "transform"
+            },
+            {
+              "expression": "vsOpacity",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/VersusSlam.tsx#3215"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 101
+          },
+          "motionProperties": [
+            {
+              "expression": "flash",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/VersusSlam.tsx#3698"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/transition/transition-hidden-cut/VersusSlam.tsx",
+        "sha256": "ec0f28e508e4c3706a642798ed8516d90ef1b39c7350e1af15e0f5e9f4cb481a"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "versus-slam",
+  "extractionHash": "bbe9597eacfdee3631a12d04de2936cbf4e36e33f2cdc436e732fe95c06fca45"
+}

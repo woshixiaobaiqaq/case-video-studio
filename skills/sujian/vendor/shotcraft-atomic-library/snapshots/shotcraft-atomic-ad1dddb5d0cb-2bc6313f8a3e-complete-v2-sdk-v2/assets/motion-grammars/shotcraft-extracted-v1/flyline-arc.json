@@ -1,0 +1,400 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/flyline-arc.mp4",
+      "sha256": "1a1c272233fa90b51eb480208200a16465ab7926b8ab0ee1d044ed85028b7534"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/effects/glow-flyline-moves.md",
+      "sha256": "e6e11ac3659debfc8918c956c4a3c5ccb202c76f89d5d3b09717fb240be6f8be"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/FlylineArc.tsx",
+        "sha256": "0cfd5ed9b3c6e57734d5bd81dec3c78594ed22b44c05d2e77b83cb6693ca685b"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame < start",
+          "location": {
+            "column": 7,
+            "line": 35
+          }
+        },
+        {
+          "expression": "growing",
+          "location": {
+            "column": 8,
+            "line": 83
+          }
+        },
+        {
+          "expression": "frame < at || frame > at + 18",
+          "location": {
+            "column": 7,
+            "line": 99
+          }
+        },
+        {
+          "expression": "frame < at",
+          "location": {
+            "column": 7,
+            "line": 99
+          }
+        },
+        {
+          "expression": "frame <= at + 6",
+          "location": {
+            "column": 5,
+            "line": 102
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "d69c0fdfd9f5c57e48fe1ed32e0b7f3a8c0da26b7928c751f2b80d0c407ba6d1",
+          "location": {
+            "column": 8,
+            "line": 83
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/FlylineArc.tsx#2715:2933"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 127
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "e",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start",
+              "sourceSpanSha256": "cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa"
+            },
+            {
+              "expression": "start + DUR",
+              "sourceSpanSha256": "6a03abfe0a1283166c9a1a8c0b3b2ed71a5b78bf33bf5049b6c3b2a41d882ff3"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 36
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "settle",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start + DUR",
+              "sourceSpanSha256": "6a03abfe0a1283166c9a1a8c0b3b2ed71a5b78bf33bf5049b6c3b2a41d882ff3"
+            },
+            {
+              "expression": "start + DUR + 10",
+              "sourceSpanSha256": "a9270ab7c5e42b5ec26f55e15a5c025fcd3d29e73e387432246105b0b554ab53"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 43
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "at",
+              "sourceSpanSha256": "b1d6b91b67c2afa5e322988d9462638d354ddf8a1ef79dba987f815c22b4baee"
+            },
+            {
+              "expression": "at + 6",
+              "sourceSpanSha256": "cf479d7c513224637ab3238c1838e399d17b2d0d804013efc47d2d1693485b86"
+            }
+          ],
+          "location": {
+            "column": 9,
+            "line": 103
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "at + 6",
+              "sourceSpanSha256": "cf479d7c513224637ab3238c1838e399d17b2d0d804013efc47d2d1693485b86"
+            },
+            {
+              "expression": "at + 18",
+              "sourceSpanSha256": "41328161faded4175b71ab7ad8059e9ad1224844ae70251602430fcb1df70d7f"
+            }
+          ],
+          "location": {
+            "column": 9,
+            "line": 108
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 13,
+            "line": 13
+          },
+          "name": "bez",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/FlylineArc.tsx#428:697",
+          "sourceSpanSha256": "67e75b054090129c754fa674bac661fa003121a74c5b1faffa3e9cec1a2c89cd"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "line",
+          "location": {
+            "column": 7,
+            "line": 66
+          },
+          "motionProperties": [
+            {
+              "expression": "op",
+              "property": "attribute:strokeOpacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/FlylineArc.tsx#2250"
+        },
+        {
+          "jsxTag": "circle",
+          "location": {
+            "column": 11,
+            "line": 85
+          },
+          "motionProperties": [
+            {
+              "expression": "head.x",
+              "property": "attribute:cx"
+            },
+            {
+              "expression": "head.y",
+              "property": "attribute:cy"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/FlylineArc.tsx#2750"
+        },
+        {
+          "jsxTag": "circle",
+          "location": {
+            "column": 11,
+            "line": 86
+          },
+          "motionProperties": [
+            {
+              "expression": "head.x",
+              "property": "attribute:cx"
+            },
+            {
+              "expression": "head.y",
+              "property": "attribute:cy"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/FlylineArc.tsx#2824"
+        },
+        {
+          "jsxTag": "rect",
+          "location": {
+            "column": 7,
+            "line": 114
+          },
+          "motionProperties": [
+            {
+              "expression": "`rgba(0,0,0,${(0.16 * amp).toFixed(3)})`",
+              "property": "attribute:fill"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/FlylineArc.tsx#3615"
+        },
+        {
+          "jsxTag": "rect",
+          "location": {
+            "column": 7,
+            "line": 118
+          },
+          "motionProperties": [
+            {
+              "expression": "amp",
+              "property": "attribute:strokeOpacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/FlylineArc.tsx#3777"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 151
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/FlylineArc.tsx#5127"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 152
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/FlylineArc.tsx#5186"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 153
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/FlylineArc.tsx#5245"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 154
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/FlylineArc.tsx#5298"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/FlylineArc.tsx",
+        "sha256": "0cfd5ed9b3c6e57734d5bd81dec3c78594ed22b44c05d2e77b83cb6693ca685b"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "flyline-arc",
+  "extractionHash": "c9362684a154c4b994199b0faa8406182770a0dc73da258255c17ffece72eb4d"
+}

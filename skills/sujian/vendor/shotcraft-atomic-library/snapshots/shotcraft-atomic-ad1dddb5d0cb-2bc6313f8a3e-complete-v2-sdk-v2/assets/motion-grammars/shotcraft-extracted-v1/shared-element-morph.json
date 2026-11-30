@@ -1,0 +1,299 @@
+{
+  "adapterFamilyId": "ANCHORED_SCENE_TRANSITION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/shared-element-morph.mp4",
+      "sha256": "fd92c21f247f9d76f0ce614f720ce16f4ad0aaa7c57353c5b57e9ac62fcf0fdf"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/transition/transition-travel.md",
+      "sha256": "7e1d46357459532c97dde76cf2631770dd21580978f13437a0c4eefd647653eb"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/transition/transition-travel/SharedElementMorph.tsx",
+        "sha256": "fe5d3a1071e71cce96470939bb6f4b4e7dc52e61058697ffa010c3e17e3521f3"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.333333,
+    "fps": 30,
+    "frameCount": 130
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame <= MORPH_END",
+          "location": {
+            "column": 13,
+            "line": 38
+          }
+        }
+      ],
+      "dynamicContentBindings": [],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 25
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "drive",
+          "easingExpression": "Easing.bezier(0.4, 0, 0.2, 1)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            35,
+            60
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "MORPH_START",
+              "sourceSpanSha256": "313ce15cdd2361703fc29edc9ff82326dfeab5501ca270cf55606bf5cbbe3b77"
+            },
+            {
+              "expression": "MORPH_END",
+              "sourceSpanSha256": "50f2b339d295e53736ea7961a9870bb7163fb18c0fc976bce25be1772a7239ed"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 28
+          },
+          "outputRange": [
+            0,
+            1.03
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1.03",
+              "sourceSpanSha256": "b6319965a9291123a2e4d99e13c85b761e72a3c412c2eb695901e6eb35d3aa86"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "settle",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            60,
+            70
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "MORPH_END",
+              "sourceSpanSha256": "50f2b339d295e53736ea7961a9870bb7163fb18c0fc976bce25be1772a7239ed"
+            },
+            {
+              "expression": "SETTLE_END",
+              "sourceSpanSha256": "6af02641ff1d563cc04c4790b22b2c73e8ee8ad698bd8fb80ce87453151491af"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 33
+          },
+          "outputRange": [
+            1.03,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1.03",
+              "sourceSpanSha256": "b6319965a9291123a2e4d99e13c85b761e72a3c412c2eb695901e6eb35d3aa86"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "bgOpacity",
+          "easingExpression": "Easing.out(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            58,
+            63
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "MORPH_END - 2",
+              "sourceSpanSha256": "efefc9c00f360d8b6bebcb337fc22d035f684c04e3e2305cc3fbd203be8f3e5e"
+            },
+            {
+              "expression": "MORPH_END + 3",
+              "sourceSpanSha256": "ae409271f7f98892d949867930b9e8bb2a39b2c73ca269abffcc07a58e3bc818"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 57
+          },
+          "outputRange": [
+            0.9,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.9",
+              "sourceSpanSha256": "8139b33952401b3ee0e2ca84651cb9a1d7f66d442bf908f9cf1f53ea746e5801"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 14,
+            "line": 22
+          },
+          "name": "lerp",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-travel/SharedElementMorph.tsx#840:892",
+          "sourceSpanSha256": "e03c38d8ee67cb3854ae72caf2a206f419cae3fe37ffa16b739bcea7dcc1f307"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 65
+          },
+          "motionProperties": [
+            {
+              "expression": "bgOpacity",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-travel/SharedElementMorph.tsx#2259"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 69
+          },
+          "motionProperties": [
+            {
+              "expression": "x",
+              "property": "left"
+            },
+            {
+              "expression": "y",
+              "property": "top"
+            },
+            {
+              "expression": "w",
+              "property": "width"
+            },
+            {
+              "expression": "h",
+              "property": "height"
+            },
+            {
+              "expression": "r",
+              "property": "borderRadius"
+            },
+            {
+              "expression": "`0 ${shadowY}px ${shadowBlur}px rgba(0,0,0,${shadowAlpha})`",
+              "property": "boxShadow"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-travel/SharedElementMorph.tsx#2387"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 82
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${contentScale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-travel/SharedElementMorph.tsx#2715"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 91
+          },
+          "motionProperties": [
+            {
+              "expression": "r / Math.max(contentScale, 0.0001)",
+              "property": "borderRadius"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-travel/SharedElementMorph.tsx#2937"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 11,
+            "line": 91
+          },
+          "motionProperties": [
+            {
+              "expression": "SLOT.w",
+              "property": "attribute:w"
+            },
+            {
+              "expression": "SLOT.h",
+              "property": "attribute:h"
+            },
+            {
+              "expression": "SLOT.seed",
+              "property": "attribute:seed"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-travel/SharedElementMorph.tsx#2937"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/transition/transition-travel/SharedElementMorph.tsx",
+        "sha256": "fe5d3a1071e71cce96470939bb6f4b4e7dc52e61058697ffa010c3e17e3521f3"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "shared-element-morph",
+  "extractionHash": "d67c8d4d3dadad93c2d2d4e0f131d1516dc3c010ae02d05a70fe4033e854222e"
+}

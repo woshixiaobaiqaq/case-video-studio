@@ -1,0 +1,894 @@
+{
+  "adapterFamilyId": "UI_INTERACTION_TRACE",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:keycap-smash-cut:interpolate:000",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "p",
+        "column": 13,
+        "driverKind": "INTERPOLATE",
+        "line": 105,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+        "sourceSha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904",
+        "trackSignatureSha256": "3edd4cd27ef1ebf9a896130426b749840155686a4f3a060f48d441973db984a7"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "ae9cb4f06073abf79a5524685071b32ef509190eb0a57f237b51bb02b5adb82d",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "e",
+            "required": true
+          },
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "s",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftInteractionTraceAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "3edd4cd27ef1ebf9a896130426b749840155686a4f3a060f48d441973db984a7",
+        "parametersJson": "{\"binding\":\"p\",\"easingExpression\":\"Easing.in(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":null,\"inputRangeExpressions\":[{\"expression\":\"s\",\"sourceSpanSha256\":\"043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89\"},{\"expression\":\"e\",\"sourceSpanSha256\":\"3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea\"}],\"location\":{\"column\":13,\"line\":105},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/keycap-smash-cut.json",
+          "sha256": "6d1ed2519bbdbd34db5018b888b9ec79faf9fc33b2c96c0fa2ed9ad221d48989"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/keycap-smash-cut.mp4",
+          "sha256": "5e1b87048b06eba457f40fd0de78d823fc4261e84cffb9594eab491a2cfd6a95"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/ff3722abeb20d3fc90594a7e.json",
+          "sha256": "d8df53aa5366589e623b81dc37aa8b19b94bde8ed93bc21654e7a12fa39f3ede"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.p"
+      ],
+      "rendererAdapter": "ShotcraftInteractionTraceAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+          "sha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:keycap-smash-cut:interpolate:001",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "pressY",
+        "column": 18,
+        "driverKind": "INTERPOLATE",
+        "line": 149,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+        "sourceSha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904",
+        "trackSignatureSha256": "0c5f35f603e18a1829a399b6772642b462da6730f664691b312f296fabe8e349"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "d3de5c573f23ce497e6a87bf12a4cabed9d4ca43a0be6c67c15c57aa9744ac92",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftInteractionTraceAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.translate",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "0c5f35f603e18a1829a399b6772642b462da6730f664691b312f296fabe8e349",
+        "parametersJson": "{\"binding\":\"pressY\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[25,28],\"inputRangeExpressions\":[{\"expression\":\"T.press\",\"sourceSpanSha256\":\"c4459ae0a1f81d67b7054a56faabd4bd4cacd0243053fe69f29800e4b2adf83f\"},{\"expression\":\"T.pressEnd\",\"sourceSpanSha256\":\"aa2d85dfc5ff7345d20ae414a21f1089309a926546b00d500084a47ece7a367b\"}],\"location\":{\"column\":18,\"line\":149},\"outputRange\":[0,14],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"14\",\"sourceSpanSha256\":\"8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/keycap-smash-cut.json",
+          "sha256": "6d1ed2519bbdbd34db5018b888b9ec79faf9fc33b2c96c0fa2ed9ad221d48989"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/keycap-smash-cut.mp4",
+          "sha256": "5e1b87048b06eba457f40fd0de78d823fc4261e84cffb9594eab491a2cfd6a95"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/a3b8c91edc53d4bd9ac12fd4.json",
+          "sha256": "4920d07fd7cbbf0d6974e9619ee720c4188c9349d552395fac263ae29b589b1f"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.pressy"
+      ],
+      "rendererAdapter": "ShotcraftInteractionTraceAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+          "sha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:keycap-smash-cut:interpolate:002",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "thick",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 153,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+        "sourceSha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904",
+        "trackSignatureSha256": "e6d6e3513f0c6424a019ab33bb4e61baa3dc8f6a0bc9f6eb479e8a30927520b3"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "4a7455ec84c218bf9b3c512e3cd43ee823f735e39394e818b14c4ed3fe81d741",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftInteractionTraceAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "e6d6e3513f0c6424a019ab33bb4e61baa3dc8f6a0bc9f6eb479e8a30927520b3",
+        "parametersJson": "{\"binding\":\"thick\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[25,28],\"inputRangeExpressions\":[{\"expression\":\"T.press\",\"sourceSpanSha256\":\"c4459ae0a1f81d67b7054a56faabd4bd4cacd0243053fe69f29800e4b2adf83f\"},{\"expression\":\"T.pressEnd\",\"sourceSpanSha256\":\"aa2d85dfc5ff7345d20ae414a21f1089309a926546b00d500084a47ece7a367b\"}],\"location\":{\"column\":17,\"line\":153},\"outputRange\":[12,3],\"outputRangeExpressions\":[{\"expression\":\"12\",\"sourceSpanSha256\":\"6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918\"},{\"expression\":\"3\",\"sourceSpanSha256\":\"4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/keycap-smash-cut.json",
+          "sha256": "6d1ed2519bbdbd34db5018b888b9ec79faf9fc33b2c96c0fa2ed9ad221d48989"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/keycap-smash-cut.mp4",
+          "sha256": "5e1b87048b06eba457f40fd0de78d823fc4261e84cffb9594eab491a2cfd6a95"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/41f4b3c8ec75c2ceeac56d9e.json",
+          "sha256": "057c20035886bc2f8e08fb4ed13e50c5c31f49dae43d22948e53c76268074c75"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.thick"
+      ],
+      "rendererAdapter": "ShotcraftInteractionTraceAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+          "sha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:keycap-smash-cut:interpolate:003",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "bright",
+        "column": 18,
+        "driverKind": "INTERPOLATE",
+        "line": 156,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+        "sourceSha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904",
+        "trackSignatureSha256": "94f1be20ae4e788b049f4233e60420755cf205bd71d0d075da5aaed53069f517"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "4a7455ec84c218bf9b3c512e3cd43ee823f735e39394e818b14c4ed3fe81d741",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftInteractionTraceAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "94f1be20ae4e788b049f4233e60420755cf205bd71d0d075da5aaed53069f517",
+        "parametersJson": "{\"binding\":\"bright\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[25,28],\"inputRangeExpressions\":[{\"expression\":\"T.press\",\"sourceSpanSha256\":\"c4459ae0a1f81d67b7054a56faabd4bd4cacd0243053fe69f29800e4b2adf83f\"},{\"expression\":\"T.pressEnd\",\"sourceSpanSha256\":\"aa2d85dfc5ff7345d20ae414a21f1089309a926546b00d500084a47ece7a367b\"}],\"location\":{\"column\":18,\"line\":156},\"outputRange\":[1,0.9],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0.9\",\"sourceSpanSha256\":\"8139b33952401b3ee0e2ca84651cb9a1d7f66d442bf908f9cf1f53ea746e5801\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/keycap-smash-cut.json",
+          "sha256": "6d1ed2519bbdbd34db5018b888b9ec79faf9fc33b2c96c0fa2ed9ad221d48989"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/keycap-smash-cut.mp4",
+          "sha256": "5e1b87048b06eba457f40fd0de78d823fc4261e84cffb9594eab491a2cfd6a95"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/e82d3b69f81ac7a1a6f25f5f.json",
+          "sha256": "ce37a6ec83d3d2062676d0db7254b57c9731f44e8697807db5bf35260fdb8a03"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.bright"
+      ],
+      "rendererAdapter": "ShotcraftInteractionTraceAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+          "sha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:keycap-smash-cut:interpolate:004",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "ringD",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 162,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+        "sourceSha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904",
+        "trackSignatureSha256": "512e323f46f2f04300ed587a0cac7ad5337ab95291139fd9fa7c608fd5576a60"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "4a7455ec84c218bf9b3c512e3cd43ee823f735e39394e818b14c4ed3fe81d741",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftInteractionTraceAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "512e323f46f2f04300ed587a0cac7ad5337ab95291139fd9fa7c608fd5576a60",
+        "parametersJson": "{\"binding\":\"ringD\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[25,46],\"inputRangeExpressions\":[{\"expression\":\"T.press\",\"sourceSpanSha256\":\"c4459ae0a1f81d67b7054a56faabd4bd4cacd0243053fe69f29800e4b2adf83f\"},{\"expression\":\"T.ringGrowEnd\",\"sourceSpanSha256\":\"866dbb6ed3de759a0cf956c66611352827eff85857b2c0525e7269db8a7b592b\"}],\"location\":{\"column\":17,\"line\":162},\"outputRange\":[90,640],\"outputRangeExpressions\":[{\"expression\":\"90\",\"sourceSpanSha256\":\"69f59c273b6e669ac32a6dd5e1b2cb63333d8b004f9696447aee2d422ce63763\"},{\"expression\":\"640\",\"sourceSpanSha256\":\"3f1bb7c0da3c01e685edd592f3a3ca0b149a399d25b97c0da47118c24a39f59a\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/keycap-smash-cut.json",
+          "sha256": "6d1ed2519bbdbd34db5018b888b9ec79faf9fc33b2c96c0fa2ed9ad221d48989"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/keycap-smash-cut.mp4",
+          "sha256": "5e1b87048b06eba457f40fd0de78d823fc4261e84cffb9594eab491a2cfd6a95"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/fb45d83877cf4de63415fa3e.json",
+          "sha256": "132cf66a4edcfe168d77a46933bdb790aedb09e1eb98ff12d4000d57672b8e36"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.ringd"
+      ],
+      "rendererAdapter": "ShotcraftInteractionTraceAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+          "sha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:keycap-smash-cut:interpolate:005",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "ringA",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 166,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+        "sourceSha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904",
+        "trackSignatureSha256": "b698d5c8f1b66b29067c7179e9ce9c9fbf4a63967e6f1634d0e567e15c8d75fd"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "4a7455ec84c218bf9b3c512e3cd43ee823f735e39394e818b14c4ed3fe81d741",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftInteractionTraceAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "b698d5c8f1b66b29067c7179e9ce9c9fbf4a63967e6f1634d0e567e15c8d75fd",
+        "parametersJson": "{\"binding\":\"ringA\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[25,52],\"inputRangeExpressions\":[{\"expression\":\"T.press\",\"sourceSpanSha256\":\"c4459ae0a1f81d67b7054a56faabd4bd4cacd0243053fe69f29800e4b2adf83f\"},{\"expression\":\"T.ringFadeEnd\",\"sourceSpanSha256\":\"b135625e59a05f17d53133ec01349d1c8ee91d5ca61e4f065af33e2c10744773\"}],\"location\":{\"column\":17,\"line\":166},\"outputRange\":[0.9,0],\"outputRangeExpressions\":[{\"expression\":\"0.9\",\"sourceSpanSha256\":\"8139b33952401b3ee0e2ca84651cb9a1d7f66d442bf908f9cf1f53ea746e5801\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/keycap-smash-cut.json",
+          "sha256": "6d1ed2519bbdbd34db5018b888b9ec79faf9fc33b2c96c0fa2ed9ad221d48989"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/keycap-smash-cut.mp4",
+          "sha256": "5e1b87048b06eba457f40fd0de78d823fc4261e84cffb9594eab491a2cfd6a95"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/ed72f984e7ebd80743cebd2c.json",
+          "sha256": "6ef406c1fc8f71951182e0dcfd6f00d3678a8a9544a7c4f3caaeb0e4dd7d81cd"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.ringa"
+      ],
+      "rendererAdapter": "ShotcraftInteractionTraceAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+          "sha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:keycap-smash-cut:interpolate:006",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "ringBorder",
+        "column": 22,
+        "driverKind": "INTERPOLATE",
+        "line": 169,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+        "sourceSha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904",
+        "trackSignatureSha256": "b3ca2e65cb59e8bf0c1a844b378bf8a660bd93381b771f976c974b7d509fa1bb"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "4a7455ec84c218bf9b3c512e3cd43ee823f735e39394e818b14c4ed3fe81d741",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftInteractionTraceAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "b3ca2e65cb59e8bf0c1a844b378bf8a660bd93381b771f976c974b7d509fa1bb",
+        "parametersJson": "{\"binding\":\"ringBorder\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[25,46],\"inputRangeExpressions\":[{\"expression\":\"T.press\",\"sourceSpanSha256\":\"c4459ae0a1f81d67b7054a56faabd4bd4cacd0243053fe69f29800e4b2adf83f\"},{\"expression\":\"T.ringGrowEnd\",\"sourceSpanSha256\":\"866dbb6ed3de759a0cf956c66611352827eff85857b2c0525e7269db8a7b592b\"}],\"location\":{\"column\":22,\"line\":169},\"outputRange\":[14,3],\"outputRangeExpressions\":[{\"expression\":\"14\",\"sourceSpanSha256\":\"8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61\"},{\"expression\":\"3\",\"sourceSpanSha256\":\"4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/keycap-smash-cut.json",
+          "sha256": "6d1ed2519bbdbd34db5018b888b9ec79faf9fc33b2c96c0fa2ed9ad221d48989"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/keycap-smash-cut.mp4",
+          "sha256": "5e1b87048b06eba457f40fd0de78d823fc4261e84cffb9594eab491a2cfd6a95"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/e0974e52454581b848700957.json",
+          "sha256": "67028c692366abed91ae78e8d8cb907730b43dea528b6fe30aa58924c5d36473"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.ringborder"
+      ],
+      "rendererAdapter": "ShotcraftInteractionTraceAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+          "sha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:keycap-smash-cut:interpolate:007",
+      "capability": "FOCUS_SCALE",
+      "codeRef": {
+        "binding": "bgScale",
+        "column": 19,
+        "driverKind": "INTERPOLATE",
+        "line": 175,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+        "sourceSha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904",
+        "trackSignatureSha256": "02bb2c6d3ddbc869fef80d56eb16d2c6ad7f0f63e3c0c2839c777a11f755091e"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "2b95d1f6d15584857cfb504c43ed4e7096752b4facd24d091c805366ea7c5335",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftInteractionTraceAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.scale",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "02bb2c6d3ddbc869fef80d56eb16d2c6ad7f0f63e3c0c2839c777a11f755091e",
+        "parametersJson": "{\"binding\":\"bgScale\",\"easingExpression\":\"Easing.in(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[28,58],\"inputRangeExpressions\":[{\"expression\":\"T.pressEnd\",\"sourceSpanSha256\":\"aa2d85dfc5ff7345d20ae414a21f1089309a926546b00d500084a47ece7a367b\"},{\"expression\":\"T.cut\",\"sourceSpanSha256\":\"0bcc4f7bb010771cd696eb513f90a11480d4220e1dfe2483b20429aa62ce1997\"}],\"location\":{\"column\":19,\"line\":175},\"outputRange\":[1,1.3],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"1.3\",\"sourceSpanSha256\":\"9c193c604ad7de942961af97b39ff541f2e611fdf0b93a3044e16dfbd808f41b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/keycap-smash-cut.json",
+          "sha256": "6d1ed2519bbdbd34db5018b888b9ec79faf9fc33b2c96c0fa2ed9ad221d48989"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/keycap-smash-cut.mp4",
+          "sha256": "5e1b87048b06eba457f40fd0de78d823fc4261e84cffb9594eab491a2cfd6a95"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/e03c397cab6796f46d1d66c8.json",
+          "sha256": "44e01d8965ad43aef3c74f49eaadce78748fb3cb57a2d60641de808ad723c0ce"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.bgscale"
+      ],
+      "rendererAdapter": "ShotcraftInteractionTraceAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+          "sha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:keycap-smash-cut:interpolate:008",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "bgRot",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 179,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+        "sourceSha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904",
+        "trackSignatureSha256": "65d03d1286b3081967efdf77e5025a7b381b81af45fc4cf7c87488ec6dc15f38"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "4a7455ec84c218bf9b3c512e3cd43ee823f735e39394e818b14c4ed3fe81d741",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftInteractionTraceAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "65d03d1286b3081967efdf77e5025a7b381b81af45fc4cf7c87488ec6dc15f38",
+        "parametersJson": "{\"binding\":\"bgRot\",\"easingExpression\":\"Easing.in(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[28,58],\"inputRangeExpressions\":[{\"expression\":\"T.pressEnd\",\"sourceSpanSha256\":\"aa2d85dfc5ff7345d20ae414a21f1089309a926546b00d500084a47ece7a367b\"},{\"expression\":\"T.cut\",\"sourceSpanSha256\":\"0bcc4f7bb010771cd696eb513f90a11480d4220e1dfe2483b20429aa62ce1997\"}],\"location\":{\"column\":17,\"line\":179},\"outputRange\":[0,1.5],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1.5\",\"sourceSpanSha256\":\"9f29a130438b81170b92a42650f9a94291ecad60bd47af2a3886e75f7f728725\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/keycap-smash-cut.json",
+          "sha256": "6d1ed2519bbdbd34db5018b888b9ec79faf9fc33b2c96c0fa2ed9ad221d48989"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/keycap-smash-cut.mp4",
+          "sha256": "5e1b87048b06eba457f40fd0de78d823fc4261e84cffb9594eab491a2cfd6a95"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/1af38c2827d6d129072a3457.json",
+          "sha256": "5162cb6aafdc88296bd801af09e71db7c4c82f03d98ee3253d2dae5bc6c8f89d"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.bgrot"
+      ],
+      "rendererAdapter": "ShotcraftInteractionTraceAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "diagram",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "demonstrate-action",
+          "migrate",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "process",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/interaction/input-trigger-moves/KeycapSmashCut.tsx",
+          "sha256": "cd995c264dd139a0e6c161d59bb9b5cff17d92fc2ac4efba2e7003e329d53904"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "input-trigger-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftInteractionTraceAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "keycap-smash-cut",
+  "effectHash": "e8313fe58218e57e86737407e89947e8bef7ff48f44f56746a918ad922dff495"
+}

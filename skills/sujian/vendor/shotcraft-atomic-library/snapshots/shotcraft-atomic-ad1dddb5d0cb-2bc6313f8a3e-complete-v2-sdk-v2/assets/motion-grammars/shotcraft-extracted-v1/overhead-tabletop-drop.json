@@ -1,0 +1,312 @@
+{
+  "adapterFamilyId": "FULL_FRAME_MEDIA_CAMERA",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/overhead-tabletop-drop.mp4",
+      "sha256": "392e46c13884170bdb20503abbe82cd1f1743d7c998d1ae398f042471d2cc089"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/camera/overhead-camera-moves.md",
+      "sha256": "3ae9c44dbaae7ff0bef4e6d3ea5357985e88f9813f8720f62127900d0bd4d7ce"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/camera/overhead-camera-moves/OverheadTabletopDrop.tsx",
+        "sha256": "a73f96609940cef8a5436126310af3487c685dde9833ae3ffbedc2a48785a29e"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "f <= PAN_END",
+          "location": {
+            "column": 14,
+            "line": 74
+          }
+        }
+      ],
+      "dynamicContentBindings": [],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 47
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "panX",
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            0,
+            55
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "PAN_END",
+              "sourceSpanSha256": "2c9fc36c4e6959eec386d6a44aefc2cc1e235527442e0920d1984e79bdade420"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 50
+          },
+          "outputRange": [
+            700,
+            -650
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "700",
+              "sourceSpanSha256": "99ee50221221864d50c60baea6f14d8ac2e235cc6e78be6088cd40cc97fca394"
+            },
+            {
+              "expression": "-650",
+              "sourceSpanSha256": "50f9de0d940acdc3ce8e79e56e907f7aee41c0fe8178606141c1584b1f055fe8"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "drop",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            55,
+            85
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "PAN_END",
+              "sourceSpanSha256": "2c9fc36c4e6959eec386d6a44aefc2cc1e235527442e0920d1984e79bdade420"
+            },
+            {
+              "expression": "DROP_END",
+              "sourceSpanSha256": "0af2180bc41e20d1cf1f68576e7caef64be238c9c3d359b30f7fe9cf15463b0b"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 57
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "rotX",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            55,
+            85,
+            89,
+            93
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "PAN_END",
+              "sourceSpanSha256": "2c9fc36c4e6959eec386d6a44aefc2cc1e235527442e0920d1984e79bdade420"
+            },
+            {
+              "expression": "DROP_END",
+              "sourceSpanSha256": "0af2180bc41e20d1cf1f68576e7caef64be238c9c3d359b30f7fe9cf15463b0b"
+            },
+            {
+              "expression": "DROP_END + 4",
+              "sourceSpanSha256": "02918839f9f7feed0dedc22b3dccfac502fb03f74b29ee5c4f4d4586b9066218"
+            },
+            {
+              "expression": "DROP_END + 8",
+              "sourceSpanSha256": "bada38b27cd2af9e07967f454c280351743e09cf3089b2fce886aabd63c33218"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 62
+          },
+          "outputRange": [
+            62,
+            -1.8,
+            0.6,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "62",
+              "sourceSpanSha256": "81b8a03f97e8787c53fe1a86bda042b6f0de9b0ec9c09357e107c99ba4d6948a"
+            },
+            {
+              "expression": "-1.8",
+              "sourceSpanSha256": "b4798fd99b72e3e4a957bd223165a41f586f2e2f6e6dd53a3137f10697e9bd83"
+            },
+            {
+              "expression": "0.6",
+              "sourceSpanSha256": "b4af4e0d40391d3a00179d935c63b7e15ba8cd3dfa29f218dedc270bd3eb3e79"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "scale",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            55,
+            85,
+            92
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "PAN_END",
+              "sourceSpanSha256": "2c9fc36c4e6959eec386d6a44aefc2cc1e235527442e0920d1984e79bdade420"
+            },
+            {
+              "expression": "DROP_END",
+              "sourceSpanSha256": "0af2180bc41e20d1cf1f68576e7caef64be238c9c3d359b30f7fe9cf15463b0b"
+            },
+            {
+              "expression": "DROP_END + 7",
+              "sourceSpanSha256": "85e0dcbb05ccdca3d5902388d35f5151a49dfb8539b61138d3f35d02977e60cc"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 67
+          },
+          "outputRange": [
+            1,
+            2.04,
+            2
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "2.04",
+              "sourceSpanSha256": "7296495fb31e7feb6d9a1f2796bb5c6a2522b53cf8b7311ea516dcdf66b6b48b"
+            },
+            {
+              "expression": "2.0",
+              "sourceSpanSha256": "d84bdb34d4eeef4034d77e5403f850e35bc4a51b1143e3a83510e1aaad839748"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "dropX",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "drop",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 72
+          },
+          "outputRange": null,
+          "outputRangeExpressions": [
+            {
+              "expression": "panX",
+              "sourceSpanSha256": "d7264152d5d23dd06255ea68eea8f8c78c58f25fc8a5a61d64e1aee09d192ce0"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 80
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateX(${tx}px) rotateX(${rotX}deg) scale(${scale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/overhead-camera-moves/OverheadTabletopDrop.tsx#2670"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/camera/overhead-camera-moves/OverheadTabletopDrop.tsx",
+        "sha256": "a73f96609940cef8a5436126310af3487c685dde9833ae3ffbedc2a48785a29e"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "overhead-tabletop-drop",
+  "extractionHash": "47061f2af44a49cbd610bd9db20c498ab3b09924e8045b306b12335d02b3af29"
+}

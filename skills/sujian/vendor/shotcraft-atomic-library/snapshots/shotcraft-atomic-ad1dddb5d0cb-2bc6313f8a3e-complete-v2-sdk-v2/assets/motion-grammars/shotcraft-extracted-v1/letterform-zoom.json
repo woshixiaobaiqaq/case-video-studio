@@ -1,0 +1,340 @@
+{
+  "adapterFamilyId": "SCENE_PAIR_TRANSITION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/letterform-zoom.mp4",
+      "sha256": "b4a98bc27b13f2b692f7e5d10e3ecbbe762205f06c516331b21631e11517d5b2"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/transition/transition-travel.md",
+      "sha256": "7e1d46357459532c97dde76cf2631770dd21580978f13437a0c4eefd647653eb"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/transition/transition-travel/LetterformZoom.tsx",
+        "sha256": "5fcd9aac530d603931221c922b0c3b8bff547eaa6809a7735bf4befaf98dc4e4"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame < 85",
+          "location": {
+            "column": 5,
+            "line": 53
+          }
+        },
+        {
+          "expression": "plateOpacity > 0",
+          "location": {
+            "column": 8,
+            "line": 76
+          }
+        },
+        {
+          "expression": "blurCss > 0.02",
+          "location": {
+            "column": 21,
+            "line": 84
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "3e5a387eb6393c1caaafdacaf750bdd6c78a4f65f0161b0de4c93b20d9feb731",
+          "location": {
+            "column": 8,
+            "line": 76
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-travel/LetterformZoom.tsx#2350:4255"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 27
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "t",
+          "easingExpression": "Easing.bezier(0.6, 0, 0.85, 0.5)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            25,
+            85
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "25",
+              "sourceSpanSha256": "b7a56873cd771f2c446d369b649430b65a756ba278ff97ec81bb6f55b2e73569"
+            },
+            {
+              "expression": "85",
+              "sourceSpanSha256": "b4944c6ff08dc6f43da2e9c824669b7d927dd1fa976fadc7b456881f51bf5ccc"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 30
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "plateOpacity",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "scale",
+          "inputRange": [
+            15,
+            24
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "15",
+              "sourceSpanSha256": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb"
+            },
+            {
+              "expression": "24",
+              "sourceSpanSha256": "c2356069e9d1e79ca924378153cfbbfb4d4416b1f99d41a2940bfdb66c5319db"
+            }
+          ],
+          "location": {
+            "column": 24,
+            "line": 38
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "visBlur",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            0.45,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "0.45",
+              "sourceSpanSha256": "bffb16d6fe1445f051b3cff3025340011b817b391ffc04dcd77d1452efa10c25"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 45
+          },
+          "outputRange": [
+            0,
+            1.5,
+            16
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1.5",
+              "sourceSpanSha256": "9f29a130438b81170b92a42650f9a94291ecad60bd47af2a3886e75f7f728725"
+            },
+            {
+              "expression": "16",
+              "sourceSpanSha256": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 9,
+            "line": 54
+          },
+          "outputRange": [
+            1,
+            1.1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.1",
+              "sourceSpanSha256": "b05e244762b1e472be89a93800cc3ee326743cecb55984bf12813addb8de66d0"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            85,
+            110
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "85",
+              "sourceSpanSha256": "b4944c6ff08dc6f43da2e9c824669b7d927dd1fa976fadc7b456881f51bf5ccc"
+            },
+            {
+              "expression": "110",
+              "sourceSpanSha256": "9bdb2af6799204a299c603994b8e400e4b1fd625efdb74066cc869fee42c9df3"
+            }
+          ],
+          "location": {
+            "column": 9,
+            "line": 55
+          },
+          "outputRange": [
+            1.1,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1.1",
+              "sourceSpanSha256": "b05e244762b1e472be89a93800cc3ee326743cecb55984bf12813addb8de66d0"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 64
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${bScale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-travel/LetterformZoom.tsx#2049"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 77
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${scale})`",
+              "property": "transform"
+            },
+            {
+              "expression": "plateOpacity",
+              "property": "opacity"
+            },
+            {
+              "expression": "blurCss > 0.02 ? `blur(${blurCss}px)` : undefined",
+              "property": "filter"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/transition/transition-travel/LetterformZoom.tsx#2380"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/transition/transition-travel/LetterformZoom.tsx",
+        "sha256": "5fcd9aac530d603931221c922b0c3b8bff547eaa6809a7735bf4befaf98dc4e4"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "letterform-zoom",
+  "extractionHash": "e4a6fecafc112f2680cdd5f1305bbf7be1eef505676565f25c3ca09486a928f4"
+}

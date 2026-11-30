@@ -1,0 +1,445 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/drop-blackout-slam.mp4",
+      "sha256": "10046c42ab7c1546e58221fdd49e94ea6f3569d2bc206e2f10b0466691353c92"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/rhythm/montage-rhythm-moves.md",
+      "sha256": "d573edbbc8198ec29391784ea4f1720df930684ed51b92c7b3b8babf5383f5ea"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx",
+        "sha256": "da2f4b7a3ed1767525e33ca44551e2ca7ad02dc5104fae14f6fb2eba51ec8529"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.333333,
+    "fps": 30,
+    "frameCount": 130
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "f < BLACK_IN",
+          "location": {
+            "column": 7,
+            "line": 24
+          }
+        },
+        {
+          "expression": "f < SLAM",
+          "location": {
+            "column": 7,
+            "line": 61
+          }
+        },
+        {
+          "expression": "t >= 14",
+          "location": {
+            "column": 15,
+            "line": 76
+          }
+        },
+        {
+          "expression": "amp === 0",
+          "location": {
+            "column": 18,
+            "line": 77
+          }
+        },
+        {
+          "expression": "amp === 0",
+          "location": {
+            "column": 18,
+            "line": 78
+          }
+        },
+        {
+          "expression": "t < 16",
+          "location": {
+            "column": 10,
+            "line": 105
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "fcf0c4704c0cedebfa6e04b9cdbc5781bf515b3fe9a2c7f44a64c1258d695455",
+          "location": {
+            "column": 10,
+            "line": 105
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx#3321:3687"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 21
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "beatOn",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "beatPhase",
+          "inputRange": [
+            0,
+            1,
+            5
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "5",
+              "sourceSpanSha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"
+            }
+          ],
+          "location": {
+            "column": 20,
+            "line": 29
+          },
+          "outputRange": [
+            0.25,
+            1,
+            0.25
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.25",
+              "sourceSpanSha256": "a30a043314fa89294fa2c1c989a01fbb5329e5c085a5c5a8d27317656de24ae0"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.25",
+              "sourceSpanSha256": "a30a043314fa89294fa2c1c989a01fbb5329e5c085a5c5a8d27317656de24ae0"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "beatScale",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "beatPhase",
+          "inputRange": [
+            0,
+            1,
+            5
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "5",
+              "sourceSpanSha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"
+            }
+          ],
+          "location": {
+            "column": 23,
+            "line": 33
+          },
+          "outputRange": [
+            1,
+            1.5,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "1.5",
+              "sourceSpanSha256": "9f29a130438b81170b92a42650f9a94291ecad60bd47af2a3886e75f7f728725"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "slamScale",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            5
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "5",
+              "sourceSpanSha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 69
+          },
+          "outputRange": [
+            1.35,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1.35",
+              "sourceSpanSha256": "98737cf8964673a0a3049f9494464c72759fd03af06bbdb81130e8ef9a927405"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "ringR",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            16
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "16",
+              "sourceSpanSha256": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 81
+          },
+          "outputRange": [
+            80,
+            900
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "80",
+              "sourceSpanSha256": "48449a14a4ff7d79bb7a1b6f3d488eba397c36ef25634c111b49baf362511afc"
+            },
+            {
+              "expression": "900",
+              "sourceSpanSha256": "bdc5d8a48c23897906b09a9a3680bd2e9c8b3121edbda36f949800f0959c8d55"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "ringOpacity",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "t",
+          "inputRange": [
+            0,
+            3,
+            16
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "3",
+              "sourceSpanSha256": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+            },
+            {
+              "expression": "16",
+              "sourceSpanSha256": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9"
+            }
+          ],
+          "location": {
+            "column": 23,
+            "line": 86
+          },
+          "outputRange": [
+            0.85,
+            0.55,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.85",
+              "sourceSpanSha256": "1e181f0934d441445f03ff51c972ef44275b830c10a80401e53b27bf5baf327a"
+            },
+            {
+              "expression": "0.55",
+              "sourceSpanSha256": "a2cffa866c48b997372a62104161ba89e68fb439c418fc2559e2a32c44987ce8"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 11,
+            "line": 12
+          },
+          "name": "h",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx#513:605",
+          "sourceSpanSha256": "ccc86d56608ac205e0d69f073538c774fceb6d63b7c3d25f1d2e9c716a029b6c"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 39
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${breathe})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx#1378"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 43
+          },
+          "motionProperties": [
+            {
+              "expression": "beatOn",
+              "property": "opacity"
+            },
+            {
+              "expression": "`scale(${beatScale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx#1568"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 93
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(${shakeX}px, ${shakeY}px)`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx#3011"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 106
+          },
+          "motionProperties": [
+            {
+              "expression": "960 - ringR",
+              "property": "left"
+            },
+            {
+              "expression": "540 - ringR",
+              "property": "top"
+            },
+            {
+              "expression": "ringR * 2",
+              "property": "width"
+            },
+            {
+              "expression": "ringR * 2",
+              "property": "height"
+            },
+            {
+              "expression": "ringOpacity",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx#3343"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 119
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${slamScale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx#3697"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/montage-rhythm-moves/DropBlackoutSlam.tsx",
+        "sha256": "da2f4b7a3ed1767525e33ca44551e2ca7ad02dc5104fae14f6fb2eba51ec8529"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "drop-blackout-slam",
+  "extractionHash": "f02103f0ad38e543e235f8d21acd8763c3c6c8048673ab587fdaefd5a575918c"
+}

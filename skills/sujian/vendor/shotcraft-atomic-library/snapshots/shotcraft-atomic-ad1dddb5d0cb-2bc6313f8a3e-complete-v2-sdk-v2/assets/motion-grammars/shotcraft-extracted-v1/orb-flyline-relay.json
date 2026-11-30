@@ -1,0 +1,770 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/orb-flyline-relay.mp4",
+      "sha256": "f2de9c14554f404ba94eaa475db08033c49d3278d6d4d9b9dec398ba7abdb7ec"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/effects/glow-flyline-moves.md",
+      "sha256": "e6e11ac3659debfc8918c956c4a3c5ccb202c76f89d5d3b09717fb240be6f8be"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx",
+        "sha256": "0f83239126e3af3384022c7739bc7be3e378ddd516191f8dcbc2d816a25109f4"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5.166667,
+    "fps": 30,
+    "frameCount": 155
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame < at || frame > at + 20",
+          "location": {
+            "column": 7,
+            "line": 70
+          }
+        },
+        {
+          "expression": "frame < at",
+          "location": {
+            "column": 7,
+            "line": 70
+          }
+        },
+        {
+          "expression": "frame <= at + 5",
+          "location": {
+            "column": 10,
+            "line": 71
+          }
+        },
+        {
+          "expression": "frame < start || frame >= start + DUR + HOLD + FADE",
+          "location": {
+            "column": 7,
+            "line": 90
+          }
+        },
+        {
+          "expression": "frame < start",
+          "location": {
+            "column": 7,
+            "line": 90
+          }
+        },
+        {
+          "expression": "growing",
+          "location": {
+            "column": 8,
+            "line": 137
+          }
+        },
+        {
+          "expression": "frame < litAt",
+          "location": {
+            "column": 5,
+            "line": 160
+          }
+        },
+        {
+          "expression": "frame <= litAt + 6",
+          "location": {
+            "column": 9,
+            "line": 162
+          }
+        },
+        {
+          "expression": "pulse > 0",
+          "location": {
+            "column": 16,
+            "line": 171
+          }
+        },
+        {
+          "expression": "frame <= 95",
+          "location": {
+            "column": 5,
+            "line": 199
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "6a57e5c332083225c724b7d26c9647e91942a034ef46902dea7d61bde6d25a98",
+          "location": {
+            "column": 8,
+            "line": 137
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx#4473:4661"
+        },
+        {
+          "expressionSha256": "4cf3ec5bd6ac644c716c2589dff06f495c3ef7b2b5c43daf8b659f8c562934db",
+          "location": {
+            "column": 8,
+            "line": 224
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx#7824:8540"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 195
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "at",
+              "sourceSpanSha256": "b1d6b91b67c2afa5e322988d9462638d354ddf8a1ef79dba987f815c22b4baee"
+            },
+            {
+              "expression": "at + 5",
+              "sourceSpanSha256": "f50512f8a760c639631e71122cb1b8d4799146f151b7f0643d2f5656f1300f20"
+            }
+          ],
+          "location": {
+            "column": 7,
+            "line": 72
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "at + 5",
+              "sourceSpanSha256": "f50512f8a760c639631e71122cb1b8d4799146f151b7f0643d2f5656f1300f20"
+            },
+            {
+              "expression": "at + 20",
+              "sourceSpanSha256": "3d5a4f1d832578483e18d25e2e57ef1b4e14a6efba72ddcfdf384d2e5946d60b"
+            }
+          ],
+          "location": {
+            "column": 7,
+            "line": 76
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "e",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start",
+              "sourceSpanSha256": "cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa"
+            },
+            {
+              "expression": "start + DUR",
+              "sourceSpanSha256": "6a03abfe0a1283166c9a1a8c0b3b2ed71a5b78bf33bf5049b6c3b2a41d882ff3"
+            }
+          ],
+          "location": {
+            "column": 13,
+            "line": 92
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "fade",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start + DUR + HOLD",
+              "sourceSpanSha256": "483d8f60566bc752e5484daad86d0bbce4e6a46997702315238476d3d8e463b1"
+            },
+            {
+              "expression": "start + DUR + HOLD + FADE",
+              "sourceSpanSha256": "6732d11904a710bf18dbefddd6132fc1d6114e8f3e59f66dbba849929e8eceb3"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 97
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "lit",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "litAt",
+              "sourceSpanSha256": "29cc838114d0f6c01bc3a0acf6b6bb40c07b9a4a86c5a7c9d6cfa08c1830bab4"
+            },
+            {
+              "expression": "litAt + 8",
+              "sourceSpanSha256": "bc6f7ba183e39828869d5dbd4b4711a177c64e65d213ce4f86da406efe0efd32"
+            }
+          ],
+          "location": {
+            "column": 15,
+            "line": 153
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "litAt",
+              "sourceSpanSha256": "29cc838114d0f6c01bc3a0acf6b6bb40c07b9a4a86c5a7c9d6cfa08c1830bab4"
+            },
+            {
+              "expression": "litAt + 6",
+              "sourceSpanSha256": "b93362867d24d054f72c37e8d9fa2d33caea67591ce0b3e1f1de015a6ea12f24"
+            }
+          ],
+          "location": {
+            "column": 11,
+            "line": 163
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "litAt + 6",
+              "sourceSpanSha256": "b93362867d24d054f72c37e8d9fa2d33caea67591ce0b3e1f1de015a6ea12f24"
+            },
+            {
+              "expression": "litAt + 22",
+              "sourceSpanSha256": "f76f34dd9831bd4cdbb36cc885f4020bfab79a58e1a872b3e6770392d437230d"
+            }
+          ],
+          "location": {
+            "column": 11,
+            "line": 167
+          },
+          "outputRange": [
+            1,
+            0.3
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0.3",
+              "sourceSpanSha256": "221764976efe04132774d96b0253cc31434c5261737469324f222621baf34b20"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.sin)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            95,
+            120
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "95",
+              "sourceSpanSha256": "ad48ff99415b2f007dc35b7eb553fd1eb35ebfa2f2f308acd9488eeb86f71fa8"
+            },
+            {
+              "expression": "120",
+              "sourceSpanSha256": "2abaca4911e68fa9bfbf3482ee797fd5b9045b841fdff7253557c5fe15de6477"
+            }
+          ],
+          "location": {
+            "column": 9,
+            "line": 202
+          },
+          "outputRange": [
+            0,
+            15
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "15",
+              "sourceSpanSha256": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "fadeIn",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            0,
+            18
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "18",
+              "sourceSpanSha256": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 208
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 11,
+            "line": 12
+          },
+          "name": "h",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx#414:506",
+          "sourceSpanSha256": "ccc86d56608ac205e0d69f073538c774fceb6d63b7c3d25f1d2e9c716a029b6c"
+        },
+        {
+          "location": {
+            "column": 13,
+            "line": 22
+          },
+          "name": "bez",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx#606:875",
+          "sourceSpanSha256": "67e75b054090129c754fa674bac661fa003121a74c5b1faffa3e9cec1a2c89cd"
+        },
+        {
+          "location": {
+            "column": 16,
+            "line": 40
+          },
+          "name": "center",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx#1155:1234",
+          "sourceSpanSha256": "efa97150d1d47dbf2082b684d4cb996a8f2cdc0544fa34f3f66533b927bdef9f"
+        },
+        {
+          "location": {
+            "column": 16,
+            "line": 58
+          },
+          "name": "orbPos",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx#1804:2205",
+          "sourceSpanSha256": "e1c2724511f2a472a3e62597e4aae675c58e8ad269cb0a33f5c5850eaa3da1f6"
+        },
+        {
+          "location": {
+            "column": 15,
+            "line": 69
+          },
+          "name": "surge",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx#2271:2663",
+          "sourceSpanSha256": "ef842c05ad9966eacc6a6bc7ec754499a926f1f08adc552e62d3416da93e2345"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 5,
+            "line": 174
+          },
+          "motionProperties": [
+            {
+              "expression": "x",
+              "property": "left"
+            },
+            {
+              "expression": "y",
+              "property": "top"
+            },
+            {
+              "expression": "`1.5px solid ${borderCol}`",
+              "property": "border"
+            },
+            {
+              "expression": "glow",
+              "property": "boxShadow"
+            },
+            {
+              "expression": "op",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx#5848"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 229
+          },
+          "motionProperties": [
+            {
+              "expression": "pos.x - o.size / 2",
+              "property": "left"
+            },
+            {
+              "expression": "pos.y - o.size / 2",
+              "property": "top"
+            },
+            {
+              "expression": "`radial-gradient(circle, rgba(234,234,230,${a.toFixed(3)}) 0%, rgba(234,234,230,${(a * 0.5).toFixed(3)}) 42%, rgba(234,234,230,0) 70%)`",
+              "property": "background"
+            },
+            {
+              "expression": "fadeIn",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx#8007"
+        },
+        {
+          "jsxTag": "line",
+          "location": {
+            "column": 7,
+            "line": 118
+          },
+          "motionProperties": [
+            {
+              "expression": "pts[i].x",
+              "property": "attribute:x1"
+            },
+            {
+              "expression": "pts[i].y",
+              "property": "attribute:y1"
+            },
+            {
+              "expression": "pts[i + 1].x",
+              "property": "attribute:x2"
+            },
+            {
+              "expression": "pts[i + 1].y",
+              "property": "attribute:y2"
+            },
+            {
+              "expression": "grad * fade",
+              "property": "attribute:strokeOpacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx#3976"
+        },
+        {
+          "jsxTag": "polyline",
+          "location": {
+            "column": 7,
+            "line": 130
+          },
+          "motionProperties": [
+            {
+              "expression": "poly",
+              "property": "attribute:points"
+            },
+            {
+              "expression": "0.18 * fade",
+              "property": "attribute:strokeOpacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx#4250"
+        },
+        {
+          "jsxTag": "circle",
+          "location": {
+            "column": 11,
+            "line": 139
+          },
+          "motionProperties": [
+            {
+              "expression": "head.x",
+              "property": "attribute:cx"
+            },
+            {
+              "expression": "head.y",
+              "property": "attribute:cy"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx#4508"
+        },
+        {
+          "jsxTag": "circle",
+          "location": {
+            "column": 11,
+            "line": 140
+          },
+          "motionProperties": [
+            {
+              "expression": "head.x",
+              "property": "attribute:cx"
+            },
+            {
+              "expression": "head.y",
+              "property": "attribute:cy"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx#4585"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 247
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            },
+            {
+              "expression": "CARDS.A.x",
+              "property": "attribute:x"
+            },
+            {
+              "expression": "CARDS.A.y",
+              "property": "attribute:y"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx#8590"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 248
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            },
+            {
+              "expression": "CARDS.B.x",
+              "property": "attribute:x"
+            },
+            {
+              "expression": "CARDS.B.y",
+              "property": "attribute:y"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx#8670"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 7,
+            "line": 249
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            },
+            {
+              "expression": "CARDS.C.x",
+              "property": "attribute:x"
+            },
+            {
+              "expression": "CARDS.C.y",
+              "property": "attribute:y"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx#8751"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 263
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx#9321"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 9,
+            "line": 264
+          },
+          "motionProperties": [
+            {
+              "expression": "frame",
+              "property": "attribute:frame"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx#9374"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/effects/glow-flyline-moves/OrbFlylineRelay.tsx",
+        "sha256": "0f83239126e3af3384022c7739bc7be3e378ddd516191f8dcbc2d816a25109f4"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "orb-flyline-relay",
+  "extractionHash": "560ff3a32ba4eae8982ac1a417dd1f545aedab2c97b139c8cc0735a14bfcb6aa"
+}

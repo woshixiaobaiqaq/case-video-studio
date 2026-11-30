@@ -1,0 +1,601 @@
+{
+  "adapterFamilyId": "VECTOR_PATH_REVEAL",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:draw-svg-trace:interpolate:000",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "p",
+        "column": 13,
+        "driverKind": "INTERPOLATE",
+        "line": 24,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+        "sourceSha256": "654e26eef7357c64a828a6cbbd790331f9865e0e9c18768de15de46c281aacf5",
+        "trackSignatureSha256": "4b6b1815fddf4bd175f0051ae25e97ff772d40d7f0d60c2f08661b49768fc162"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "1d4419e4edbdab589830f9087c57a9c710e91126cbd160c92bfbb3d20f46d200",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftVectorPathAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "4b6b1815fddf4bd175f0051ae25e97ff772d40d7f0d60c2f08661b49768fc162",
+        "parametersJson": "{\"binding\":\"p\",\"easingExpression\":\"Easing.inOut(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[8,48],\"inputRangeExpressions\":[{\"expression\":\"8\",\"sourceSpanSha256\":\"2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3\"},{\"expression\":\"48\",\"sourceSpanSha256\":\"98010bd9270f9b100b6214a21754fd33bdc8d41b2bc9f9dd16ff54d3c34ffd71\"}],\"location\":{\"column\":13,\"line\":24},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/draw-svg-trace.json",
+          "sha256": "d31147a9cc544e59403bd8151791921d1e8ee4ff7dd422a7bf9b71817d2ffb75"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/draw-svg-trace.mp4",
+          "sha256": "3a499a7cf617f9c22b3e3abab66f57b532e5010d36ba1e82793a8966a6459444"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/004ac24132e1b4c7d93df096.json",
+          "sha256": "5de1877277712e7b3cb31849a42aa26448b21319992a3b6f501dc0f4b36bc6cd"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.p"
+      ],
+      "rendererAdapter": "ShotcraftVectorPathAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+          "sha256": "654e26eef7357c64a828a6cbbd790331f9865e0e9c18768de15de46c281aacf5"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:draw-svg-trace:interpolate:001",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "flashUp",
+        "column": 19,
+        "driverKind": "INTERPOLATE",
+        "line": 31,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+        "sourceSha256": "654e26eef7357c64a828a6cbbd790331f9865e0e9c18768de15de46c281aacf5",
+        "trackSignatureSha256": "286f2a8aa50ea89fc549d4c3ab0804811adbeec1372c949ea41568403e6effc4"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "1d4419e4edbdab589830f9087c57a9c710e91126cbd160c92bfbb3d20f46d200",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftVectorPathAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "286f2a8aa50ea89fc549d4c3ab0804811adbeec1372c949ea41568403e6effc4",
+        "parametersJson": "{\"binding\":\"flashUp\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[48,50],\"inputRangeExpressions\":[{\"expression\":\"48\",\"sourceSpanSha256\":\"98010bd9270f9b100b6214a21754fd33bdc8d41b2bc9f9dd16ff54d3c34ffd71\"},{\"expression\":\"50\",\"sourceSpanSha256\":\"1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb\"}],\"location\":{\"column\":19,\"line\":31},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/draw-svg-trace.json",
+          "sha256": "d31147a9cc544e59403bd8151791921d1e8ee4ff7dd422a7bf9b71817d2ffb75"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/draw-svg-trace.mp4",
+          "sha256": "3a499a7cf617f9c22b3e3abab66f57b532e5010d36ba1e82793a8966a6459444"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/819309187a943477b4a267b4.json",
+          "sha256": "4551afe292a561f6bc80cd07a10198e35aed667ff96baa9485a6c9bb56352fb5"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.flashup"
+      ],
+      "rendererAdapter": "ShotcraftVectorPathAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+          "sha256": "654e26eef7357c64a828a6cbbd790331f9865e0e9c18768de15de46c281aacf5"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:draw-svg-trace:interpolate:002",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "flashDown",
+        "column": 21,
+        "driverKind": "INTERPOLATE",
+        "line": 35,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+        "sourceSha256": "654e26eef7357c64a828a6cbbd790331f9865e0e9c18768de15de46c281aacf5",
+        "trackSignatureSha256": "40edecb2b98446c9fda991015d663664e0e80a9e030f5ee35b25680c5256ee6e"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "1d4419e4edbdab589830f9087c57a9c710e91126cbd160c92bfbb3d20f46d200",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftVectorPathAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "40edecb2b98446c9fda991015d663664e0e80a9e030f5ee35b25680c5256ee6e",
+        "parametersJson": "{\"binding\":\"flashDown\",\"easingExpression\":\"Easing.out(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[50,56],\"inputRangeExpressions\":[{\"expression\":\"50\",\"sourceSpanSha256\":\"1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb\"},{\"expression\":\"56\",\"sourceSpanSha256\":\"7688b6ef52555962d008fff894223582c484517cea7da49ee67800adc7fc8866\"}],\"location\":{\"column\":21,\"line\":35},\"outputRange\":[1,0],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/draw-svg-trace.json",
+          "sha256": "d31147a9cc544e59403bd8151791921d1e8ee4ff7dd422a7bf9b71817d2ffb75"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/draw-svg-trace.mp4",
+          "sha256": "3a499a7cf617f9c22b3e3abab66f57b532e5010d36ba1e82793a8966a6459444"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/96cb02ebe1a9b57cd501eb2a.json",
+          "sha256": "06c3a3f2cca9e8dd1626c9f2b85148d77f250ea4aed2549b43f74bfba312011d"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.flashdown"
+      ],
+      "rendererAdapter": "ShotcraftVectorPathAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+          "sha256": "654e26eef7357c64a828a6cbbd790331f9865e0e9c18768de15de46c281aacf5"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:draw-svg-trace:interpolate:003",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "contentOp",
+        "column": 21,
+        "driverKind": "INTERPOLATE",
+        "line": 45,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+        "sourceSha256": "654e26eef7357c64a828a6cbbd790331f9865e0e9c18768de15de46c281aacf5",
+        "trackSignatureSha256": "94b40b1af012678c81319cd01e9a4a1f0c3031db4beba0bac9e1896cc519e943"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "1d4419e4edbdab589830f9087c57a9c710e91126cbd160c92bfbb3d20f46d200",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftVectorPathAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "94b40b1af012678c81319cd01e9a4a1f0c3031db4beba0bac9e1896cc519e943",
+        "parametersJson": "{\"binding\":\"contentOp\",\"easingExpression\":\"Easing.out(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[48,56],\"inputRangeExpressions\":[{\"expression\":\"48\",\"sourceSpanSha256\":\"98010bd9270f9b100b6214a21754fd33bdc8d41b2bc9f9dd16ff54d3c34ffd71\"},{\"expression\":\"56\",\"sourceSpanSha256\":\"7688b6ef52555962d008fff894223582c484517cea7da49ee67800adc7fc8866\"}],\"location\":{\"column\":21,\"line\":45},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/draw-svg-trace.json",
+          "sha256": "d31147a9cc544e59403bd8151791921d1e8ee4ff7dd422a7bf9b71817d2ffb75"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/draw-svg-trace.mp4",
+          "sha256": "3a499a7cf617f9c22b3e3abab66f57b532e5010d36ba1e82793a8966a6459444"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/423f82a591dbdc059487f92a.json",
+          "sha256": "0647271569e13711154408fcfc36e164a41b2da485c17d4cb84558f67c4035a1"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.contentop"
+      ],
+      "rendererAdapter": "ShotcraftVectorPathAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+          "sha256": "654e26eef7357c64a828a6cbbd790331f9865e0e9c18768de15de46c281aacf5"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:draw-svg-trace:interpolate:004",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "traceOp",
+        "column": 19,
+        "driverKind": "INTERPOLATE",
+        "line": 52,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+        "sourceSha256": "654e26eef7357c64a828a6cbbd790331f9865e0e9c18768de15de46c281aacf5",
+        "trackSignatureSha256": "ae5fca56e859847b6096eb84ddbf3012d5ea3418158fa3b7696bfe89f33b2ca7"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "1d4419e4edbdab589830f9087c57a9c710e91126cbd160c92bfbb3d20f46d200",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftVectorPathAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "ae5fca56e859847b6096eb84ddbf3012d5ea3418158fa3b7696bfe89f33b2ca7",
+        "parametersJson": "{\"binding\":\"traceOp\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[54,64],\"inputRangeExpressions\":[{\"expression\":\"54\",\"sourceSpanSha256\":\"2fca346db656187102ce806ac732e06a62df0dbb2829e511a770556d398e1a6e\"},{\"expression\":\"64\",\"sourceSpanSha256\":\"a68b412c4282555f15546cf6e1fc42893b7e07f271557ceb021821098dd66c1b\"}],\"location\":{\"column\":19,\"line\":52},\"outputRange\":[1,0],\"outputRangeExpressions\":[{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/draw-svg-trace.json",
+          "sha256": "d31147a9cc544e59403bd8151791921d1e8ee4ff7dd422a7bf9b71817d2ffb75"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/draw-svg-trace.mp4",
+          "sha256": "3a499a7cf617f9c22b3e3abab66f57b532e5010d36ba1e82793a8966a6459444"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/74abe80530ed55ee9d358179.json",
+          "sha256": "494cb7827863c4146148f0ea0aa01b39cfb68c5519e237e4a2d06c1bafd6643d"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.traceop"
+      ],
+      "rendererAdapter": "ShotcraftVectorPathAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+          "sha256": "654e26eef7357c64a828a6cbbd790331f9865e0e9c18768de15de46c281aacf5"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:draw-svg-trace:interpolate:005",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "up",
+        "column": 14,
+        "driverKind": "INTERPOLATE",
+        "line": 62,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+        "sourceSha256": "654e26eef7357c64a828a6cbbd790331f9865e0e9c18768de15de46c281aacf5",
+        "trackSignatureSha256": "86b3d2d9e35ee27b6ba8473aac2c5c29ef3ff8bb95ae4d0728baa209dafc2ec9"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "1d4419e4edbdab589830f9087c57a9c710e91126cbd160c92bfbb3d20f46d200",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftVectorPathAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "86b3d2d9e35ee27b6ba8473aac2c5c29ef3ff8bb95ae4d0728baa209dafc2ec9",
+        "parametersJson": "{\"binding\":\"up\",\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[68,86],\"inputRangeExpressions\":[{\"expression\":\"68\",\"sourceSpanSha256\":\"a21855da08cb102d1d217c53dc5824a3a795c1c1a44e971bf01ab9da3a2acbbf\"},{\"expression\":\"86\",\"sourceSpanSha256\":\"434c9b5ae514646bbd91b50032ca579efec8f22bf0b4aac12e65997c418e0dd6\"}],\"location\":{\"column\":14,\"line\":62},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/draw-svg-trace.json",
+          "sha256": "d31147a9cc544e59403bd8151791921d1e8ee4ff7dd422a7bf9b71817d2ffb75"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/draw-svg-trace.mp4",
+          "sha256": "3a499a7cf617f9c22b3e3abab66f57b532e5010d36ba1e82793a8966a6459444"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/9db4bc5ed56507d865962c65.json",
+          "sha256": "7daaece93ac353a3de511764b781b444da61973d4b455602a76012c867e9e994"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.up"
+      ],
+      "rendererAdapter": "ShotcraftVectorPathAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "card-grid",
+          "list",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "assemble",
+          "reveal",
+          "show-process"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "process"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+          "sha256": "654e26eef7357c64a828a6cbbd790331f9865e0e9c18768de15de46c281aacf5"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "draw-svg-trace",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftVectorPathAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "draw-svg-trace",
+  "effectHash": "58d26e4a7a085fe57f5b5dc122b0eee817cf828fd7f298aa623a31c9c8472d3e"
+}

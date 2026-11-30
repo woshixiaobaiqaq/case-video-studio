@@ -1,0 +1,255 @@
+{
+  "adapterFamilyId": "DATA_CHART_MOTION",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/particle-sand-fill.mp4",
+      "sha256": "a5aff1a7449aa6d05757af2062f9b6ef7d8c1a11435ffd493840b94f692cc8fd"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/data/particle-sand-fill.md",
+      "sha256": "cff599b6d2ee509dc0aa393a1ed26f62806e1c589f08c4c6f20ba32fc19ae237"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/data/particle-sand-fill/ParticleSandFill.tsx",
+        "sha256": "f0094421646b5c68af5a57592d4e7f554daeb94d8892aa4bbf40bf381ca97617"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5.333333,
+    "fps": 30,
+    "frameCount": 160
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "solidOp > 0",
+          "location": {
+            "column": 14,
+            "line": 69
+          }
+        },
+        {
+          "expression": "labelScale > 0",
+          "location": {
+            "column": 14,
+            "line": 76
+          }
+        },
+        {
+          "expression": "solidOp < 1",
+          "location": {
+            "column": 14,
+            "line": 87
+          }
+        },
+        {
+          "expression": "age <= 0",
+          "location": {
+            "column": 19,
+            "line": 90
+          }
+        },
+        {
+          "expression": "age < tLand",
+          "location": {
+            "column": 19,
+            "line": 98
+          }
+        },
+        {
+          "expression": "ba < 6",
+          "location": {
+            "column": 32,
+            "line": 102
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "c1f5de133b6e6e586936ca6a1a85ebd9f2c53043e7b2898c8b7b14a98add4511",
+          "location": {
+            "column": 8,
+            "line": 56
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/particle-sand-fill/ParticleSandFill.tsx#2485:5282"
+        },
+        {
+          "expressionSha256": "b05fed0fdf12f5765a2678bfe369b306b4a643d365f0de4b88b58b351b316c41",
+          "location": {
+            "column": 14,
+            "line": 69
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/particle-sand-fill/ParticleSandFill.tsx#3120:3413"
+        },
+        {
+          "expressionSha256": "e4cf1f09dc83e13045383a417bd469b3c341e13efc95aa2487fdc83ffd92fb69",
+          "location": {
+            "column": 14,
+            "line": 76
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/particle-sand-fill/ParticleSandFill.tsx#3428:3867"
+        },
+        {
+          "expressionSha256": "891eae28c46ea19d9c45fcdef48557a89e88ffa82124d58390e55e4284fc8826",
+          "location": {
+            "column": 14,
+            "line": 87
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/particle-sand-fill/ParticleSandFill.tsx#3935:5233"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 36
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "solidOp",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "doneAt",
+              "sourceSpanSha256": "b5698a5b1e0a81a9660adf6a2611452f1ab5908cfc615924a55d70bef492053b"
+            },
+            {
+              "expression": "doneAt + 10",
+              "sourceSpanSha256": "c0f6dbfe3a32f398cba2e3eb429f26b6287dae9d3ca3cbb9732e8cf08d5ad2b6"
+            }
+          ],
+          "location": {
+            "column": 25,
+            "line": 61
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "labelScale",
+          "easingExpression": "Easing.out(Easing.back(2.2))",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "doneAt + 6",
+              "sourceSpanSha256": "995ae0892db8d4a0125016e0149b1b8363facb07e54380c5a6cb70ccd12f9455"
+            },
+            {
+              "expression": "doneAt + 18",
+              "sourceSpanSha256": "b0fcd37ada93b17bd7c6c75ddce1c1bcfd4cd44129ffedfa4e664cc2d3cc241d"
+            }
+          ],
+          "location": {
+            "column": 28,
+            "line": 62
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 15,
+            "line": 70
+          },
+          "motionProperties": [
+            {
+              "expression": "solidOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/particle-sand-fill/ParticleSandFill.tsx#3151"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 15,
+            "line": 77
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${labelScale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/particle-sand-fill/ParticleSandFill.tsx#3462"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 17,
+            "line": 107
+          },
+          "motionProperties": [
+            {
+              "expression": "1 - solidOp",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/data/particle-sand-fill/ParticleSandFill.tsx#4936"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/data/particle-sand-fill/ParticleSandFill.tsx",
+        "sha256": "f0094421646b5c68af5a57592d4e7f554daeb94d8892aa4bbf40bf381ca97617"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "particle-sand-fill",
+  "extractionHash": "c5fa5f4aad65f8ca9d9837fda677202ba0395934add4d8ffdc520cc17f954d24"
+}

@@ -1,0 +1,419 @@
+{
+  "adapterFamilyId": "BRAND_REVEAL",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/brand-frame-snap.mp4",
+      "sha256": "b1011d7d5d1e3f555c6a74cb6c6f6c1402a3efc2a62f98c7ed32230bc85133c6"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/effects/brand-frame-snap.md",
+      "sha256": "76df6e490212f838a2c613b4ba28a32ae3149d9c5fec3cd3a51a64768e65b3c0"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/effects/brand-frame-snap/BrandFrameSnap.tsx",
+        "sha256": "4a90782092ade6c63ec05dc7e509096c03793242c60ceb836d6b491c34fbf94b"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.333333,
+    "fps": 30,
+    "frameCount": 130
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "f < FLIP_FRAME",
+          "location": {
+            "column": 34,
+            "line": 19
+          }
+        },
+        {
+          "expression": "mode === 'design'",
+          "location": {
+            "column": 22,
+            "line": 20
+          }
+        },
+        {
+          "expression": "sinceFlip >= 0 && sinceFlip < 3",
+          "location": {
+            "column": 17,
+            "line": 34
+          }
+        },
+        {
+          "expression": "sinceFlip >= 0",
+          "location": {
+            "column": 17,
+            "line": 34
+          }
+        },
+        {
+          "expression": "sinceFlip >= 0",
+          "location": {
+            "column": 21,
+            "line": 35
+          }
+        },
+        {
+          "expression": "mode === 'design'",
+          "location": {
+            "column": 17,
+            "line": 38
+          }
+        },
+        {
+          "expression": "mode === 'design'",
+          "location": {
+            "column": 37,
+            "line": 78
+          }
+        },
+        {
+          "expression": "flash > 0",
+          "location": {
+            "column": 8,
+            "line": 105
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "1aca80e8b55c802f7b43740da2990e1b5735bbb323d93eb5ebda8395b04025e2",
+          "location": {
+            "column": 16,
+            "line": 73
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/brand-frame-snap/BrandFrameSnap.tsx#3175:3180"
+        },
+        {
+          "expressionSha256": "4aa4698c96c1a09197bd8c3a598651b4c5ddffba76791466e8e7c7f1c51da52b",
+          "location": {
+            "column": 8,
+            "line": 84
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/brand-frame-snap/BrandFrameSnap.tsx#3539:3963"
+        },
+        {
+          "expressionSha256": "1aca80e8b55c802f7b43740da2990e1b5735bbb323d93eb5ebda8395b04025e2",
+          "location": {
+            "column": 10,
+            "line": 101
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/brand-frame-snap/BrandFrameSnap.tsx#4316:4321"
+        },
+        {
+          "expressionSha256": "336e117895337e5aeac9966cbafac2333519e463d1b9f953f062a61782f7d40d",
+          "location": {
+            "column": 8,
+            "line": 105
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/brand-frame-snap/BrandFrameSnap.tsx#4365:4485"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 18
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "winY",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "drop",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 28
+          },
+          "outputRange": [
+            560,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "560",
+              "sourceSpanSha256": "6bcaea9882504292b2f6ea37a84b215463e71ab73b824ee90ecdc10c8dde71ed"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "winS",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "drop",
+          "inputRange": [
+            0,
+            1
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 29
+          },
+          "outputRange": [
+            0.82,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0.82",
+              "sourceSpanSha256": "5bcccbeaf5d2a2118d29892cbe54534cecba8f031e0c9333632281250d7cf5f5"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "winO",
+          "easingExpression": null,
+          "extrapolateLeft": null,
+          "extrapolateRight": "clamp",
+          "inputExpression": "drop",
+          "inputRange": [
+            0,
+            0.25
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "0.25",
+              "sourceSpanSha256": "a30a043314fa89294fa2c1c989a01fbb5329e5c085a5c5a8d27317656de24ae0"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 30
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 17,
+            "line": 15
+          },
+          "name": "easeOut",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/brand-frame-snap/BrandFrameSnap.tsx#546:583",
+          "sourceSpanSha256": "1916f210ec891bc35249ff7a6abef24db0e4462aaf4ba2aded61b5f6e3e9bc9c"
+        },
+        {
+          "location": {
+            "column": 17,
+            "line": 14
+          },
+          "name": "clamp01",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/brand-frame-snap/BrandFrameSnap.tsx#486:528",
+          "sourceSpanSha256": "89110908aee5d3366fa0cf59f8f38e071bb1fb4e5cca072805df5cc9b80d0847"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 43
+          },
+          "motionProperties": [
+            {
+              "expression": "frameW + snapPulse",
+              "property": "inset"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/brand-frame-snap/BrandFrameSnap.tsx#1733"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 48
+          },
+          "motionProperties": [
+            {
+              "expression": "`translate(-50%, -50%) translateY(${winY}px) scale(${winS})`",
+              "property": "transform"
+            },
+            {
+              "expression": "winO",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/brand-frame-snap/BrandFrameSnap.tsx#1918"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 13,
+            "line": 67
+          },
+          "motionProperties": [
+            {
+              "expression": "frameColor",
+              "property": "background"
+            },
+            {
+              "expression": "winO",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/brand-frame-snap/BrandFrameSnap.tsx#2867"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 90
+          },
+          "motionProperties": [
+            {
+              "expression": "sha256:d549346fea4865f57b081a10520bea196dc934cbc2cc7acff4c8d00eaad85740",
+              "property": "SOURCE_STYLE_OBJECT"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/brand-frame-snap/BrandFrameSnap.tsx#3874"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 94
+          },
+          "motionProperties": [
+            {
+              "expression": "frameW + snapPulse",
+              "property": "height"
+            },
+            {
+              "expression": "frameGrow",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/brand-frame-snap/BrandFrameSnap.tsx#4005"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 106
+          },
+          "motionProperties": [
+            {
+              "expression": "flash",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/brand-frame-snap/BrandFrameSnap.tsx#4388"
+        },
+        {
+          "jsxTag": "SOURCE_COMPONENT",
+          "location": {
+            "column": 13,
+            "line": 78
+          },
+          "motionProperties": [
+            {
+              "expression": "mode === 'design' ? 'A' : 'B'",
+              "property": "attribute:variant"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/effects/brand-frame-snap/BrandFrameSnap.tsx#3369"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/effects/brand-frame-snap/BrandFrameSnap.tsx",
+        "sha256": "4a90782092ade6c63ec05dc7e509096c03793242c60ceb836d6b491c34fbf94b"
+      },
+      "springTracks": [
+        {
+          "binding": "drop",
+          "config": {
+            "damping": 16,
+            "mass": 1,
+            "stiffness": 110
+          },
+          "durationInFrames": null,
+          "fpsExpression": "FPS",
+          "frameExpression": "f - 14",
+          "implicitDefaults": [],
+          "location": {
+            "column": 16,
+            "line": 27
+          }
+        }
+      ]
+    }
+  ],
+  "styleId": "brand-frame-snap",
+  "extractionHash": "a92fa7163c742bf6ab55947b83bfc0efb1bc65f8d02a484a29b8c2466141eb40"
+}

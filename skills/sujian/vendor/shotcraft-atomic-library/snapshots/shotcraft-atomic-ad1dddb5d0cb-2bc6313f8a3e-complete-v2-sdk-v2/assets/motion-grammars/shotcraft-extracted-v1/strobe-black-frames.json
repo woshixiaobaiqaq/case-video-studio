@@ -1,0 +1,176 @@
+{
+  "adapterFamilyId": "EDIT_RHYTHM_SEQUENCE",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/strobe-black-frames.mp4",
+      "sha256": "da65625863245511329734aea2c34b3fc7a81a105c716abc059ef9ab1a45a1b4"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/rhythm/rhythm-interrupt-moves.md",
+      "sha256": "e841a4213854f4e3ac0e897cc4dca6a0ccf2427e22f12f68a26908593c591986"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/rhythm-interrupt-moves/StrobeBlackFrames.tsx",
+        "sha256": "0b8da8214c0c3741cfd5a848cfc264e47d71c6a1d62e8ff7bc3b559c58f01f85"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.5,
+    "fps": 30,
+    "frameCount": 135
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "black",
+          "location": {
+            "column": 8,
+            "line": 87
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "e3168ac8799a0c6745a507f86c99622ec57d94e26af8d49db9367b27bfe16af9",
+          "location": {
+            "column": 8,
+            "line": 87
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/rhythm-interrupt-moves/StrobeBlackFrames.tsx#2736:2925"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 43
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": null,
+          "easingExpression": "Easing.in(Easing.quad)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            0,
+            80
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "80",
+              "sourceSpanSha256": "48449a14a4ff7d79bb7a1b6f3d488eba397c36ef25634c111b49baf362511afc"
+            }
+          ],
+          "location": {
+            "column": 7,
+            "line": 32
+          },
+          "outputRange": [
+            1,
+            1.05
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1.0",
+              "sourceSpanSha256": "d0ff5974b6aa52cf562bea5921840c032a860a91a3512f7fe8f768f6bbe005f6"
+            },
+            {
+              "expression": "1.05",
+              "sourceSpanSha256": "00fef940a6aaf1e03dc157bcb46b818823ad5b5928a9011d7006809f08931eb4"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [
+        {
+          "location": {
+            "column": 17,
+            "line": 30
+          },
+          "name": "scaleAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/rhythm-interrupt-moves/StrobeBlackFrames.tsx#1224:1429",
+          "sourceSpanSha256": "fd83654fccdcb063f11ec9f040d9bbb3ce119e64248454b4c6d78ce45f8be587"
+        },
+        {
+          "location": {
+            "column": 17,
+            "line": 40
+          },
+          "name": "pulseAt",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/rhythm-interrupt-moves/StrobeBlackFrames.tsx#1470:1524",
+          "sourceSpanSha256": "88a87bdf296c0589504a73ec37038dc4d93109a48914738d683b4dea7d634645"
+        },
+        {
+          "location": {
+            "column": 17,
+            "line": 26
+          },
+          "name": "isBlack",
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/rhythm-interrupt-moves/StrobeBlackFrames.tsx#1089:1159",
+          "sourceSpanSha256": "4e868714407959b1ddfa22529cab92ad9b5e625f4d257c222fb1a5ac61a4afcc"
+        }
+      ],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 5,
+            "line": 49
+          },
+          "motionProperties": [
+            {
+              "expression": "`brightness(${b})`",
+              "property": "filter"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/rhythm-interrupt-moves/StrobeBlackFrames.tsx#1717"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 59
+          },
+          "motionProperties": [
+            {
+              "expression": "`scale(${s})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/rhythm-interrupt-moves/StrobeBlackFrames.tsx#1921"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/rhythm-interrupt-moves/StrobeBlackFrames.tsx",
+        "sha256": "0b8da8214c0c3741cfd5a848cfc264e47d71c6a1d62e8ff7bc3b559c58f01f85"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "strobe-black-frames",
+  "extractionHash": "cc39935028225681b00a4f6161eb62c42538114ec65770f668fe9d0c92c88e0d"
+}

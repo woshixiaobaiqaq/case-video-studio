@@ -1,0 +1,177 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/icon-field-colorize.mp4",
+      "sha256": "ccaee7026ac91bb93a4990f7403093452145672d1172d34b04255ea62c9533a6"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/opening/icon-field-colorize.md",
+      "sha256": "987a9354ef9f933965c5bea27c6aa9b8e22b9150114b2c7dd85052f2c692b6a4"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/opening/icon-field-colorize/IconFieldColorize.tsx",
+        "sha256": "d80a950a762bddc1b1b26e6459aabdc47145316f2c873f00845bcba7a6ed6590"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "ap <= 0",
+          "location": {
+            "column": 11,
+            "line": 58
+          }
+        },
+        {
+          "expression": "ap < 1",
+          "location": {
+            "column": 27,
+            "line": 61
+          }
+        },
+        {
+          "expression": "p > 0",
+          "location": {
+            "column": 13,
+            "line": 73
+          }
+        }
+      ],
+      "dynamicContentBindings": [],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 45
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "ap",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "t0",
+              "sourceSpanSha256": "512f26ada3c3d634ac3c6b12b7b33cb50bb0963c3f6d9924241619c84ec78ff2"
+            },
+            {
+              "expression": "t0 + 8",
+              "sourceSpanSha256": "49a855aacb24b8c754d6a691396f9146feb0358eebe37d8b8b3e18ab16729ef4"
+            }
+          ],
+          "location": {
+            "column": 18,
+            "line": 55
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        },
+        {
+          "binding": "p",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "arrive",
+              "sourceSpanSha256": "6dc09a300747b82d8bfe9d509ede4fb228e3c27204185e8c5e6188340904d9e0"
+            },
+            {
+              "expression": "arrive + 3",
+              "sourceSpanSha256": "280e1be766a5b1560325a040e605f96ad4222a6d789d2bbcdf0710db449a7a69"
+            }
+          ],
+          "location": {
+            "column": 19,
+            "line": 70
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 82
+          },
+          "motionProperties": [
+            {
+              "expression": "ap",
+              "property": "opacity"
+            },
+            {
+              "expression": "`scale(${appearScale * flipPop})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/opening/icon-field-colorize/IconFieldColorize.tsx#4661"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/opening/icon-field-colorize/IconFieldColorize.tsx",
+        "sha256": "d80a950a762bddc1b1b26e6459aabdc47145316f2c873f00845bcba7a6ed6590"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "icon-field-colorize",
+  "extractionHash": "f2899904d409cf83b5d33da4f0a1d593b5c00cdeb92a4374b449c8226457c55f"
+}

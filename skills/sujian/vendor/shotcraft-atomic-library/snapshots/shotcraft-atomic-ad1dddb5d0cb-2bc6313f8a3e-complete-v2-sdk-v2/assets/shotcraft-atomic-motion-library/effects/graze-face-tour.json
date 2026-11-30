@@ -1,0 +1,361 @@
+{
+  "adapterFamilyId": "ELEMENT_FOCUS_CAMERA",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "CAMERA",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:graze-face-tour:interpolate:000",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "x",
+        "column": 13,
+        "driverKind": "INTERPOLATE",
+        "line": 330,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx",
+        "sourceSha256": "67a92ec45709381b23e79b669a154c9fab2d4ce4997d95226c97c297fd038165",
+        "trackSignatureSha256": "81cd223799ffedd35ee90ed85e76073d81153b68e80bf65865b0a305a8a9ac77"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "8b940da51431fa70fcc84e342c8bab712293cb4e79406b0ac402723448e186a9",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "cam.x[0]",
+            "required": true
+          },
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "cam.x[1]",
+            "required": true
+          },
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "t",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftElementFocusAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.x",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "81cd223799ffedd35ee90ed85e76073d81153b68e80bf65865b0a305a8a9ac77",
+        "parametersJson": "{\"binding\":\"x\",\"easingExpression\":\"Easing.bezier(0.45, 0, 0.25, 1)\",\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"t\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":13,\"line\":330},\"outputRange\":null,\"outputRangeExpressions\":[{\"expression\":\"cam.x\",\"sourceSpanSha256\":\"45b65ef1eb5ec6faad1fea296949b432459f7395e9b29cc75e604bbc1e2892ce\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/graze-face-tour.json",
+          "sha256": "e8de8bd9c770536c51cbe35a564f160c8cea569f7769ed1d3164506715439a91"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/graze-face-tour.mp4",
+          "sha256": "c1c8b50d0af0441c2af68d01cb5b13d7b0c82efbce248a2a9b651b84b82b30b2"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/7ee262399e96f9417809c06e.json",
+          "sha256": "3f273daf2b37a63991ffc8c52ea862289756b1fc7876df9baef1275c28e8caa0"
+        }
+      ],
+      "propertyDomains": [
+        "composition.x"
+      ],
+      "rendererAdapter": "ShotcraftElementFocusAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "full-page-capture",
+          "image",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "focus",
+          "inspect",
+          "reveal"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx",
+          "sha256": "67a92ec45709381b23e79b669a154c9fab2d4ce4997d95226c97c297fd038165"
+        }
+      ],
+      "targetLayer": "COMPOSITION"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "CAMERA",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:graze-face-tour:interpolate:001",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "y",
+        "column": 13,
+        "driverKind": "INTERPOLATE",
+        "line": 331,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx",
+        "sourceSha256": "67a92ec45709381b23e79b669a154c9fab2d4ce4997d95226c97c297fd038165",
+        "trackSignatureSha256": "17d29f1a73377292c094fe2d229a2d8a4df2cb9d9aad3c334dc0335c0d373642"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "656cf250d84e0428ed49e6ef84c75cb45444f9980fe6d569b61f1012886d2d69",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "cam.y[0]",
+            "required": true
+          },
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "cam.y[1]",
+            "required": true
+          },
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "t",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftElementFocusAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.y",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "17d29f1a73377292c094fe2d229a2d8a4df2cb9d9aad3c334dc0335c0d373642",
+        "parametersJson": "{\"binding\":\"y\",\"easingExpression\":\"Easing.bezier(0.45, 0, 0.25, 1)\",\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"t\",\"inputRange\":[0,1],\"inputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"location\":{\"column\":13,\"line\":331},\"outputRange\":null,\"outputRangeExpressions\":[{\"expression\":\"cam.y\",\"sourceSpanSha256\":\"391fa100a35f4052d190c71cd77ecee56df7308fe7f7b3b4969c6b0f3166d395\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/graze-face-tour.json",
+          "sha256": "e8de8bd9c770536c51cbe35a564f160c8cea569f7769ed1d3164506715439a91"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/graze-face-tour.mp4",
+          "sha256": "c1c8b50d0af0441c2af68d01cb5b13d7b0c82efbce248a2a9b651b84b82b30b2"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/33a980ec7db8c55177955dbd.json",
+          "sha256": "be189e1844e63eb9cb1809f3f98ac1c15737c8ff2622d73d9c98af2ac6138e86"
+        }
+      ],
+      "propertyDomains": [
+        "composition.y"
+      ],
+      "rendererAdapter": "ShotcraftElementFocusAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "full-page-capture",
+          "image",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "focus",
+          "inspect",
+          "reveal"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx",
+          "sha256": "67a92ec45709381b23e79b669a154c9fab2d4ce4997d95226c97c297fd038165"
+        }
+      ],
+      "targetLayer": "COMPOSITION"
+    },
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "CAMERA",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:graze-face-tour:interpolate:002",
+      "capability": "OPACITY_REVEAL",
+      "codeRef": {
+        "binding": "opacity",
+        "column": 25,
+        "driverKind": "INTERPOLATE",
+        "line": 433,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx",
+        "sourceSha256": "67a92ec45709381b23e79b669a154c9fab2d4ce4997d95226c97c297fd038165",
+        "trackSignatureSha256": "1f0e87e4dc39ae4195b365f75234f4fd12a705789b8b2eeae02079e435ee46c7"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "OPACITY_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "499a7f551f079aceb240811a8832ffd17cf10acb1e726e30b016cfb30d7457ce",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "SEGS.length",
+            "required": true
+          },
+          {
+            "bindingKind": "CURRENT_COLLECTION",
+            "name": "i",
+            "required": true
+          },
+          {
+            "bindingKind": "SOURCE_PROGRAM_BINDING",
+            "name": "local",
+            "required": true
+          }
+        ],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftElementFocusAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "opacity",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "1f0e87e4dc39ae4195b365f75234f4fd12a705789b8b2eeae02079e435ee46c7",
+        "parametersJson": "{\"binding\":\"opacity\",\"easingExpression\":null,\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"local\",\"inputRange\":[-7,0,43,50],\"inputRangeExpressions\":[{\"expression\":\"-FADE\",\"sourceSpanSha256\":\"4415bcca0737186189df43a00f76998da4a7110f95b345bf1a3f87b485b6c4f4\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"SEG_LEN - FADE\",\"sourceSpanSha256\":\"d4954a64c62c402dd78913c4bedf7574496f6a1818a1cf8f6d19a2b68a6e48c1\"},{\"expression\":\"SEG_LEN\",\"sourceSpanSha256\":\"e08f821f30c6b328451ded6149d38dac762cebc502afed0313ce5e04e4f6fc0f\"}],\"location\":{\"column\":25,\"line\":433},\"outputRange\":null,\"outputRangeExpressions\":[{\"expression\":\"i === 0 ? 1 : 0\",\"sourceSpanSha256\":\"d0155379eb8416ad2aa3cc64ccb27cbaa6475ad0539644459b608048409c6ae5\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"i === SEGS.length - 1 ? 1 : 0\",\"sourceSpanSha256\":\"84fc8a9a37df6bdea1a2bdc45d2a9c9f706af614bc0f7755d8a4e85c1c00d241\"}],\"rangeResolution\":\"SOURCE_EXPRESSIONS_LOCKED\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/graze-face-tour.json",
+          "sha256": "e8de8bd9c770536c51cbe35a564f160c8cea569f7769ed1d3164506715439a91"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/graze-face-tour.mp4",
+          "sha256": "c1c8b50d0af0441c2af68d01cb5b13d7b0c82efbce248a2a9b651b84b82b30b2"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/192363a45bce9d80956d3201.json",
+          "sha256": "f13d506b8b01496ca6d7a3bb93108a04ddc9db7895f6cc4160e4e6a0624a6aad"
+        }
+      ],
+      "propertyDomains": [
+        "composition.opacity"
+      ],
+      "rendererAdapter": "ShotcraftElementFocusAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "full-page-capture",
+          "image",
+          "product-ui"
+        ],
+        "semanticActions": [
+          "focus",
+          "inspect",
+          "reveal"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "implementation-path"
+        ],
+        "understandingTasks": [
+          "inspect",
+          "locate",
+          "read"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/camera/graze-face-tour/GrazeFaceTour.tsx",
+          "sha256": "67a92ec45709381b23e79b669a154c9fab2d4ce4997d95226c97c297fd038165"
+        }
+      ],
+      "targetLayer": "COMPOSITION"
+    }
+  ],
+  "blockers": [],
+  "cardId": "graze-face-tour",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftElementFocusAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "graze-face-tour",
+  "effectHash": "fdcfee870d3c2a1b23f655bca3320667b623cc0ea961d669158d64282ab89bb7"
+}

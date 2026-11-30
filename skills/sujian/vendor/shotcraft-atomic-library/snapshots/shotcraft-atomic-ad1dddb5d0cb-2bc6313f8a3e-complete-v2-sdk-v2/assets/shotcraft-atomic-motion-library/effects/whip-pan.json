@@ -1,0 +1,113 @@
+{
+  "adapterFamilyId": "SCENE_PAIR_TRANSITION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:whip-pan:interpolate:000",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "dx",
+        "column": 14,
+        "driverKind": "INTERPOLATE",
+        "line": 16,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/transition/shot-transitions/WhipPanReal.tsx",
+        "sourceSha256": "eda7132e8c2e142be87995b50a30e48c60c925872a9047c6bb8f54a8406be37f",
+        "trackSignatureSha256": "caf9f3e77e40aa08e4f997c47db7c3a1e5bb18c7bc94bd417a3aadad74f48e62"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "d5b7e1fe149d634a412a20c611d30c7694c3ff9a7ce7c6f36e9b28d74a4ba8b4",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftScenePairTransitionAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.translate",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "caf9f3e77e40aa08e4f997c47db7c3a1e5bb18c7bc94bd417a3aadad74f48e62",
+        "parametersJson": "{\"binding\":\"dx\",\"easingExpression\":\"Easing.bezier(0.6, 0, 0.4, 1)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[35,43],\"inputRangeExpressions\":[{\"expression\":\"35\",\"sourceSpanSha256\":\"9f14025af0065b30e47e23ebb3b491d39ae8ed17d33739e5ff3827ffb3634953\"},{\"expression\":\"43\",\"sourceSpanSha256\":\"44cb730c420480a0477b505ae68af508fb90f96cf0ec54c6ad16949dd427f13a\"}],\"location\":{\"column\":14,\"line\":16},\"outputRange\":[0,2880],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"SWING\",\"sourceSpanSha256\":\"245e7f1f1d501a36bccafb42fb83df469dad0ab55e57821165c7c9524243947c\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/whip-pan.json",
+          "sha256": "c9ed767dfcfc8575d5e71cba7906c5b9d619a403963f786d401b0fa9d425d0f8"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/whip-pan.mp4",
+          "sha256": "1a97803606738750243a4676f7779f2bda128b2410fef06bfc3e8546e0324154"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/599c3279c8ff3ebb5e71db2e.json",
+          "sha256": "edaf91e6a27a52e0204efaa22d35314d38671c7a22cca450a1ec2502de86a8fa"
+        }
+      ],
+      "propertyDomains": [
+        "evidence.dx"
+      ],
+      "rendererAdapter": "ShotcraftScenePairTransitionAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "medium"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "scene-pair"
+        ],
+        "semanticActions": [
+          "connect",
+          "transition"
+        ],
+        "timelineRoles": [
+          "chapter",
+          "transition"
+        ],
+        "understandingTasks": [
+          "chapter",
+          "trace"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/transition/shot-transitions/WhipPanReal.tsx",
+          "sha256": "eda7132e8c2e142be87995b50a30e48c60c925872a9047c6bb8f54a8406be37f"
+        }
+      ],
+      "targetLayer": "EVIDENCE"
+    }
+  ],
+  "blockers": [],
+  "cardId": "shot-transitions",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftScenePairTransitionAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "whip-pan",
+  "effectHash": "e8acc955f50d71e23c80c1684e171ddd6842bba7b3867f788e566499499dc908"
+}

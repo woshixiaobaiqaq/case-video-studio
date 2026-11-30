@@ -1,0 +1,116 @@
+{
+  "adapterFamilyId": "NUMERIC_EVIDENCE_MOTION",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:counter-tick-sparks:interpolate:000",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 7,
+        "driverKind": "INTERPOLATE",
+        "line": 44,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/data/particle-celebrate-hits/CounterTickSparks.tsx",
+        "sourceSha256": "c03d41ef49c1d0c919834c037b59d1aed772a555847631bf56a5b3b8736b9aca",
+        "trackSignatureSha256": "b39d6fb6c4a69b075b09bdf16e365b18e0dc2ea8993cee39d012b22383b6e355"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "11cb4ecc481d291630959c07ba564bd030f6701af50a20368014a28560ab7380",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftNumericEvidenceAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "b39d6fb6c4a69b075b09bdf16e365b18e0dc2ea8993cee39d012b22383b6e355",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":\"Easing.out(Easing.quad)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[78,83,94],\"inputRangeExpressions\":[{\"expression\":\"COUNT_END\",\"sourceSpanSha256\":\"621cdc69d6862245d232312efedbc82bcdba7f9d709ce8aec37ec8df72f3f1fb\"},{\"expression\":\"COUNT_END + 5\",\"sourceSpanSha256\":\"28c3386d7b8453857f631aaca8f8150b857f793bfecf34d05f3f58aaad3ff1bd\"},{\"expression\":\"COUNT_END + 16\",\"sourceSpanSha256\":\"828873fc3cb7abb5f21e7f85f6b666888c335bfba9b8f9539e0702f4b28f747e\"}],\"location\":{\"column\":7,\"line\":44},\"outputRange\":[0,1,0],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"},{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/counter-tick-sparks.json",
+          "sha256": "5b5ec164f9b85822d4b10b8c35f1d535273b167b691d5a1e02260bdb04595894"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/counter-tick-sparks.mp4",
+          "sha256": "44c3eea8e5de670f54d430e43b4091b9dee9a81bcabb18cc1be94c0d8189e4bc"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/50f993f8cbe0a22bcfa1d251.json",
+          "sha256": "4a2d91c6a3fa4330936436535c698ed1a8852ba88c517d8eacc05b1bea5d66d6"
+        }
+      ],
+      "propertyDomains": [
+        "data.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftNumericEvidenceAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "before-after-images",
+          "chart",
+          "numeric-result"
+        ],
+        "semanticActions": [
+          "reveal-difference",
+          "show-growth",
+          "verify-result"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "compare",
+          "read",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/data/particle-celebrate-hits/CounterTickSparks.tsx",
+          "sha256": "c03d41ef49c1d0c919834c037b59d1aed772a555847631bf56a5b3b8736b9aca"
+        }
+      ],
+      "targetLayer": "DATA"
+    }
+  ],
+  "blockers": [],
+  "cardId": "particle-celebrate-hits",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftNumericEvidenceAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "counter-tick-sparks",
+  "effectHash": "867f4d4ed88d5de2eced5c96c2bf77839acdb5c19bb5169eaa752e48eea67d14"
+}

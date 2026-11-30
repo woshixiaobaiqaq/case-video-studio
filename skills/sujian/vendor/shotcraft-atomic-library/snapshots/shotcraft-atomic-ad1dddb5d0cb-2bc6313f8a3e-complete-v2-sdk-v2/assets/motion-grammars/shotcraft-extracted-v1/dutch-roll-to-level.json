@@ -1,0 +1,360 @@
+{
+  "adapterFamilyId": "FULL_FRAME_MEDIA_CAMERA",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/dutch-roll-to-level.mp4",
+      "sha256": "fda302fd4d63ac710ffb2af534496de88be682d3dc96c403f80e193903d016f9"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/camera/tension-camera-moves.md",
+      "sha256": "6612ba598559261d2bb556bd536eeb1659490102a48b57e034fe053e10774631"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/DutchRollToLevel.tsx",
+        "sha256": "de3f0848a382c77d5f1d7824041fce6a371cef804be592845fba981dd83564d0"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 4.666667,
+    "fps": 30,
+    "frameCount": 140
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "f < ROLL",
+          "location": {
+            "column": 5,
+            "line": 28
+          }
+        },
+        {
+          "expression": "f < ROLL + 14",
+          "location": {
+            "column": 9,
+            "line": 30
+          }
+        }
+      ],
+      "dynamicContentBindings": [],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "f",
+          "location": {
+            "column": 13,
+            "line": 14
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "driftFade",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            70,
+            76
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "ROLL",
+              "sourceSpanSha256": "c359a5c2c450e509083b070a74c687761adf68df799a1bd164a16ca72aaf621e"
+            },
+            {
+              "expression": "ROLL + 6",
+              "sourceSpanSha256": "515b24b77074be85e3f3980e310f525a51dd0bfca719e7b753083e506ab72320"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 21
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": null,
+          "extrapolateRight": null,
+          "inputExpression": "f",
+          "inputRange": [
+            70,
+            84
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "ROLL",
+              "sourceSpanSha256": "c359a5c2c450e509083b070a74c687761adf68df799a1bd164a16ca72aaf621e"
+            },
+            {
+              "expression": "ROLL + 14",
+              "sourceSpanSha256": "f54c9194157952098e452dadc01a02d7b474568f263305d92077a7e082dd27ef"
+            }
+          ],
+          "location": {
+            "column": 11,
+            "line": 31
+          },
+          "outputRange": [
+            -10,
+            1.2
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "-10",
+              "sourceSpanSha256": "c171d4ec282b23db89a99880cd624e9ba2940c1d894783602edab5d7481dc1ea"
+            },
+            {
+              "expression": "1.2",
+              "sourceSpanSha256": "77ac319bfe1979e2d799d9e6987e65feb54f61511c03552ebae990826c208590"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": "Easing.inOut(Easing.quad)",
+          "extrapolateLeft": null,
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            84,
+            94
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "ROLL + 14",
+              "sourceSpanSha256": "f54c9194157952098e452dadc01a02d7b474568f263305d92077a7e082dd27ef"
+            },
+            {
+              "expression": "LEVEL",
+              "sourceSpanSha256": "d81674b2bdd5e6040532eea9bf30c4e1813f87db874078284dd00cfa198e47fc"
+            }
+          ],
+          "location": {
+            "column": 11,
+            "line": 34
+          },
+          "outputRange": [
+            1.2,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1.2",
+              "sourceSpanSha256": "77ac319bfe1979e2d799d9e6987e65feb54f61511c03552ebae990826c208590"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "scale",
+          "easingExpression": "Easing.inOut(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            70,
+            94
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "ROLL",
+              "sourceSpanSha256": "c359a5c2c450e509083b070a74c687761adf68df799a1bd164a16ca72aaf621e"
+            },
+            {
+              "expression": "LEVEL",
+              "sourceSpanSha256": "d81674b2bdd5e6040532eea9bf30c4e1813f87db874078284dd00cfa198e47fc"
+            }
+          ],
+          "location": {
+            "column": 17,
+            "line": 43
+          },
+          "outputRange": [
+            1.15,
+            1.08
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1.15",
+              "sourceSpanSha256": "9f0e787f95cbd2f66f1e46e720ad917e5e2ccbf6336a4e7bbc9367db78b99a5f"
+            },
+            {
+              "expression": "1.08",
+              "sourceSpanSha256": "2af765db0219612b34a92b3043fb46afcac1c3df9cb094c6b992ff82f84b7441"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "alertOpacity",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            70,
+            82
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "ROLL",
+              "sourceSpanSha256": "c359a5c2c450e509083b070a74c687761adf68df799a1bd164a16ca72aaf621e"
+            },
+            {
+              "expression": "ROLL + 12",
+              "sourceSpanSha256": "7d1a9700f32614e67f27358d3aca50aac9aedcdfe79c22c3f4d634678ba0efbe"
+            }
+          ],
+          "location": {
+            "column": 24,
+            "line": 50
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "cleanOpacity",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "f",
+          "inputRange": [
+            78,
+            92
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "ROLL + 8",
+              "sourceSpanSha256": "0571e0bac321a2ddab7cad9fab525e9ff39cc1627b02c8ac9f0b1e2fe9b9a9d0"
+            },
+            {
+              "expression": "ROLL + 22",
+              "sourceSpanSha256": "2d6a9dbf005547b59db51ed976766eed0eca0d782b81b4c610441b2f19b867a7"
+            }
+          ],
+          "location": {
+            "column": 24,
+            "line": 54
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 7,
+            "line": 61
+          },
+          "motionProperties": [
+            {
+              "expression": "`translateY(${y}px) rotate(${rot}deg) scale(${scale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/DutchRollToLevel.tsx#1924"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 72
+          },
+          "motionProperties": [
+            {
+              "expression": "alertOpacity * 0.92",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/DutchRollToLevel.tsx#2219"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 9,
+            "line": 104
+          },
+          "motionProperties": [
+            {
+              "expression": "cleanOpacity",
+              "property": "opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/DutchRollToLevel.tsx#3142"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/camera/tension-camera-moves/DutchRollToLevel.tsx",
+        "sha256": "de3f0848a382c77d5f1d7824041fce6a371cef804be592845fba981dd83564d0"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "dutch-roll-to-level",
+  "extractionHash": "b390d8848978ffa447c4bd35d7544d3ce26cf47b0852dec2c04fe2feb49f8dd8"
+}

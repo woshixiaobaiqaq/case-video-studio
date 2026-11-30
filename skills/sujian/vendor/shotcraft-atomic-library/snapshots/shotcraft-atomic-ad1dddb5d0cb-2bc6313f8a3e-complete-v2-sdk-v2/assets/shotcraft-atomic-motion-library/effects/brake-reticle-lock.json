@@ -1,0 +1,601 @@
+{
+  "adapterFamilyId": "SCROLL_TIMELINE_EVIDENCE",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:brake-reticle-lock:interpolate:000",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 12,
+        "driverKind": "INTERPOLATE",
+        "line": 29,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx",
+        "sourceSha256": "a46716c0f5bac8e2967c7c094b71fbe1e46746e42a7c4b871acfe8402cec5be9",
+        "trackSignatureSha256": "96b7c94ac0396ae7422aa790abeb357a9a1e03b204f6224a0378fced24385b6f"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "BUILD",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "e4f6217b27106efc7973c24caba4871a32a2e0b2ea114e3f29dbfb495ffb9556",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftScrollTimelineAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "96b7c94ac0396ae7422aa790abeb357a9a1e03b204f6224a0378fced24385b6f",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":\"Easing.in(Easing.sin)\",\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"f\",\"inputRange\":[12,50],\"inputRangeExpressions\":[{\"expression\":\"SCROLL_START\",\"sourceSpanSha256\":\"d45f0325e68a4427641af16542e866ade5f8b6884cbe1931a221dff28b2af171\"},{\"expression\":\"50\",\"sourceSpanSha256\":\"1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb\"}],\"location\":{\"column\":12,\"line\":29},\"outputRange\":[0,3770],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"FINAL_SCROLL - 430\",\"sourceSpanSha256\":\"636badce4d447b03d29c42e206da7ba71fce7125c2e3fe88a830e46836b83aad\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/brake-reticle-lock.json",
+          "sha256": "22803383d0e27f91164d8482f9d0375b7f47c27eb14984aaafc47cbb9d74b352"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/brake-reticle-lock.mp4",
+          "sha256": "a3f96e0937e6d6d52467532ecf70728e7283157217d183dea0930d83af5f03bf"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/2861c54169d8a495634b8cc0.json",
+          "sha256": "17e33a734112103369a5e8e9b8ba1c4526da50a4cc689d817e43da1af60ad7c7"
+        }
+      ],
+      "propertyDomains": [
+        "data.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftScrollTimelineAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "before-after-images",
+          "chart",
+          "numeric-result"
+        ],
+        "semanticActions": [
+          "reveal-difference",
+          "show-growth",
+          "verify-result"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "compare",
+          "read",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx",
+          "sha256": "a46716c0f5bac8e2967c7c094b71fbe1e46746e42a7c4b871acfe8402cec5be9"
+        }
+      ],
+      "targetLayer": "DATA"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:brake-reticle-lock:interpolate:001",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 12,
+        "driverKind": "INTERPOLATE",
+        "line": 34,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx",
+        "sourceSha256": "a46716c0f5bac8e2967c7c094b71fbe1e46746e42a7c4b871acfe8402cec5be9",
+        "trackSignatureSha256": "1bc76d7bc6cdbfd1ef99251bd8f19ec2406ffc959a9f6ae22c11720281d36f6d"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "e4f6217b27106efc7973c24caba4871a32a2e0b2ea114e3f29dbfb495ffb9556",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftScrollTimelineAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "1bc76d7bc6cdbfd1ef99251bd8f19ec2406ffc959a9f6ae22c11720281d36f6d",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":\"Easing.out(Easing.cubic)\",\"extrapolateLeft\":null,\"extrapolateRight\":null,\"inputExpression\":\"f\",\"inputRange\":[50,59],\"inputRangeExpressions\":[{\"expression\":\"50\",\"sourceSpanSha256\":\"1a6562590ef19d1045d06c4055742d38288e9e6dcd71ccde5cee80f1d5a774eb\"},{\"expression\":\"BRAKE\",\"sourceSpanSha256\":\"8bcf4c19ef2def0b96b4f2ba5a9e9b920819decce48e76d0b7c5a2665afef48b\"}],\"location\":{\"column\":12,\"line\":34},\"outputRange\":[3770,4230],\"outputRangeExpressions\":[{\"expression\":\"FINAL_SCROLL - 430\",\"sourceSpanSha256\":\"636badce4d447b03d29c42e206da7ba71fce7125c2e3fe88a830e46836b83aad\"},{\"expression\":\"FINAL_SCROLL + 30\",\"sourceSpanSha256\":\"d0186a93deb5fefaff3482faaf9fe715fe24005b61713ca0da8e20db1e56f989\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/brake-reticle-lock.json",
+          "sha256": "22803383d0e27f91164d8482f9d0375b7f47c27eb14984aaafc47cbb9d74b352"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/brake-reticle-lock.mp4",
+          "sha256": "a3f96e0937e6d6d52467532ecf70728e7283157217d183dea0930d83af5f03bf"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/fc962bdbaba5734f5a74abc3.json",
+          "sha256": "3392dbd02f002e53096da21feaa36f438a01f4794d34c71f92961e179bc02a07"
+        }
+      ],
+      "propertyDomains": [
+        "data.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftScrollTimelineAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "before-after-images",
+          "chart",
+          "numeric-result"
+        ],
+        "semanticActions": [
+          "reveal-difference",
+          "show-growth",
+          "verify-result"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "compare",
+          "read",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx",
+          "sha256": "a46716c0f5bac8e2967c7c094b71fbe1e46746e42a7c4b871acfe8402cec5be9"
+        }
+      ],
+      "targetLayer": "DATA"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:brake-reticle-lock:interpolate:002",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "unnamed-track",
+        "column": 10,
+        "driverKind": "INTERPOLATE",
+        "line": 38,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx",
+        "sourceSha256": "a46716c0f5bac8e2967c7c094b71fbe1e46746e42a7c4b871acfe8402cec5be9",
+        "trackSignatureSha256": "800001916a7608a9d0818d85015fa0b762b7fdc452a0e1e8ed08ca527f5b7a85"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "e4f6217b27106efc7973c24caba4871a32a2e0b2ea114e3f29dbfb495ffb9556",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftScrollTimelineAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "800001916a7608a9d0818d85015fa0b762b7fdc452a0e1e8ed08ca527f5b7a85",
+        "parametersJson": "{\"binding\":null,\"easingExpression\":\"Easing.out(Easing.quad)\",\"extrapolateLeft\":null,\"extrapolateRight\":\"clamp\",\"inputExpression\":\"f\",\"inputRange\":[59,63],\"inputRangeExpressions\":[{\"expression\":\"BRAKE\",\"sourceSpanSha256\":\"8bcf4c19ef2def0b96b4f2ba5a9e9b920819decce48e76d0b7c5a2665afef48b\"},{\"expression\":\"BRAKE + 4\",\"sourceSpanSha256\":\"befaf927cd7345e0ef8ea87fc5a3219209c9df08535520b1c7936ef28fbf0823\"}],\"location\":{\"column\":10,\"line\":38},\"outputRange\":[4230,4200],\"outputRangeExpressions\":[{\"expression\":\"FINAL_SCROLL + 30\",\"sourceSpanSha256\":\"d0186a93deb5fefaff3482faaf9fe715fe24005b61713ca0da8e20db1e56f989\"},{\"expression\":\"FINAL_SCROLL\",\"sourceSpanSha256\":\"b6ed52edbdd3a93be981f3932c0b437a597a9ddfcda084929e64f9d92db8b13a\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/brake-reticle-lock.json",
+          "sha256": "22803383d0e27f91164d8482f9d0375b7f47c27eb14984aaafc47cbb9d74b352"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/brake-reticle-lock.mp4",
+          "sha256": "a3f96e0937e6d6d52467532ecf70728e7283157217d183dea0930d83af5f03bf"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/75f78e47469e806d5c9ac756.json",
+          "sha256": "67c689729db9a9bc9d3e60bdefc8cce70e4107ddf25c0c330f267cddef0ae888"
+        }
+      ],
+      "propertyDomains": [
+        "data.evidence_reveal"
+      ],
+      "rendererAdapter": "ShotcraftScrollTimelineAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "before-after-images",
+          "chart",
+          "numeric-result"
+        ],
+        "semanticActions": [
+          "reveal-difference",
+          "show-growth",
+          "verify-result"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "compare",
+          "read",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx",
+          "sha256": "a46716c0f5bac8e2967c7c094b71fbe1e46746e42a7c4b871acfe8402cec5be9"
+        }
+      ],
+      "targetLayer": "DATA"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:brake-reticle-lock:interpolate:003",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "highlight",
+        "column": 21,
+        "driverKind": "INTERPOLATE",
+        "line": 88,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx",
+        "sourceSha256": "a46716c0f5bac8e2967c7c094b71fbe1e46746e42a7c4b871acfe8402cec5be9",
+        "trackSignatureSha256": "5cf85594baaef8186980b5f9fe3fc4c724896265763ddec6b9e8b8b3c8a07b4e"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "e4f6217b27106efc7973c24caba4871a32a2e0b2ea114e3f29dbfb495ffb9556",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftScrollTimelineAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "5cf85594baaef8186980b5f9fe3fc4c724896265763ddec6b9e8b8b3c8a07b4e",
+        "parametersJson": "{\"binding\":\"highlight\",\"easingExpression\":null,\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"f\",\"inputRange\":[59,65],\"inputRangeExpressions\":[{\"expression\":\"BRAKE\",\"sourceSpanSha256\":\"8bcf4c19ef2def0b96b4f2ba5a9e9b920819decce48e76d0b7c5a2665afef48b\"},{\"expression\":\"BRAKE + 6\",\"sourceSpanSha256\":\"dd774c6f1d8b6b47763d4dea5eeb7f9e5231d767bf0d57e8ed7f55fcbe41b820\"}],\"location\":{\"column\":21,\"line\":88},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/brake-reticle-lock.json",
+          "sha256": "22803383d0e27f91164d8482f9d0375b7f47c27eb14984aaafc47cbb9d74b352"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/brake-reticle-lock.mp4",
+          "sha256": "a3f96e0937e6d6d52467532ecf70728e7283157217d183dea0930d83af5f03bf"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/e1bc57ed5a6fc08e39d9720f.json",
+          "sha256": "bf175e5ca876cae590bfd4e745dbf7c80312011ab00ec82b8e8ba3c8bbfa82a0"
+        }
+      ],
+      "propertyDomains": [
+        "data.highlight"
+      ],
+      "rendererAdapter": "ShotcraftScrollTimelineAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "before-after-images",
+          "chart",
+          "numeric-result"
+        ],
+        "semanticActions": [
+          "reveal-difference",
+          "show-growth",
+          "verify-result"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "compare",
+          "read",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx",
+          "sha256": "a46716c0f5bac8e2967c7c094b71fbe1e46746e42a7c4b871acfe8402cec5be9"
+        }
+      ],
+      "targetLayer": "DATA"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:brake-reticle-lock:interpolate:004",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "lockT",
+        "column": 17,
+        "driverKind": "INTERPOLATE",
+        "line": 94,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx",
+        "sourceSha256": "a46716c0f5bac8e2967c7c094b71fbe1e46746e42a7c4b871acfe8402cec5be9",
+        "trackSignatureSha256": "1d3b31b3c36ffd92adfe06fd45ac3a45900f1b957365b1c200399c6670923cc0"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "e4f6217b27106efc7973c24caba4871a32a2e0b2ea114e3f29dbfb495ffb9556",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftScrollTimelineAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "1d3b31b3c36ffd92adfe06fd45ac3a45900f1b957365b1c200399c6670923cc0",
+        "parametersJson": "{\"binding\":\"lockT\",\"easingExpression\":\"Easing.out(Easing.back(2.4))\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"f\",\"inputRange\":[59,68],\"inputRangeExpressions\":[{\"expression\":\"BRAKE\",\"sourceSpanSha256\":\"8bcf4c19ef2def0b96b4f2ba5a9e9b920819decce48e76d0b7c5a2665afef48b\"},{\"expression\":\"BRAKE + 9\",\"sourceSpanSha256\":\"55e5bacbc070a06306aae8f6337566a924711dddc1901ae636892a627e798abe\"}],\"location\":{\"column\":17,\"line\":94},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/brake-reticle-lock.json",
+          "sha256": "22803383d0e27f91164d8482f9d0375b7f47c27eb14984aaafc47cbb9d74b352"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/brake-reticle-lock.mp4",
+          "sha256": "a3f96e0937e6d6d52467532ecf70728e7283157217d183dea0930d83af5f03bf"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/4221b2fbb1a6f9e7b3a7585e.json",
+          "sha256": "d3a771aee820ad7e67541ee5c94d7e995a5cf9f4e6c14381219e57b31720ee15"
+        }
+      ],
+      "propertyDomains": [
+        "data.lockt"
+      ],
+      "rendererAdapter": "ShotcraftScrollTimelineAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "before-after-images",
+          "chart",
+          "numeric-result"
+        ],
+        "semanticActions": [
+          "reveal-difference",
+          "show-growth",
+          "verify-result"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "compare",
+          "read",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx",
+          "sha256": "a46716c0f5bac8e2967c7c094b71fbe1e46746e42a7c4b871acfe8402cec5be9"
+        }
+      ],
+      "targetLayer": "DATA"
+    },
+    {
+      "allowedSlots": [
+        "PRIMARY",
+        "ACCENT"
+      ],
+      "atomId": "shotcraft-atom:brake-reticle-lock:interpolate:005",
+      "capability": "PROGRESS_DRIVER",
+      "codeRef": {
+        "binding": "tagT",
+        "column": 16,
+        "driverKind": "INTERPOLATE",
+        "line": 114,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx",
+        "sourceSha256": "a46716c0f5bac8e2967c7c094b71fbe1e46746e42a7c4b871acfe8402cec5be9",
+        "trackSignatureSha256": "ed848a68707dc3997ecb0771c88144239cbebfb91800f9422047536e7de45c49"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "EXPLICIT_PROPERTY_CHANNEL",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "e4f6217b27106efc7973c24caba4871a32a2e0b2ea114e3f29dbfb495ffb9556",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": true,
+        "sourceRendererAdapter": "ShotcraftScrollTimelineAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "custom.progress",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "ed848a68707dc3997ecb0771c88144239cbebfb91800f9422047536e7de45c49",
+        "parametersJson": "{\"binding\":\"tagT\",\"easingExpression\":\"Easing.out(Easing.back(2.6))\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"f\",\"inputRange\":[63,71],\"inputRangeExpressions\":[{\"expression\":\"BRAKE + 4\",\"sourceSpanSha256\":\"befaf927cd7345e0ef8ea87fc5a3219209c9df08535520b1c7936ef28fbf0823\"},{\"expression\":\"BRAKE + 12\",\"sourceSpanSha256\":\"71803b26df20ea750d82c0b4614d71127a28fe0f46c89a8b5c44acbae2c05387\"}],\"location\":{\"column\":16,\"line\":114},\"outputRange\":[0,1],\"outputRangeExpressions\":[{\"expression\":\"0\",\"sourceSpanSha256\":\"5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9\"},{\"expression\":\"1\",\"sourceSpanSha256\":\"6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/brake-reticle-lock.json",
+          "sha256": "22803383d0e27f91164d8482f9d0375b7f47c27eb14984aaafc47cbb9d74b352"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/brake-reticle-lock.mp4",
+          "sha256": "a3f96e0937e6d6d52467532ecf70728e7283157217d183dea0930d83af5f03bf"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/855536b01e1f4383c0995080.json",
+          "sha256": "3dbc849172dea1d9e67da5335018615105b2bec3a4edd9b30c7bbd5b6552c82f"
+        }
+      ],
+      "propertyDomains": [
+        "data.tagt"
+      ],
+      "rendererAdapter": "ShotcraftScrollTimelineAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "before-after-images",
+          "chart",
+          "numeric-result"
+        ],
+        "semanticActions": [
+          "reveal-difference",
+          "show-growth",
+          "verify-result"
+        ],
+        "timelineRoles": [
+          "evidence",
+          "first-result",
+          "second-result"
+        ],
+        "understandingTasks": [
+          "compare",
+          "read",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/data/scroll-brake-moves/BrakeReticleLock.tsx",
+          "sha256": "a46716c0f5bac8e2967c7c094b71fbe1e46746e42a7c4b871acfe8402cec5be9"
+        }
+      ],
+      "targetLayer": "DATA"
+    }
+  ],
+  "blockers": [],
+  "cardId": "scroll-brake-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftScrollTimelineAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "brake-reticle-lock",
+  "effectHash": "d769a0b6a02b84ef1386922cc7bcf7e3977bbf64bcd85bbbdc7b3a102b065b3c"
+}

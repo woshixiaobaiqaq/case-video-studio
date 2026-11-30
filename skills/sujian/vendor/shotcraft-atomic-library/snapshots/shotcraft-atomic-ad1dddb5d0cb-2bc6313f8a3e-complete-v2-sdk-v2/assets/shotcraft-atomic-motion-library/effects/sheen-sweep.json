@@ -1,0 +1,114 @@
+{
+  "adapterFamilyId": "ANCHORED_ACCENT_OVERLAY",
+  "atomicStatus": "PRODUCTION_READY",
+  "atoms": [
+    {
+      "allowedSlots": [
+        "ENTRANCE",
+        "ACCENT",
+        "EXIT"
+      ],
+      "atomId": "shotcraft-atom:sheen-sweep:interpolate:000",
+      "capability": "SPATIAL_TRANSLATE",
+      "codeRef": {
+        "binding": "x",
+        "column": 13,
+        "driverKind": "INTERPOLATE",
+        "line": 17,
+        "sourcePath": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/SheenSweepRetry.tsx",
+        "sourceSha256": "c411aedec951a84afcf1722c93e8d9bec2864752610c652cc8a7d9e862f5e799",
+        "trackSignatureSha256": "e4149db844fdc04d9b3bd5abf052c549c5ce57c618048660c10dbb66a44a9a22"
+      },
+      "combinationMode": "PORTABLE_HOST_BOUND",
+      "executionScope": "PORTABLE_HOST_BOUND",
+      "independentlyCallable": true,
+      "phase": "REVEAL",
+      "portableProgram": {
+        "abiVersion": "shotcraft-portable-atomic-abi-v1",
+        "contentPolicy": "CURRENT_RUN_BINDING_ONLY",
+        "coordinatePolicy": "VERIFIED_ONLY",
+        "driverKind": "INTERPOLATE",
+        "executorKind": "SCALAR_CHANNEL",
+        "fallbackPolicy": "BLOCK",
+        "fixtureImportsAllowed": false,
+        "hostCapability": "TRANSFORMABLE_LAYER",
+        "portableRendererAdapter": "ShotcraftPortableScalarHost",
+        "programHash": "794102a30a9910a0ce8f3d028d6579c2fdcb4625939dde6023cb5ced117b08f1",
+        "requiredGeometry": "CURRENT_ASSET",
+        "requiredVariables": [],
+        "requiresExplicitTargetChannel": false,
+        "sourceRendererAdapter": "ShotcraftAnchoredAccentAdapter",
+        "targetCardinality": "ONE",
+        "targetChannel": "transform.x",
+        "templateImportsAllowed": false
+      },
+      "portableRendererAdapter": "ShotcraftPortableScalarHost",
+      "productionEligible": true,
+      "programRef": {
+        "parametersHash": "e4149db844fdc04d9b3bd5abf052c549c5ce57c618048660c10dbb66a44a9a22",
+        "parametersJson": "{\"binding\":\"x\",\"easingExpression\":\"Easing.inOut(Easing.cubic)\",\"extrapolateLeft\":\"clamp\",\"extrapolateRight\":\"clamp\",\"inputExpression\":\"frame\",\"inputRange\":[40,68],\"inputRangeExpressions\":[{\"expression\":\"40\",\"sourceSpanSha256\":\"d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103\"},{\"expression\":\"68\",\"sourceSpanSha256\":\"a21855da08cb102d1d217c53dc5824a3a795c1c1a44e971bf01ab9da3a2acbbf\"}],\"location\":{\"column\":13,\"line\":17},\"outputRange\":[-1216,760],\"outputRangeExpressions\":[{\"expression\":\"-SHEEN_W\",\"sourceSpanSha256\":\"29953208d53a3d43bd41d20cf96ae8c94cf35ca07654765de69a391bc47fa3eb\"},{\"expression\":\"CARD_W\",\"sourceSpanSha256\":\"2a461fd6c043d979e6827d169510c78bb2fc278788dba359683f81b331a36b88\"}],\"rangeResolution\":\"STATIC_NUMERIC\"}"
+      },
+      "proofRefs": [
+        {
+          "path": "assets/motion-grammars/shotcraft-extracted-v1/sheen-sweep.json",
+          "sha256": "8b8d9703585b46f22a84acb0b6ad4dfce2dc7c243b6c9f7a8f4bc1c844865847"
+        },
+        {
+          "path": "assets/video-shotcraft-full-library/gallery/media/sheen-sweep.mp4",
+          "sha256": "26f88c8266ca25348bd02f83e4a86db02f7055e2fe368a3f1508d7e6e5461334"
+        },
+        {
+          "path": "assets/shotcraft-atomic-motion-library/proofs/12a766561cb710039cfe3ec8.json",
+          "sha256": "980d80d971214396b21f6df0f7cf5c8d98ea6233b33b558abae3ec8709617b0e"
+        }
+      ],
+      "propertyDomains": [
+        "text.x"
+      ],
+      "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+      "requiredGeometry": "CURRENT_ASSET",
+      "semanticFit": {
+        "energies": [
+          "high"
+        ],
+        "materialTypes": [
+          "image",
+          "product-ui",
+          "text"
+        ],
+        "semanticActions": [
+          "confirm",
+          "emphasize"
+        ],
+        "timelineRoles": [
+          "hook",
+          "result-peak"
+        ],
+        "understandingTasks": [
+          "opening-result",
+          "verify"
+        ]
+      },
+      "sourceRefs": [
+        {
+          "path": "assets/video-shotcraft-full-library/demos/effects/light-play-moves/SheenSweepRetry.tsx",
+          "sha256": "c411aedec951a84afcf1722c93e8d9bec2864752610c652cc8a7d9e862f5e799"
+        }
+      ],
+      "targetLayer": "TEXT"
+    }
+  ],
+  "blockers": [],
+  "cardId": "light-play-moves",
+  "kind": "shotcraft-atomic-effect-program",
+  "primaryAllowed": true,
+  "registryRef": {
+    "id": "shotcraft-atomic-motion-registry-v1",
+    "sha256": "ad1dddb5d0cb4e5b0f4edd0397634b8879b5349373b009b780177589bde4a303"
+  },
+  "rendererAdapter": "ShotcraftAnchoredAccentAdapter",
+  "schemaVersion": "4.3.0-alpha.1",
+  "sourceStatus": "SOURCE_BACKED",
+  "styleId": "sheen-sweep",
+  "effectHash": "f6f6d880a9c6cf2f6971d8b293415175f3bbbb745e0496578c96960b8e48490b"
+}

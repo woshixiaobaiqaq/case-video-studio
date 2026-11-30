@@ -1,0 +1,534 @@
+{
+  "adapterFamilyId": "COLLECTION_CHOREOGRAPHY",
+  "authority": {
+    "preview": {
+      "path": "assets/video-shotcraft-full-library/gallery/media/comic-panel-split.mp4",
+      "sha256": "f85c2fe26c28073201d2f81ec784caae2bdf6fb5104821b3e844716e7c73a5ab"
+    },
+    "recipeCard": {
+      "path": "assets/video-shotcraft-full-library/references/shots/rhythm/panel-grid-moves.md",
+      "sha256": "6294ff8de084ac4256a72e9fdded233996e9c91147198f0ff5e4fd8cc063a75a"
+    },
+    "sources": [
+      {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/ComicPanelSplit.tsx",
+        "sha256": "12f6f3e7cb1039720f4f756aa13b7ba732bdca166467bfca416858e0d2cd2919"
+      }
+    ]
+  },
+  "completeness": {
+    "allDynamicContentBindingsInventoried": true,
+    "allDynamicStyleExpressionsInventoried": true,
+    "allFrameBindingsInventoried": true,
+    "allMotionCallsInventoried": true,
+    "allSourceFilesParsed": true,
+    "status": "EXTRACTED_PENDING_PARITY",
+    "unsupportedSignalCount": 0
+  },
+  "kind": "shotcraft-motion-grammar-extraction",
+  "previewTiming": {
+    "durationSeconds": 5,
+    "fps": 30,
+    "frameCount": 150
+  },
+  "schemaVersion": "4.3.0",
+  "sourceFiles": [
+    {
+      "conditionalEvents": [
+        {
+          "expression": "frame >= EXPAND_END",
+          "location": {
+            "column": 7,
+            "line": 54
+          }
+        },
+        {
+          "expression": "frame < SPLIT",
+          "location": {
+            "column": 7,
+            "line": 69
+          }
+        },
+        {
+          "expression": "frame < start",
+          "location": {
+            "column": 13,
+            "line": 125
+          }
+        },
+        {
+          "expression": "pulse > 0.005",
+          "location": {
+            "column": 14,
+            "line": 146
+          }
+        },
+        {
+          "expression": "(seam1O > 0.005 || seam2O > 0.005)",
+          "location": {
+            "column": 8,
+            "line": 153
+          }
+        },
+        {
+          "expression": "seam1O > 0.005",
+          "location": {
+            "column": 9,
+            "line": 153
+          }
+        },
+        {
+          "expression": "seam1O > 0.005",
+          "location": {
+            "column": 12,
+            "line": 155
+          }
+        },
+        {
+          "expression": "seam2O > 0.005",
+          "location": {
+            "column": 12,
+            "line": 161
+          }
+        }
+      ],
+      "dynamicContentBindings": [
+        {
+          "expressionSha256": "1f60772614436c000b11741c54ea334fe7cf2af4caee2563a3fe36e8c8719a49",
+          "location": {
+            "column": 8,
+            "line": 123
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/ComicPanelSplit.tsx#4538:5651"
+        },
+        {
+          "expressionSha256": "e561bf0ad9a87b1d70a31564d33736a4f638ce6c045c32c450d113fc136cee60",
+          "location": {
+            "column": 14,
+            "line": 146
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/ComicPanelSplit.tsx#5480:5613"
+        },
+        {
+          "expressionSha256": "80f9495dcd771853a04a0e77fd287d5b132c0e7993337838f9dbfb0c9e63a6d8",
+          "location": {
+            "column": 8,
+            "line": 153
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/ComicPanelSplit.tsx#5717:6485"
+        },
+        {
+          "expressionSha256": "bf76cb1e7d6d930358ca5d0fa7309134c8d25234a1d45904efec1ba942837da4",
+          "location": {
+            "column": 12,
+            "line": 155
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/ComicPanelSplit.tsx#5886:6155"
+        },
+        {
+          "expressionSha256": "a38a4209361cdb3b94001e0a3bc8148ccc38d3915a0b217836f638688081aa24",
+          "location": {
+            "column": 12,
+            "line": 161
+          },
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/ComicPanelSplit.tsx#6168:6461"
+        }
+      ],
+      "frameBindings": [
+        {
+          "expression": "useCurrentFrame()",
+          "identifier": "frame",
+          "location": {
+            "column": 17,
+            "line": 51
+          }
+        }
+      ],
+      "interpolateTracks": [
+        {
+          "binding": "push",
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            27,
+            45
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SPLIT + 2 * STAGGER + POP",
+              "sourceSpanSha256": "a9be6ec0b63767aec438b4d4a9fc2da3d96e7d4f7484488ba3f8cf87dc818784"
+            },
+            {
+              "expression": "HOLD_END",
+              "sourceSpanSha256": "b25e5d3f68cc9b2a3662472034d4b4b8d00ecbdb9f8512aa20366321e2feb25c"
+            }
+          ],
+          "location": {
+            "column": 16,
+            "line": 79
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "ex",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            45,
+            57
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "HOLD_END",
+              "sourceSpanSha256": "b25e5d3f68cc9b2a3662472034d4b4b8d00ecbdb9f8512aa20366321e2feb25c"
+            },
+            {
+              "expression": "EXPAND_END",
+              "sourceSpanSha256": "bbe943631a806e49360886566467a60f64f731085d40581e293d9cd349d24ed5"
+            }
+          ],
+          "location": {
+            "column": 14,
+            "line": 83
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            22,
+            24
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SPLIT + STAGGER",
+              "sourceSpanSha256": "0d28e5b6576b04f360bcf5642473699ae69ddc7ad5c4c7061bcfc2b8ea5a13ee"
+            },
+            {
+              "expression": "SPLIT + STAGGER + 2",
+              "sourceSpanSha256": "2e1a1329ecfec35816cded18683406ee7e0c53eacd4e502afbe98db943c95394"
+            }
+          ],
+          "location": {
+            "column": 5,
+            "line": 113
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            45,
+            48
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "HOLD_END",
+              "sourceSpanSha256": "b25e5d3f68cc9b2a3662472034d4b4b8d00ecbdb9f8512aa20366321e2feb25c"
+            },
+            {
+              "expression": "HOLD_END + 3",
+              "sourceSpanSha256": "9a727e4e3c2271923de538b19f7c2e39c861e40cb4997fa8d220601745559be4"
+            }
+          ],
+          "location": {
+            "column": 5,
+            "line": 114
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            24,
+            26
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "SPLIT + 2 * STAGGER",
+              "sourceSpanSha256": "791ebccd59382c597a7eaf2e8bd4c04a450f384e4ebe82ab953c3ae2206f3574"
+            },
+            {
+              "expression": "SPLIT + 2 * STAGGER + 2",
+              "sourceSpanSha256": "b5e65af752aa9a3cee2979c372622e72368c687263de3b807d2d3c46e6f8d3b9"
+            }
+          ],
+          "location": {
+            "column": 5,
+            "line": 117
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": null,
+          "easingExpression": null,
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": [
+            53,
+            57
+          ],
+          "inputRangeExpressions": [
+            {
+              "expression": "EXPAND_END - 4",
+              "sourceSpanSha256": "cb34f3bd321ca877c2b5940f545ced64dfa93101452cfb71666a49b3c70fcaff"
+            },
+            {
+              "expression": "EXPAND_END",
+              "sourceSpanSha256": "bbe943631a806e49360886566467a60f64f731085d40581e293d9cd349d24ed5"
+            }
+          ],
+          "location": {
+            "column": 5,
+            "line": 118
+          },
+          "outputRange": [
+            1,
+            0
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            },
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            }
+          ],
+          "rangeResolution": "STATIC_NUMERIC"
+        },
+        {
+          "binding": "pop",
+          "easingExpression": "Easing.out(Easing.cubic)",
+          "extrapolateLeft": "clamp",
+          "extrapolateRight": "clamp",
+          "inputExpression": "frame",
+          "inputRange": null,
+          "inputRangeExpressions": [
+            {
+              "expression": "start",
+              "sourceSpanSha256": "cced28c6dc3f99c2396a5eaad732bf6b28142335892b1cd0e6af6cdb53f5ccfa"
+            },
+            {
+              "expression": "start + POP",
+              "sourceSpanSha256": "3df2f8aa7ea0d4ad0a5529cf0f69477852f573b73fc61da9febe13b8ef5fcd27"
+            }
+          ],
+          "location": {
+            "column": 21,
+            "line": 127
+          },
+          "outputRange": [
+            0,
+            1
+          ],
+          "outputRangeExpressions": [
+            {
+              "expression": "0",
+              "sourceSpanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+            },
+            {
+              "expression": "1",
+              "sourceSpanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+            }
+          ],
+          "rangeResolution": "SOURCE_EXPRESSIONS_LOCKED"
+        }
+      ],
+      "localMotionHelpers": [],
+      "motionLayers": [
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 11,
+            "line": 133
+          },
+          "motionProperties": [
+            {
+              "expression": "p.clip(frame)",
+              "property": "clipPath"
+            },
+            {
+              "expression": "`scale(${popScale})`",
+              "property": "transform"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/ComicPanelSplit.tsx#4965"
+        },
+        {
+          "jsxTag": "div",
+          "location": {
+            "column": 15,
+            "line": 147
+          },
+          "motionProperties": [
+            {
+              "expression": "`rgba(0,0,0,${pulse})`",
+              "property": "background"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/ComicPanelSplit.tsx#5513"
+        },
+        {
+          "jsxTag": "g",
+          "location": {
+            "column": 13,
+            "line": 156
+          },
+          "motionProperties": [
+            {
+              "expression": "seam1O",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/ComicPanelSplit.tsx#5918"
+        },
+        {
+          "jsxTag": "g",
+          "location": {
+            "column": 13,
+            "line": 162
+          },
+          "motionProperties": [
+            {
+              "expression": "seam2O",
+              "property": "attribute:opacity"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/ComicPanelSplit.tsx#6200"
+        },
+        {
+          "jsxTag": "line",
+          "location": {
+            "column": 15,
+            "line": 163
+          },
+          "motionProperties": [
+            {
+              "expression": "e3Top - 5",
+              "property": "attribute:x1"
+            },
+            {
+              "expression": "e3Bot - 5",
+              "property": "attribute:x2"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/ComicPanelSplit.tsx#6235"
+        },
+        {
+          "jsxTag": "line",
+          "location": {
+            "column": 15,
+            "line": 164
+          },
+          "motionProperties": [
+            {
+              "expression": "e3Top - 5",
+              "property": "attribute:x1"
+            },
+            {
+              "expression": "e3Bot - 5",
+              "property": "attribute:x2"
+            }
+          ],
+          "sourcePath": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/ComicPanelSplit.tsx#6341"
+        }
+      ],
+      "source": {
+        "path": "assets/video-shotcraft-full-library/demos/rhythm/panel-grid-moves/ComicPanelSplit.tsx",
+        "sha256": "12f6f3e7cb1039720f4f756aa13b7ba732bdca166467bfca416858e0d2cd2919"
+      },
+      "springTracks": []
+    }
+  ],
+  "styleId": "comic-panel-split",
+  "extractionHash": "3232d8ba0a15269e9aff1500661500fc0dbe9d38cb405bbdc440b553af0eb447"
+}
