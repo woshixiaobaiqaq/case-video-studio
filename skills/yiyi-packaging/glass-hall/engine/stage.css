@@ -1,0 +1,7 @@
+/* 拍页面公共样式：1920×1080 舞台、HTML 大字（#title）。字幕由 render.mjs 统一叠，页面里不要画字幕。 */
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#040405;font-family:"PingFang SC",-apple-system,sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
+#gl{position:absolute;left:0;top:0;width:1920px;height:1080px}
+#title{position:absolute;left:0;right:0;top:700px;text-align:center;font-size:88px;font-weight:800;letter-spacing:6px;line-height:1.1;text-shadow:0 4px 26px rgba(0,0,0,.7);display:none}
+#title span{display:inline-block}
+.grad{background:linear-gradient(100deg,#a8d0f2,#94dcc0 55%,#86d6b0);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 18px rgba(0,0,0,.55))}

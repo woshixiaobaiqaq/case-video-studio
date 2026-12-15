@@ -1,0 +1,1008 @@
+[
+  {
+    "id": "V01",
+    "name": "五项原因清单",
+    "semantic_task": "建立原因集合，按项解释",
+    "required_fields": [
+      "title",
+      "items"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "五项横向卡位；增减项需使用新变体，不把示例原因当事实。",
+    "example_data": {
+      "title": "中性原因集合",
+      "items": [
+        "对象识别",
+        "步骤说明",
+        "条件确认",
+        "结果展示",
+        "范围核对"
+      ]
+    }
+  },
+  {
+    "id": "V02",
+    "name": "双栏条款对照",
+    "semantic_task": "比较两方同维度条件",
+    "required_fields": [
+      "title",
+      "columns"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "两栏各1–3项；单位、条件与左右身份须真实对应。",
+    "example_data": {
+      "title": "中性条件比较",
+      "columns": [
+        {
+          "title": "方案A",
+          "items": [
+            "输入条件A",
+            "处理方式A"
+          ]
+        },
+        {
+          "title": "方案B",
+          "items": [
+            "输入条件B",
+            "处理方式B"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "V03",
+    "name": "来源截图与引用",
+    "semantic_task": "建立真实来源，再解释原文",
+    "required_fields": [
+      "title",
+      "quote",
+      "source"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "main必须是真实资料；引用在下方，正文/高亮的源坐标由host统一映射，不能用重建文字冒充截图。",
+    "example_data": {
+      "title": "原文与说明",
+      "quote": "这里展示由诊断程序生成的中性原文，仅用于核对位置与阅读。",
+      "source": "中性诊断资料 · 非生产证据"
+    }
+  },
+  {
+    "id": "V04",
+    "name": "双行引语与词框",
+    "semantic_task": "突出两行引语中的一个词",
+    "required_fields": [
+      "lines",
+      "emphasis",
+      "attribution"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "固定两行；emphasis必须出现在引语中，不能删改引语条件。",
+    "example_data": {
+      "lines": [
+        "先建立清楚的对象",
+        "再解释对应的关系"
+      ],
+      "emphasis": "对应",
+      "attribution": "中性排版诊断"
+    }
+  },
+  {
+    "id": "V05",
+    "name": "概念卡与附签",
+    "semantic_task": "建立单个概念及附带条件",
+    "required_fields": [
+      "concept",
+      "english",
+      "tag"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "附签不是第二字幕；概念动画不证明事实。",
+    "example_data": {
+      "concept": "对象识别",
+      "english": "OBJECT IDENTITY",
+      "tag": "先确认语义范围"
+    }
+  },
+  {
+    "id": "V06",
+    "name": "双概念状态卡",
+    "semantic_task": "两概念共存并突出当前项",
+    "required_fields": [
+      "cards",
+      "active"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "两张卡，共用数据生成普通及强调层，避免副本文案漂移。",
+    "example_data": {
+      "cards": [
+        {
+          "title": "条件A",
+          "english": "CONDITION A",
+          "tag": "保持对象身份"
+        },
+        {
+          "title": "条件B",
+          "english": "CONDITION B",
+          "tag": "当前解释对象"
+        }
+      ],
+      "active": 1
+    }
+  },
+  {
+    "id": "V07",
+    "name": "编号长板与附签",
+    "semantic_task": "陈述一个编号要点及补充",
+    "required_fields": [
+      "number",
+      "title",
+      "english",
+      "tag"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "保留横长板，不把短要点扩成长篇文字墙。",
+    "example_data": {
+      "number": "01",
+      "title": "当前解释要点",
+      "english": "CURRENT POINT",
+      "tag": "中性附带说明"
+    }
+  },
+  {
+    "id": "V08",
+    "name": "装饰指标卡",
+    "semantic_task": "缩写建立后切入计数指标",
+    "required_fields": [
+      "title",
+      "acronym",
+      "value",
+      "unit",
+      "english"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "角饰为公开SVG几何，不依赖字体私用glyph；不声称原50段专用字形逐像素重现。 计数支持0或绝对值≥1e-6；更小非零值须先明确换算单位。",
+    "example_data": {
+      "title": "中性指标",
+      "acronym": "DEMO",
+      "value": 128,
+      "unit": "格",
+      "english": "DIAGNOSTIC VALUE"
+    }
+  },
+  {
+    "id": "V09",
+    "name": "六素材矩阵",
+    "semantic_task": "六个真实对象逐项建立与强调",
+    "required_fields": [
+      "title",
+      "labels",
+      "active"
+    ],
+    "required_slots": [
+      "main",
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "六槽全部真实绑定，不用重复素材凑格；卡位为代码版重排。",
+    "example_data": {
+      "title": "六个中性对象",
+      "labels": [
+        "对象A",
+        "对象B",
+        "对象C",
+        "对象D",
+        "对象E",
+        "对象F"
+      ],
+      "active": 2
+    }
+  },
+  {
+    "id": "V10",
+    "name": "三指标收拢卡",
+    "semantic_task": "两项输入与一项重点指标",
+    "required_fields": [
+      "title",
+      "metrics"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "三指标各自保留单位，不把不同口径画成共同尺度。 计数支持0或绝对值≥1e-6；更小非零值须先明确换算单位。",
+    "example_data": {
+      "title": "三项中性指标",
+      "metrics": [
+        {
+          "label": "指标A",
+          "value": 24,
+          "unit": "格"
+        },
+        {
+          "label": "指标B",
+          "value": 38,
+          "unit": "格"
+        },
+        {
+          "label": "重点指标",
+          "value": 62,
+          "unit": "格"
+        }
+      ]
+    }
+  },
+  {
+    "id": "V11",
+    "name": "三素材透视卡",
+    "semantic_task": "三项素材及方向说明",
+    "required_fields": [
+      "title",
+      "labels",
+      "tags"
+    ],
+    "required_slots": [
+      "main",
+      "a",
+      "b",
+      "c"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "代码采用SVG斜切/旋转透视近似，不是剪映CornerPin或真实四角投影，不声称1:1。",
+    "example_data": {
+      "title": "三张素材与附签",
+      "labels": [
+        "中性素材A",
+        "中性素材B",
+        "中性素材C"
+      ],
+      "tags": [
+        "左侧",
+        "右侧",
+        "下一项"
+      ]
+    }
+  },
+  {
+    "id": "V12",
+    "name": "人物姓名身份板",
+    "semantic_task": "介绍当前真实人物身份",
+    "required_fields": [
+      "name",
+      "english",
+      "role"
+    ],
+    "required_slots": [
+      "main",
+      "avatar"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "仅在语义需要真实身份时选用，不默认给普通案例增加固定作者身份卡。",
+    "example_data": {
+      "name": "诊断人物",
+      "english": "DEMO PERSON",
+      "role": "中性身份占位 · 非真实人物介绍"
+    }
+  },
+  {
+    "id": "V13",
+    "name": "固定表头长表滚动",
+    "semantic_task": "读取长表的连续行",
+    "required_fields": [
+      "title",
+      "headers",
+      "rows"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "三列、5–12行；正文按明确clipPath滚动，不能只改表头或把被裁切行判为丢失。",
+    "example_data": {
+      "title": "中性长表",
+      "headers": [
+        "项目",
+        "状态",
+        "备注"
+      ],
+      "rows": [
+        [
+          "条目1",
+          "待核对",
+          "说明1"
+        ],
+        [
+          "条目2",
+          "待核对",
+          "说明2"
+        ],
+        [
+          "条目3",
+          "待核对",
+          "说明3"
+        ],
+        [
+          "条目4",
+          "待核对",
+          "说明4"
+        ],
+        [
+          "条目5",
+          "待核对",
+          "说明5"
+        ],
+        [
+          "条目6",
+          "待核对",
+          "说明6"
+        ],
+        [
+          "条目7",
+          "待核对",
+          "说明7"
+        ],
+        [
+          "条目8",
+          "待核对",
+          "说明8"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "V14",
+    "name": "真实文档逐行高亮",
+    "semantic_task": "在真实资料中依次聚焦原文",
+    "required_fields": [
+      "title",
+      "steps"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "main须为真实静图且scene.highlights非空，由validator/host校验源矩形；模板不重建假正文或绘制第二套不共变标记。",
+    "example_data": {
+      "title": "真实原文聚焦",
+      "steps": [
+        "确认来源身份",
+        "读清对应字段",
+        "保留必要条件"
+      ]
+    }
+  },
+  {
+    "id": "V15",
+    "name": "三节点因果流程",
+    "semantic_task": "表达有依据的三阶段方向",
+    "required_fields": [
+      "title",
+      "nodes"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "固定三节点；并列对象不画成因果，改节点数需另建并验证变体。",
+    "example_data": {
+      "title": "中性三阶段过程",
+      "nodes": [
+        {
+          "title": "输入",
+          "detail": "建立对象"
+        },
+        {
+          "title": "处理",
+          "detail": "解释动作"
+        },
+        {
+          "title": "结果",
+          "detail": "核对输出"
+        }
+      ]
+    }
+  },
+  {
+    "id": "V16",
+    "name": "分层章节角标",
+    "semantic_task": "给当前章节提供导航",
+    "required_fields": [
+      "number",
+      "chapter",
+      "english"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "这是代码独立重建，几何不引用旧案V16修复脚本；文章标题继续由host负责。",
+    "example_data": {
+      "number": "01",
+      "chapter": "对象与条件",
+      "english": "OBJECTS AND CONDITIONS"
+    }
+  },
+  {
+    "id": "V17",
+    "name": "真实素材与人物圆窗",
+    "semantic_task": "主体实景与辅助解释者共存",
+    "required_fields": [
+      "caption",
+      "note"
+    ],
+    "required_slots": [
+      "main",
+      "avatar"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "圆窗需真实人物输入并避让动作/结果；不自动识别人脸或计算避让。",
+    "example_data": {
+      "caption": "实景与辅助说明",
+      "note": "圆形人物窗用于诊断主体避让，不代替真实结果。"
+    }
+  },
+  {
+    "id": "V18",
+    "name": "L／K／U概念形态",
+    "semantic_task": "比较三种抽象变化形态",
+    "required_fields": [
+      "title",
+      "concepts"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "L/K/U曲线是概念示意，不是实测时间序列，不能当作真实数据图。",
+    "example_data": {
+      "title": "三种概念形态",
+      "concepts": [
+        {
+          "symbol": "L",
+          "name": "形态A",
+          "description": "概念示意一"
+        },
+        {
+          "symbol": "K",
+          "name": "形态B",
+          "description": "概念示意二"
+        },
+        {
+          "symbol": "U",
+          "name": "形态C",
+          "description": "概念示意三"
+        }
+      ]
+    }
+  },
+  {
+    "id": "V19",
+    "name": "增长与动态排名",
+    "semantic_task": "展示四对象数值增长及排名换位",
+    "required_fields": [
+      "title",
+      "unit",
+      "items"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "四行线性增长；按数值真实交叉时刻调度换位，支持非负且终值不低于起值，单位必须一致；不是实时外部数据。 计数支持0或绝对值≥1e-6；更小非零值须先明确换算单位。",
+    "example_data": {
+      "title": "中性增长与排序",
+      "unit": "格",
+      "items": [
+        {
+          "label": "对象A",
+          "start": 70,
+          "value": 95
+        },
+        {
+          "label": "对象B",
+          "start": 55,
+          "value": 120
+        },
+        {
+          "label": "对象C",
+          "start": 30,
+          "value": 150
+        },
+        {
+          "label": "对象D",
+          "start": 15,
+          "value": 65
+        }
+      ]
+    }
+  },
+  {
+    "id": "V20",
+    "name": "曲线描绘与观察点",
+    "semantic_task": "展示真实序列与选定阶段",
+    "required_fields": [
+      "title",
+      "unit",
+      "points",
+      "focus"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "2–12点，代码重新生成曲线/观察轨迹；横轴为有序类别，不支持不等间隔数值时间轴；路径时间按长度推进，不宣称统计插值模型。",
+    "example_data": {
+      "title": "中性序列与观察点",
+      "unit": "格",
+      "points": [
+        {
+          "label": "阶段1",
+          "value": 20
+        },
+        {
+          "label": "阶段2",
+          "value": 38
+        },
+        {
+          "label": "阶段3",
+          "value": 29
+        },
+        {
+          "label": "阶段4",
+          "value": 67
+        },
+        {
+          "label": "阶段5",
+          "value": 49
+        },
+        {
+          "label": "阶段6",
+          "value": 78
+        }
+      ],
+      "focus": 3
+    }
+  },
+  {
+    "id": "V21",
+    "name": "前景遮挡大字",
+    "semantic_task": "在同源主体后方显示大字",
+    "required_fields": [
+      "lines"
+    ],
+    "required_slots": [
+      "main",
+      "foreground"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "foreground必须为外部提供的透明前景，与main同帧、同裁切配准；本代码不抠像，不读取剪映缓存，也不自动同步视频alpha。",
+    "example_data": {
+      "lines": [
+        "主体后方",
+        "中性大字"
+      ]
+    }
+  },
+  {
+    "id": "V22",
+    "name": "累计章节目录",
+    "semantic_task": "建立两章关系并累计出现",
+    "required_fields": [
+      "title",
+      "chapters"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "固定两张等宽章节卡；目录承担导航，不复述文章主标题。",
+    "example_data": {
+      "title": "两个解释章节",
+      "chapters": [
+        {
+          "number": "01",
+          "title": "认识对象",
+          "english": "IDENTIFY OBJECT"
+        },
+        {
+          "number": "02",
+          "title": "理解关系",
+          "english": "EXPLAIN RELATION"
+        }
+      ]
+    }
+  },
+  {
+    "id": "V23",
+    "name": "全球总览片头",
+    "semantic_task": "建立全球/范围概念与主题",
+    "required_fields": [
+      "title",
+      "english",
+      "eyebrow"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "地球为可编辑线框代码图形，星点为确定性几何，不冒充真实航拍地球或源片素材。",
+    "example_data": {
+      "title": "范围与对象",
+      "english": "SCOPE AND OBJECTS",
+      "eyebrow": "中性片头诊断"
+    }
+  },
+  {
+    "id": "V24",
+    "name": "分层金属圆环",
+    "semantic_task": "以分层环表达三个维度",
+    "required_fields": [
+      "title",
+      "subtitle",
+      "labels"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "SVG分段圆环/渐变/反向旋转近似金属层次，不具备真实3D反射、AE倒角或物理照明。",
+    "example_data": {
+      "title": "三个结构维度",
+      "subtitle": "代码圆环层次诊断",
+      "labels": [
+        "维度A",
+        "维度B",
+        "维度C"
+      ]
+    }
+  },
+  {
+    "id": "V25",
+    "name": "奖项徽记片头",
+    "semantic_task": "建立一个已核实的荣誉或里程碑",
+    "required_fields": [
+      "award",
+      "title",
+      "subtitle"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "星标与粒子为可编辑代码几何；不能凭模板编造奖项、认证或排名。",
+    "example_data": {
+      "award": "中性徽记",
+      "title": "阶段性进展",
+      "subtitle": "仅用于徽记与粒子排版诊断"
+    }
+  },
+  {
+    "id": "V26",
+    "name": "逐项讲述与勾叉",
+    "semantic_task": "逐项解释并判定状态",
+    "required_fields": [
+      "title",
+      "items",
+      "active"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "2–5项；状态必须来自本案，普通/高亮副本由同一数据生成。",
+    "example_data": {
+      "title": "中性检查清单",
+      "items": [
+        {
+          "label": "来源身份",
+          "status": "yes"
+        },
+        {
+          "label": "字段对应",
+          "status": "yes"
+        },
+        {
+          "label": "补充说明",
+          "status": "pending"
+        },
+        {
+          "label": "无关内容",
+          "status": "no"
+        }
+      ],
+      "active": 2
+    }
+  },
+  {
+    "id": "V27",
+    "name": "双金额分段柱图",
+    "semantic_task": "比较同单位同口径两数",
+    "required_fields": [
+      "title",
+      "unit",
+      "values"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "两列计数与分段柱均由输入重新计算，不沿用剪映45帧状态；不得混用单位/分母。 计数支持0或绝对值≥1e-6；更小非零值须先明确换算单位。",
+    "example_data": {
+      "title": "同口径中性比较",
+      "unit": "格",
+      "values": [
+        {
+          "label": "对象A",
+          "value": 72
+        },
+        {
+          "label": "对象B",
+          "value": 126
+        }
+      ]
+    }
+  },
+  {
+    "id": "V28",
+    "name": "七词环绕气泡",
+    "semantic_task": "建立七个并列概念",
+    "required_fields": [
+      "title",
+      "terms"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "七个词条的代码环绕布局；主素材主体避让由导演核查，不自动围绕空白人物位置撒卡。",
+    "example_data": {
+      "title": "七个概念词",
+      "terms": [
+        {
+          "name": "概念A",
+          "english": "TERM A"
+        },
+        {
+          "name": "概念B",
+          "english": "TERM B"
+        },
+        {
+          "name": "概念C",
+          "english": "TERM C"
+        },
+        {
+          "name": "概念D",
+          "english": "TERM D"
+        },
+        {
+          "name": "概念E",
+          "english": "TERM E"
+        },
+        {
+          "name": "概念F",
+          "english": "TERM F"
+        },
+        {
+          "name": "概念G",
+          "english": "TERM G"
+        }
+      ]
+    }
+  },
+  {
+    "id": "V29",
+    "name": "四图照片拼贴",
+    "semantic_task": "累计四个真实实例",
+    "required_fields": [
+      "title",
+      "labels"
+    ],
+    "required_slots": [
+      "main",
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "四图与纸框/标签成组，预留最终卡位，不把同图换裁切当作四个不同实例。",
+    "example_data": {
+      "title": "四个中性实例",
+      "labels": [
+        "中性素材A",
+        "中性素材B",
+        "中性素材C",
+        "中性素材D"
+      ]
+    }
+  },
+  {
+    "id": "V30",
+    "name": "三分类图标卡",
+    "semantic_task": "分别解释三个类别",
+    "required_fields": [
+      "title",
+      "items"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "图标是通用解释几何；不是产品界面、真实税种事实或自动分项计算器。",
+    "example_data": {
+      "title": "三个中性类别",
+      "items": [
+        {
+          "title": "资料",
+          "description": "说明来源身份",
+          "icon": "document"
+        },
+        {
+          "title": "数量",
+          "description": "解释同口径数值",
+          "icon": "bars"
+        },
+        {
+          "title": "范围",
+          "description": "确认适用边界",
+          "icon": "globe"
+        }
+      ]
+    }
+  },
+  {
+    "id": "V31",
+    "name": "逐行状态矩阵",
+    "semantic_task": "跨行比较状态与同单位额度",
+    "required_fields": [
+      "title",
+      "columns",
+      "unit",
+      "rows"
+    ],
+    "required_slots": [
+      "main"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "三列四行，状态/额度分阶段进入；须提供真实状态与同口径数值，不循环短模板假装累计。 计数支持0或绝对值≥1e-6；更小非零值须先明确换算单位。",
+    "example_data": {
+      "title": "中性状态矩阵",
+      "columns": [
+        "对象",
+        "核对状态",
+        "同口径数值"
+      ],
+      "unit": "格",
+      "rows": [
+        {
+          "label": "对象A",
+          "status": "yes",
+          "value": 24
+        },
+        {
+          "label": "对象B",
+          "status": "pending",
+          "value": 36
+        },
+        {
+          "label": "对象C",
+          "status": "no",
+          "value": 18
+        },
+        {
+          "label": "对象D",
+          "status": "yes",
+          "value": 42
+        }
+      ]
+    }
+  },
+  {
+    "id": "V32",
+    "name": "真实评论卡",
+    "semantic_task": "用真实疑问或经验引入说明",
+    "required_fields": [
+      "title",
+      "source",
+      "comments"
+    ],
+    "required_slots": [
+      "main",
+      "a",
+      "b",
+      "c"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "三评论头像分别绑定a/b/c；昵称、正文、赞数需另核来源，评论不等于权威证据。",
+    "example_data": {
+      "title": "中性评论排版",
+      "source": "诊断程序生成 · 非真实用户评论",
+      "comments": [
+        {
+          "name": "占位用户A",
+          "text": "这一张卡用于核对正文阅读范围。",
+          "likes": 0
+        },
+        {
+          "name": "占位用户B",
+          "text": "头像与昵称保持独立。",
+          "likes": 0
+        },
+        {
+          "name": "占位用户C",
+          "text": "正式案例必须另行绑定真实评论来源。",
+          "likes": 0
+        }
+      ]
+    }
+  },
+  {
+    "id": "V33",
+    "name": "手机真实屏幕框",
+    "semantic_task": "建立工具身份并展示真实屏幕",
+    "required_fields": [
+      "title",
+      "caption"
+    ],
+    "required_slots": [
+      "main",
+      "screen"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "独立机身/屏幕/摄像头代码层；不自动生成真实UI、点击、滚屏或操作视频。",
+    "example_data": {
+      "title": "工具身份与屏幕",
+      "caption": "屏幕槽绑定中性诊断界面，不自动生成真实操作。"
+    }
+  },
+  {
+    "id": "V34",
+    "name": "真实单据字段与局部",
+    "semantic_task": "把原文目标与对应局部关联",
+    "required_fields": [
+      "title",
+      "field",
+      "source"
+    ],
+    "required_slots": [
+      "main",
+      "a"
+    ],
+    "migration_type": "editable-code-semantic-rebuild",
+    "limitations": "main须为真实静图且scene.highlights非空；a须为同文档对应局部。无camera时可从实际源矩形投影红圈，有camera时仅使用host共变高亮，不生成错误固定连线。",
+    "example_data": {
+      "title": "字段与对应局部",
+      "field": "这里解释真实原文中被标记字段的对应关系。",
+      "source": "中性诊断资料 · 局部须来自同一原图"
+    }
+  }
+]

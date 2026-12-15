@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""交付：把成片和发布文案放进交付目录（配置 output_dir/<案例名>/），自动编版本号，案例里记一行交付记录。
+"""交付：把成片、发布文案和封面（3:4、4:3 两张 + 提示词）放进交付目录（配置 output_dir/<案例名>/），自动编版本号，案例里记一行交付记录。
 
-  deliver.py --case <案例目录> --video <成片.mp4>
+  deliver.py --case <案例目录> --video <成片.mp4> [--cover <封面3x4.png> <封面4x3.png> <封面提示词.md>]
 请经闸门调用（要求 USER_ACCEPTED）：
   case_state.py gate --case <案例> --need USER_ACCEPTED -- python3 deliver.py --case <案例> --video <成片.mp4>
 """
@@ -36,6 +36,7 @@ def main():
     ap.add_argument('--case', required=True, type=lambda s: Path(s).expanduser().resolve())
     ap.add_argument('--video', required=True)
     ap.add_argument('--copy', default='发布文案.md', help='发布文案文件（相对案例目录）')
+    ap.add_argument('--cover', nargs='*', default=[], help='封面图和封面提示词，原名复制到交付目录')
     a = ap.parse_args()
     state = json.loads((a.case / 'state.json').read_text(encoding='utf-8'))
     if state['state'] not in ('USER_ACCEPTED', 'DELIVERED'):
@@ -54,10 +55,20 @@ def main():
         shutil.copy2(a.case / a.copy, out_c)
     if sha(out_v) != sha(video):
         raise SystemExit('复制后的成片校验不一致')
-    line = f'- {dt.datetime.now().astimezone().isoformat(timespec="seconds")} 交付 {out_v}' + (f'、{out_c}' if out_c else '') + '\n'
+    covers = []
+    for c in a.cover:
+        cp = Path(c).expanduser()
+        if not cp.is_absolute():
+            cp = a.case / cp
+        if not cp.is_file():
+            raise SystemExit(f'找不到封面文件 {c}')
+        shutil.copy2(cp, dest / cp.name); covers.append(str(dest / cp.name))
+    if not any(Path(c).suffix.lower() in ('.png', '.jpg', '.jpeg', '.webp') for c in covers):
+        print('提醒：这次没带封面（3:4、4:3 两张），交付前补上或确认负责人不要')
+    line = f'- {dt.datetime.now().astimezone().isoformat(timespec="seconds")} 交付 {out_v}' + (f'、{out_c}' if out_c else '') + ''.join(f'、{c}' for c in covers) + '\n'
     with open(a.case / '交付记录.md', 'a', encoding='utf-8') as f:
         f.write(line)
-    print(json.dumps({'video': str(out_v), 'copy': str(out_c) if out_c else None, 'next': 'case_state.py advance --to DELIVERED'}, ensure_ascii=False, indent=1))
+    print(json.dumps({'video': str(out_v), 'copy': str(out_c) if out_c else None, 'covers': covers, 'next': 'case_state.py advance --to DELIVERED'}, ensure_ascii=False, indent=1))
 
 
 if __name__ == '__main__':

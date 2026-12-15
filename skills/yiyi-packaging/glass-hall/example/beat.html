@@ -1,0 +1,24 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="/engine/stage.css">
+<!-- 引擎自检页（也是最小可运行示例）：灯光预设、地面波、读数牌、按键、盒子、皮革/拉丝金属材质、rig 镜头。?preset=warm|cold  帧号 0–150 -->
+<script type="importmap">{"imports":{"three":"/lib/three170/build/three.module.js","three/addons/":"/lib/three170/examples/jsm/"}}</script></head>
+<body><script type="module">
+import {createHall,THREE,V,P,eio,COL,Q} from '/engine/hall.js';import {panel,readout,button,box,chip} from '/engine/glass.js';
+import {rig,apply,framePanel} from '/engine/camera.js';import {mat} from '/engine/props.js';import {tube,runner} from '/engine/lines.js';
+const hall=createHall({preset:Q.get('preset')||'default'});const {S,cam,floor}=hall;
+const card=panel({w:2.6,h:1.2});card.ctx.font='700 96px "PingFang SC"';card.ctx.fillStyle='#fff';card.ctx.textBaseline='middle';card.ctx.fillText('¥28',90,card.H/2);card.update();
+card.group.position.set(-1.6,1.9,0);S.add(card.group);hall.track(card.group,'card');
+const ro=readout({label:'订单数',value:'37 万'});ro.group.position.set(1.5,2.0,-.4);S.add(ro.group);
+const b1=button({label:'通过'}),b2=button({label:'驳回',tone:'bad'});b1.group.position.set(-.6,.75,1.2);b2.group.position.set(.6,.75,1.2);S.add(b1.group,b2.group);
+const bx=box({});bx.group.position.set(2.6,.7,1.0);S.add(bx.group);
+const prop=new THREE.Mesh(new THREE.BoxGeometry(.9,.6,.12,4,4,1),mat.leather({}));prop.position.set(0,.45,2.3);prop.rotation.set(-.3,.4,0);S.add(prop);
+const clasp=new THREE.Mesh(new THREE.CylinderGeometry(.06,.06,.04,32),mat.brushed());clasp.rotation.x=Math.PI/2;clasp.position.set(.3,.45,2.37);S.add(clasp);
+const c=chip({text:'通过'});c.group.position.set(1.5,1.15,-.4);S.add(c.group);
+const ln=tube([V(-1.6,1.3,0),V(0,1.0,.4),V(1.5,1.4,-.4)],{color:COL.mint});const rn=runner();
+const fr=framePanel(card.group,{w:2.6,fill:.5});
+const shot=rig([{f:0,pos:V(0,2.8,9),target:V(0,1.4,0)},{f:60,pos:V(.8,2.5,6.5),target:V(0,1.5,0),focus:ro.group},{f:110,pos:fr.pos,target:fr.target,focus:card.group,range:.4},{f:150,pos:V(-.4,2.9,7.5),target:V(0,1.3,0)}]);
+window.render=async f=>{const s=apply(cam,shot(f));card.sweep(f,10,30);ro.set(Math.round(370000*eio(P(f,20,60))).toLocaleString('zh-CN'),'订单数');
+ b1.press(Math.sin(Math.PI*Math.min(1,Math.max(0,P(f,40,12)))));b2.lock(eio(P(f,70,10)));bx.setFill(eio(P(f,30,90)));ln.grow(eio(P(f,10,40)));rn.put(ln,P(f,50,40));
+ const w=floor.wave(f,{start:5,speed:.18});floor.setLight((i,x,z,p)=>{const o=w(i,x,z);if(o&&p.r>9.5&&i%7==0)return {color:COL.grey,k:floor.flash(f,30+i%20,9)};return o});
+ hall.render({focus:s.focus,range:s.range})};
+hall.ready();
+</script></body></html>

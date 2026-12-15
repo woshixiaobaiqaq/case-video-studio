@@ -4,9 +4,12 @@
   "private": true,
   "description": "Node dependencies shared by the bundled skills (installed automatically by Claude Code from the lockfile).",
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "dependencies": {
     "esbuild": "0.25.12",
+    "gsap": "3.13.0",
     "hyperframes": "0.7.107",
     "playwright": "1.56.1",
     "playwright-core": "1.63.0",

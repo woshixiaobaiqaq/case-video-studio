@@ -5,7 +5,7 @@
   python3 <插件>/lib/bootstrap.py --check   # 只检查不安装
 
 装到哪（都在用户自己的电脑上，路径自动按本机生成）：
-  ~/.case-video-studio/runtime/node_modules   Node 依赖：HyperFrames CLI、Playwright、three、esbuild
+  ~/.case-video-studio/runtime/node_modules   Node 依赖：HyperFrames CLI、Playwright、three、esbuild、GSAP
   ~/.case-video-studio/venv                   Python 依赖：faster-whisper、numpy、Pillow、websockets
   Playwright 自带的 Chromium（本机已有 Google Chrome 时可跳过）
 插件目录下的 node_modules 会指向上面的 runtime（Claude Code 安装插件时已经自动装好的话就直接用）。
@@ -29,7 +29,7 @@ HOME = Path(os.environ.get('CASE_STUDIO_HOME', Path.home() / '.case-video-studio
 RUNTIME = HOME / 'runtime'
 VENV = HOME / 'venv'
 PY_DEPS = ('faster_whisper', 'numpy', 'PIL', 'websockets')
-NODE_DEPS = ('hyperframes', 'playwright', 'playwright-core', 'three', 'esbuild')
+NODE_DEPS = ('hyperframes', 'playwright', 'playwright-core', 'three', 'esbuild', 'gsap')
 
 
 def run(cmd, **kw):

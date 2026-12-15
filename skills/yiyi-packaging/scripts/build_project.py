@@ -220,6 +220,23 @@ def main():
             src3b = src3.replace("const FINISH = 'skyglass';", f"const FINISH = '{fin}';", 1)
             if src3b == src3: sys.exit('three3d.js 里找不到 FINISH 默认值，风格材质没切成功')
             t3.write_text(src3b, encoding='utf-8'); print(f'风格 {mx[st]["name"]}：3D 材质 {fin}')
+        pal = mx[st].get('palette')
+        if pal:   # 换整套配色（如香槟金）：按配色表改本案工程里的运行时副本，不改 Skill 本体
+            import re as _re
+            P = json.loads((SKILL / pal).read_text(encoding='utf-8')); toks = P.get('tokens', {}); tris = P.get('triplets', {})
+            TOK = _re.compile(r"#[0-9a-fA-F]{6}\b|#[0-9a-fA-F]{3}\b|0x[0-9a-fA-F]{6}\b|rgba?\(\s*\d+\s*,\s*\d+\s*,\s*\d+|vec3\(\s*[\d.]+\s*,\s*[\d.]+\s*,\s*[\d.]+\s*\)")
+            TRI = _re.compile(r"\[\s*(\d+)\s*,\s*(\d+)\s*,\s*(\d+)\s*\]")
+            nfile = nrep = 0
+            for fp in (out / 'runtime').rglob('*'):
+                if fp.suffix not in ('.js', '.css', '.json') or 'vendor' in fp.parts: continue
+                t0 = fp.read_text(encoding='utf-8'); cnt = [0]
+                def _t(mm):
+                    r = toks.get(mm.group(0)); cnt[0] += r is not None; return r or mm.group(0)
+                def _r(mm):
+                    r = tris.get(','.join(mm.groups())); cnt[0] += r is not None; return '[' + ', '.join(map(str, r)) + ']' if r else mm.group(0)
+                t1 = TRI.sub(_r, TOK.sub(_t, t0))
+                if t1 != t0: fp.write_text(t1, encoding='utf-8'); nfile += 1; nrep += cnt[0]
+            print(f'风格 {mx[st]["name"]}：配色表换了 {nfile} 个文件、{nrep} 处颜色')
         plan['style_matrix'] = st
     (out / 'index.html').write_text(INDEX.replace('__W__', str(CW)), encoding='utf-8')
     (out / 'plan.json').write_text(json.dumps(plan, ensure_ascii=False, indent=1), encoding='utf-8')

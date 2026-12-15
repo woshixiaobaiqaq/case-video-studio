@@ -57,7 +57,7 @@ def main():
         if st not in mx: E(f'style 写风格 ID（styles/matrix.json），现在是 {st!r}')
         else:
             m = mx[st]
-            if '本 Skill' not in m.get('engine', ''): E(f'{m["name"]} 不走本 Skill 构建，改用{m["engine"].replace("插件里另一个 Skill：", "插件 Skill ")}')
+            if '本 Skill' not in m.get('engine', ''): E(f'{m["name"]} 不走 input.json 构建，改用：{m["engine"]}')
             if m.get('canvas') == 'portrait' and land: Wn(f'{m["name"]} 是竖版风格，canvas 应写 "portrait"')
             if m.get('status') == '备用': Wn(f'{m["name"]} 是备用风格，确认是负责人点名要用的')
     frames = inp.get('frames', 0)

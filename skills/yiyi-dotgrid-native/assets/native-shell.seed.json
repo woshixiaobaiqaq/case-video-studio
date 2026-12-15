@@ -1,0 +1,687 @@
+{
+  "kind": "yiyi-dotgrid-native-shell-seed",
+  "style_id": "yiyi-dotgrid-native",
+  "version": "1.0.0",
+  "fps": 30,
+  "roles": {
+    "background": "1D9177AA-31BF-4AA4-98B7-808108DE5359",
+    "material_slot": "44E9BC66-8FFE-4559-8B6E-6FE9F37B0C39",
+    "title": "E2415A55-8F74-414F-8586-6FCDDF37A418",
+    "frame": "88027E8A-9E28-4CF8-9A84-9E92A21B4B19",
+    "captions": "D344A364-D865-471D-AEF6-1CA95C48CA6F"
+  },
+  "draft": {
+    "id": "33AFAF81-DB24-4F77-9C5B-6FA6CC3B2C61",
+    "version": 360000,
+    "new_version": "193.0.0",
+    "name": "一亿点阵中性外壳",
+    "duration": 10000000,
+    "config": {
+      "export_range": {
+        "start": 0,
+        "duration": 10000000
+      },
+      "zoom_info_params": {}
+    },
+    "canvas_config": {
+      "ratio": "9:16",
+      "width": 1080,
+      "height": 1920
+    },
+    "tracks": [
+      {
+        "id": "1D9177AA-31BF-4AA4-98B7-808108DE5359",
+        "type": "video",
+        "segments": [
+          {
+            "id": "34962C92-BF1D-4353-82FE-E3D0424B9099",
+            "source_timerange": {
+              "start": 0,
+              "duration": 10000000
+            },
+            "target_timerange": {
+              "start": 0,
+              "duration": 10000000
+            },
+            "render_timerange": {},
+            "volume": 0.0,
+            "clip": {
+              "scale": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "transform": {
+                "x": 0.0,
+                "y": 0.0
+              },
+              "flip": {}
+            },
+            "uniform_scale": {},
+            "material_id": "598E55D2-1C31-44E5-8CCE-EFE66999A755",
+            "extra_material_refs": [
+              "718A82E3-51C0-4303-B566-107B880EA7F7",
+              "7CC94D4E-69D1-462B-9B3C-2451E4115947",
+              "2FF53B10-258B-4B07-9BFB-0FAF0C04FC85",
+              "FC42653C-9A60-4A70-AFF9-FDC83A3CCDF0",
+              "4CE942EC-E1E0-4AEF-B5D7-B1A0FFC1E54C",
+              "89E86CAE-85B4-47BA-892B-8EF822B7B977"
+            ],
+            "enable_lut": false,
+            "enable_adjust": false,
+            "enable_hsl": false,
+            "responsive_layout": {},
+            "enable_adjust_mask": false,
+            "source": "segmentsourcenormal"
+          }
+        ],
+        "name": "一亿动态点阵背景"
+      },
+      {
+        "id": "44E9BC66-8FFE-4559-8B6E-6FE9F37B0C39",
+        "type": "video",
+        "segments": [
+          {
+            "id": "879D5248-A683-43BC-B4F2-97C8A9B8827A",
+            "source_timerange": {
+              "start": 0,
+              "duration": 10000000
+            },
+            "target_timerange": {
+              "start": 0,
+              "duration": 10000000
+            },
+            "render_timerange": {},
+            "clip": {
+              "scale": {
+                "x": 0.8994756481327735,
+                "y": 0.8994756481327735
+              },
+              "transform": {
+                "x": 0.0,
+                "y": 0.19877142605407533
+              },
+              "flip": {}
+            },
+            "uniform_scale": {},
+            "material_id": "A568195A-C1D7-458C-80CE-E7C0D2588B80",
+            "extra_material_refs": [
+              "949AB41A-3E64-4DAD-9A24-438BFA2C288A",
+              "55DBE671-20A5-4CE3-804D-706CF1F399FC",
+              "3B3C7103-B0B0-4344-B6F6-942498670E19",
+              "BC925486-DA8A-496B-B9FC-D962A9632B75",
+              "E4D3512F-F7D4-4CEC-AC52-F54AF7C5F65C",
+              "C1515F69-EE36-4B70-85C1-50ABA4D07244",
+              "6342ECC1-926E-4A12-90D9-6361A4EFA090",
+              "BEF4222A-18E2-4876-8F4F-903C7BE804AC"
+            ],
+            "render_index": 1,
+            "enable_lut": false,
+            "enable_adjust": false,
+            "enable_hsl": false,
+            "track_render_index": 1,
+            "responsive_layout": {},
+            "enable_adjust_mask": false,
+            "source": "segmentsourcenormal"
+          }
+        ],
+        "flag": 2,
+        "name": "真实素材替换位（中性占位）"
+      },
+      {
+        "id": "E2415A55-8F74-414F-8586-6FCDDF37A418",
+        "type": "text",
+        "segments": [
+          {
+            "id": "F05913AC-4292-4FA9-8180-2A00A182DBF3",
+            "target_timerange": {
+              "start": 0,
+              "duration": 10000000
+            },
+            "render_timerange": {},
+            "clip": {
+              "scale": {
+                "x": 1.8179671360344616,
+                "y": 1.8179671360344616
+              },
+              "transform": {
+                "x": 0.0,
+                "y": 0.7726039081885856
+              },
+              "flip": {}
+            },
+            "uniform_scale": {},
+            "material_id": "086C489D-E06A-47A6-9C69-E6F2DCCDD1EB",
+            "render_index": 11,
+            "enable_lut": false,
+            "enable_adjust": false,
+            "enable_hsl": false,
+            "track_render_index": 8,
+            "responsive_layout": {},
+            "enable_adjust_mask": false,
+            "source": "segmentsourcenormal"
+          }
+        ],
+        "name": "文章标题"
+      },
+      {
+        "id": "88027E8A-9E28-4CF8-9A84-9E92A21B4B19",
+        "type": "video",
+        "segments": [
+          {
+            "id": "B1EF3B0D-513F-475E-B624-A7E05ABEA1F7",
+            "source_timerange": {
+              "start": 0,
+              "duration": 10000000
+            },
+            "target_timerange": {
+              "start": 0,
+              "duration": 10000000
+            },
+            "render_timerange": {},
+            "volume": 0.0,
+            "clip": {
+              "scale": {
+                "x": 0.6885648113386656,
+                "y": 0.6885648113386656
+              },
+              "rotation": 90.0,
+              "transform": {
+                "x": 0.0,
+                "y": 0.19877142605407527
+              },
+              "flip": {}
+            },
+            "uniform_scale": {},
+            "material_id": "034AE2DA-5D95-4B99-BFB7-BE256AF53694",
+            "extra_material_refs": [
+              "43CA9AA8-87FA-4B6E-80DB-9FF64BB4ED7B",
+              "968AB827-D121-455A-9BBA-B8F1B31A5FDD",
+              "46751348-CB0D-4CE7-ACD9-5820B2B30249",
+              "00310FEC-4E70-4753-ABFF-8FD9B4421A17",
+              "B445A1BF-829F-4665-A10C-8AA48A07316C",
+              "2FDA27E2-E072-47AE-9F16-D9CFD24F3469",
+              "E8112B97-3F0B-4E2C-AB33-7D430F6E8C9C"
+            ],
+            "render_index": 12,
+            "enable_lut": false,
+            "enable_adjust": false,
+            "enable_hsl": false,
+            "track_render_index": 9,
+            "responsive_layout": {},
+            "enable_adjust_mask": false,
+            "source": "segmentsourcenormal"
+          }
+        ],
+        "flag": 2,
+        "name": "固定黄色圆角素材框"
+      },
+      {
+        "id": "D344A364-D865-471D-AEF6-1CA95C48CA6F",
+        "type": "text",
+        "segments": [
+          {
+            "id": "23222BFA-6C66-4885-A32C-C73A9B5A6EAF",
+            "target_timerange": {
+              "start": 0,
+              "duration": 10000000
+            },
+            "render_timerange": {},
+            "clip": {
+              "scale": {
+                "x": 1.0,
+                "y": 1.0
+              },
+              "transform": {
+                "x": 0.0,
+                "y": -0.5729166666666666
+              },
+              "flip": {}
+            },
+            "uniform_scale": {},
+            "material_id": "1FDBC838-C560-4836-9680-A31C6005707C",
+            "render_index": 15,
+            "enable_lut": false,
+            "enable_adjust": false,
+            "enable_hsl": false,
+            "track_render_index": 12,
+            "responsive_layout": {},
+            "enable_adjust_mask": false,
+            "source": "segmentsourcenormal"
+          }
+        ],
+        "name": "普通字幕"
+      }
+    ],
+    "materials": {
+      "videos": [
+        {
+          "id": "598E55D2-1C31-44E5-8CCE-EFE66999A755",
+          "unique_id": "f066b712cb2d497a87dfea382ee4d089",
+          "type": "video",
+          "duration": 10000000,
+          "path": "@asset/dotgrid_1080x1920_loop10s.mp4",
+          "has_audio": false,
+          "width": 1080,
+          "height": 1920,
+          "material_id": "",
+          "material_name": "一亿动态点阵背景",
+          "crop": {},
+          "stable": {
+            "time_range": {}
+          },
+          "matting": {
+            "path": ""
+          },
+          "video_algorithm": {
+            "path": "",
+            "story_video_modify_video_config": {}
+          },
+          "beauty_face_auto_preset": {},
+          "video_mask_stroke": {
+            "resource_id": "",
+            "path": "",
+            "type": ""
+          },
+          "video_mask_shadow": {
+            "resource_id": "",
+            "path": ""
+          }
+        },
+        {
+          "id": "A568195A-C1D7-458C-80CE-E7C0D2588B80",
+          "type": "video",
+          "duration": 10000000,
+          "path": "",
+          "has_audio": false,
+          "width": 1440,
+          "height": 1080,
+          "material_id": "",
+          "material_name": "真实素材替换位",
+          "crop": {},
+          "extra_type_option": 2,
+          "stable": {
+            "time_range": {}
+          },
+          "matting": {
+            "path": ""
+          },
+          "video_algorithm": {
+            "path": "",
+            "story_video_modify_video_config": {}
+          },
+          "beauty_face_auto_preset": {},
+          "video_mask_stroke": {
+            "resource_id": "",
+            "path": "",
+            "type": ""
+          },
+          "video_mask_shadow": {
+            "resource_id": "",
+            "path": ""
+          }
+        },
+        {
+          "id": "034AE2DA-5D95-4B99-BFB7-BE256AF53694",
+          "unique_id": "01cac34a0d0c4df5a3165a0071925a68",
+          "type": "photo",
+          "duration": 10800000000,
+          "path": "@asset/yellow_round_420x560.png",
+          "has_audio": false,
+          "width": 420,
+          "height": 560,
+          "material_id": "",
+          "material_name": "固定黄色圆角描边",
+          "crop": {},
+          "stable": {
+            "time_range": {}
+          },
+          "matting": {
+            "path": ""
+          },
+          "video_algorithm": {
+            "path": "",
+            "story_video_modify_video_config": {}
+          },
+          "beauty_face_auto_preset": {},
+          "video_mask_stroke": {
+            "resource_id": "",
+            "path": "",
+            "type": ""
+          },
+          "video_mask_shadow": {
+            "resource_id": "",
+            "path": ""
+          }
+        }
+      ],
+      "audios": [],
+      "texts": [
+        {
+          "id": "086C489D-E06A-47A6-9C69-E6F2DCCDD1EB",
+          "type": "text",
+          "content": "{\"styles\": [{\"fill\": {\"content\": {\"solid\": {\"color\": [0.959999978542328, 0.949999988079071, 0.899999976158142]}, \"render_type\": \"solid\"}}, \"range\": [0, 11], \"useLetterColor\": true, \"size\": 10.268752098083496, \"font\": {\"path\": \"@font/YouSheBiaoTiHei.ttf\", \"id\": \"7265610469350576699\"}}], \"text\": \"文章主标题\\n必要副标题\"}",
+          "base_content": "{\"styles\": [{\"fill\": {\"content\": {\"solid\": {\"color\": [0.959999978542328, 0.949999988079071, 0.899999976158142]}, \"render_type\": \"solid\"}}, \"range\": [0, 11], \"useLetterColor\": true, \"size\": 10.268752098083496, \"font\": {\"path\": \"@font/YouSheBiaoTiHei.ttf\", \"id\": \"7265610469350576699\"}}], \"text\": \"文章主标题\\n必要副标题\"}",
+          "words": {},
+          "current_words": {},
+          "combo_info": {},
+          "caption_template_info": {
+            "resource_id": "",
+            "path": ""
+          },
+          "layer_weight": 1,
+          "line_spacing": 0.0,
+          "shadow_color": "#000000",
+          "shadow_alpha": 0.0,
+          "shadow_smoothing": 0.34604955464601517,
+          "shadow_distance": 4.999999523162842,
+          "shadow_point": {
+            "x": 0.636396042376431,
+            "y": -0.6363960423764309
+          },
+          "shadow_angle": -45.0,
+          "border_width": 0.0,
+          "text_color": "#f5f2e6",
+          "font_size": 10.268752507019656,
+          "font_path": "@font/YouSheBiaoTiHei.ttf",
+          "font_resource_id": "7265610469350576699",
+          "initial_scale": 1.0,
+          "alignment": 0,
+          "use_effect_default_color": false,
+          "check_flag": 23,
+          "background_color": "#421414",
+          "background_style": 1,
+          "background_round_radius": 0.31031813063063063,
+          "lyrics_template": {
+            "resource_id": "",
+            "path": ""
+          }
+        },
+        {
+          "id": "1FDBC838-C560-4836-9680-A31C6005707C",
+          "type": "text",
+          "content": "{\"text\": \"完整语义字幕\", \"styles\": [{\"range\": [0, 6], \"size\": 10.5, \"fill\": {\"content\": {\"render_type\": \"solid\", \"solid\": {\"color\": [1, 1, 1]}}}, \"font\": {\"path\": \"@font/SourceHanSansCN-Medium.otf\", \"id\": \"\"}, \"useLetterColor\": true, \"shadows\": [{\"thickness_projection_distance\": 0, \"diffuse\": 0.02, \"angle\": -45, \"thickness_projection_enable\": false, \"content\": {\"solid\": {\"color\": [0, 0, 0]}, \"render_type\": \"solid\"}, \"distance\": 2, \"thickness_projection_angle\": -45, \"alpha\": 0.95}]}]}",
+          "base_content": "{\"text\": \"完整语义字幕\", \"styles\": [{\"range\": [0, 6], \"size\": 10.5, \"fill\": {\"content\": {\"render_type\": \"solid\", \"solid\": {\"color\": [1, 1, 1]}}}, \"font\": {\"path\": \"@font/SourceHanSansCN-Medium.otf\", \"id\": \"\"}, \"useLetterColor\": true, \"shadows\": [{\"thickness_projection_distance\": 0, \"diffuse\": 0.02, \"angle\": -45, \"thickness_projection_enable\": false, \"content\": {\"solid\": {\"color\": [0, 0, 0]}, \"render_type\": \"solid\"}, \"distance\": 2, \"thickness_projection_angle\": -45, \"alpha\": 0.95}]}]}",
+          "words": {},
+          "current_words": {},
+          "combo_info": {},
+          "caption_template_info": {
+            "resource_id": "",
+            "path": ""
+          },
+          "layer_weight": 1,
+          "line_spacing": 0.0,
+          "has_shadow": true,
+          "shadow_color": "#000000",
+          "shadow_alpha": 0.95,
+          "shadow_smoothing": 0.34604955464601517,
+          "shadow_distance": 2.0,
+          "shadow_point": {
+            "x": 0.636396042376431,
+            "y": -0.6363960423764309
+          },
+          "shadow_angle": -45.0,
+          "border_width": 0.04,
+          "text_color": "#ffffff",
+          "font_size": 10.5,
+          "font_path": "@font/SourceHanSansCN-Medium.otf",
+          "initial_scale": 1.0,
+          "use_effect_default_color": false,
+          "check_flag": 39,
+          "lyrics_template": {
+            "resource_id": "",
+            "path": ""
+          }
+        }
+      ],
+      "canvases": [
+        {
+          "id": "2FF53B10-258B-4B07-9BFB-0FAF0C04FC85",
+          "type": "canvas_color"
+        },
+        {
+          "id": "E4D3512F-F7D4-4CEC-AC52-F54AF7C5F65C",
+          "type": "canvas_color"
+        },
+        {
+          "id": "46751348-CB0D-4CE7-ACD9-5820B2B30249",
+          "type": "canvas_color"
+        }
+      ],
+      "material_animations": [],
+      "placeholder_infos": [
+        {
+          "id": "7CC94D4E-69D1-462B-9B3C-2451E4115947",
+          "type": "placeholder_info",
+          "meta_type": "none"
+        },
+        {
+          "id": "3B3C7103-B0B0-4344-B6F6-942498670E19",
+          "type": "placeholder_info",
+          "meta_type": "none"
+        },
+        {
+          "id": "968AB827-D121-455A-9BBA-B8F1B31A5FDD",
+          "type": "placeholder_info",
+          "meta_type": "none"
+        }
+      ],
+      "speeds": [
+        {
+          "id": "718A82E3-51C0-4303-B566-107B880EA7F7",
+          "type": "speed"
+        },
+        {
+          "id": "55DBE671-20A5-4CE3-804D-706CF1F399FC",
+          "type": "speed"
+        },
+        {
+          "id": "43CA9AA8-87FA-4B6E-80DB-9FF64BB4ED7B",
+          "type": "speed"
+        }
+      ],
+      "common_mask": [
+        {
+          "id": "BC925486-DA8A-496B-B9FC-D962A9632B75",
+          "type": "mask",
+          "category": "video",
+          "category_name": "基础",
+          "category_id": "jichu",
+          "resource_id": "7356934318301647410",
+          "constant_material_id": "3AFA3837-2830-451E-AB8F-FA87E19D36F4",
+          "name": "矩形",
+          "resource_type": "rectangle",
+          "path": "@jycache/effect/82432980/02b8999168d121538a98ea59127483ef",
+          "config": {
+            "width": 1.0,
+            "height": 1.0,
+            "roundCorner": 0.08
+          },
+          "text_config": {
+            "align_type": 15
+          }
+        }
+      ],
+      "drafts": [
+        {
+          "id": "949AB41A-3E64-4DAD-9A24-438BFA2C288A",
+          "type": "combination",
+          "combination_id": "E958CE8A-8B0D-41C1-A3E8-34C2076C0848",
+          "combination_type": "none",
+          "draft": {
+            "id": "E958CE8A-8B0D-41C1-A3E8-34C2076C0848",
+            "version": 360000,
+            "new_version": "193.0.0",
+            "name": "真实素材替换位",
+            "duration": 10000000,
+            "config": {
+              "export_range": {
+                "start": 0,
+                "duration": 10000000
+              },
+              "zoom_info_params": {}
+            },
+            "canvas_config": {
+              "width": 1440,
+              "height": 1080
+            },
+            "tracks": [
+              {
+                "id": "1682DC2C-ED8D-47CE-ADC5-F7CCD0D3000C",
+                "type": "video",
+                "name": "替换为本案真实素材",
+                "segments": [
+                  {
+                    "id": "A716D201-B419-45B1-B389-40AF693E6A07",
+                    "material_id": "A6900D78-6777-4752-AA8A-661BD6E3965C",
+                    "source_timerange": {
+                      "start": 0,
+                      "duration": 10000000
+                    },
+                    "target_timerange": {
+                      "start": 0,
+                      "duration": 10000000
+                    },
+                    "clip": {
+                      "scale": {
+                        "x": 1.0,
+                        "y": 1.0
+                      },
+                      "transform": {
+                        "x": 0.0,
+                        "y": 0.0
+                      },
+                      "flip": {}
+                    },
+                    "volume": 0.0,
+                    "render_index": 0,
+                    "source": "segmentsourcenormal"
+                  }
+                ]
+              }
+            ],
+            "materials": {
+              "videos": [
+                {
+                  "id": "A6900D78-6777-4752-AA8A-661BD6E3965C",
+                  "unique_id": "82a5be441c2740898b67cbeb4a73ea8f",
+                  "type": "photo",
+                  "duration": 10800000000,
+                  "path": "@asset/neutral_1440x1080.png",
+                  "has_audio": false,
+                  "width": 1440,
+                  "height": 1080,
+                  "material_id": "",
+                  "material_name": "中性素材占位.png",
+                  "crop": {},
+                  "stable": {
+                    "time_range": {}
+                  },
+                  "matting": {
+                    "path": ""
+                  },
+                  "video_algorithm": {
+                    "path": "",
+                    "story_video_modify_video_config": {}
+                  },
+                  "beauty_face_auto_preset": {},
+                  "video_mask_stroke": {
+                    "resource_id": "",
+                    "path": "",
+                    "type": ""
+                  },
+                  "video_mask_shadow": {
+                    "resource_id": "",
+                    "path": ""
+                  }
+                }
+              ],
+              "canvases": [],
+              "placeholder_infos": [],
+              "speeds": [],
+              "sound_channel_mappings": [],
+              "material_colors": [],
+              "loudnesses": [],
+              "vocal_separations": []
+            },
+            "keyframes": {},
+            "platform": {},
+            "last_modified_platform": {},
+            "path": "",
+            "uneven_animation_template_info": {},
+            "smart_ads_info": {},
+            "function_assistant_info": {
+              "fps": {}
+            }
+          }
+        }
+      ],
+      "sound_channel_mappings": [
+        {
+          "id": "FC42653C-9A60-4A70-AFF9-FDC83A3CCDF0",
+          "type": "none"
+        },
+        {
+          "id": "C1515F69-EE36-4B70-85C1-50ABA4D07244",
+          "type": "none"
+        },
+        {
+          "id": "00310FEC-4E70-4753-ABFF-8FD9B4421A17",
+          "type": "none"
+        }
+      ],
+      "material_colors": [
+        {
+          "id": "4CE942EC-E1E0-4AEF-B5D7-B1A0FFC1E54C"
+        },
+        {
+          "id": "6342ECC1-926E-4A12-90D9-6361A4EFA090"
+        },
+        {
+          "id": "B445A1BF-829F-4665-A10C-8AA48A07316C"
+        }
+      ],
+      "loudnesses": [
+        {
+          "id": "2FDA27E2-E072-47AE-9F16-D9CFD24F3469"
+        }
+      ],
+      "vocal_separations": [
+        {
+          "id": "89E86CAE-85B4-47BA-892B-8EF822B7B977",
+          "type": "vocal_separation"
+        },
+        {
+          "id": "BEF4222A-18E2-4876-8F4F-903C7BE804AC",
+          "type": "vocal_separation"
+        },
+        {
+          "id": "E8112B97-3F0B-4E2C-AB33-7D430F6E8C9C",
+          "type": "vocal_separation"
+        }
+      ]
+    },
+    "keyframes": {},
+    "platform": {
+      "os": "mac",
+      "os_version": "26.5",
+      "app_id": 3704,
+      "app_version": "11.8.0-beta2",
+      "app_source": "lv"
+    },
+    "last_modified_platform": {
+      "os": "mac",
+      "os_version": "26.5",
+      "app_id": 3704,
+      "app_version": "11.8.0-beta3",
+      "app_source": "lv"
+    },
+    "render_index_track_mode_on": true,
+    "path": "",
+    "uneven_animation_template_info": {},
+    "smart_ads_info": {},
+    "function_assistant_info": {
+      "fps": {}
+    }
+  },
+  "production_ready": false
+}

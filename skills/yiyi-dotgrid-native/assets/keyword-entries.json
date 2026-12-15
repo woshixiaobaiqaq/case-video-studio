@@ -1,0 +1,195 @@
+{
+  "directional_blur_right": {
+    "family": "directional_blur_right",
+    "animation": {
+      "id": "7254503374622560828",
+      "type": "in",
+      "duration": 500000,
+      "path": "@jycache/effect/17830700/81ffda7bd4312458d088ddd7fc78f8d5",
+      "resource_id": "7254503374622560828",
+      "third_resource_id": "7254503374622560828",
+      "source_platform": 1,
+      "name": "向右模糊 II",
+      "category_id": "ruchang",
+      "category_name": "入场",
+      "material_type": "sticker"
+    },
+    "resource_payload_sha256": "2065c4bc6d9cb1e264a82760abadf3406987c04aea587511009fe8fe93eee193",
+    "resource_file_count": 116,
+    "native_full_dynamic_review": false
+  },
+  "slide_right": {
+    "family": "slide_right",
+    "animation": {
+      "id": "6798333076469453320",
+      "type": "in",
+      "duration": 300000,
+      "path": "@jycache/effect/6798333076469453320/454d9c58bf6d2c76597dc920f9cefa26",
+      "resource_id": "6798333076469453320",
+      "third_resource_id": "6798333076469453320",
+      "source_platform": 1,
+      "name": "向右滑动",
+      "category_id": "in_fav",
+      "category_name": "收藏",
+      "panel": "video",
+      "material_type": "video"
+    },
+    "resource_payload_sha256": "8736089ed3ac519375bed56148eaa07e420273482ebbc5b9426a93fb613357f9",
+    "resource_file_count": 11,
+    "native_full_dynamic_review": false
+  },
+  "slide_up": {
+    "family": "slide_up",
+    "animation": {
+      "id": "6798333487523828238",
+      "type": "in",
+      "duration": 300000,
+      "path": "@jycache/effect/6798333487523828238/3e55894dc10e22855688c848e7c3ad75",
+      "resource_id": "6798333487523828238",
+      "third_resource_id": "6798333487523828238",
+      "source_platform": 1,
+      "name": "向上滑动",
+      "category_id": "3340",
+      "category_name": "入场",
+      "panel": "video",
+      "material_type": "video"
+    },
+    "resource_payload_sha256": "80561391581339a0aba26ab78edac1853a5767283722af2bf5f90fc20422d278",
+    "resource_file_count": 11,
+    "native_full_dynamic_review": false
+  },
+  "reveal_up": {
+    "family": "reveal_up",
+    "animation": {
+      "id": "7163514358935327268",
+      "type": "in",
+      "duration": 250000,
+      "path": "@jycache/effect/7163514358935327268/8ea68ba68ef7130f094e2fc078630564",
+      "resource_id": "7163514358935327268",
+      "third_resource_id": "7163514358935327268",
+      "source_platform": 1,
+      "name": "向上露出",
+      "category_id": "ruchang",
+      "category_name": "入场",
+      "material_type": "sticker"
+    },
+    "resource_payload_sha256": "1d9895ced9101452891c48125e4c782e17cdf4e7dbed10941a61009be2d0bcc7",
+    "resource_file_count": 10,
+    "native_full_dynamic_review": false
+  },
+  "slide_left": {
+    "family": "slide_left",
+    "animation": {
+      "id": "6798332871267324423",
+      "type": "in",
+      "duration": 300000,
+      "path": "@jycache/effect/6798332871267324423/4f9fea978322067343df1b0fdb80798c",
+      "resource_id": "6798332871267324423",
+      "third_resource_id": "6798332871267324423",
+      "source_platform": 1,
+      "name": "向左滑动",
+      "category_id": "in_fav",
+      "category_name": "收藏",
+      "panel": "video",
+      "material_type": "video"
+    },
+    "resource_payload_sha256": "ed30c7b22cf8896406d2e0e2b4445a4a4c02d006dd9bfd8ead8582e5d1eb0810",
+    "resource_file_count": 11,
+    "native_full_dynamic_review": false
+  },
+  "bounce_up": {
+    "family": "bounce_up",
+    "animation": {
+      "id": "7123116334677758501",
+      "type": "in",
+      "duration": 250000,
+      "path": "@jycache/effect/7123116334677758501/baf388948005891621d464fa4d0c4408",
+      "resource_id": "7123116334677758501",
+      "third_resource_id": "7123116334677758501",
+      "source_platform": 1,
+      "name": "向上弹入",
+      "category_id": "ruchang",
+      "category_name": "入场",
+      "material_type": "sticker"
+    },
+    "resource_payload_sha256": "d207403ac1577059130d937d54ab6a7afaf8895b311628db090923e0b7276154",
+    "resource_file_count": 37,
+    "native_full_dynamic_review": false
+  },
+  "fade": {
+    "family": "fade",
+    "animation": {
+      "id": "6724916044072227332",
+      "type": "in",
+      "duration": 250000,
+      "path": "@jycache/effect/6724916044072227332/8aad5add2c87ca5154b841b00f890479",
+      "resource_id": "6724916044072227332",
+      "third_resource_id": "6724916044072227332",
+      "source_platform": 1,
+      "name": "渐显",
+      "category_id": "ruchang",
+      "category_name": "入场",
+      "material_type": "sticker"
+    },
+    "resource_payload_sha256": "00eccbcda94a9485ad66f79f1a157ab5a336a61928bc95a356dea9f256776121",
+    "resource_file_count": 4,
+    "native_full_dynamic_review": false
+  },
+  "enlarge": {
+    "family": "enlarge",
+    "animation": {
+      "id": "6724919499042066958",
+      "type": "in",
+      "duration": 220000,
+      "path": "@jycache/effect/6724919499042066958/e694f4c17470423f93efd621e99f7a45",
+      "resource_id": "6724919499042066958",
+      "third_resource_id": "6724919499042066958",
+      "source_platform": 1,
+      "name": "放大",
+      "category_id": "ruchang",
+      "category_name": "入场",
+      "material_type": "sticker"
+    },
+    "resource_payload_sha256": "29bcc66b275a63e8fee5bf02cc164ccb4254f5036078d7f73d3e8f04aed69c33",
+    "resource_file_count": 4,
+    "native_full_dynamic_review": false
+  },
+  "shrink": {
+    "family": "shrink",
+    "animation": {
+      "id": "6724921217721045515",
+      "type": "in",
+      "duration": 300000,
+      "path": "@jycache/effect/6724921217721045515/598b8d652143c644edc95d67d67b37ee",
+      "resource_id": "6724921217721045515",
+      "third_resource_id": "6724921217721045515",
+      "source_platform": 1,
+      "name": "缩小",
+      "category_id": "ruchang",
+      "category_name": "入场",
+      "material_type": "sticker"
+    },
+    "resource_payload_sha256": "b1c24e1b9ff73b4238a520198a302080b2b5fa26ca7c09fadad69ff298e521a1",
+    "resource_file_count": 4,
+    "native_full_dynamic_review": false
+  },
+  "feather_wipe_right": {
+    "family": "feather_wipe_right",
+    "animation": {
+      "id": "6897084405781631496",
+      "type": "in",
+      "duration": 350000,
+      "path": "@jycache/effect/6897084405781631496/938921176146d19efca2a04c0773a1a6",
+      "resource_id": "6897084405781631496",
+      "third_resource_id": "6897084405781631496",
+      "source_platform": 1,
+      "name": "羽化向右擦开",
+      "category_id": "ruchang_fav",
+      "category_name": "收藏",
+      "material_type": "sticker"
+    },
+    "resource_payload_sha256": "fdf596914ad69d9d1f92058ff37dd8860b30c3658b20184e03d44f5c66d1a606",
+    "resource_file_count": 10,
+    "native_full_dynamic_review": false
+  }
+}

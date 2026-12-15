@@ -10,6 +10,7 @@
   bgm_fade_in  0.65 s  bgm_fade_out 2.25 s
   音乐先过 55Hz 高通、6.5kHz 低通，给人声让频段
   target_lufs -15   true_peak_db -0.5
+说话时音乐要比人声低约 14 dB：混完会量一遍（回执里的 voice_bgm_gap_db），差不到 12 dB 就提示把 bgm_base_db 再调低（插件配置，或 --bgm-db 临时改）。
 选曲：节奏感强、没有人声的纯音乐。用 --check-vocals 让本地 Whisper 先听一遍，听出词就换曲。版权自己确认，署名写进发布文案。
 """
 from __future__ import annotations
@@ -61,6 +62,8 @@ def main():
     ap.add_argument('--frames', type=int)
     ap.add_argument('--start', type=float, default=0.0)
     ap.add_argument('--check-vocals', action='store_true')
+    ap.add_argument('--bgm-db', type=float, help='临时覆盖 bgm_base_db（有人声时音乐电平）')
+    ap.add_argument('--pause-db', type=float, help='临时覆盖 bgm_pause_db（人声停顿处电平）')
     a = ap.parse_args()
     cfg = studio_config.load()
     voice = Path(a.voice).expanduser() if a.voice else a.case / 'voice' / 'narration.wav'
@@ -80,6 +83,8 @@ def main():
     vdur = probe_duration(voice)
     dur = a.frames / int(cfg['fps']) if a.frames else vdur
     samples = round(dur * RATE)
+    if a.bgm_db is not None: cfg['bgm_base_db'] = a.bgm_db
+    if a.pause_db is not None: cfg['bgm_pause_db'] = a.pause_db
     base, lift, ramp = float(cfg['bgm_base_db']), float(cfg['bgm_pause_db']), 0.15
     nb, nl = 10 ** (base / 20), 10 ** (lift / 20)
     ps = pauses(voice)
@@ -101,7 +106,18 @@ def main():
                        capture_output=True, text=True)
     lufs = re.findall(r'I:\s+(-?[\d.]+) LUFS', r.stderr)
     peak = re.findall(r'Peak:\s+(-?[\d.]+) dBFS', r.stderr)
-    rep = {'out': str(out), 'duration_s': round(probe_duration(out), 3), 'voice_s': round(vdur, 3), 'bgm': bgm.name,
+    # 说话段里人声和音乐的响度差：只量有人声的部分（去掉停顿），音乐按同样增益单独过一遍
+    def _measure(src_args, chain):
+        rr = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', *src_args, '-filter_complex', chain + ',ebur128[m]', '-map', '[m]', '-f', 'null', '-'], capture_output=True, text=True)
+        v = re.findall(r'I:\s+(-?[\d.]+) LUFS', rr.stderr); return float(v[-1]) if v else None
+    speech = '+'.join(f'between(t,{s:.3f},{e:.3f})' for s, e in ps) or '0'
+    keep = f"aselect='not({speech})',asetpts=N/SR/TB"
+    v_l = _measure(['-i', str(voice)], f'[0:a]aresample={RATE},aformat=channel_layouts=stereo,{keep}')
+    b_l = _measure(['-stream_loop', '-1', '-i', str(bgm)], f"[0:a]atrim=start={a.start},asetpts=N/SR/TB,aresample={RATE},aformat=channel_layouts=stereo,highpass=f=55,lowpass=f=6500,atrim=end_sample={samples},asetpts=N/SR/TB,volume={nb:.9f},{keep}")
+    gap = round(v_l - b_l, 1) if v_l is not None and b_l is not None else None
+    if gap is not None and gap < 12:
+        print(f'提醒：说话时音乐只比人声低 {gap} dB（目标约 14 dB），会盖住人声；把 bgm_base_db 再调低约 {round(14 - gap)} dB 重混（--bgm-db {base - round(14 - gap)}）')
+    rep = {'out': str(out), 'voice_bgm_gap_db': gap, 'duration_s': round(probe_duration(out), 3), 'voice_s': round(vdur, 3), 'bgm': bgm.name,
            'pauses_lifted': len(ps), 'integrated_lufs': float(lufs[-1]) if lufs else None, 'true_peak_dbfs': float(peak[-1]) if peak else None}
     (out.parent / 'mix_receipt.json').write_text(json.dumps({**rep, 'params': {k: cfg[k] for k in ('bgm_base_db', 'bgm_pause_db', 'bgm_fade_in', 'bgm_fade_out', 'target_lufs', 'true_peak_db')}},
                                                             ensure_ascii=False, indent=1) + '\n', encoding='utf-8')

@@ -34,6 +34,16 @@
    "card": "styles/yiyi-dark-glass.md"
   },
   {
+   "id": "yiyi-glass-hall",
+   "name": "一亿·玻璃大厅",
+   "status": "常用",
+   "origin": "深色玻璃的空间版（2026-12-09）",
+   "engine": "glass-hall/ 拍引擎（拍页面 + 拍渲染器，不走 input.json 构建）",
+   "canvas": "landscape",
+   "look": "three.js 圆形大厅：层叠架子墙、顶光锥、雾、近黑反光地面；低机位推进加绕；面板前后分层有视差、景深只虚背景；玻璃深色烟心铺到边，只留 12–18px 透明折射细边。",
+   "card": "styles/yiyi-glass-hall.md"
+  },
+  {
    "id": "yiyi-white-tech",
    "name": "一亿·白底科技",
    "status": "测试",
@@ -53,6 +63,17 @@
    "canvas": "landscape",
    "look": "黑色动态点阵横版；雾蓝→薄荷；3D 是哑光实体材质（灰房间环境、无纹理），12 个效果按样张造型。",
    "card": "styles/yiyi-misty-solid.md"
+  },
+  {
+   "id": "yiyi-champagne",
+   "name": "一亿·香槟金",
+   "status": "备用",
+   "origin": "2.6.0（2026-11-30）",
+   "engine": "本 Skill（构建时整套换香槟金配色）",
+   "palette": "styles/champagne_palette.json",
+   "canvas": "landscape",
+   "look": "账号底强调色是香槟金，其余同银河玻璃（卡片、垫底、深底）。",
+   "card": "styles/yiyi-champagne.md"
   },
   {
    "id": "yiyi-portrait-metal",
@@ -83,6 +104,26 @@
    "canvas": "portrait",
    "look": "黑底点阵，画面里只有一个黄色强调物移动、变形、交接；文字遮罩上推。",
    "card": "styles/yiyi-focus-relay.md"
+  },
+  {
+   "id": "yiyi-dotgrid-code",
+   "name": "一亿·点阵代码版",
+   "status": "不常用",
+   "origin": "1.0.0（2026-11-06）",
+   "engine": "插件里另一个 Skill：yiyi-dotgrid（点阵代码版）",
+   "canvas": "portrait",
+   "look": "竖版 1080×1920；黑色动态细点阵、深红圆角文章标题、横 4:3 黄色圆角素材框、固定 60px 白字幕；34 组 V01–V34 代码模板、10 种关键词入场。不用剪映，直接出 HTML 工程和 MP4。",
+   "card": "styles/yiyi-dotgrid-code.md"
+  },
+  {
+   "id": "yiyi-dotgrid-native",
+   "name": "一亿·点阵原生版",
+   "status": "不常用",
+   "origin": "1.0.0（2026-11-04）",
+   "engine": "插件里另一个 Skill：yiyi-dotgrid-native（点阵原生版，要剪映）",
+   "canvas": "portrait",
+   "look": "同点阵代码版的版式，做成剪映原生可改草稿：生成标题/点阵/黄框/字幕外壳，关键词用剪映原生入场。",
+   "card": "styles/yiyi-dotgrid-native.md"
   }
  ],
  "category": "案例口播",

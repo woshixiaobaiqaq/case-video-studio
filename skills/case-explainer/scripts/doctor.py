@@ -25,7 +25,7 @@ def main():
     out['config'] = {k: cfg[k] for k in ('tts_speaker_id', 'tts_speech_rate', 'tts_loudness_rate', 'tts_pitch', 'tts_playback_speed', 'cases_root', 'output_dir', 'whisper_model', 'default_style')}
     out['config']['tts_api_key'] = '已设置' if studio_config.api_key() else '未设置'
     styles = {}
-    for name in ('yiyi-packaging', 'sujian', 'yinghuo', 'doodle-broll'):
+    for name in ('yiyi-packaging', 'yiyi-dotgrid', 'yiyi-dotgrid-native', 'sujian', 'yinghuo', 'doodle-broll'):
         styles[name] = (PLUGIN / 'skills' / name / 'SKILL.md').is_file()
     wd = PLUGIN / 'skills' / 'sujian' / 'scripts' / 'doctor.py'
     if wd.is_file():

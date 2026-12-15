@@ -23,13 +23,17 @@ cd ${CLAUDE_PLUGIN_ROOT}/skills/yiyi-packaging
 |---|---|---|
 | `yiyi-galaxy-glass` | 一亿·银河玻璃：黑色动态点阵 + 雾蓝→薄荷 + 苹果玻璃拟态 3D（字身里流动的真实银河） | 常用（默认） |
 | `yiyi-dark-glass` | 一亿·深色玻璃：深色受光 3D 方块阵动态底 + 真玻璃卡（边缘折射、轻色散、左上亮边） | 常用 |
+| `yiyi-glass-hall` | 一亿·玻璃大厅：three.js 圆形大厅空间版（低机位、视差、景深、厚玻璃细透边），走 `glass-hall/` 拍引擎，见 [glass-hall/README.md](glass-hall/README.md) | 常用 |
 | `yiyi-white-tech` | 一亿·白底科技：白底电路网格动态底 + 单一橙渐变 + 圆角卡科技描边 | 测试 |
 | `yiyi-misty-solid` | 一亿·雾蓝实体：同银河玻璃，但 3D 是哑光实体材质 | 备用 |
+| `yiyi-champagne` | 一亿·香槟金：同银河玻璃，构建时整套换香槟金配色 | 备用 |
 | `yiyi-portrait-metal` | 一亿·竖版金属字：竖版 1080×1920，金属渐变字 + 旧件包装 | 备用 |
 | `yiyi-portrait-pastel` | 一亿·竖版浅色叠加：竖版，满屏 B-roll 留白处叠 3D 和浅色渐变图文 | 备用 |
 | `yiyi-focus-relay` | 一亿·焦点接力：走插件里的 `yinghuo`（萤火），不走本 Skill | 不常用 |
+| `yiyi-dotgrid-code` | 一亿·点阵代码版：竖版点阵 + 黄框 + 34 组代码模板，走插件里的 `yiyi-dotgrid` | 不常用 |
+| `yiyi-dotgrid-native` | 一亿·点阵原生版：同版式剪映原生可改版，走插件里的 `yiyi-dotgrid-native` | 不常用 |
 
-- **选风格**：`input.json` 写 `"style": "<风格 ID>"`；不写＝默认银河玻璃。`check_input.py` 核对 ID（不走本 Skill 的风格直接报错，备用风格提醒）；`build_project.py` 按风格切本案工程的 3D 材质（如雾蓝实体＝`clay`），不改 Skill 本体。
+- **选风格**：`input.json` 写 `"style": "<风格 ID>"`；不写＝默认银河玻璃。`check_input.py` 核对 ID（不走本 Skill 的风格直接报错，备用风格提醒）；`build_project.py` 按风格切本案工程的 3D 材质（如雾蓝实体＝`clay`）或整套配色（香槟金），不改 Skill 本体。
 - **状态**：常用 / 测试（先出样张，认可后再做整片）/ 备用（被替换下来的旧风格，负责人点名才用）/ 不常用。
 - **备用竖版**也按现行审美规范做：不放英文、不放章节大字、叠加不要底板。
 - **以后改版**：先判断改的是风格还是功能。改风格→新增风格卡和 matrix.json 一项，不覆盖；改功能→进公共底座。
@@ -257,4 +261,4 @@ cd ${CLAUDE_PLUGIN_ROOT}/skills/yiyi-packaging
 
 依赖：`python3`（Pillow、numpy）、`ffmpeg`、Node 18+、Playwright（插件根目录 `npm install` 自动装）、Chromium（`npx playwright install chromium`，或设 `YIYI_PACKAGING_BROWSER` 指向本机 Chrome）。
 
-分享版 2.0.0，来自内部 2.9.0。
+分享版 2.1.0，来自内部 2.9.0（另带玻璃大厅拍引擎、香槟金配色开关）。

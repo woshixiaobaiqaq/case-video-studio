@@ -1,0 +1,11 @@
+{
+  "task_id": "neutral-style-diagnostic",
+  "title": "示例文章标题\n清楚展示真实内容",
+  "duration_us": 23000000,
+  "captions": [
+    {"start_us": 0, "duration_us": 2100000, "text": "先看真实素材"},
+    {"start_us": 2100000, "duration_us": 1800000, "text": "再聚焦重要信息"},
+    {"start_us": 10000000, "duration_us": 2300000, "text": "保留数字与单位"},
+    {"start_us": 20000000, "duration_us": 3000000, "text": "按语义安排节奏"}
+  ]
+}

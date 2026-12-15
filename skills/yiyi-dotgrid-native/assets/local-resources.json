@@ -1,0 +1,23 @@
+{
+  "kind": "yiyi-dotgrid-native-resources",
+  "fonts": [
+    "SourceHanSansCN-Medium.otf",
+    "YouSheBiaoTiHei.ttf"
+  ],
+  "font_dirs": [
+    "../yiyi-dotgrid/assets/fonts",
+    "../yiyi-packaging/assets/fonts"
+  ],
+  "native_masks": [
+    "@jycache/effect/82432980/02b8999168d121538a98ea59127483ef"
+  ],
+  "bundled_asset_hashes": {
+    "native-shell.seed.json": "4dcd9392b45d17b09220f19e6333c262022e70a70ad50a30a451f479271cdefe",
+    "dotgrid_1080x1920_loop10s.mp4": "ce81b61e8f122efd71e456248f2471ecf442edfe6fe37107f1a26d2d0a611b63",
+    "yellow_round_420x560.png": "8bad1ed489723c6fceaa4f042766c2606aa5afeedfe6ff369c21d16b557456a7",
+    "neutral_1440x1080.png": "a035a89008649819989bfe36fee42b40b0a61cb2fb18bff7f8708e074dad3a18",
+    "keyword-entries.json": "f4c42a9c52e4d26dc4005dd50cce7cd144f4c378adcf6cbf2cac45726d2e90af"
+  },
+  "jianying_cache_default": "~/Movies/JianyingPro/User Data/Cache",
+  "note": "字体随插件；圆角蒙版和 10 类关键词入场引用剪映本机效果缓存（@jycache/），没下载过的效果在剪映里用一次就会缓存。"
+}

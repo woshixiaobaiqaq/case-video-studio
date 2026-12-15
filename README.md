@@ -13,7 +13,9 @@
 | Skill | 作用 |
 |---|---|
 | `case-explainer` | 主流程：建案例、风格选择、设计卡、批准闸门、配音、字幕对齐、混音、QC、交付 |
-| `yiyi-packaging` | 一亿包装版（现行主力）：横屏，80 个 3D/动效叠在真实素材上 + 0–7 秒开头钩子 + PR 动效层，代码直出 MP4；下面是一亿风格矩阵（银河玻璃默认、深色玻璃、白底科技等） |
+| `yiyi-packaging` | 一亿包装版（现行主力）：横屏，80 个 3D/动效叠在真实素材上 + 0–7 秒开头钩子 + PR 动效层，代码直出 MP4；下面是一亿风格矩阵（银河玻璃默认、深色玻璃、玻璃大厅、白底科技等 11 个） |
+| `yiyi-dotgrid` | 一亿·点阵代码版（不常用）：竖版黑色点阵 + 红底标题 + 黄色圆角素材框，34 组代码模板，不用剪映直出 MP4 |
+| `yiyi-dotgrid-native` | 一亿·点阵原生版（不常用）：同版式的剪映原生可改外壳（标题/点阵/黄框/字幕）+ 10 类剪映关键词入场，要装剪映 |
 | `sujian` | 素笺（现行）：暖灰底、奶白纸面、细线窗口，竖版，HyperFrames 编译 |
 | `yinghuo` | 萤火（候选，需验证）：单一强调物在画面里移动交接 |
 | `doodle-broll` | 手绘画面：把讲故事、讲流程、打比方的句子画成一笔一笔的手绘 B-roll |
@@ -99,7 +101,8 @@ THIRD_PARTY_NOTICES.md  第三方许可
 
 ## 更新记录
 
+- **2.1.0**（2026-12-14）：一亿风格矩阵补齐到 11 个：新增玻璃大厅（`yiyi-packaging/glass-hall/` three.js 圆形大厅拍引擎，带 three r170）、香槟金（构建时整套换色，`styles/champagne_palette.json`）、点阵代码版（新 Skill `yiyi-dotgrid`）、点阵原生版（新 Skill `yiyi-dotgrid-native`，只带外壳，内部 60 组原生模板库不跨机器、没放）。主流程补上现行做法：文稿写法与逻辑链、设计卡第一层“文稿视频风格分析”、开头真实画面冲击、真实素材当主角 3D 只用在需要的拍、背景层、丝滑规则、混音“说话时音乐比人声低约 14 dB”（`mix_bgm.py` 会量并提示，新增 `--bgm-db`）、不用打击音效、封面恢复（3:4、4:3，`deliver.py --cover`）、渲染完直接打开。Node 依赖加 GSAP 3.13.0。
 - **2.0.0**（2026-12-14）：星砂（`xingsha`）升级并改名为一亿包装版（`yiyi-packaging`，来自内部 2.9.0）：一亿风格矩阵（银河玻璃、深色玻璃、白底科技、雾蓝实体、两个竖版备用）、每期 0–7 秒开头钩子（`opening_hook.py`）、PR 动效层（3424 个关键帧预设 + 涂鸦/媒体/图层）、截图卡片和垫底、效果轮换放宽到近 5 期、3D 大数字停用。输入 schema 改为 `yiyi-packaging-input/1`（旧的 `xingsha-input/1` 仍兼容）；旧配置里的 `default_style: xingsha` 自动映射；手绘风格 `xingsha` 改名 `yiyi`。
 - **1.0.0**（2026-11-30）：首次发布。
 
-版本 2.0.0。版权所有，保留所有权利，使用范围见 [LICENSE](LICENSE)。第三方组件的许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+版本 2.1.0。版权所有，保留所有权利，使用范围见 [LICENSE](LICENSE)。第三方组件的许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
