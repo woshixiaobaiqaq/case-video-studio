@@ -87,7 +87,7 @@ const ground = (ctx: Ctx, pr: Profile, sc: Scene, f: number, env: Env) => {
     });
     ctx.globalAlpha = 1;
   }
-  if (g.kind === "dots") {   // 星砂（xingsha）的黑色动态点阵：一道很慢的亮波扫过
+  if (g.kind === "dots") {   // 一亿包装版（yiyi-packaging）的黑色动态点阵：一道很慢的亮波扫过
     const gap = 28, wave = (f / sc.frames) * (W + 600) - 300;
     for (let y = gap / 2; y < H; y += gap) for (let x = gap / 2; x < W; x += gap) {
       const d = Math.abs(x + y * 0.35 - wave), k = Math.exp(-(d * d) / 60000);

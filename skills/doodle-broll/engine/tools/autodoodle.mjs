@@ -1,11 +1,11 @@
 #!/usr/bin/env node
-// 一条龙：读口播字幕 -> 挑出适合手绘的句子 -> 自动写画面描述 -> 渲染 -> 写回星砂（xingsha）工程
+// 一条龙：读口播字幕 -> 挑出适合手绘的句子 -> 自动写画面描述 -> 渲染 -> 写回一亿包装版（yiyi-packaging）工程
 //
-// node tools/autodoodle.mjs --input <星砂（xingsha）工程 input.json | 字幕.srt> --out <输出目录>
-//        [--caller xingsha] [--case doodle.json] [--render] [--patch] [--max 3] [--motion v1|v2]
+// node tools/autodoodle.mjs --input <一亿包装版（yiyi-packaging）工程 input.json | 字幕.srt> --out <输出目录>
+//        [--caller yiyi-packaging] [--case doodle.json] [--render] [--patch] [--max 3] [--motion v1|v2]
 //
 // 输出目录里：plan.md（挑了哪几句、为什么、画什么）、spec_N.json（画面描述，可手改后重跑）、
-//            doodle_N.mp4（--render）、input.doodle.json（--patch，星砂（xingsha）工程副本，原文件不动）
+//            doodle_N.mp4（--render）、input.doodle.json（--patch，一亿包装版（yiyi-packaging）工程副本，原文件不动）
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { resolve, dirname, join } from "node:path";
 import { spawnSync } from "node:child_process";
@@ -14,7 +14,7 @@ import { fileURLToPath } from "node:url";
 const a = process.argv.slice(2), get = (k, d) => { const i = a.indexOf("--" + k); return i < 0 ? d : a[i + 1]; }, has = (k) => a.includes("--" + k);
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const rules = JSON.parse(readFileSync(join(ROOT, "rules.json"), "utf8"));
-const inPath = get("input"), out = resolve(get("out", "out/auto")), caller = get("caller", "xingsha");
+const inPath = get("input"), out = resolve(get("out", "out/auto")), caller = get("caller", "yiyi-packaging");
 const caseCfg = get("case") && existsSync(get("case")) ? JSON.parse(readFileSync(get("case"), "utf8")) : {};
 const MAX = Number(get("max", caseCfg.max ?? 3));
 if (!inPath) { console.error("usage: autodoodle.mjs --input <input.json|.srt> --out <dir> [--caller x] [--case doodle.json] [--render] [--patch]"); process.exit(1); }
@@ -143,7 +143,7 @@ if (has("render")) for (let i = 0; i < specs.length; i++) {
   const r = spawnSync("node", args, { stdio: "inherit", cwd: ROOT }); if (r.status) process.exit(r.status);
 }
 
-// ---------------------------------------------------------------- 7. 写回星砂（xingsha）工程（副本）
+// ---------------------------------------------------------------- 7. 写回一亿包装版（yiyi-packaging）工程（副本）
 if (has("patch") && xl) {
   const d = JSON.parse(JSON.stringify(xl)); const removed = [];
   specs.forEach((s, i) => {
@@ -154,7 +154,7 @@ if (has("patch") && xl) {
       if (sc.f1 > B) next.push({ ...sc, id: sc.id + "_b", f0: B, media: sc.media.map((m) => (m.kind === "video" ? { ...m, src_in: +(m.src_in + (B - sc.f0) / FPS).toFixed(3) } : m)) });
       if (sc.f0 >= A && sc.f1 <= B) removed.push(sc.id);
     }
-    // 拆成上下两块（各自 < 画面 78% 高），星砂就不会在字幕下垫深色渐变（那条渐变在浅色底上显脏）
+    // 拆成上下两块（各自 < 画面 78% 高），一亿包装版就不会在字幕下垫深色渐变（那条渐变在浅色底上显脏）
     next.push({ id, f0: A, f1: B, bg: "black", capY: 968, media: [
       { kind: "video", asset: `doodle${i + 1}`, src_in: 0, mode: "full", box: [0, 0, 1920, 840], crop: [0, 0, 1920, 840, 1920, 840] },
       { kind: "video", asset: `doodle${i + 1}`, src_in: 0, mode: "full", box: [0, 840, 1920, 240], crop: [0, 840, 1920, 240, 1920, 240] }] });
@@ -165,5 +165,5 @@ if (has("patch") && xl) {
   if (d.tags) for (const k of Object.keys(d.tags)) if (!d.scenes.some((s) => s.id === k)) delete d.tags[k];
   d.basis = (d.basis ?? "") + ` ｜ autodoodle：替换 ${specs.map((s) => s.abs.join("–")).join("、")} 帧`;
   writeFileSync(join(out, "input.doodle.json"), JSON.stringify(d, null, 1));
-  console.log(`[patch] 星砂（xingsha）工程副本 -> ${join(out, "input.doodle.json")}（移除：${removed.join("、")}）`);
+  console.log(`[patch] 一亿包装版（yiyi-packaging）工程副本 -> ${join(out, "input.doodle.json")}（移除：${removed.join("、")}）`);
 }

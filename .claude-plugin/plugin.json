@@ -1,8 +1,8 @@
 {
   "name": "case-video-studio",
   "displayName": "案例口播剪辑工作室",
-  "version": "1.0.0",
-  "description": "从定稿口播稿和真实素材做出横屏案例视频：风格选择、设计卡、批准闸门、配音、字幕对齐、混音、三种包装风格渲染、手绘画面、三层 QC、交付。",
+  "version": "2.0.0",
+  "description": "从定稿口播稿和真实素材做出横屏案例视频：风格选择、设计卡、批准闸门、配音、字幕对齐、混音、一亿包装版（一亿风格矩阵 + 开头钩子 + PR 动效层）等包装风格渲染、手绘画面、三层 QC、交付。",
   "author": {
     "name": "woshixiaobaiqaq",
     "url": "https://github.com/woshixiaobaiqaq"
@@ -79,6 +79,12 @@
       "type": "directory",
       "title": "背景音乐库",
       "description": "你的纯音乐文件夹（可选）",
+      "required": false
+    },
+    "pr_asset_root": {
+      "type": "directory",
+      "title": "PR 动效素材包目录",
+      "description": "一亿包装版 PR 动效层的涂鸦、现成媒体、胶片叠层要从素材包现解（可选）；不填只用关键帧动作、文字和图层",
       "required": false
     }
   },

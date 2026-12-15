@@ -10,7 +10,7 @@
       "style": "tech-mint",
       "output": "full"
     },
-    "xingsha": {
+    "yiyi-packaging": {
       "style": "tech-mint",
       "output": "full"
     },
@@ -28,7 +28,7 @@
     "tech-mist": "手绘科技·雾蓝浅底",
     "tech-navy": "手绘科技·深海蓝底",
     "paper": "纸本铅笔水彩（米白纸）",
-    "xingsha": "发光细线 + 黑点阵",
+    "yiyi": "发光细线 + 黑点阵",
     "warm-gold": "粉笔白 + 淡金",
     "focus": "灰平涂 + 单黄"
   },
@@ -37,7 +37,7 @@
   ],
   "avoid_when": [
     "开头 0–7 秒（必须真实动态画面）",
-    "讲数据（交给星砂 xingsha 等效果库）",
+    "讲数据（交给一亿包装版 yiyi-packaging 等效果库）",
     "讲产品界面（用真实录屏/截图）",
     "有真实素材能讲清楚的句子"
   ],

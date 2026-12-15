@@ -18,7 +18,7 @@ ffmpeg -version                      # 出 mp4 需要 ffmpeg（也可用 FFMPEG=
 cd "${CLAUDE_PLUGIN_ROOT}/skills/doodle-broll/engine"
 node tools/doodle.mjs --spec examples/review_flow.json --still 200                 # 先出一张样张
 node tools/doodle.mjs --spec examples/review_flow.json --caller case-explainer      # 出 mp4（按调用方默认风格）
-node tools/doodle.mjs --spec examples/review_flow.json --style xingsha             # 黑点阵 + 发光细线
+node tools/doodle.mjs --spec examples/review_flow.json --style yiyi             # 黑点阵 + 发光细线
 node tools/doodle.mjs --spec examples/review_flow.json --style warm-gold           # 粉笔白 + 淡金
 node tools/doodle.mjs --spec examples/review_flow.json --style focus               # 灰平涂 + 单黄
 node tools/doodle.mjs --spec examples/review_flow.json --style paper               # 纸本铅笔水彩

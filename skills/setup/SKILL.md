@@ -35,7 +35,7 @@ python3 "${CLAUDE_PLUGIN_ROOT}/lib/studio_config.py" show
    python3 "${CLAUDE_PLUGIN_ROOT}/lib/studio_config.py" set tts_speaker_id <音色ID>
    ```
 
-其他可改项（都有默认值）：`tts_speech_rate`、`tts_loudness_rate`（-50..100，默认 28）、`tts_pitch`（-12..12，默认 0）、`tts_instruction`（语音指令）、`tts_playback_speed`（默认 1，原速）、`cases_root`、`output_dir`、`bgm_dir`、`whisper_model`、`default_style`、混音电平 `bgm_base_db`/`bgm_pause_db`、`target_lufs`。用 `set <项> <值>` 改。
+其他可改项（都有默认值）：`tts_speech_rate`、`tts_loudness_rate`（-50..100，默认 28）、`tts_pitch`（-12..12，默认 0）、`tts_instruction`（语音指令）、`tts_playback_speed`（默认 1，原速）、`cases_root`、`output_dir`、`bgm_dir`、`whisper_model`、`default_style`（默认 `yiyi-packaging`）、`pr_asset_root`（PR 动效层素材包目录，可空）、混音电平 `bgm_base_db`/`bgm_pause_db`、`target_lufs`。用 `set <项> <值>` 改。
 
 ## 3. 自检
 

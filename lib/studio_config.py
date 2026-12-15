@@ -47,7 +47,8 @@ DEFAULTS = {
     'output_dir': str(Path.home() / 'CaseVideos' / 'delivery'),      # 成片交付目录
     'bgm_dir': '',              # 你的背景音乐库（可空）
     # 画面
-    'default_style': 'xingsha',
+    'default_style': 'yiyi-packaging',
+    'pr_asset_root': '',        # PR 动效层的涂鸦/媒体素材包根目录（可空；不填只用关键帧动作）
     'fps': 30,
     'canvas': 'landscape',
     # 混音
@@ -61,7 +62,7 @@ DEFAULTS = {
 INT_KEYS = {'tts_speech_rate', 'tts_loudness_rate', 'tts_pitch', 'fps'}
 FLOAT_KEYS = {'tts_playback_speed', 'bgm_base_db', 'bgm_pause_db', 'bgm_fade_in', 'bgm_fade_out', 'target_lufs', 'true_peak_db'}
 PLUGIN_KEYS = ['tts_speaker_id', 'tts_speech_rate', 'tts_loudness_rate', 'tts_pitch', 'tts_instruction',
-               'whisper_model', 'cases_root', 'output_dir', 'bgm_dir', 'default_style']
+               'whisper_model', 'cases_root', 'output_dir', 'bgm_dir', 'default_style', 'pr_asset_root']
 
 
 def use_venv():
@@ -104,6 +105,8 @@ def load() -> dict:
         v = os.environ.get('CASE_STUDIO_' + key.upper())
         if v not in (None, ''):
             cfg[key] = _coerce(key, v)
+    if cfg.get('default_style') == 'xingsha':   # 2.0.0 起星砂改名为一亿包装版
+        cfg['default_style'] = 'yiyi-packaging'
     return cfg
 
 

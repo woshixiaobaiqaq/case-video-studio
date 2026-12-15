@@ -13,7 +13,7 @@
 | Skill | 作用 |
 |---|---|
 | `case-explainer` | 主流程：建案例、风格选择、设计卡、批准闸门、配音、字幕对齐、混音、QC、交付 |
-| `xingsha` | 星砂（现行）：黑点阵底 + 80 个 3D/动效叠在真实素材上，代码直出 MP4 |
+| `yiyi-packaging` | 一亿包装版（现行主力）：横屏，80 个 3D/动效叠在真实素材上 + 0–7 秒开头钩子 + PR 动效层，代码直出 MP4；下面是一亿风格矩阵（银河玻璃默认、深色玻璃、白底科技等） |
 | `sujian` | 素笺（现行）：暖灰底、奶白纸面、细线窗口，竖版，HyperFrames 编译 |
 | `yinghuo` | 萤火（候选，需验证）：单一强调物在画面里移动交接 |
 | `doodle-broll` | 手绘画面：把讲故事、讲流程、打比方的句子画成一笔一笔的手绘 B-roll |
@@ -71,6 +71,8 @@ python3 case-video-studio/install_codex.py
 | `cases_root` / `output_dir` | `~/CaseVideos/...` | 案例目录、交付目录 |
 | `bgm_dir` | 空 | 你的纯音乐库 |
 | `whisper_model` | `small` | 字幕对齐用的本地模型 |
+| `default_style` | `yiyi-packaging` | 默认包装风格 |
+| `pr_asset_root` | 空 | 一亿包装版 PR 动效层的涂鸦/媒体素材包目录；不填只用关键帧动作、文字和图层 |
 | `bgm_base_db` / `bgm_pause_db` | −24.5 / −20.5 | 背景音乐在人声段 / 停顿处的电平 |
 | `target_lufs` | −15 | 成片响度 |
 
@@ -95,4 +97,9 @@ install_codex.py  接入 Codex
 THIRD_PARTY_NOTICES.md  第三方许可
 ```
 
-版本 1.0.0。版权所有，保留所有权利，使用范围见 [LICENSE](LICENSE)。第三方组件的许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+## 更新记录
+
+- **2.0.0**（2026-12-14）：星砂（`xingsha`）升级并改名为一亿包装版（`yiyi-packaging`，来自内部 2.9.0）：一亿风格矩阵（银河玻璃、深色玻璃、白底科技、雾蓝实体、两个竖版备用）、每期 0–7 秒开头钩子（`opening_hook.py`）、PR 动效层（3424 个关键帧预设 + 涂鸦/媒体/图层）、截图卡片和垫底、效果轮换放宽到近 5 期、3D 大数字停用。输入 schema 改为 `yiyi-packaging-input/1`（旧的 `xingsha-input/1` 仍兼容）；旧配置里的 `default_style: xingsha` 自动映射；手绘风格 `xingsha` 改名 `yiyi`。
+- **1.0.0**（2026-11-30）：首次发布。
+
+版本 2.0.0。版权所有，保留所有权利，使用范围见 [LICENSE](LICENSE)。第三方组件的许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // 风格转换器入口：剪辑 Skill 调用它，按“调用方是谁”自动换画风。
-// node tools/doodle.mjs (--spec examples/flow_court.json | --scene court) --caller xingsha --out out/x.mp4 [--alpha] [--still 120]
-//   --caller  调用方 Skill 名（按 rules.json 的 callers 映射到风格），或 --style tech-mint|tech-mist|tech-navy|paper|xingsha|warm-gold|focus 直接指定
+// node tools/doodle.mjs (--spec examples/flow_court.json | --scene court) --caller yiyi-packaging --out out/x.mp4 [--alpha] [--still 120]
+//   --caller  调用方 Skill 名（按 rules.json 的 callers 映射到风格），或 --style tech-mint|tech-mist|tech-navy|paper|yiyi|warm-gold|focus 直接指定
 //   --spec    画面描述 JSON（见 examples/）；--scene 用 src/canvas-core/stylebridge/scene<Name>.ts 里的手写场景
 //   --case    本案 doodle.json；--set k=v 当轮覆盖（可重复）
 // 可以在任意目录运行：生成文件写在引擎目录里，--out 的相对路径按你当前目录解析。

@@ -1,0 +1,90 @@
+{
+ "schema": "yiyi-style-matrix/1",
+ "updated": "2026-12-14",
+ "brand": "一亿",
+ "skill": "一亿包装版（插件 Skill：yiyi-packaging）",
+ "common": "公共底座照用最新：80 个效果库、效果轮换、0–7 秒开头钩子、PR 插件动效层、截图卡片/垫底、check_input；审美规范照用现行：不放英文、不放章节大字、标注=细线+一行中文、叠加不要底板、每帧一个主角。",
+ "statuses": [
+  "常用",
+  "测试",
+  "备用",
+  "不常用"
+ ],
+ "styles": [
+  {
+   "id": "yiyi-galaxy-glass",
+   "name": "一亿·银河玻璃",
+   "status": "常用",
+   "default": true,
+   "origin": "2.5.0（2026-11-25）",
+   "engine": "本 Skill",
+   "finish": "skyglass",
+   "canvas": "landscape",
+   "look": "黑色动态点阵横版；雾蓝→薄荷浅渐变；3D 字和主角件是苹果玻璃拟态，字身里有流动的真实银河。",
+   "card": "styles/yiyi-galaxy-glass.md"
+  },
+  {
+   "id": "yiyi-dark-glass",
+   "name": "一亿·深色玻璃",
+   "status": "常用",
+   "origin": "变体（2026-12-08）",
+   "engine": "本 Skill + assets/glass（动态底与玻璃公共件）",
+   "canvas": "landscape",
+   "look": "深色受光 3D 方块阵动态底；真玻璃卡（边缘折射、RGB 轻色散、模糊 ≤1.6px、左上亮边、入场扫光）；白纸原文卡背后垫玻璃托盘；字白，强调雾蓝→薄荷。",
+   "card": "styles/yiyi-dark-glass.md"
+  },
+  {
+   "id": "yiyi-white-tech",
+   "name": "一亿·白底科技",
+   "status": "测试",
+   "origin": "2.8.2 变体（2026-12-04）",
+   "engine": "本 Skill（bg:\"white\"、light、tech）",
+   "canvas": "landscape",
+   "look": "白底 + 电路网格动态底（橙色脉冲点）；单一橙渐变 + 近黑字；不加底框不压暗；圆角卡科技描边（橙光走边→细边+底边光）。",
+   "card": "styles/yiyi-white-tech.md"
+  },
+  {
+   "id": "yiyi-misty-solid",
+   "name": "一亿·雾蓝实体",
+   "status": "备用",
+   "origin": "2.0.0–2.4.3（2026-11-22～25）",
+   "engine": "本 Skill",
+   "finish": "clay",
+   "canvas": "landscape",
+   "look": "黑色动态点阵横版；雾蓝→薄荷；3D 是哑光实体材质（灰房间环境、无纹理），12 个效果按样张造型。",
+   "card": "styles/yiyi-misty-solid.md"
+  },
+  {
+   "id": "yiyi-portrait-metal",
+   "name": "一亿·竖版金属字",
+   "status": "备用",
+   "origin": "1.0.0（2026-11-14）",
+   "engine": "本 Skill",
+   "canvas": "portrait",
+   "look": "竖版 1080×1920；黑色点阵；优设标题黑金属渐变字；跨镜头状态条、玻璃气泡、点亮竖牌、圆形画中画、海报印章、彩条转场、甩镜、弹入。",
+   "card": "styles/yiyi-portrait-metal.md"
+  },
+  {
+   "id": "yiyi-portrait-pastel",
+   "name": "一亿·竖版浅色叠加",
+   "status": "备用",
+   "origin": "1.1.0–1.5.0（2026-11-19）",
+   "engine": "本 Skill",
+   "canvas": "portrait",
+   "look": "竖版；真实 B-roll 满屏，在留白处叠 3D 元素和浅色渐变图文。",
+   "card": "styles/yiyi-portrait-pastel.md"
+  },
+  {
+   "id": "yiyi-focus-relay",
+   "name": "一亿·焦点接力",
+   "status": "不常用",
+   "origin": "0.1.0（2026-11-14）",
+   "engine": "插件里另一个 Skill：yinghuo（萤火）",
+   "canvas": "portrait",
+   "look": "黑底点阵，画面里只有一个黄色强调物移动、变形、交接；文字遮罩上推。",
+   "card": "styles/yiyi-focus-relay.md"
+  }
+ ],
+ "category": "案例口播",
+ "category_note": "一亿风格矩阵属于“案例口播”：中文横屏案例讲解。真人出镜为主的“人物口播”另成一类，不放进这张表。"
+}

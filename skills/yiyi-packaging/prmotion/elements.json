@@ -1,0 +1,5502 @@
+[
+{
+"id": "ed9c60c620",
+"idx": 89,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦180.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦180.mogrt",
+"member": "(素材)/Solids/162.mov",
+"frames": 14,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.385,
+0.311,
+0.642,
+0.626
+]
+},
+{
+"id": "296527c46f",
+"idx": 202,
+"tag": "circle",
+"label": "手绘圈画",
+"use": "圈住画面里的关键对象/数字",
+"category": "发光涂鸦",
+"name": "发光涂鸦37.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦37.mogrt",
+"member": "(素材)/Solids/81.mov",
+"frames": 17,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.244,
+0.004,
+0.738,
+0.993
+]
+},
+{
+"id": "c620458607",
+"idx": 43,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦138.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦138.mogrt",
+"member": "(素材)/Footages/Mustach 05.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.3,
+0.367,
+0.698,
+0.637
+]
+},
+{
+"id": "7058302538",
+"idx": 230,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦72.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦72.mogrt",
+"member": "(素材)/Footages/Curve Lines Motion 11.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.254,
+0.248,
+0.738,
+0.744
+]
+},
+{
+"id": "9f12aab284",
+"idx": 46,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦140.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦140.mogrt",
+"member": "(素材)/Footages/Mustach 07.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.315,
+0.389,
+0.683,
+0.604
+]
+},
+{
+"id": "513013a1c5",
+"idx": 7,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦105.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦105.mogrt",
+"member": "(素材)/Solids/111.mov",
+"frames": 10,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.279,
+0.081,
+0.75,
+0.952
+]
+},
+{
+"id": "73a9460790",
+"idx": 147,
+"tag": "arrow",
+"label": "手绘箭头",
+"use": "指向、因果、走向、增长",
+"category": "发光涂鸦",
+"name": "发光涂鸦241.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦241.mogrt",
+"member": "(素材)/Solids/63.mov",
+"frames": 12,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.058,
+0.281,
+0.998,
+0.996
+]
+},
+{
+"id": "2835ae78ff",
+"idx": 106,
+"tag": "box",
+"label": "手绘框/角标线",
+"use": "框住截图区域、强调范围",
+"category": "发光涂鸦",
+"name": "发光涂鸦204.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦204.mogrt",
+"member": "(素材)/Footages/Square Lines Motion 05.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.3,
+0.144,
+0.7,
+0.852
+]
+},
+{
+"id": "40a302934b",
+"idx": 172,
+"tag": "sun",
+"label": "太阳",
+"use": "开心、新的一天",
+"category": "发光涂鸦",
+"name": "发光涂鸦265.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦265.mogrt",
+"member": "(素材)/Solids/27.mov",
+"frames": 61,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.188,
+0.067,
+0.794,
+0.989
+]
+},
+{
+"id": "49524c84dd",
+"idx": 124,
+"tag": "sparkle",
+"label": "星光闪烁",
+"use": "好结果、亮点、“很值”",
+"category": "发光涂鸦",
+"name": "发光涂鸦220.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦220.mogrt",
+"member": "(素材)/Footages/Explosion Lines Motion 02.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.24,
+0.037,
+0.767,
+0.959
+]
+},
+{
+"id": "92691c62f2",
+"idx": 100,
+"tag": "circle",
+"label": "手绘圈画",
+"use": "圈住画面里的关键对象/数字",
+"category": "发光涂鸦",
+"name": "发光涂鸦199.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦199.mogrt",
+"member": "(素材)/Footages/Circle Lines Motion 03.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.3,
+0.141,
+0.696,
+0.844
+]
+},
+{
+"id": "32e11d1c48",
+"idx": 254,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦96.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦96.mogrt",
+"member": "(素材)/Solids/148.mov",
+"frames": 9,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.117,
+0.096,
+0.923,
+0.73
+]
+},
+{
+"id": "f924f56005",
+"idx": 71,
+"tag": "sparkle",
+"label": "星光闪烁",
+"use": "好结果、亮点、“很值”",
+"category": "发光涂鸦",
+"name": "发光涂鸦164.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦164.mogrt",
+"member": "(素材)/Solids/156.mov",
+"frames": 17,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.058,
+0.248,
+0.952,
+0.744
+]
+},
+{
+"id": "d7efd187c7",
+"idx": 25,
+"tag": "speed",
+"label": "速度线",
+"use": "快、冲、立刻",
+"category": "发光涂鸦",
+"name": "发光涂鸦121.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦121.mogrt",
+"member": "(素材)/Solids/143.mov",
+"frames": 10,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.1,
+0.078,
+0.938,
+0.744
+]
+},
+{
+"id": "9c39efd14a",
+"idx": 34,
+"tag": "planet",
+"label": "星球/火箭",
+"use": "起飞、增长、远大目标",
+"category": "发光涂鸦",
+"name": "发光涂鸦13.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦13.mogrt",
+"member": "(素材)/Solids/175.mov",
+"frames": 28,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.398,
+0.0,
+0.594,
+0.937
+]
+},
+{
+"id": "ca6736c987",
+"idx": 215,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦56.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦56.mogrt",
+"member": "(素材)/Footages/Blow Lines Motion 05.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.31,
+0.185,
+0.665,
+0.8
+]
+},
+{
+"id": "d978829ad7",
+"idx": 65,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦159.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦159.mogrt",
+"member": "(素材)/Solids/85.mov",
+"frames": 43,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.14,
+0.348,
+0.902,
+0.544
+]
+},
+{
+"id": "0c2bceab7f",
+"idx": 165,
+"tag": "eye",
+"label": "眼睛",
+"use": "看见、关注、流量",
+"category": "发光涂鸦",
+"name": "发光涂鸦258.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦258.mogrt",
+"member": "(素材)/Solids/37.mov",
+"frames": 15,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.146,
+0.17,
+0.823,
+0.837
+]
+},
+{
+"id": "8f76228911",
+"idx": 12,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦11.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦11.mogrt",
+"member": "(素材)/Solids/178.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.219,
+0.063,
+0.696,
+0.841
+]
+},
+{
+"id": "5d39816681",
+"idx": 213,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦54.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦54.mogrt",
+"member": "(素材)/Footages/Blow Lines Motion 03.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.269,
+0.185,
+0.794,
+0.848
+]
+},
+{
+"id": "d7a74280c5",
+"idx": 73,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦166.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦166.mogrt",
+"member": "(素材)/Solids/15.mov",
+"frames": 33,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.429,
+0.381,
+0.579,
+0.619
+]
+},
+{
+"id": "be24281b4a",
+"idx": 227,
+"tag": "speed",
+"label": "速度线",
+"use": "快、冲、立刻",
+"category": "发光涂鸦",
+"name": "发光涂鸦69.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦69.mogrt",
+"member": "(素材)/Footages/Curve Lines Motion 08.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.321,
+0.378,
+0.685,
+0.793
+]
+},
+{
+"id": "8e97bacc43",
+"idx": 27,
+"tag": "speed",
+"label": "速度线",
+"use": "快、冲、立刻",
+"category": "发光涂鸦",
+"name": "发光涂鸦123.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦123.mogrt",
+"member": "(素材)/Solids/107.mov",
+"frames": 5,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.035,
+0.207,
+0.979,
+0.815
+]
+},
+{
+"id": "36685219ab",
+"idx": 252,
+"tag": "thought",
+"label": "思考云/云朵",
+"use": "想法、疑问、脑补",
+"category": "发光涂鸦",
+"name": "发光涂鸦94.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦94.mogrt",
+"member": "(素材)/Solids/140.mov",
+"frames": 17,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.031,
+0.144,
+0.979,
+0.848
+]
+},
+{
+"id": "cafe4379d2",
+"idx": 174,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦267.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦267.mogrt",
+"member": "(素材)/Solids/23.mov",
+"frames": 37,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.156,
+0.074,
+0.775,
+0.796
+]
+},
+{
+"id": "8addb02a70",
+"idx": 126,
+"tag": "sparkle",
+"label": "星光闪烁",
+"use": "好结果、亮点、“很值”",
+"category": "发光涂鸦",
+"name": "发光涂鸦222.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦222.mogrt",
+"member": "(素材)/Footages/Explosion Lines Motion 04.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.235,
+0.052,
+0.767,
+0.511
+]
+},
+{
+"id": "877253ce5c",
+"idx": 149,
+"tag": "loop",
+"label": "循环箭头",
+"use": "反复、复盘、迭代",
+"category": "发光涂鸦",
+"name": "发光涂鸦243.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦243.mogrt",
+"member": "(素材)/Solids/61.mov",
+"frames": 35,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.356,
+0.226,
+0.66,
+0.763
+]
+},
+{
+"id": "8ad11d8cf9",
+"idx": 108,
+"tag": "box",
+"label": "手绘框/角标线",
+"use": "框住截图区域、强调范围",
+"category": "发光涂鸦",
+"name": "发光涂鸦206.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦206.mogrt",
+"member": "(素材)/Footages/Square Lines Motion 07.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.3,
+0.148,
+0.696,
+0.848
+]
+},
+{
+"id": "bbd8846446",
+"idx": 48,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦142.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦142.mogrt",
+"member": "(素材)/Footages/Mustach 09.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.306,
+0.352,
+0.694,
+0.648
+]
+},
+{
+"id": "97de874c35",
+"idx": 9,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦107.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦107.mogrt",
+"member": "(素材)/Solids/80.mov",
+"frames": 15,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.0,
+0.0,
+0.998,
+0.996
+]
+},
+{
+"id": "ad2f0c2d9e",
+"idx": 1,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦08.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦08.mogrt",
+"member": "(素材)/Solids/181.mov",
+"frames": 32,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.3,
+0.233,
+0.744,
+0.73
+]
+},
+{
+"id": "e6ec90920c",
+"idx": 200,
+"tag": "swirl",
+"label": "旋涡/风",
+"use": "混乱、晕",
+"category": "发光涂鸦",
+"name": "发光涂鸦35.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦35.mogrt",
+"member": "(素材)/Solids/72.mov",
+"frames": 14,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.308,
+0.189,
+0.646,
+0.811
+]
+},
+{
+"id": "142a30db40",
+"idx": 228,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦70.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦70.mogrt",
+"member": "(素材)/Footages/Curve Lines Motion 09.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.335,
+0.219,
+0.679,
+0.759
+]
+},
+{
+"id": "9440b48d8f",
+"idx": 52,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦146.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦146.mogrt",
+"member": "(素材)/Footages/Mustach 13.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.31,
+0.367,
+0.685,
+0.626
+]
+},
+{
+"id": "1ee83165d8",
+"idx": 5,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦103.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦103.mogrt",
+"member": "(素材)/Solids/82.mov",
+"frames": 12,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.0,
+0.0,
+0.988,
+0.996
+]
+},
+{
+"id": "dee9e803f6",
+"idx": 153,
+"tag": "planet",
+"label": "星球/火箭",
+"use": "起飞、增长、远大目标",
+"category": "发光涂鸦",
+"name": "发光涂鸦247.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦247.mogrt",
+"member": "(素材)/Solids/57.mov",
+"frames": 33,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.277,
+0.159,
+0.74,
+0.996
+]
+},
+{
+"id": "6b7eabfa19",
+"idx": 104,
+"tag": "circle",
+"label": "手绘圈画",
+"use": "圈住画面里的关键对象/数字",
+"category": "发光涂鸦",
+"name": "发光涂鸦202.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦202.mogrt",
+"member": "(素材)/Footages/Circle Lines Motion 11.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.304,
+0.148,
+0.694,
+0.848
+]
+},
+{
+"id": "34719f5a4c",
+"idx": 247,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦89.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦89.mogrt",
+"member": "(素材)/Solids/157.mov",
+"frames": 18,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.367,
+0.222,
+0.654,
+0.696
+]
+},
+{
+"id": "29716e2205",
+"idx": 232,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦74.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦74.mogrt",
+"member": "(素材)/Footages/Curve Lines Motion 13.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.229,
+0.267,
+0.771,
+0.615
+]
+},
+{
+"id": "a9fc48c941",
+"idx": 190,
+"tag": "circle",
+"label": "手绘圈画",
+"use": "圈住画面里的关键对象/数字",
+"category": "发光涂鸦",
+"name": "发光涂鸦287.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦287.mogrt",
+"member": "(素材)/Footages/Wiggle LinesMotion 01.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.296,
+0.133,
+0.692,
+0.863
+]
+},
+{
+"id": "be99e21f26",
+"idx": 209,
+"tag": "heart",
+"label": "爱心",
+"use": "喜欢、用户好评",
+"category": "发光涂鸦",
+"name": "发光涂鸦50.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦50.mogrt",
+"member": "(素材)/Solids/54.mov",
+"frames": 33,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.238,
+0.048,
+0.723,
+0.959
+]
+},
+{
+"id": "5f75861a44",
+"idx": 248,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦90.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦90.mogrt",
+"member": "(素材)/Solids/93.mov",
+"frames": 16,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.0,
+0.004,
+0.996,
+0.996
+]
+},
+{
+"id": "0fb12f654a",
+"idx": 170,
+"tag": "cross",
+"label": "打叉",
+"use": "错误、不行、排除",
+"category": "发光涂鸦",
+"name": "发光涂鸦263.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦263.mogrt",
+"member": "(素材)/Solids/30.mov",
+"frames": 32,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.398,
+0.304,
+0.608,
+0.681
+]
+},
+{
+"id": "1f7d4d3949",
+"idx": 130,
+"tag": "sparkle",
+"label": "星光闪烁",
+"use": "好结果、亮点、“很值”",
+"category": "发光涂鸦",
+"name": "发光涂鸦226.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦226.mogrt",
+"member": "(素材)/Footages/Explosion Lines Motion 08.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.256,
+0.1,
+0.74,
+0.889
+]
+},
+{
+"id": "d6ca6c753d",
+"idx": 69,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦162.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦162.mogrt",
+"member": "(素材)/Solids/121.mov",
+"frames": 24,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.092,
+0.378,
+0.906,
+0.641
+]
+},
+{
+"id": "97334ba1e9",
+"idx": 31,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦127.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦127.mogrt",
+"member": "(素材)/Footages/Glasses 02.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.244,
+0.3,
+0.754,
+0.693
+]
+},
+{
+"id": "e148280ed7",
+"idx": 188,
+"tag": "wings",
+"label": "翅膀",
+"use": "自由、飞起来",
+"category": "发光涂鸦",
+"name": "发光涂鸦28.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦28.mogrt",
+"member": "(素材)/Solids/65.mov",
+"frames": 48,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.333,
+0.03,
+0.91,
+0.811
+]
+},
+{
+"id": "5430cd3035",
+"idx": 67,
+"tag": "sparkle",
+"label": "星光闪烁",
+"use": "好结果、亮点、“很值”",
+"category": "发光涂鸦",
+"name": "发光涂鸦160.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦160.mogrt",
+"member": "(素材)/Solids/97.mov",
+"frames": 18,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.425,
+0.296,
+0.992,
+0.781
+]
+},
+{
+"id": "925449f24e",
+"idx": 29,
+"tag": "speed",
+"label": "速度线",
+"use": "快、冲、立刻",
+"category": "发光涂鸦",
+"name": "发光涂鸦125.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦125.mogrt",
+"member": "(素材)/Solids/79.mov",
+"frames": 10,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.148,
+0.093,
+0.873,
+0.956
+]
+},
+{
+"id": "ee810c9d01",
+"idx": 168,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦261.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦261.mogrt",
+"member": "(素材)/Solids/33.mov",
+"frames": 48,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.36,
+0.041,
+0.654,
+0.996
+]
+},
+{
+"id": "6749283e0e",
+"idx": 128,
+"tag": "sparkle",
+"label": "星光闪烁",
+"use": "好结果、亮点、“很值”",
+"category": "发光涂鸦",
+"name": "发光涂鸦224.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦224.mogrt",
+"member": "(素材)/Footages/Explosion Lines Motion 06.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.24,
+0.144,
+0.758,
+0.793
+]
+},
+{
+"id": "f81931f6e7",
+"idx": 250,
+"tag": "smoke",
+"label": "烟雾/冲击",
+"use": "冲出来、急速",
+"category": "发光涂鸦",
+"name": "发光涂鸦92.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦92.mogrt",
+"member": "(素材)/Solids/135.mov",
+"frames": 27,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.198,
+0.019,
+0.844,
+0.93
+]
+},
+{
+"id": "ca6a14eb64",
+"idx": 122,
+"tag": "sparkle",
+"label": "星光闪烁",
+"use": "好结果、亮点、“很值”",
+"category": "发光涂鸦",
+"name": "发光涂鸦219.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦219.mogrt",
+"member": "(素材)/Footages/Explosion Lines Motion 01.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.24,
+0.037,
+0.758,
+0.959
+]
+},
+{
+"id": "008a79df72",
+"idx": 77,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦17.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦17.mogrt",
+"member": "(素材)/Solids/172.mov",
+"frames": 19,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.185,
+0.156,
+0.75,
+0.848
+]
+},
+{
+"id": "821674b7a9",
+"idx": 21,
+"tag": "fire",
+"label": "火焰",
+"use": "火了、爆款、热门",
+"category": "发光涂鸦",
+"name": "发光涂鸦118.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦118.mogrt",
+"member": "(素材)/Solids/98.mov",
+"frames": 10,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.373,
+0.115,
+0.677,
+0.959
+]
+},
+{
+"id": "20a24d3ee0",
+"idx": 211,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦52.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦52.mogrt",
+"member": "(素材)/Footages/Blow Lines Motion 01.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.371,
+0.133,
+0.773,
+0.87
+]
+},
+{
+"id": "3b8603edd4",
+"idx": 234,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦76.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦76.mogrt",
+"member": "(素材)/Footages/Curve Lines Motion 15.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.198,
+0.385,
+0.8,
+0.593
+]
+},
+{
+"id": "f659dce42f",
+"idx": 87,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦179.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦179.mogrt",
+"member": "(素材)/Solids/161.mov",
+"frames": 13,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.44,
+0.126,
+0.562,
+0.874
+]
+},
+{
+"id": "b97ea5174c",
+"idx": 186,
+"tag": "diamond",
+"label": "钻石",
+"use": "值钱、高价值、付费",
+"category": "发光涂鸦",
+"name": "发光涂鸦278.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦278.mogrt",
+"member": "(素材)/Solids/05.mov",
+"frames": 53,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.327,
+0.274,
+0.648,
+0.719
+]
+},
+{
+"id": "ca05022324",
+"idx": 151,
+"tag": "arrow",
+"label": "手绘箭头",
+"use": "指向、因果、走向、增长",
+"category": "发光涂鸦",
+"name": "发光涂鸦245.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦245.mogrt",
+"member": "(素材)/Solids/59.mov",
+"frames": 32,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.229,
+0.226,
+0.873,
+0.807
+]
+},
+{
+"id": "530e65ba85",
+"idx": 102,
+"tag": "speed",
+"label": "速度线",
+"use": "快、冲、立刻",
+"category": "发光涂鸦",
+"name": "发光涂鸦200.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦200.mogrt",
+"member": "(素材)/Footages/Circle Lines Motion 04.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.306,
+0.152,
+0.696,
+0.848
+]
+},
+{
+"id": "3c9a953d57",
+"idx": 50,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦144.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦144.mogrt",
+"member": "(素材)/Footages/Mustach 11.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.398,
+0.296,
+0.598,
+0.704
+]
+},
+{
+"id": "5c6e4c8758",
+"idx": 3,
+"tag": "misc",
+"label": "其他",
+"use": "无明确语义",
+"category": "发光涂鸦",
+"name": "发光涂鸦101.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦101.mogrt",
+"member": "(素材)/Solids/152.mov",
+"frames": 12,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.058,
+0.115,
+0.96,
+0.881
+]
+},
+{
+"id": "42b5eedf33",
+"idx": 26,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦122.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦122.mogrt",
+"member": "(素材)/Solids/134.mov",
+"frames": 13,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.315,
+0.163,
+0.675,
+0.815
+]
+},
+{
+"id": "99258380bd",
+"idx": 226,
+"tag": "speed",
+"label": "速度线",
+"use": "快、冲、立刻",
+"category": "发光涂鸦",
+"name": "发光涂鸦68.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦68.mogrt",
+"member": "(素材)/Footages/Curve Lines Motion 07.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.344,
+0.252,
+0.696,
+0.715
+]
+},
+{
+"id": "6726141107",
+"idx": 74,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦167.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦167.mogrt",
+"member": "(素材)/Solids/17.mov",
+"frames": 26,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.369,
+0.315,
+0.617,
+0.77
+]
+},
+{
+"id": "62a10df950",
+"idx": 253,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦95.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦95.mogrt",
+"member": "(素材)/Solids/142.mov",
+"frames": 12,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.01,
+0.03,
+0.979,
+0.941
+]
+},
+{
+"id": "d96454da7f",
+"idx": 127,
+"tag": "sparkle",
+"label": "星光闪烁",
+"use": "好结果、亮点、“很值”",
+"category": "发光涂鸦",
+"name": "发光涂鸦223.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦223.mogrt",
+"member": "(素材)/Footages/Explosion Lines Motion 05.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.235,
+0.048,
+0.51,
+0.507
+]
+},
+{
+"id": "fb087a9cec",
+"idx": 173,
+"tag": "arrow",
+"label": "手绘箭头",
+"use": "指向、因果、走向、增长",
+"category": "发光涂鸦",
+"name": "发光涂鸦266.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦266.mogrt",
+"member": "(素材)/Solids/24.mov",
+"frames": 20,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.102,
+0.485,
+0.512,
+0.989
+]
+},
+{
+"id": "1568af2187",
+"idx": 214,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦55.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦55.mogrt",
+"member": "(素材)/Footages/Blow Lines Motion 04.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.31,
+0.185,
+0.681,
+0.893
+]
+},
+{
+"id": "24ff327f0d",
+"idx": 229,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦71.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦71.mogrt",
+"member": "(素材)/Footages/Curve Lines Motion 10.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.285,
+0.322,
+0.721,
+0.678
+]
+},
+{
+"id": "be6637f221",
+"idx": 109,
+"tag": "speed",
+"label": "速度线",
+"use": "快、冲、立刻",
+"category": "发光涂鸦",
+"name": "发光涂鸦207.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦207.mogrt",
+"member": "(素材)/Footages/Square Lines Motion 08.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.354,
+0.237,
+0.644,
+0.763
+]
+},
+{
+"id": "0638d04284",
+"idx": 148,
+"tag": "arrow",
+"label": "手绘箭头",
+"use": "指向、因果、走向、增长",
+"category": "发光涂鸦",
+"name": "发光涂鸦242.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦242.mogrt",
+"member": "(素材)/Solids/62.mov",
+"frames": 31,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.175,
+0.081,
+0.833,
+0.996
+]
+},
+{
+"id": "9bacc6e6dc",
+"idx": 8,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦106.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦106.mogrt",
+"member": "(素材)/Solids/108.mov",
+"frames": 10,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.304,
+0.0,
+0.777,
+0.637
+]
+},
+{
+"id": "a4886a6e9f",
+"idx": 49,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦143.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦143.mogrt",
+"member": "(素材)/Footages/Mustach 10.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.285,
+0.415,
+0.71,
+0.574
+]
+},
+{
+"id": "59f6b58d43",
+"idx": 6,
+"tag": "misc",
+"label": "其他",
+"use": "无明确语义",
+"category": "发光涂鸦",
+"name": "发光涂鸦104.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦104.mogrt",
+"member": "(素材)/Solids/92.mov",
+"frames": 17,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.0,
+0.0,
+0.992,
+0.996
+]
+},
+{
+"id": "10ed8c2da9",
+"idx": 47,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦141.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦141.mogrt",
+"member": "(素材)/Footages/Mustach 08.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.258,
+0.393,
+0.74,
+0.604
+]
+},
+{
+"id": "50160684d1",
+"idx": 107,
+"tag": "box",
+"label": "手绘框/角标线",
+"use": "框住截图区域、强调范围",
+"category": "发光涂鸦",
+"name": "发光涂鸦205.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦205.mogrt",
+"member": "(素材)/Footages/Square Lines Motion 06.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.3,
+0.144,
+0.698,
+0.852
+]
+},
+{
+"id": "cd6649e11d",
+"idx": 146,
+"tag": "misc",
+"label": "其他",
+"use": "无明确语义",
+"category": "发光涂鸦",
+"name": "发光涂鸦240.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦240.mogrt",
+"member": "(素材)/Solids/141.mov",
+"frames": 97,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.312,
+0.0,
+0.531,
+0.996
+]
+},
+{
+"id": "df3ed799fe",
+"idx": 143,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦238.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦238.mogrt",
+"member": "(素材)/Footages/Straight Lines Motion 09.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.198,
+0.326,
+0.8,
+0.763
+]
+},
+{
+"id": "9b2e53acd4",
+"idx": 231,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦73.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦73.mogrt",
+"member": "(素材)/Footages/Curve Lines Motion 12.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.294,
+0.167,
+0.75,
+0.833
+]
+},
+{
+"id": "349cd3d800",
+"idx": 44,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦139.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦139.mogrt",
+"member": "(素材)/Footages/Mustach 06.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.346,
+0.3,
+0.656,
+0.7
+]
+},
+{
+"id": "9a687657ce",
+"idx": 201,
+"tag": "swirl",
+"label": "旋涡/风",
+"use": "混乱、晕",
+"category": "发光涂鸦",
+"name": "发光涂鸦36.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦36.mogrt",
+"member": "(素材)/Solids/73.mov",
+"frames": 15,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.288,
+0.078,
+0.75,
+0.904
+]
+},
+{
+"id": "e75307fec3",
+"idx": 64,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦158.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦158.mogrt",
+"member": "(素材)/Solids/76.mov",
+"frames": 20,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.229,
+0.178,
+0.79,
+0.759
+]
+},
+{
+"id": "df203dce82",
+"idx": 216,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦57.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦57.mogrt",
+"member": "(素材)/Footages/Blow Lines Motion 06.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.321,
+0.185,
+0.665,
+0.767
+]
+},
+{
+"id": "d8ed7d6c9f",
+"idx": 23,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦12.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦12.mogrt",
+"member": "(素材)/Solids/177.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.31,
+0.211,
+0.683,
+0.748
+]
+},
+{
+"id": "3447b6b278",
+"idx": 166,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦259.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦259.mogrt",
+"member": "(素材)/Solids/36.mov",
+"frames": 38,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.129,
+0.356,
+0.821,
+0.715
+]
+},
+{
+"id": "04f6502f1e",
+"idx": 125,
+"tag": "sparkle",
+"label": "星光闪烁",
+"use": "好结果、亮点、“很值”",
+"category": "发光涂鸦",
+"name": "发光涂鸦221.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦221.mogrt",
+"member": "(素材)/Footages/Explosion Lines Motion 03.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.231,
+0.148,
+0.767,
+0.856
+]
+},
+{
+"id": "a498ace68e",
+"idx": 171,
+"tag": "check",
+"label": "对勾",
+"use": "正确、完成、可行",
+"category": "发光涂鸦",
+"name": "发光涂鸦264.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦264.mogrt",
+"member": "(素材)/Solids/29.mov",
+"frames": 27,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.267,
+0.252,
+0.7,
+0.785
+]
+},
+{
+"id": "a0d160cc02",
+"idx": 255,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦97.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦97.mogrt",
+"member": "(素材)/Solids/119.mov",
+"frames": 13,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.196,
+0.104,
+0.756,
+0.956
+]
+},
+{
+"id": "afbfc06567",
+"idx": 99,
+"tag": "circle",
+"label": "手绘圈画",
+"use": "圈住画面里的关键对象/数字",
+"category": "发光涂鸦",
+"name": "发光涂鸦198.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦198.mogrt",
+"member": "(素材)/Footages/Circle Lines Motion 02.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.302,
+0.141,
+0.696,
+0.848
+]
+},
+{
+"id": "cddbc520b0",
+"idx": 24,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦120.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦120.mogrt",
+"member": "(素材)/Solids/87.mov",
+"frames": 26,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.046,
+0.426,
+0.994,
+0.548
+]
+},
+{
+"id": "f40a786404",
+"idx": 72,
+"tag": "circle",
+"label": "手绘圈画",
+"use": "圈住画面里的关键对象/数字",
+"category": "发光涂鸦",
+"name": "发光涂鸦165.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦165.mogrt",
+"member": "(素材)/Solids/74.mov",
+"frames": 14,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.231,
+0.067,
+0.802,
+0.933
+]
+},
+{
+"id": "9b22110d1f",
+"idx": 121,
+"tag": "sparkle",
+"label": "星光闪烁",
+"use": "好结果、亮点、“很值”",
+"category": "发光涂鸦",
+"name": "发光涂鸦218.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦218.mogrt",
+"member": "(素材)/Solids/89.mov",
+"frames": 14,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.223,
+0.0,
+0.765,
+0.922
+]
+},
+{
+"id": "dcdfb86656",
+"idx": 212,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦53.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦53.mogrt",
+"member": "(素材)/Footages/Blow Lines Motion 02.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.383,
+0.185,
+0.794,
+0.541
+]
+},
+{
+"id": "06ff7d0803",
+"idx": 22,
+"tag": "smoke",
+"label": "烟雾/冲击",
+"use": "冲出来、急速",
+"category": "发光涂鸦",
+"name": "发光涂鸦119.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦119.mogrt",
+"member": "(素材)/Solids/88.mov",
+"frames": 36,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.015,
+0.244,
+0.99,
+0.756
+]
+},
+{
+"id": "e2a838da48",
+"idx": 66,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦16.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦16.mogrt",
+"member": "(素材)/Solids/173.mov",
+"frames": 29,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.271,
+0.367,
+0.76,
+0.707
+]
+},
+{
+"id": "21664248e2",
+"idx": 28,
+"tag": "speed",
+"label": "速度线",
+"use": "快、冲、立刻",
+"category": "发光涂鸦",
+"name": "发光涂鸦124.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦124.mogrt",
+"member": "(素材)/Solids/106.mov",
+"frames": 5,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.035,
+0.337,
+0.948,
+0.811
+]
+},
+{
+"id": "0c1b41a7a0",
+"idx": 68,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦161.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦161.mogrt",
+"member": "(素材)/Solids/120.mov",
+"frames": 16,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.227,
+0.289,
+0.796,
+0.637
+]
+},
+{
+"id": "af58aa8034",
+"idx": 129,
+"tag": "sparkle",
+"label": "星光闪烁",
+"use": "好结果、亮点、“很值”",
+"category": "发光涂鸦",
+"name": "发光涂鸦225.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦225.mogrt",
+"member": "(素材)/Footages/Explosion Lines Motion 07.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.231,
+0.022,
+0.767,
+0.967
+]
+},
+{
+"id": "77e54e1c7a",
+"idx": 167,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦260.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦260.mogrt",
+"member": "(素材)/Solids/34.mov",
+"frames": 56,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.298,
+0.063,
+0.61,
+0.996
+]
+},
+{
+"id": "b2e7d9a136",
+"idx": 251,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦93.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦93.mogrt",
+"member": "(素材)/Solids/139.mov",
+"frames": 12,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.065,
+0.007,
+0.91,
+0.993
+]
+},
+{
+"id": "b8724edd66",
+"idx": 103,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦201.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦201.mogrt",
+"member": "(素材)/Footages/Circle Lines Motion 10.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.231,
+0.022,
+0.767,
+0.974
+]
+},
+{
+"id": "beec1c9479",
+"idx": 150,
+"tag": "arrow",
+"label": "手绘箭头",
+"use": "指向、因果、走向、增长",
+"category": "发光涂鸦",
+"name": "发光涂鸦244.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦244.mogrt",
+"member": "(素材)/Solids/60.mov",
+"frames": 48,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.067,
+0.122,
+0.89,
+0.93
+]
+},
+{
+"id": "f7ef2407d0",
+"idx": 2,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦100.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦100.mogrt",
+"member": "(素材)/Solids/150.mov",
+"frames": 10,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.05,
+0.119,
+0.996,
+0.896
+]
+},
+{
+"id": "47b228e878",
+"idx": 51,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦145.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦145.mogrt",
+"member": "(素材)/Footages/Mustach 12.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.302,
+0.341,
+0.702,
+0.656
+]
+},
+{
+"id": "c464e29161",
+"idx": 86,
+"tag": "circle",
+"label": "手绘圈画",
+"use": "圈住画面里的关键对象/数字",
+"category": "发光涂鸦",
+"name": "发光涂鸦178.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦178.mogrt",
+"member": "(素材)/Solids/160.mov",
+"frames": 13,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.223,
+0.1,
+0.775,
+0.874
+]
+},
+{
+"id": "b2a7ea1467",
+"idx": 235,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦77.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦77.mogrt",
+"member": "(素材)/Footages/Curve Lines Motion 16.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.258,
+0.393,
+0.742,
+0.604
+]
+},
+{
+"id": "4b667b07d8",
+"idx": 187,
+"tag": "music",
+"label": "音符",
+"use": "音乐、轻松",
+"category": "发光涂鸦",
+"name": "发光涂鸦279.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦279.mogrt",
+"member": "(素材)/Solids/04.mov",
+"frames": 37,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.419,
+0.248,
+0.617,
+0.707
+]
+},
+{
+"id": "dcc76707c5",
+"idx": 246,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦88.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦88.mogrt",
+"member": "(素材)/Solids/158.mov",
+"frames": 18,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.129,
+0.056,
+0.81,
+0.967
+]
+},
+{
+"id": "fb5cb7fa3b",
+"idx": 233,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦75.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦75.mogrt",
+"member": "(素材)/Footages/Curve Lines Motion 14.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.358,
+0.226,
+0.698,
+0.867
+]
+},
+{
+"id": "d2eed14d49",
+"idx": 196,
+"tag": "circle",
+"label": "手绘圈画",
+"use": "圈住画面里的关键对象/数字",
+"category": "发光涂鸦",
+"name": "发光涂鸦30.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦30.mogrt",
+"member": "(素材)/Solids/42.mov",
+"frames": 10,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.219,
+0.27,
+0.779,
+0.722
+]
+},
+{
+"id": "63d833396c",
+"idx": 4,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦102.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦102.mogrt",
+"member": "(素材)/Solids/110.mov",
+"frames": 10,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.233,
+0.004,
+0.758,
+0.878
+]
+},
+{
+"id": "8d7ae5ecea",
+"idx": 208,
+"tag": "bubble",
+"label": "对话气泡",
+"use": "有人说/评论/提问",
+"category": "发光涂鸦",
+"name": "发光涂鸦48.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦48.mogrt",
+"member": "(素材)/Solids/52.mov",
+"frames": 38,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.321,
+0.0,
+0.602,
+0.981
+]
+},
+{
+"id": "072e33f62e",
+"idx": 53,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦147.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦147.mogrt",
+"member": "(素材)/Footages/Mustach 14.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.281,
+0.404,
+0.719,
+0.581
+]
+},
+{
+"id": "8d1f9d4cb6",
+"idx": 105,
+"tag": "circle",
+"label": "手绘圈画",
+"use": "圈住画面里的关键对象/数字",
+"category": "发光涂鸦",
+"name": "发光涂鸦203.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦203.mogrt",
+"member": "(素材)/Footages/Circle Lines Motion 12.mov",
+"frames": 75,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.267,
+0.089,
+0.731,
+0.904
+]
+},
+{
+"id": "e5195f281a",
+"idx": 152,
+"tag": "globe",
+"label": "地球",
+"use": "全球、海外、出海",
+"category": "发光涂鸦",
+"name": "发光涂鸦246.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦246.mogrt",
+"member": "(素材)/Solids/58.mov",
+"frames": 60,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.312,
+0.204,
+0.669,
+0.837
+]
+},
+{
+"id": "96888547f6",
+"idx": 249,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦91.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦91.mogrt",
+"member": "(素材)/Solids/137.mov",
+"frames": 8,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.0,
+0.0,
+0.998,
+0.759
+]
+},
+{
+"id": "2e36729686",
+"idx": 131,
+"tag": "sparkle",
+"label": "星光闪烁",
+"use": "好结果、亮点、“很值”",
+"category": "发光涂鸦",
+"name": "发光涂鸦227.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦227.mogrt",
+"member": "(素材)/Footages/Explosion Lines Motion 09.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.231,
+0.148,
+0.767,
+0.852
+]
+},
+{
+"id": "14f0c0591e",
+"idx": 169,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦262.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦262.mogrt",
+"member": "(素材)/Solids/32.mov",
+"frames": 31,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.2,
+0.267,
+0.673,
+0.985
+]
+},
+{
+"id": "28ac7a343a",
+"idx": 193,
+"tag": "circle",
+"label": "手绘圈画",
+"use": "圈住画面里的关键对象/数字",
+"category": "发光涂鸦",
+"name": "发光涂鸦29.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦29.mogrt",
+"member": "(素材)/Solids/44.mov",
+"frames": 10,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.208,
+0.074,
+0.79,
+0.926
+]
+},
+{
+"id": "6cf1547d0e",
+"idx": 30,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦126.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦126.mogrt",
+"member": "(素材)/Footages/Glasses 01.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.248,
+0.341,
+0.75,
+0.652
+]
+},
+{
+"id": "54c6fdddd3",
+"idx": 70,
+"tag": "sparkle",
+"label": "星光闪烁",
+"use": "好结果、亮点、“很值”",
+"category": "发光涂鸦",
+"name": "发光涂鸦163.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦163.mogrt",
+"member": "(素材)/Solids/155.mov",
+"frames": 17,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.323,
+0.248,
+0.831,
+0.774
+]
+},
+{
+"id": "de4dd8b6f5",
+"idx": 210,
+"tag": "bubble",
+"label": "对话气泡",
+"use": "有人说/评论/提问",
+"category": "发光涂鸦",
+"name": "发光涂鸦51.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦51.mogrt",
+"member": "(素材)/Solids/Footages/55.mov",
+"frames": 44,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.262,
+0.0,
+0.756,
+0.963
+]
+},
+{
+"id": "307ab93f80",
+"idx": 45,
+"tag": "grad_cap",
+"label": "学士帽",
+"use": "考试、课程、学习",
+"category": "发光涂鸦",
+"name": "发光涂鸦14.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦14.mogrt",
+"member": "(素材)/Solids/176.mov",
+"frames": 37,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.227,
+0.167,
+0.827,
+0.737
+]
+},
+{
+"id": "3f8f702bca",
+"idx": 58,
+"tag": "misc",
+"label": "其他",
+"use": "无明确语义",
+"category": "发光涂鸦",
+"name": "发光涂鸦152.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦152.mogrt",
+"member": "(素材)/Solids/102.mov",
+"frames": 4,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.26,
+0.178,
+0.7,
+0.841
+]
+},
+{
+"id": "36808aef9a",
+"idx": 20,
+"tag": "fire",
+"label": "火焰",
+"use": "火了、爆款、热门",
+"category": "发光涂鸦",
+"name": "发光涂鸦117.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦117.mogrt",
+"member": "(素材)/Solids/103.mov",
+"frames": 17,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.023,
+0.0,
+0.623,
+0.985
+]
+},
+{
+"id": "ed7e4a4b2c",
+"idx": 88,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦18.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦18.mogrt",
+"member": "(素材)/Solids/171.mov",
+"frames": 20,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.285,
+0.322,
+0.731,
+0.693
+]
+},
+{
+"id": "c502622db7",
+"idx": 160,
+"tag": "arrow",
+"label": "手绘箭头",
+"use": "指向、因果、走向、增长",
+"category": "发光涂鸦",
+"name": "发光涂鸦253.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦253.mogrt",
+"member": "(素材)/Solids/46.mov",
+"frames": 46,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.154,
+0.03,
+0.621,
+0.959
+]
+},
+{
+"id": "3c9888cd20",
+"idx": 119,
+"tag": "misc",
+"label": "其他",
+"use": "无明确语义",
+"category": "发光涂鸦",
+"name": "发光涂鸦216.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦216.mogrt",
+"member": "(素材)/Solids/95.mov",
+"frames": 14,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.246,
+0.111,
+0.746,
+0.926
+]
+},
+{
+"id": "59a158bf80",
+"idx": 93,
+"tag": "circle",
+"label": "手绘圈画",
+"use": "圈住画面里的关键对象/数字",
+"category": "发光涂鸦",
+"name": "发光涂鸦192.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦192.mogrt",
+"member": "(素材)/Solids/117.mov",
+"frames": 14,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.19,
+0.059,
+0.8,
+0.933
+]
+},
+{
+"id": "e0024dc26f",
+"idx": 156,
+"tag": "wings",
+"label": "翅膀",
+"use": "自由、飞起来",
+"category": "发光涂鸦",
+"name": "发光涂鸦25.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦25.mogrt",
+"member": "(素材)/Solids/68.mov",
+"frames": 31,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.042,
+0.281,
+0.962,
+0.7
+]
+},
+{
+"id": "915a6d3d04",
+"idx": 218,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦60.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦60.mogrt",
+"member": "(素材)/Footages/Blow Lines Motion 08.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.31,
+0.185,
+0.665,
+0.8
+]
+},
+{
+"id": "84a712628d",
+"idx": 204,
+"tag": "rec_frame",
+"label": "录制/播放框",
+"use": "REC/PLAY 取景框",
+"category": "发光涂鸦",
+"name": "发光涂鸦44.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦44.mogrt",
+"member": "(素材)/Footages/Play.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.096,
+0.096,
+0.902,
+0.907
+]
+},
+{
+"id": "237792ca37",
+"idx": 242,
+"tag": "circle",
+"label": "手绘圈画",
+"use": "圈住画面里的关键对象/数字",
+"category": "发光涂鸦",
+"name": "发光涂鸦84.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦84.mogrt",
+"member": "(素材)/Footages/Wave Lines Motion 08.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.202,
+0.237,
+0.794,
+0.748
+]
+},
+{
+"id": "948a18efb6",
+"idx": 185,
+"tag": "heart",
+"label": "爱心",
+"use": "喜欢、用户好评",
+"category": "发光涂鸦",
+"name": "发光涂鸦277.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦277.mogrt",
+"member": "(素材)/Solids/06.mov",
+"frames": 32,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.4,
+0.319,
+0.598,
+0.819
+]
+},
+{
+"id": "814628575a",
+"idx": 137,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦232.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦232.mogrt",
+"member": "(素材)/Footages/Straight Lines Motion 03.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.198,
+0.389,
+0.8,
+0.533
+]
+},
+{
+"id": "49a52f745d",
+"idx": 84,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦176.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦176.mogrt",
+"member": "(素材)/Solids/105.mov",
+"frames": 22,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.275,
+0.393,
+0.708,
+0.863
+]
+},
+{
+"id": "dbd9cfdc6a",
+"idx": 237,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦79.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦79.mogrt",
+"member": "(素材)/Footages/Wave Lines Motion 02.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.198,
+0.393,
+0.802,
+0.619
+]
+},
+{
+"id": "baf413113d",
+"idx": 38,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦133.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦133.mogrt",
+"member": "(素材)/Footages/Glasses 08.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.21,
+0.33,
+0.788,
+0.663
+]
+},
+{
+"id": "cfdd614ed7",
+"idx": 82,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦174.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦174.mogrt",
+"member": "(素材)/Solids/86.mov",
+"frames": 24,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.06,
+0.481,
+0.99,
+0.619
+]
+},
+{
+"id": "04b4536e33",
+"idx": 36,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦131.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦131.mogrt",
+"member": "(素材)/Footages/Glasses 06.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.231,
+0.381,
+0.769,
+0.611
+]
+},
+{
+"id": "7fdd8944b1",
+"idx": 191,
+"tag": "misc",
+"label": "其他",
+"use": "无明确语义",
+"category": "发光涂鸦",
+"name": "发光涂鸦288.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦288.mogrt",
+"member": "(素材)/Footages/Wiggle LinesMotion 02.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.0,
+0.0,
+0.998,
+0.996
+]
+},
+{
+"id": "f8a65aef76",
+"idx": 183,
+"tag": "point",
+"label": "手指指向",
+"use": "看这里",
+"category": "发光涂鸦",
+"name": "发光涂鸦275.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦275.mogrt",
+"member": "(素材)/Solids/08.mov",
+"frames": 39,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.342,
+0.278,
+0.94,
+0.663
+]
+},
+{
+"id": "27905c24fa",
+"idx": 135,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦230.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦230.mogrt",
+"member": "(素材)/Footages/Straight Lines Motion 01.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.198,
+0.474,
+0.802,
+0.515
+]
+},
+{
+"id": "6ba5e22e89",
+"idx": 244,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦86.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦86.mogrt",
+"member": "(素材)/Footages/Wave Lines Motion 10.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.196,
+0.426,
+0.8,
+0.57
+]
+},
+{
+"id": "ec28a71aa2",
+"idx": 154,
+"tag": "heart",
+"label": "爱心",
+"use": "喜欢、用户好评",
+"category": "发光涂鸦",
+"name": "发光涂鸦248.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦248.mogrt",
+"member": "(素材)/Solids/56.mov",
+"frames": 39,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.277,
+0.022,
+0.835,
+0.974
+]
+},
+{
+"id": "5edf28a49e",
+"idx": 206,
+"tag": "bubble",
+"label": "对话气泡",
+"use": "有人说/评论/提问",
+"category": "发光涂鸦",
+"name": "发光涂鸦46.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦46.mogrt",
+"member": "(素材)/Solids/50.mov",
+"frames": 44,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.048,
+0.052,
+0.904,
+0.956
+]
+},
+{
+"id": "d99997faff",
+"idx": 55,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦149.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦149.mogrt",
+"member": "(素材)/Footages/Mustach 16.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.267,
+0.396,
+0.731,
+0.596
+]
+},
+{
+"id": "4a3b6e1348",
+"idx": 177,
+"tag": "wings",
+"label": "翅膀",
+"use": "自由、飞起来",
+"category": "发光涂鸦",
+"name": "发光涂鸦27.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦27.mogrt",
+"member": "(素材)/Solids/66.mov",
+"frames": 48,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.073,
+0.211,
+0.94,
+0.778
+]
+},
+{
+"id": "1d83a7ea31",
+"idx": 32,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦128.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦128.mogrt",
+"member": "(素材)/Footages/Glasses 03.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.248,
+0.326,
+0.752,
+0.674
+]
+},
+{
+"id": "d87469eaef",
+"idx": 220,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦62.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦62.mogrt",
+"member": "(素材)/Footages/Curve Lines Motion 01.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.294,
+0.274,
+0.717,
+0.719
+]
+},
+{
+"id": "422567ff47",
+"idx": 91,
+"tag": "thought",
+"label": "思考云/云朵",
+"use": "想法、疑问、脑补",
+"category": "发光涂鸦",
+"name": "发光涂鸦190.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦190.mogrt",
+"member": "(素材)/Solids/25.mov",
+"frames": 27,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.181,
+0.189,
+0.8,
+0.719
+]
+},
+{
+"id": "56622b465c",
+"idx": 133,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦229.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦229.mogrt",
+"member": "(素材)/Footages/Multi Lines Motion 02.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.096,
+0.263,
+0.902,
+0.707
+]
+},
+{
+"id": "6db1551a39",
+"idx": 158,
+"tag": "music",
+"label": "音符",
+"use": "音乐、轻松",
+"category": "发光涂鸦",
+"name": "发光涂鸦251.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦251.mogrt",
+"member": "(素材)/Solids/03.mov",
+"frames": 34,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.21,
+0.219,
+0.575,
+0.73
+]
+},
+{
+"id": "8012e67ce0",
+"idx": 117,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦214.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦214.mogrt",
+"member": "(素材)/Solids/91.mov",
+"frames": 20,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.025,
+0.0,
+0.998,
+0.996
+]
+},
+{
+"id": "15c4260d46",
+"idx": 56,
+"tag": "arrow",
+"label": "手绘箭头",
+"use": "指向、因果、走向、增长",
+"category": "发光涂鸦",
+"name": "发光涂鸦150.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦150.mogrt",
+"member": "(素材)/Solids/100.mov",
+"frames": 4,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.496,
+0.181,
+0.91,
+0.785
+]
+},
+{
+"id": "a3bced1d65",
+"idx": 18,
+"tag": "swirl",
+"label": "旋涡/风",
+"use": "混乱、晕",
+"category": "发光涂鸦",
+"name": "发光涂鸦115.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦115.mogrt",
+"member": "(素材)/Solids/145.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.202,
+0.285,
+0.792,
+0.967
+]
+},
+{
+"id": "9b240e0c2d",
+"idx": 95,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦194.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦194.mogrt",
+"member": "(素材)/Solids/164.mov",
+"frames": 12,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.323,
+0.122,
+0.717,
+0.904
+]
+},
+{
+"id": "0fbcd9b130",
+"idx": 175,
+"tag": "crown",
+"label": "皇冠",
+"use": "第一名、最强、头部",
+"category": "发光涂鸦",
+"name": "发光涂鸦268.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦268.mogrt",
+"member": "(素材)/Solids/19.mov",
+"frames": 31,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.36,
+0.252,
+0.638,
+0.641
+]
+},
+{
+"id": "26e6cd0444",
+"idx": 195,
+"tag": "circle",
+"label": "手绘圈画",
+"use": "圈住画面里的关键对象/数字",
+"category": "发光涂鸦",
+"name": "发光涂鸦295.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦295.mogrt",
+"member": "(素材)/Footages/Wiggle LinesMotion 09.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.0,
+0.0,
+0.998,
+0.996
+]
+},
+{
+"id": "06e6839a85",
+"idx": 134,
+"tag": "sweat",
+"label": "汗滴/雨点",
+"use": "着急、尴尬、辛苦",
+"category": "发光涂鸦",
+"name": "发光涂鸦23.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦23.mogrt",
+"member": "(素材)/Solids/165.mov",
+"frames": 28,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.383,
+0.0,
+0.61,
+0.941
+]
+},
+{
+"id": "87c0d3f394",
+"idx": 224,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦66.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦66.mogrt",
+"member": "(素材)/Footages/Curve Lines Motion 05.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.35,
+0.137,
+0.69,
+0.859
+]
+},
+{
+"id": "5d4daf4ed1",
+"idx": 76,
+"tag": "splash",
+"label": "泼溅",
+"use": "意外、乱",
+"category": "发光涂鸦",
+"name": "发光涂鸦169.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦169.mogrt",
+"member": "(素材)/Solids/22.mov",
+"frames": 22,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.283,
+0.204,
+0.76,
+0.904
+]
+},
+{
+"id": "35147614c1",
+"idx": 60,
+"tag": "sparkle",
+"label": "星光闪烁",
+"use": "好结果、亮点、“很值”",
+"category": "发光涂鸦",
+"name": "发光涂鸦154.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦154.mogrt",
+"member": "(素材)/Solids/147.mov",
+"frames": 5,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.179,
+0.0,
+0.831,
+0.993
+]
+},
+{
+"id": "eb36d21b67",
+"idx": 14,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦111.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦111.mogrt",
+"member": "(素材)/Solids/41.mov",
+"frames": 21,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.019,
+0.0,
+0.985,
+0.996
+]
+},
+{
+"id": "d58f7d6569",
+"idx": 162,
+"tag": "crown",
+"label": "皇冠",
+"use": "第一名、最强、头部",
+"category": "发光涂鸦",
+"name": "发光涂鸦255.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦255.mogrt",
+"member": "(素材)/Solids/43.mov",
+"frames": 63,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.221,
+0.033,
+0.785,
+0.919
+]
+},
+{
+"id": "2174d54203",
+"idx": 113,
+"tag": "sparkle",
+"label": "星光闪烁",
+"use": "好结果、亮点、“很值”",
+"category": "发光涂鸦",
+"name": "发光涂鸦210.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦210.mogrt",
+"member": "(素材)/Solids/20.mov",
+"frames": 37,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.081,
+0.181,
+0.927,
+0.922
+]
+},
+{
+"id": "c9ece480eb",
+"idx": 179,
+"tag": "misc",
+"label": "其他",
+"use": "无明确语义",
+"category": "发光涂鸦",
+"name": "发光涂鸦271.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦271.mogrt",
+"member": "(素材)/Solids/12.mov",
+"frames": 38,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.425,
+0.281,
+0.569,
+0.778
+]
+},
+{
+"id": "b941f5e461",
+"idx": 139,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦234.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦234.mogrt",
+"member": "(素材)/Footages/Straight Lines Motion 05.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.198,
+0.467,
+0.8,
+0.548
+]
+},
+{
+"id": "6c1012498c",
+"idx": 240,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦82.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦82.mogrt",
+"member": "(素材)/Footages/Wave Lines Motion 05.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.2,
+0.189,
+0.798,
+0.719
+]
+},
+{
+"id": "06fe5a28c1",
+"idx": 78,
+"tag": "sweat",
+"label": "汗滴/雨点",
+"use": "着急、尴尬、辛苦",
+"category": "发光涂鸦",
+"name": "发光涂鸦170.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦170.mogrt",
+"member": "(素材)/Solids/26.mov",
+"frames": 10,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.258,
+0.148,
+0.867,
+0.856
+]
+},
+{
+"id": "0a6d695e31",
+"idx": 40,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦135.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦135.mogrt",
+"member": "(素材)/Footages/Mustach 02.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.283,
+0.374,
+0.712,
+0.607
+]
+},
+{
+"id": "3d691abed5",
+"idx": 10,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦108.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦108.mogrt",
+"member": "(素材)/Solids/78.mov",
+"frames": 13,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.0,
+0.004,
+0.998,
+0.985
+]
+},
+{
+"id": "031e59714e",
+"idx": 111,
+"tag": "box",
+"label": "手绘框/角标线",
+"use": "框住截图区域、强调范围",
+"category": "发光涂鸦",
+"name": "发光涂鸦209.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦209.mogrt",
+"member": "(素材)/Footages/Square Lines Motion 13.mov",
+"frames": 75,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.196,
+0.093,
+0.802,
+0.907
+]
+},
+{
+"id": "598e9a5bba",
+"idx": 0,
+"tag": "sparkle",
+"label": "星光闪烁",
+"use": "好结果、亮点、“很值”",
+"category": "发光涂鸦",
+"name": "发光涂鸦05.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦05.mogrt",
+"member": "(素材)/Solids/127.mov",
+"frames": 45,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.023,
+0.0,
+0.967,
+0.996
+]
+},
+{
+"id": "c98d98b3b5",
+"idx": 80,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦172.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦172.mogrt",
+"member": "(素材)/Solids/83.mov",
+"frames": 40,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.388,
+0.137,
+0.596,
+0.881
+]
+},
+{
+"id": "9b1f8a0e84",
+"idx": 42,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦137.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦137.mogrt",
+"member": "(素材)/Footages/Mustach 04.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.242,
+0.385,
+0.752,
+0.611
+]
+},
+{
+"id": "075856a5e5",
+"idx": 238,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦80.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦80.mogrt",
+"member": "(素材)/Footages/Wave Lines Motion 03.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.198,
+0.393,
+0.8,
+0.619
+]
+},
+{
+"id": "4beee3cc10",
+"idx": 141,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦236.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦236.mogrt",
+"member": "(素材)/Footages/Straight Lines Motion 07.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.196,
+0.411,
+0.802,
+0.589
+]
+},
+{
+"id": "939b70b3a5",
+"idx": 164,
+"tag": "lips",
+"label": "嘴唇",
+"use": "说话、口碑",
+"category": "发光涂鸦",
+"name": "发光涂鸦257.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦257.mogrt",
+"member": "(素材)/Solids/39.mov",
+"frames": 29,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.283,
+0.244,
+0.717,
+0.774
+]
+},
+{
+"id": "cc392e468e",
+"idx": 115,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦212.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦212.mogrt",
+"member": "(素材)/Solids/31.mov",
+"frames": 23,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.069,
+0.13,
+0.848,
+0.926
+]
+},
+{
+"id": "9a898aad0c",
+"idx": 62,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦156.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦156.mogrt",
+"member": "(素材)/Solids/71.mov",
+"frames": 16,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.121,
+0.007,
+0.767,
+0.841
+]
+},
+{
+"id": "41b45c0554",
+"idx": 16,
+"tag": "fire",
+"label": "火焰",
+"use": "火了、爆款、热门",
+"category": "发光涂鸦",
+"name": "发光涂鸦113.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦113.mogrt",
+"member": "(素材)/Solids/182.mov",
+"frames": 15,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.352,
+0.0,
+0.621,
+0.981
+]
+},
+{
+"id": "45ef10c9a1",
+"idx": 112,
+"tag": "speed",
+"label": "速度线",
+"use": "快、冲、立刻",
+"category": "发光涂鸦",
+"name": "发光涂鸦21.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦21.mogrt",
+"member": "(素材)/Solids/167.mov",
+"frames": 10,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.371,
+0.0,
+0.94,
+0.6
+]
+},
+{
+"id": "8ba9ace749",
+"idx": 222,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦64.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦64.mogrt",
+"member": "(素材)/Footages/Curve Lines Motion 03.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.354,
+0.252,
+0.658,
+0.848
+]
+},
+{
+"id": "059e91ea4e",
+"idx": 257,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦99.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦99.mogrt",
+"member": "(素材)/Solids/149.mov",
+"frames": 9,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.238,
+0.041,
+0.756,
+0.967
+]
+},
+{
+"id": "b5ecaca583",
+"idx": 97,
+"tag": "circle",
+"label": "手绘圈画",
+"use": "圈住画面里的关键对象/数字",
+"category": "发光涂鸦",
+"name": "发光涂鸦196.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦196.mogrt",
+"member": "(素材)/Solids/154.mov",
+"frames": 16,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.154,
+0.03,
+0.831,
+0.919
+]
+},
+{
+"id": "56a0e977a2",
+"idx": 155,
+"tag": "misc",
+"label": "其他",
+"use": "无明确语义",
+"category": "发光涂鸦",
+"name": "发光涂鸦249.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦249.mogrt",
+"member": "(素材)/Solids/48.mov",
+"frames": 40,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.369,
+0.104,
+0.575,
+0.996
+]
+},
+{
+"id": "d75f1b5f67",
+"idx": 54,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦148.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦148.mogrt",
+"member": "(素材)/Footages/Mustach 15.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.3,
+0.296,
+0.696,
+0.726
+]
+},
+{
+"id": "4989425a7e",
+"idx": 207,
+"tag": "thought",
+"label": "思考云/云朵",
+"use": "想法、疑问、脑补",
+"category": "发光涂鸦",
+"name": "发光涂鸦47.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦47.mogrt",
+"member": "(素材)/Solids/51.mov",
+"frames": 33,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.117,
+0.007,
+0.831,
+0.967
+]
+},
+{
+"id": "bd6bb48bd0",
+"idx": 35,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦130.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦130.mogrt",
+"member": "(素材)/Footages/Glasses 05.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.256,
+0.333,
+0.746,
+0.659
+]
+},
+{
+"id": "8628f598e9",
+"idx": 83,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦175.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦175.mogrt",
+"member": "(素材)/Solids/104.mov",
+"frames": 26,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.112,
+0.296,
+0.573,
+0.652
+]
+},
+{
+"id": "c38ca052c2",
+"idx": 192,
+"tag": "circle",
+"label": "手绘圈画",
+"use": "圈住画面里的关键对象/数字",
+"category": "发光涂鸦",
+"name": "发光涂鸦289.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦289.mogrt",
+"member": "(素材)/Footages/Wiggle LinesMotion 03.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.292,
+0.133,
+0.71,
+0.867
+]
+},
+{
+"id": "45275620ca",
+"idx": 136,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦231.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦231.mogrt",
+"member": "(素材)/Footages/Straight Lines Motion 02.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.198,
+0.467,
+0.8,
+0.541
+]
+},
+{
+"id": "9230ac6fda",
+"idx": 182,
+"tag": "idea",
+"label": "灯泡",
+"use": "点子、灵感、想通了",
+"category": "发光涂鸦",
+"name": "发光涂鸦274.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦274.mogrt",
+"member": "(素材)/Solids/10.mov",
+"frames": 49,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.3,
+0.096,
+0.733,
+0.819
+]
+},
+{
+"id": "542b22442f",
+"idx": 245,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦87.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦87.mogrt",
+"member": "(素材)/Solids/159.mov",
+"frames": 18,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.206,
+0.004,
+0.746,
+0.974
+]
+},
+{
+"id": "882537282f",
+"idx": 118,
+"tag": "misc",
+"label": "其他",
+"use": "无明确语义",
+"category": "发光涂鸦",
+"name": "发光涂鸦215.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦215.mogrt",
+"member": "(素材)/Solids/94.mov",
+"frames": 14,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.208,
+0.056,
+0.783,
+0.993
+]
+},
+{
+"id": "5778a43f7a",
+"idx": 17,
+"tag": "fire",
+"label": "火焰",
+"use": "火了、爆款、热门",
+"category": "发光涂鸦",
+"name": "发光涂鸦114.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦114.mogrt",
+"member": "(素材)/Solids/151.mov",
+"frames": 22,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.135,
+0.0,
+0.917,
+0.948
+]
+},
+{
+"id": "9aa2b675b6",
+"idx": 57,
+"tag": "arrow",
+"label": "手绘箭头",
+"use": "指向、因果、走向、增长",
+"category": "发光涂鸦",
+"name": "发光涂鸦151.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦151.mogrt",
+"member": "(素材)/Solids/101.mov",
+"frames": 4,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.51,
+0.333,
+0.835,
+0.659
+]
+},
+{
+"id": "bcf895c03b",
+"idx": 221,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦63.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦63.mogrt",
+"member": "(素材)/Footages/Curve Lines Motion 02.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.288,
+0.219,
+0.715,
+0.756
+]
+},
+{
+"id": "28f6ef3f81",
+"idx": 33,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦129.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦129.mogrt",
+"member": "(素材)/Footages/Glasses 04.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.231,
+0.337,
+0.767,
+0.663
+]
+},
+{
+"id": "259ed0f158",
+"idx": 92,
+"tag": "misc",
+"label": "其他",
+"use": "无明确语义",
+"category": "发光涂鸦",
+"name": "发光涂鸦191.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦191.mogrt",
+"member": "(素材)/Solids/116.mov",
+"frames": 16,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.135,
+0.059,
+0.881,
+0.922
+]
+},
+{
+"id": "c0b99db562",
+"idx": 132,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦228.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦228.mogrt",
+"member": "(素材)/Footages/Multi Lines Motion 01.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.096,
+0.293,
+0.902,
+0.696
+]
+},
+{
+"id": "ccb92e6bd5",
+"idx": 94,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦193.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦193.mogrt",
+"member": "(素材)/Solids/133.mov",
+"frames": 49,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.45,
+0.037,
+0.562,
+0.996
+]
+},
+{
+"id": "5cca1317ad",
+"idx": 219,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦61.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦61.mogrt",
+"member": "(素材)/Footages/Blow Lines Motion 09.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.373,
+0.274,
+0.633,
+0.767
+]
+},
+{
+"id": "203f40d88a",
+"idx": 145,
+"tag": "misc",
+"label": "其他",
+"use": "无明确语义",
+"category": "发光涂鸦",
+"name": "发光涂鸦24.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦24.mogrt",
+"member": "(素材)/Solids/69.mov",
+"frames": 40,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.008,
+0.226,
+0.99,
+0.919
+]
+},
+{
+"id": "ed8c20227c",
+"idx": 90,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦19.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦19.mogrt",
+"member": "(素材)/Solids/170.mov",
+"frames": 18,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.194,
+0.156,
+0.762,
+0.856
+]
+},
+{
+"id": "c5ee4b682a",
+"idx": 19,
+"tag": "fire",
+"label": "火焰",
+"use": "火了、爆款、热门",
+"category": "发光涂鸦",
+"name": "发光涂鸦116.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦116.mogrt",
+"member": "(素材)/Solids/136.mov",
+"frames": 16,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.275,
+0.0,
+0.719,
+0.956
+]
+},
+{
+"id": "54d2619bb0",
+"idx": 59,
+"tag": "speed",
+"label": "速度线",
+"use": "快、冲、立刻",
+"category": "发光涂鸦",
+"name": "发光涂鸦153.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦153.mogrt",
+"member": "(素材)/Solids/112.mov",
+"frames": 4,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.033,
+0.356,
+0.79,
+0.585
+]
+},
+{
+"id": "5a5723c106",
+"idx": 120,
+"tag": "sparkle",
+"label": "星光闪烁",
+"use": "好结果、亮点、“很值”",
+"category": "发光涂鸦",
+"name": "发光涂鸦217.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦217.mogrt",
+"member": "(素材)/Solids/96.mov",
+"frames": 14,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.281,
+0.063,
+0.74,
+0.948
+]
+},
+{
+"id": "d97532fbe0",
+"idx": 159,
+"tag": "misc",
+"label": "其他",
+"use": "无明确语义",
+"category": "发光涂鸦",
+"name": "发光涂鸦252.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦252.mogrt",
+"member": "(素材)/Solids/47.mov",
+"frames": 33,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.444,
+0.07,
+0.623,
+0.907
+]
+},
+{
+"id": "d8ec627c28",
+"idx": 243,
+"tag": "circle",
+"label": "手绘圈画",
+"use": "圈住画面里的关键对象/数字",
+"category": "发光涂鸦",
+"name": "发光涂鸦85.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦85.mogrt",
+"member": "(素材)/Footages/Wave Lines Motion 09.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.196,
+0.193,
+0.792,
+0.767
+]
+},
+{
+"id": "724bbe2f4f",
+"idx": 138,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦233.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦233.mogrt",
+"member": "(素材)/Footages/Straight Lines Motion 04.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.196,
+0.411,
+0.802,
+0.593
+]
+},
+{
+"id": "ab29dd0917",
+"idx": 184,
+"tag": "thumbs_up",
+"label": "点赞",
+"use": "认可、好评",
+"category": "发光涂鸦",
+"name": "发光涂鸦276.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦276.mogrt",
+"member": "(素材)/Solids/07.mov",
+"frames": 33,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.36,
+0.189,
+0.646,
+0.696
+]
+},
+{
+"id": "fa694c31da",
+"idx": 37,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦132.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦132.mogrt",
+"member": "(素材)/Footages/Glasses 07.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.227,
+0.359,
+0.769,
+0.637
+]
+},
+{
+"id": "ba43a07e45",
+"idx": 236,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦78.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦78.mogrt",
+"member": "(素材)/Footages/Wave Lines Motion 01.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.196,
+0.393,
+0.802,
+0.619
+]
+},
+{
+"id": "ad37db4783",
+"idx": 85,
+"tag": "sweat",
+"label": "汗滴/雨点",
+"use": "着急、尴尬、辛苦",
+"category": "发光涂鸦",
+"name": "发光涂鸦177.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦177.mogrt",
+"member": "(素材)/Solids/146.mov",
+"frames": 17,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.075,
+0.052,
+0.881,
+0.885
+]
+},
+{
+"id": "1ee654dc96",
+"idx": 205,
+"tag": "rec_frame",
+"label": "录制/播放框",
+"use": "REC/PLAY 取景框",
+"category": "发光涂鸦",
+"name": "发光涂鸦45.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦45.mogrt",
+"member": "(素材)/Footages/Rec.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.096,
+0.093,
+0.902,
+0.904
+]
+},
+{
+"id": "8a95fda285",
+"idx": 203,
+"tag": "swirl",
+"label": "旋涡/风",
+"use": "混乱、晕",
+"category": "发光涂鸦",
+"name": "发光涂鸦39.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦39.mogrt",
+"member": "(素材)/Solids/90.mov",
+"frames": 21,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.254,
+0.078,
+0.75,
+0.9
+]
+},
+{
+"id": "c87de46a82",
+"idx": 41,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦136.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦136.mogrt",
+"member": "(素材)/Footages/Mustach 03.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.252,
+0.4,
+0.748,
+0.611
+]
+},
+{
+"id": "13f6b0edf4",
+"idx": 81,
+"tag": "swirl",
+"label": "旋涡/风",
+"use": "混乱、晕",
+"category": "发光涂鸦",
+"name": "发光涂鸦173.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦173.mogrt",
+"member": "(素材)/Solids/84.mov",
+"frames": 33,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.26,
+0.015,
+0.725,
+0.856
+]
+},
+{
+"id": "dba9bf5585",
+"idx": 239,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦81.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦81.mogrt",
+"member": "(素材)/Footages/Wave Lines Motion 04.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.19,
+0.411,
+0.8,
+0.519
+]
+},
+{
+"id": "ea21055ef3",
+"idx": 142,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦237.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦237.mogrt",
+"member": "(素材)/Footages/Straight Lines Motion 08.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.196,
+0.426,
+0.8,
+0.578
+]
+},
+{
+"id": "43a56f15ea",
+"idx": 180,
+"tag": "mic",
+"label": "话筒",
+"use": "发言、采访、讲",
+"category": "发光涂鸦",
+"name": "发光涂鸦272.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦272.mogrt",
+"member": "(素材)/Solids/11.mov",
+"frames": 44,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.262,
+0.111,
+0.729,
+0.781
+]
+},
+{
+"id": "d8a42a5a1b",
+"idx": 223,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦65.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦65.mogrt",
+"member": "(素材)/Footages/Curve Lines Motion 04.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.315,
+0.207,
+0.638,
+0.737
+]
+},
+{
+"id": "b85304c9c0",
+"idx": 101,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦20.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦20.mogrt",
+"member": "(素材)/Solids/168.mov",
+"frames": 12,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.048,
+0.0,
+0.898,
+0.996
+]
+},
+{
+"id": "531c8e119e",
+"idx": 98,
+"tag": "circle",
+"label": "手绘圈画",
+"use": "圈住画面里的关键对象/数字",
+"category": "发光涂鸦",
+"name": "发光涂鸦197.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦197.mogrt",
+"member": "(素材)/Footages/Circle Lines Motion 01.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.302,
+0.141,
+0.696,
+0.848
+]
+},
+{
+"id": "c2edb82887",
+"idx": 256,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦98.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦98.mogrt",
+"member": "(素材)/Solids/144.mov",
+"frames": 11,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.254,
+0.167,
+0.725,
+0.878
+]
+},
+{
+"id": "c38f171db8",
+"idx": 116,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦213.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦213.mogrt",
+"member": "(素材)/Solids/163.mov",
+"frames": 13,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.338,
+0.244,
+0.66,
+0.748
+]
+},
+{
+"id": "8b642687d6",
+"idx": 163,
+"tag": "eye",
+"label": "眼睛",
+"use": "看见、关注、流量",
+"category": "发光涂鸦",
+"name": "发光涂鸦256.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦256.mogrt",
+"member": "(素材)/Solids/38.mov",
+"frames": 29,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.231,
+0.178,
+0.783,
+0.726
+]
+},
+{
+"id": "28d4fb0a24",
+"idx": 15,
+"tag": "misc",
+"label": "其他",
+"use": "无明确语义",
+"category": "发光涂鸦",
+"name": "发光涂鸦112.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦112.mogrt",
+"member": "(素材)/Solids/40.mov",
+"frames": 34,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.058,
+0.019,
+0.985,
+0.996
+]
+},
+{
+"id": "c00a77927c",
+"idx": 217,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦58.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦58.mogrt",
+"member": "(素材)/Footages/Blow Lines Motion 07.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.31,
+0.185,
+0.665,
+0.8
+]
+},
+{
+"id": "09c55db487",
+"idx": 63,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦157.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦157.mogrt",
+"member": "(素材)/Solids/75.mov",
+"frames": 12,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.156,
+0.407,
+0.856,
+0.696
+]
+},
+{
+"id": "5accf5a813",
+"idx": 13,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦110.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦110.mogrt",
+"member": "(素材)/Solids/77.mov",
+"frames": 16,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.0,
+0.0,
+0.998,
+0.996
+]
+},
+{
+"id": "0e3d8656d7",
+"idx": 61,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦155.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦155.mogrt",
+"member": "(素材)/Solids/16.mov",
+"frames": 34,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.41,
+0.178,
+0.669,
+0.904
+]
+},
+{
+"id": "8144b39faa",
+"idx": 114,
+"tag": "sparkle",
+"label": "星光闪烁",
+"use": "好结果、亮点、“很值”",
+"category": "发光涂鸦",
+"name": "发光涂鸦211.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦211.mogrt",
+"member": "(素材)/Solids/28.mov",
+"frames": 31,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.188,
+0.252,
+0.854,
+0.93
+]
+},
+{
+"id": "9d0deb8fbf",
+"idx": 161,
+"tag": "heart",
+"label": "爱心",
+"use": "喜欢、用户好评",
+"category": "发光涂鸦",
+"name": "发光涂鸦254.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦254.mogrt",
+"member": "(素材)/Solids/45.mov",
+"frames": 22,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.267,
+0.17,
+0.719,
+0.833
+]
+},
+{
+"id": "d5cf757a7a",
+"idx": 96,
+"tag": "circle",
+"label": "手绘圈画",
+"use": "圈住画面里的关键对象/数字",
+"category": "发光涂鸦",
+"name": "发光涂鸦195.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦195.mogrt",
+"member": "(素材)/Solids/138.mov",
+"frames": 17,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.192,
+0.052,
+0.792,
+0.952
+]
+},
+{
+"id": "e3d3444a7c",
+"idx": 176,
+"tag": "hand",
+"label": "摇滚手势",
+"use": "嗨、燃",
+"category": "发光涂鸦",
+"name": "发光涂鸦269.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦269.mogrt",
+"member": "(素材)/Solids/18.mov",
+"frames": 10,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.331,
+0.141,
+0.662,
+0.856
+]
+},
+{
+"id": "0c02581cc4",
+"idx": 194,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦294.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦294.mogrt",
+"member": "(素材)/Footages/Wiggle LinesMotion 08.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.077,
+0.081,
+0.915,
+0.889
+]
+},
+{
+"id": "d2eb45d57c",
+"idx": 75,
+"tag": "splash",
+"label": "泼溅",
+"use": "意外、乱",
+"category": "发光涂鸦",
+"name": "发光涂鸦168.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦168.mogrt",
+"member": "(素材)/Solids/21.mov",
+"frames": 22,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.36,
+0.311,
+0.648,
+0.715
+]
+},
+{
+"id": "74fa2128b6",
+"idx": 225,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦67.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦67.mogrt",
+"member": "(素材)/Footages/Curve Lines Motion 06.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.288,
+0.133,
+0.669,
+0.881
+]
+},
+{
+"id": "c096017264",
+"idx": 123,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦22.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦22.mogrt",
+"member": "(素材)/Solids/166.mov",
+"frames": 14,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.338,
+0.352,
+0.679,
+0.537
+]
+},
+{
+"id": "48f8fbb97a",
+"idx": 11,
+"tag": "burst",
+"label": "爆闪/放射线",
+"use": "数字、成果、结论落地的重音点",
+"category": "发光涂鸦",
+"name": "发光涂鸦109.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦109.mogrt",
+"member": "(素材)/Solids/118.mov",
+"frames": 13,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.0,
+0.007,
+0.967,
+0.996
+]
+},
+{
+"id": "78789ace2c",
+"idx": 110,
+"tag": "box",
+"label": "手绘框/角标线",
+"use": "框住截图区域、强调范围",
+"category": "发光涂鸦",
+"name": "发光涂鸦208.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦208.mogrt",
+"member": "(素材)/Footages/Square Lines Motion 09.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.292,
+0.13,
+0.704,
+0.863
+]
+},
+{
+"id": "14231fc68d",
+"idx": 140,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦235.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦235.mogrt",
+"member": "(素材)/Footages/Straight Lines Motion 06.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.196,
+0.422,
+0.802,
+0.581
+]
+},
+{
+"id": "cf6a3830ec",
+"idx": 241,
+"tag": "underline",
+"label": "手绘下划线/波浪线",
+"use": "划重点句、强调一行字",
+"category": "发光涂鸦",
+"name": "发光涂鸦83.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦83.mogrt",
+"member": "(素材)/Footages/Wave Lines Motion 06.mov",
+"frames": 25,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.19,
+0.411,
+0.8,
+0.519
+]
+},
+{
+"id": "b73f009532",
+"idx": 39,
+"tag": "face_prop",
+"label": "眼镜/胡子/帽子",
+"use": "给人物脸上加道具（娱乐向，慎用）",
+"category": "发光涂鸦",
+"name": "发光涂鸦134.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦134.mogrt",
+"member": "(素材)/Footages/Mustach 01.mov",
+"frames": 50,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.275,
+0.367,
+0.725,
+0.63
+]
+},
+{
+"id": "92a0e1221b",
+"idx": 79,
+"tag": "accent",
+"label": "强调小笔触",
+"use": "人物/物体旁的情绪小笔画",
+"category": "发光涂鸦",
+"name": "发光涂鸦171.mogrt",
+"source": "04 包装元素/发光涂鸦/发光涂鸦171.mogrt",
+"member": "(素材)/Solids/35.mov",
+"frames": 18,
+"size": [
+1920,
+1080
+],
+"bbox": [
+0.408,
+0.111,
+0.581,
+0.963
+]
+}
+]

@@ -1,0 +1,24 @@
+{
+ "_说明": "示例：风格 1 人物反差 + 钱数冲屏的四拍开头（一条已交付片子的开头，镜头参数原样保留，素材路径换成占位名，换成你本案的素材）。镜头抖动已去掉。第 2 拍的碎屏、第 3 拍的 3D 大数字在 input.json 的 elements 里叠，见 references/opening-hooks.md 第四节。",
+ "fps": 30,
+ "out": "素材/处理/open_hook_test.mp4",
+ "shots": [
+  {"id": "A", "beat": 1, "src": "素材/人物_户外.mp4",
+   "t": 4.4, "frames": 12, "rate": 1.4, "cam": [[330, 760, 760], [330, 760, 570]]},
+  {"id": "B", "beat": 1, "src": "素材/人物_户外.mp4",
+   "t": 5.4, "frames": 20, "rate": 2.4, "cam": [[600, 860, 700], [600, 860, 1080]], "ease_frames": 9},
+  {"id": "C", "beat": 1, "src": "素材/人物_户外.mp4",
+   "t": 8.0, "frames": 31, "cam": [[540, 860, 1080], [540, 870, 990]],
+   "text": {"str": "{n} 年", "count": 18, "count_frames": 12, "size": 470, "x": 1270, "y": 330, "behind": "sky", "keep": [[760, 0, 1920, 330]]},
+   "still": "素材/处理/open_hook_test_shatter.jpg"},
+  {"id": "D", "beat": 2, "src": "素材/产品_演示.mp4",
+   "t": 3.0, "frames": 29, "cam": [[912, 540, 1824], [1312, 690, 1204]], "ease_frames": 26, "whip_out": 5},
+  {"id": "E", "beat": 2, "src": "素材/产品_演示.mp4",
+   "t": 567.2, "frames": 43, "cam": [[760, 560, 1500], [780, 560, 1180]], "ease_frames": 40, "grade": "dim", "whip_in": 5,
+   "text": {"str": "AI 助手", "size": 380, "x": 960, "y": 440, "delay": 5, "pop": 1.7, "drift": 0.035}},
+  {"id": "F", "beat": 3, "src": "素材/收入榜截图.png",
+   "frames": 55, "cam": [[700, 1290, 1000], [1500, 1210, 670]], "ease_frames": 52, "grade": "invert-mist"},
+  {"id": "G", "beat": 4, "src": "素材/人物_近景.mp4",
+   "t": 12.0, "frames": 25, "cam": [[1480, 330, 1120], [1480, 320, 860]], "ease_frames": 8}
+ ]
+}

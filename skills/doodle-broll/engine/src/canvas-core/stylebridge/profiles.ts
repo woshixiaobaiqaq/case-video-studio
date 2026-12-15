@@ -38,8 +38,8 @@ export const PROFILES: Record<string, Profile> = {
     fills: WATERCOLOUR, focusMode: "none",
     text: { font: "'HanziPen SC','Hannotate SC',sans-serif", color: "#3d3437", focus: "#3d3437", size: 44 },
   },
-  xingsha: {
-    id: "xingsha", label: "星砂：发光细线", callers: ["xingsha"],
+  yiyi: {
+    id: "yiyi", label: "一亿：发光细线", callers: ["yiyi-packaging", "xingsha"],
     medium: "glow-line", order: "line-only",
     ground: { kind: "dots", color: "#050608" },
     // 审美规范 r5：雾蓝 -> 薄荷；被讲的对象最亮，其余同色暗一档；不用黄、紫、红

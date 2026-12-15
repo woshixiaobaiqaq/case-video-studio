@@ -1,0 +1,1154 @@
+{
+ "schema": "pr-motion-dispatch/0.1",
+ "status": "调度层对照表（参考）：口播意图 → 用途/标签；运行时见 scripts/prmotion_build.py 与 assets/runtime/prmotion.js",
+ "how_ai_uses_this": [
+  "1. 逐句读口播，先判断这句在干什么（看 when.signals 和 when.content），一句只命中一个意图；没命中就不加，硬切+字幕即可。",
+  "2. 命中意图后在 input.json 的 prmotion.items 里写 want（动作标签）/ tag（语义），由 scripts/prmotion_build.py 从整库挑：优先 feasibility=direct，再按近3期没用过的。",
+  "3. 按 landing 写进一亿包装版 input.json：landing.state=existing 用一亿包装版现成效果；state=new_module 等 prMotion 模块上线后写 motion 字段；state=reference_only 只看预览学节奏，不直接搬。",
+  "4. 写完过 global_rules，任何一条不满足就降级成硬切/不加。"
+ ],
+ "global_rules": [
+  {
+   "id": "one_hero",
+   "text": "一个画面只有一个主角：素材清晰时动效只做小件；动效当主角时素材压暗/虚化。"
+  },
+  {
+   "id": "opening_7s",
+   "text": "开头 0–7 秒真实动态素材当主角，可叠摄像录制框、关键词文字、亮度闪光；不放纯文字卡、不放整屏分屏和整屏氛围。"
+  },
+  {
+   "id": "density",
+   "text": "参考密度每 6–10 秒一个动效（转场不计），每个都要对上这一句在讲的东西，不为凑数。"
+  },
+  {
+   "id": "rotation",
+   "text": "同一意图下的具体预设，和近 3 期重复不超过 3 个；同一预设一条片子里不重复。"
+  },
+  {
+   "id": "hard_cut_default",
+   "text": "转场默认硬切；只有段落边界、时间跳跃、情绪拐点才用 transition 类意图。"
+  },
+  {
+   "id": "no_idle",
+   "text": "动画不许停着等下一句：入场动画落在这句开口前 0–3 帧，出场在下一句前结束。"
+  },
+  {
+   "id": "palette",
+   "text": "颜色走账号底（雾蓝→薄荷，素/亮/少色，排除紫色）；插件自带的彩色、霓虹、多色故障只取运动，不取配色。"
+  },
+  {
+   "id": "no_ai_flavor",
+   "text": "不带装饰英文小标签、编号、角标；C 包/B 包模板里的英文占位一律换中文或删掉。"
+  },
+  {
+   "id": "sfx",
+   "text": "冲击类动效可配音效，但不用‘砸下’音效。"
+  },
+  {
+   "id": "canvas",
+   "text": "横版默认左右方向、左右分屏；竖版优先上下方向、上下分屏；有横竖两版的模板按画布选。"
+  },
+  {
+   "id": "no_shake_no_blur",
+   "text": "默认不用镜头抖动、冲击推近和任何模糊轨道（转场预设里的模糊一律去掉）；重音点改用文字层或叠加层"
+  },
+  {
+   "id": "layers_first",
+   "text": "包装感优先靠“画面效果”：画面里的元素特效（发光涂鸦圈画/下划线/爆闪、界面项目的输入中气泡/打勾/加载圈/AI 声波）和逐字文字展示（上浮、弹出、数字跳码、高亮条扫过）。录像带、胶片、光斑、画框属于滤镜层，只做点缀，不能代替画面效果"
+  },
+  {
+   "id": "library_first",
+   "text": "调度层按“用途 + 动作标签”从整库挑，不手写固定 id：转场/文字进出查 prmotion/presets.json（3424 个独立动作，去掉抖动类 2794 个，进出自动配对 457 对），画面元素查 prmotion/elements.json（250 个发光涂鸦，按语义标签）。同一片里同一个预设、同一套不重复。默认排除 shake（含名字带摇晃/抖动的）、invert、hue"
+  }
+ ],
+ "feasibility_legend": {
+  "direct": "只用位移/缩放/旋转/透明度/模糊/裁切/擦除，关键帧能直接换成 CSS/JS，一亿包装版里最好做",
+  "partial": "主体是 direct，带少量滤镜（色差、扭曲），滤镜部分要近似",
+  "shader": "核心靠镜头扭曲、湍流置换、波形等滤镜，要 WebGL/SVG 重写",
+  "pending_ae_decode": "AE 做的 MOGRT，图层和表达式可读，关键帧解码还没做，先看同名 mp4 预览",
+  "preview_only": "C 包 加密模板，只能看预览学节奏和版式",
+  "static": "没有关键帧（版式、静态底、调色），只取构图"
+ },
+ "intents": [
+  {
+   "id": "th_punch_in",
+   "usage": "talking_head",
+   "name": "推近强调",
+   "when": {
+    "signals": [
+     "说结论",
+     "金句",
+     "重点来了",
+     "最关键的是",
+     "情绪最高点",
+     "反问"
+    ],
+    "content": "口播人物说出全片最重要的一句话"
+   },
+   "avoid": [
+    "同一段连续两次",
+    "人脸已经很满的特写",
+    "开头第一句之前"
+   ],
+   "select": [
+    {
+     "cat": "缩放转场\\(推镜\\)|乒乓弹跳\\(推镜\\)"
+    },
+    {
+     "cat": "放大特效带有重影"
+    }
+   ],
+   "frames": [
+    8,
+    15
+   ],
+   "strength": "推到 110–125%，停住不回弹；强档可带一帧轻模糊",
+   "landing": {
+    "state": "new_module",
+    "runtime": "media.motion = {preset, at:'f', f:<这句开口帧>}；图片素材可先用现有 camera 两个关键帧近似"
+   },
+   "rescale": {
+    "scale": [
+     100,
+     118
+    ],
+    "note": "插件里没有口播级推近，全是 200–300% 的转场推镜；只取它的时长和缓动曲线，幅度重设到 112–118%"
+   },
+   "default": "off",
+   "user_verdict": "审片反馈：镜头抖动、模糊抖动看着难受 → 默认不用，点名才用"
+  },
+  {
+   "id": "th_impact_shake",
+   "usage": "talking_head",
+   "name": "冲击抖动",
+   "when": {
+    "signals": [
+     "但是",
+     "结果",
+     "没想到",
+     "直接",
+     "爆了",
+     "崩了",
+     "被封了",
+     "大数字落地"
+    ],
+    "content": "转折、意外、打脸、数字揭晓那一下"
+   },
+   "avoid": [
+    "正常叙述",
+    "一条片子超过 3 次",
+    "和推近叠在同一帧"
+   ],
+   "select": [
+    {
+     "cat": "冲击抖动|照片抖动|照片晃动"
+    },
+    {
+     "pack": "B 包",
+     "cat": "抖动"
+    }
+   ],
+   "frames": [
+    5,
+    10
+   ],
+   "strength": "5 帧=轻顿一下；10 帧=明显震；15 帧只给全片最大冲击点",
+   "landing": {
+    "state": "new_module",
+    "runtime": "media.motion = {preset, at:'f'}；或 scene 级 shake 作用于整屏"
+   },
+   "amp_limit": {
+    "scale_max": 115,
+    "move_max": 80,
+    "rotate_max": 6
+   },
+   "default": "off",
+   "user_verdict": "审片反馈：镜头抖动、模糊抖动看着难受 → 默认不用，点名才用"
+  },
+  {
+   "id": "th_flash",
+   "usage": "talking_head",
+   "name": "闪光强调",
+   "when": {
+    "signals": [
+     "揭晓",
+     "答案是",
+     "就在这时"
+    ],
+    "content": "揭晓时刻、切到高光画面的第一帧"
+   },
+   "avoid": [
+    "露出黑底的闪白",
+    "暗场素材上用强闪",
+    "连续两镜都闪"
+   ],
+   "select": [
+    {
+     "cat": "屏闪|闪光效果|彩色闪光|扫光"
+    }
+   ],
+   "frames": [
+    4,
+    10
+   ],
+   "strength": "亮度冲到 +40% 以内，4–6 帧回落；只留亮度/对比度脉冲，去掉预设自带的位移、缩放和模糊（v01 那样像抖动）",
+   "landing": {
+    "state": "new_module",
+    "runtime": "scene 级 flash 叠层（滤色叠加，不用纯色层透明度）"
+   }
+  },
+  {
+   "id": "th_rec_frame",
+   "usage": "talking_head",
+   "name": "录制框",
+   "when": {
+    "signals": [
+     "我拍了",
+     "直播",
+     "录屏",
+     "vlog"
+    ],
+    "content": "自拍、直播、录屏类真实画面，想强调‘这是现场’"
+   },
+   "avoid": [
+    "正式访谈机位",
+    "已经有手机壳/设备框的画面"
+   ],
+   "select": [
+    {
+     "cat": "摄像录制框"
+    }
+   ],
+   "frames": [
+    0,
+    0
+   ],
+   "strength": "常驻边框，入场 6–8 帧",
+   "landing": {
+    "state": "reference_only",
+    "runtime": "按预览重画成一亿包装版矢量叠层（横版用 1920x1080 组，竖版用 1080x1920 组）"
+   }
+  },
+  {
+   "id": "th_name_tag",
+   "usage": "text_anim",
+   "name": "人名条",
+   "when": {
+    "signals": [
+     "我是",
+     "他是",
+     "创始人",
+     "介绍一下"
+    ],
+    "content": "人物第一次出场，交代名字和身份"
+   },
+   "avoid": [
+    "同一人第二次出场",
+    "压到字幕区"
+   ],
+   "select": [
+    {
+     "cat": "底框标题"
+    },
+    {
+     "cat": "Lower_Thirds"
+    },
+    {
+     "cat": "01_文字位置"
+    }
+   ],
+   "frames": [
+    10,
+    18
+   ],
+   "strength": "条先出、字后出，停 2–3 秒，出场比入场快",
+   "landing": {
+    "state": "new_module",
+    "runtime": "element type=prText, role=name_tag"
+   }
+  },
+  {
+   "id": "br_enter",
+   "usage": "broll_show",
+   "name": "素材入场",
+   "when": {
+    "signals": [],
+    "content": "新的一段素材第一次出现，前面不是转场（比如从口播切到产品画面）"
+   },
+   "avoid": [
+    "每个镜头都加",
+    "开头 7 秒内的连续快切"
+   ],
+   "select": [
+    {
+     "cat": "效果进|01 简单短|02 简单长"
+    },
+    {
+     "cat": "模糊 \\(5帧\\)|发光 \\(5帧\\)|RGB \\(5帧\\)"
+    }
+   ],
+   "frames": [
+    5,
+    10
+   ],
+   "strength": "5 帧轻带入为主；RGB/发光只给科技、AI 产品画面",
+   "landing": {
+    "state": "new_module",
+    "runtime": "media.motion = {preset, at:'in'}"
+   }
+  },
+  {
+   "id": "br_exit",
+   "usage": "broll_show",
+   "name": "素材出场",
+   "when": {
+    "signals": [],
+    "content": "素材结束后回到口播或黑底，需要收一下"
+   },
+   "avoid": [
+    "后面紧接转场"
+   ],
+   "select": [
+    {
+     "cat": "效果出"
+    },
+    {
+     "cat": "模糊 \\(5帧\\)|发光 \\(5帧\\)"
+    }
+   ],
+   "frames": [
+    5,
+    8
+   ],
+   "strength": "比入场短",
+   "landing": {
+    "state": "new_module",
+    "runtime": "media.motion = {preset, at:'out'}"
+   }
+  },
+  {
+   "id": "br_focus",
+   "usage": "broll_show",
+   "name": "聚焦画面细节",
+   "when": {
+    "signals": [
+     "看这里",
+     "这个按钮",
+     "这一行",
+     "注意右上角",
+     "这个数字"
+    ],
+    "content": "口播在指画面里某一处"
+   },
+   "avoid": [
+    "要聚焦的东西太小、推上去会糊",
+    "推拉还没结束就上标注"
+   ],
+   "select": [
+    {
+     "cat": "狙击|变焦镜的失真|放大特效带有重影|镜头拉近模糊"
+    }
+   ],
+   "frames": [
+    10,
+    20
+   ],
+   "strength": "先推到细节，再叠 callout；瞄准镜框只取运动和遮罩，不要准星装饰",
+   "landing": {
+    "state": "existing",
+    "runtime": "图片用 camera 推近 + callout；视频素材等 prMotion"
+   }
+  },
+  {
+   "id": "br_photo_3d",
+   "usage": "broll_show",
+   "name": "照片立体化",
+   "when": {
+    "signals": [],
+    "content": "只有静态照片（人物照、老照片、产品图），需要动起来"
+   },
+   "avoid": [
+    "截图/网页（用 card）",
+    "人脸边缘复杂的照片做视差"
+   ],
+   "select": [
+    {
+     "cat": "图像照片转.?D|照片抖动"
+    }
+   ],
+   "frames": [
+    60,
+    150
+   ],
+   "strength": "慢推 + 轻视差，全程匀速偏缓出",
+   "landing": {
+    "state": "existing",
+    "runtime": "camera 慢推已可做；视差层需要另做"
+   }
+  },
+  {
+   "id": "br_ui_card",
+   "usage": "broll_show",
+   "name": "界面/社媒卡片",
+   "when": {
+    "signals": [
+     "发了一条",
+     "评论区",
+     "点赞",
+     "粉丝",
+     "这个页面",
+     "后台"
+    ],
+    "content": "讲社交平台帖子、评论、点赞数，或产品界面"
+   },
+   "avoid": [
+    "有真实截图时用假界面（必须用真实截图，模板只当外框和动法）"
+   ],
+   "select": [
+    {
+     "cat": "社交媒体|界面项目"
+    }
+   ],
+   "frames": [
+    10,
+    18
+   ],
+   "strength": "卡片弹入 + 数字滚动",
+   "landing": {
+    "state": "existing",
+    "runtime": "截图写 card:true；弹入/数字滚动的动法参考这些预览，配 readout/numcard"
+   }
+  },
+  {
+   "id": "br_mirror_double",
+   "usage": "broll_show",
+   "name": "镜像/双重曝光",
+   "when": {
+    "signals": [
+     "另一个自己",
+     "回忆",
+     "脑子里",
+     "想象"
+    ],
+    "content": "内心、回忆、想象的段落"
+   },
+   "avoid": [
+    "事实陈述段"
+   ],
+   "select": [
+    {
+     "cat": "镜子反向|双重曝光"
+    }
+   ],
+   "frames": [
+    30,
+    90
+   ],
+   "strength": "叠化透明度 30–50%",
+   "landing": {
+    "state": "new_module",
+    "runtime": "两条 media 叠放 + motion"
+   }
+  },
+  {
+   "id": "br_layout",
+   "usage": "broll_show",
+   "name": "图文排版",
+   "when": {
+    "signals": [],
+    "content": "一镜里同时放 2–4 张图 + 一个标题（盘点、合集）"
+   },
+   "avoid": [
+    "只有一张图"
+   ],
+   "select": [
+    {
+     "cat": "排版模板"
+    }
+   ],
+   "frames": [
+    12,
+    20
+   ],
+   "strength": "图依次错峰入场，间隔 3–5 帧",
+   "landing": {
+    "state": "reference_only",
+    "runtime": "按预览取版式坐标，写成多 media + 错峰 motion"
+   }
+  },
+  {
+   "id": "tr_light",
+   "usage": "transition",
+   "name": "同段轻转场",
+   "when": {
+    "signals": [],
+    "content": "同一段落里换镜头，硬切太跳（比如两段运动方向相反的素材）"
+   },
+   "avoid": [
+    "能硬切就硬切"
+   ],
+   "select": [
+    {
+     "cat": "\\(5帧\\)",
+     "name": ""
+    },
+    {
+     "cat": "平移转换|无缝模糊转场"
+    }
+   ],
+   "frames": [
+    4,
+    6
+   ],
+   "strength": "5 帧以内，观众不该注意到",
+   "landing": {
+    "state": "new_module",
+    "runtime": "scene.transition_in = {preset}"
+   }
+  },
+  {
+   "id": "tr_section",
+   "usage": "transition",
+   "name": "段落切换（推/甩/转）",
+   "when": {
+    "signals": [
+     "接下来",
+     "第二个",
+     "再说",
+     "那么问题来了"
+    ],
+    "content": "进入下一个段落/下一个要点"
+   },
+   "avoid": [
+    "同一条片子用同一种超过 2 次"
+   ],
+   "select": [
+    {
+     "cat": "变焦 0[23]|拉镜|平移|放大摇摆旋转|平滑转场|滚转 0[23]|旋转转场"
+    },
+    {
+     "pack": "B 包",
+     "cat": "转场预设合集01/(缩放|旋转|平移|拉镜)"
+    }
+   ],
+   "frames": [
+    10,
+    15
+   ],
+   "strength": "10 帧为主；15 帧给大章节",
+   "landing": {
+    "state": "existing",
+    "runtime": "横向甩用现有 whip；推拉/旋转类等 prMotion 的 scene.transition_in"
+   }
+  },
+  {
+   "id": "tr_tech",
+   "usage": "transition",
+   "name": "科技/故障转场",
+   "when": {
+    "signals": [
+     "AI",
+     "系统",
+     "代码",
+     "数据",
+     "出错",
+     "崩了"
+    ],
+    "content": "AI、软件、数据相关段落之间，或讲到出错"
+   },
+   "avoid": [
+    "情感、生活类段落",
+    "连续两次"
+   ],
+   "select": [
+    {
+     "cat": "故障|RGB|数字故障|信号|像素|毛刺"
+    }
+   ],
+   "frames": [
+    6,
+    12
+   ],
+   "strength": "色差只取账号底配色",
+   "landing": {
+    "state": "new_module",
+    "runtime": "scene.transition_in；色差部分用 shader 近似"
+   }
+  },
+  {
+   "id": "tr_time",
+   "usage": "transition",
+   "name": "时间跳跃/回忆",
+   "when": {
+    "signals": [
+     "当年",
+     "三年前",
+     "那时候",
+     "后来"
+    ],
+    "content": "时间往前或往后跳"
+   },
+   "avoid": [
+    "现在时的连续叙述"
+   ],
+   "select": [
+    {
+     "cat": "老电影|胶片转场|复古怀旧|电影摄影机胶片"
+    }
+   ],
+   "frames": [
+    12,
+    24
+   ],
+   "strength": "比段落转场慢",
+   "landing": {
+    "state": "new_module",
+    "runtime": "scene.transition_in"
+   }
+  },
+  {
+   "id": "tr_space",
+   "usage": "transition",
+   "name": "空间翻转/换主题",
+   "when": {
+    "signals": [
+     "换个角度",
+     "另一边",
+     "反过来看"
+    ],
+    "content": "视角切换、换一个人讲、换一个产品"
+   },
+   "avoid": [],
+   "select": [
+    {
+     "cat": "透视|摄像机|°立体|纸张翻转|滚动 0[23]"
+    }
+   ],
+   "frames": [
+    12,
+    18
+   ],
+   "strength": "3D 翻转一镜只一次",
+   "landing": {
+    "state": "existing",
+    "runtime": "pageCurl / tileFlip 已有；透视类等 prMotion"
+   }
+  },
+  {
+   "id": "tr_speed",
+   "usage": "transition",
+   "name": "速度感/冲刺",
+   "when": {
+    "signals": [
+     "一下子",
+     "暴涨",
+     "冲到",
+     "几天之内"
+    ],
+    "content": "增长、加速、爆发"
+   },
+   "avoid": [],
+   "select": [
+    {
+     "cat": "拉伸|扭曲|变形|失真"
+    },
+    {
+     "cat": "震动转场|摇动转场"
+    }
+   ],
+   "frames": [
+    6,
+    12
+   ],
+   "strength": "",
+   "landing": {
+    "state": "new_module",
+    "runtime": "scene.transition_in；扭曲用 shader"
+   }
+  },
+  {
+   "id": "tr_mask",
+   "usage": "transition",
+   "name": "形状揭开",
+   "when": {
+    "signals": [],
+    "content": "从整体切到局部、从一个画面‘打开’到另一个"
+   },
+   "avoid": [],
+   "select": [
+    {
+     "cat": "形状 0|框架 0|长方块|分割转场"
+    }
+   ],
+   "frames": [
+    8,
+    15
+   ],
+   "strength": "",
+   "landing": {
+    "state": "new_module",
+    "runtime": "scene.transition_in（clip-path 实现）"
+   }
+  },
+  {
+   "id": "tr_phone",
+   "usage": "transition",
+   "name": "手机竖屏转场",
+   "when": {
+    "signals": [],
+    "content": "竖版画布，两段手机录屏之间"
+   },
+   "avoid": [
+    "横版画布"
+   ],
+   "select": [
+    {
+     "cat": "手机竖屏转场"
+    }
+   ],
+   "frames": [
+    8,
+    15
+   ],
+   "strength": "",
+   "canvas": "portrait",
+   "landing": {
+    "state": "new_module",
+    "runtime": "scene.transition_in"
+   }
+  },
+  {
+   "id": "ss_compare2",
+   "usage": "split_screen",
+   "name": "二分对比",
+   "when": {
+    "signals": [
+     "以前/现在",
+     "改之前/改之后",
+     "A 和 B",
+     "对比"
+    ],
+    "content": "两样东西放一起比"
+   },
+   "avoid": [
+    "两段素材里主体太小"
+   ],
+   "select": [
+    {
+     "cat": "2分屏"
+    },
+    {
+     "cat": "两个视频"
+    }
+   ],
+   "frames": [
+    10,
+    15
+   ],
+   "strength": "横版左右、竖版上下；移动=快节奏，缩放=强调，淡入=柔和",
+   "landing": {
+    "state": "existing",
+    "runtime": "已有 half 分屏；分屏入场动法等 prMotion"
+   }
+  },
+  {
+   "id": "ss_list",
+   "usage": "split_screen",
+   "name": "并列 3–5 项",
+   "when": {
+    "signals": [
+     "三个",
+     "四种",
+     "第一…第二…第三",
+     "分别是"
+    ],
+    "content": "并列列举 3–5 个案例/产品/人"
+   },
+   "avoid": [
+    "每一项都要细讲（那就逐个给整屏）"
+   ],
+   "select": [
+    {
+     "cat": "3分屏|4分屏|5分屏"
+    },
+    {
+     "cat": "三个视频|四个视频|五个视频"
+    }
+   ],
+   "frames": [
+    12,
+    24
+   ],
+   "strength": "格子按口播顺序错峰入场，每格 4–6 帧",
+   "landing": {
+    "state": "new_module",
+    "runtime": "scene.layout = {grid, order}，每格 media + 错峰 motion"
+   }
+  },
+  {
+   "id": "ss_wall",
+   "usage": "split_screen",
+   "name": "多宫格墙",
+   "when": {
+    "signals": [
+     "几十个",
+     "上百个",
+     "很多人都在",
+     "一大堆"
+    ],
+    "content": "强调数量多、规模大"
+   },
+   "avoid": [
+    "素材不够 6 段真实画面"
+   ],
+   "select": [
+    {
+     "cat": "6分屏|8分屏|10分屏"
+    }
+   ],
+   "frames": [
+    15,
+    30
+   ],
+   "strength": "快速错峰铺满，2–3 帧一格",
+   "landing": {
+    "state": "new_module",
+    "runtime": "scene.layout grid"
+   }
+  },
+  {
+   "id": "ss_pip",
+   "usage": "split_screen",
+   "name": "小窗对照",
+   "when": {
+    "signals": [
+     "一边…一边",
+     "同时"
+    ],
+    "content": "主画面 + 一个小窗对照（比如人在讲、小窗放产品）"
+   },
+   "avoid": [
+    "小窗压字幕或人脸"
+   ],
+   "select": [
+    {
+     "cat": "小屏幕视频弹窗对比"
+    }
+   ],
+   "frames": [
+    8,
+    12
+   ],
+   "strength": "",
+   "landing": {
+    "state": "existing",
+    "runtime": "window 裁切模式 + border/radius 已有；弹出动法等 prMotion"
+   }
+  },
+  {
+   "id": "tx_keyword",
+   "usage": "text_anim",
+   "name": "关键词花字入出",
+   "when": {
+    "signals": [],
+    "content": "这句里有一个必须被看见的词或数字（不是整句复述）"
+   },
+   "avoid": [
+    "复述整句字幕",
+    "一屏两个花字",
+    "压字幕区"
+   ],
+   "select": [
+    {
+     "cat": "反弹文本动画|光滑文本动画|缓入缓出动画|幻灯片文本动画"
+    },
+    {
+     "cat": "2D (弹性|平滑|简单)变换"
+    },
+    {
+     "cat": "03_进出动画"
+    }
+   ],
+   "frames": [
+    8,
+    14
+   ],
+   "strength": "弹性=情绪词，平滑=信息词；出场 6 帧以内",
+   "landing": {
+    "state": "new_module",
+    "runtime": "element type=prText, preset；现有 chip/numcard 仍可用"
+   }
+  },
+  {
+   "id": "tx_title",
+   "usage": "text_anim",
+   "name": "章节/大标题",
+   "when": {
+    "signals": [
+     "第一部分",
+     "先说",
+     "最后"
+    ],
+    "content": "章节开头、全片标题"
+   },
+   "avoid": [
+    "开头 7 秒"
+   ],
+   "select": [
+    {
+     "cat": "大标题|电影标题|动态标题|Big-Text"
+    }
+   ],
+   "frames": [
+    15,
+    30
+   ],
+   "strength": "",
+   "landing": {
+    "state": "existing",
+    "runtime": "chapter 章节卡已有；入场动法可换成这些预设"
+   }
+  },
+  {
+   "id": "tx_quote",
+   "usage": "text_anim",
+   "name": "引用原话",
+   "when": {
+    "signals": [
+     "他说",
+     "原话是",
+     "评论里有人说"
+    ],
+    "content": "引用某人原话或网友评论"
+   },
+   "avoid": [],
+   "select": [
+    {
+     "cat": "Quotes"
+    },
+    {
+     "cat": "标题字幕"
+    }
+   ],
+   "frames": [
+    12,
+    20
+   ],
+   "strength": "逐行出",
+   "landing": {
+    "state": "reference_only",
+    "runtime": "C 包 加密，只学版式和节奏，用 prText 重做"
+   }
+  },
+  {
+   "id": "tx_callout",
+   "usage": "text_anim",
+   "name": "引线标注",
+   "when": {
+    "signals": [
+     "这个是",
+     "这里"
+    ],
+    "content": "给画面里的东西贴标签"
+   },
+   "avoid": [
+    "一次超过 3 条"
+   ],
+   "select": [
+    {
+     "cat": "标注"
+    },
+    {
+     "cat": "Callouts"
+    }
+   ],
+   "frames": [
+    8,
+    14
+   ],
+   "strength": "线先画出、字后出",
+   "landing": {
+    "state": "existing",
+    "runtime": "callout 已有；画线节奏可参考这些预设"
+   }
+  },
+  {
+   "id": "tx_glitch",
+   "usage": "text_anim",
+   "name": "故障字",
+   "when": {
+    "signals": [
+     "出错",
+     "被黑",
+     "系统"
+    ],
+    "content": "AI 出错、系统异常、反转"
+   },
+   "avoid": [
+    "正向信息"
+   ],
+   "select": [
+    {
+     "cat": "故障标题|故障变换|故障文本|Glitch|液体故障"
+    }
+   ],
+   "frames": [
+    6,
+    12
+   ],
+   "strength": "",
+   "landing": {
+    "state": "new_module",
+    "runtime": "element type=prText"
+   }
+  },
+  {
+   "id": "tx_lines",
+   "usage": "text_anim",
+   "name": "多行信息块",
+   "when": {
+    "signals": [],
+    "content": "一镜要交代 2–4 行信息（名字+身份+数据）"
+   },
+   "avoid": [
+    "超过 4 行"
+   ],
+   "select": [
+    {
+     "cat": "Minimal_[1-4]"
+    },
+    {
+     "cat": "01 标题 - 副标题|02 文字 01"
+    }
+   ],
+   "frames": [
+    10,
+    18
+   ],
+   "strength": "行间错峰 3–4 帧",
+   "landing": {
+    "state": "reference_only",
+    "runtime": "prText 多行版"
+   }
+  },
+  {
+   "id": "ov_glitch",
+   "usage": "overlay_style",
+   "name": "故障叠加",
+   "when": {
+    "signals": [
+     "崩溃",
+     "被封",
+     "黑客",
+     "失控"
+    ],
+    "content": "短暂表现系统异常"
+   },
+   "avoid": [
+    "超过 1 秒",
+    "多色故障"
+   ],
+   "select": [
+    {
+     "cat": "故障叠加|故障元素|故障块|故障波|故障干扰"
+    }
+   ],
+   "frames": [
+    6,
+    20
+   ],
+   "strength": "单色/账号底色",
+   "landing": {
+    "state": "reference_only",
+    "runtime": "shader 叠层"
+   }
+  },
+  {
+   "id": "ov_retro",
+   "usage": "overlay_style",
+   "name": "复古质感",
+   "when": {
+    "signals": [
+     "当年",
+     "以前"
+    ],
+    "content": "回忆、旧时代段落"
+   },
+   "avoid": [],
+   "select": [
+    {
+     "cat": "VHS|胶片效果|老式胶片框"
+    }
+   ],
+   "frames": [
+    30,
+    150
+   ],
+   "strength": "",
+   "landing": {
+    "state": "new_module",
+    "runtime": "scene 叠层"
+   }
+  },
+  {
+   "id": "ov_letterbox",
+   "usage": "overlay_style",
+   "name": "电影黑边",
+   "when": {
+    "signals": [],
+    "content": "情绪段落、故事开场想要电影感"
+   },
+   "avoid": [
+    "横版本身已满，黑边会压字幕时"
+   ],
+   "select": [
+    {
+     "cat": "电影黑边"
+    }
+   ],
+   "frames": [
+    12,
+    20
+   ],
+   "strength": "",
+   "landing": {
+    "state": "new_module",
+    "runtime": "scene 叠层"
+   }
+  },
+  {
+   "id": "ov_doodle",
+   "usage": "overlay_style",
+   "name": "手绘/发光涂鸦点缀",
+   "when": {
+    "signals": [
+     "这里",
+     "圈出来"
+    ],
+    "content": "在实拍上画圈、画箭头、划重点"
+   },
+   "avoid": [
+    "已经用了 callout 的同一处"
+   ],
+   "select": [
+    {
+     "cat": "发光涂鸦|霓虹灯元素"
+    },
+    {
+     "cat": "线条|箭头"
+    }
+   ],
+   "frames": [
+    8,
+    15
+   ],
+   "strength": "画出来后停住，不闪烁",
+   "landing": {
+    "state": "reference_only",
+    "runtime": "按预览重画成 SVG 描边动画；整段手绘画面仍走 doodle-broll"
+   }
+  }
+ ],
+ "amp_limit_legend": "口播类意图按幅度过滤：scale_max=最大缩放%，move_max=最大位移px(按1920宽)，rotate_max=最大旋转°；超过的是转场级动作，不给口播用",
+ "rescale_legend": "有 rescale 的意图：候选只借时间和曲线，幅度按 rescale 重设，不照搬原预设幅度"
+}

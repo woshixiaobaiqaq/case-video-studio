@@ -1,0 +1,1 @@
+{"name":"yiyi-packaging","version":"2.9.0","private":true,"type":"module","dependencies":{"playwright":"1.56.1"},"scripts":{"selfcheck":"node scripts/selfcheck.mjs"}}
