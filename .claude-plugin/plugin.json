@@ -1,8 +1,8 @@
 {
   "name": "case-video-studio",
   "displayName": "案例口播剪辑工作室",
-  "version": "2.1.0",
-  "description": "从定稿口播稿和真实素材做出横屏案例视频：风格选择、设计卡、批准闸门、配音、字幕对齐、混音、一亿包装版（一亿风格矩阵 + 开头钩子 + PR 动效层）等包装风格渲染、手绘画面、三层 QC、交付。",
+  "version": "2.2.0",
+  "description": "从定稿口播稿和真实素材做出横竖双画幅案例视频：风格选择、设计卡、批准闸门、配音、字幕对齐、混音、一亿包装版（12 套风格矩阵含黑白金高定活剪引擎 + 2.5D 空间运镜 + 物理滚轮数字 + 开头钩子 + PR 动效层）、手绘画面、三层 QC、交付。",
   "author": {
     "name": "woshixiaobaiqaq",
     "url": "https://github.com/woshixiaobaiqaq"

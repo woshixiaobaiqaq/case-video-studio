@@ -5,6 +5,7 @@
   const D = document, FPS = 30, errors = [];
   const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
   const ease = p => 1 - Math.pow(1 - clamp(p), 3);
+  const prEase = p => { p = clamp(p); return 1 - Math.pow(1 - p, 3.2); };
   const back = p => { p = clamp(p); const c = 1.9; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); };
   const h = (tag, cls, html) => { const e = D.createElement(tag); if (cls) e.className = cls; if (html !== undefined) e.innerHTML = html; return e; };
   const esc = s => String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
@@ -76,6 +77,35 @@
       if (s.whip && local < 7) {
         const p = ease(local / 7); o.box.style.transform = `translateX(${-260 * (1 - p)}px)`;
         D.getElementById('whipblur').setAttribute('stdDeviation', `${46 * (1 - p)} 0`); o.box.style.filter = (m.filter || '') + ' url(#whip)';
+      } else if (m.cam25d) {
+        // 2.2.0：连续 2.5D 空间摄像机透视运镜（glide_right / glide_left / orbit_tilt / dolly_push / kitchen_hold / fullbleed_push / fullbleed_pull）
+        const c = m.cam25d === true ? {} : (typeof m.cam25d === 'string' ? { preset: m.cam25d } : m.cam25d);
+        const preset = c.preset || 'glide_right';
+        const dur = Math.max(1, (s.f1 - s.f0) - 1);
+        const prog = clamp(local / dur), sm = prog * prog * (3 - 2 * prog), inP = prEase(local / (c.enterFrames || 22));
+        let rx0 = 6.2, rx1 = 1.6, ry0 = -7.2, ry1 = 3.2, rz0 = -1.2, rz1 = 0.5, sc0 = 0.99, sc1 = 1.055, dx0 = 0, dx1 = 0, dy0 = 0, dy1 = 0;
+        if (preset === 'glide_left')         { rx0 = 6.0; rx1 = 1.6; ry0 = 7.2;  ry1 = -3.2; rz0 = 1.1;  rz1 = -0.5; sc0 = 0.99;  sc1 = 1.055; }
+        else if (preset === 'orbit_tilt')    { rx0 = 8.2; rx1 = 2.0; ry0 = 6.2;  ry1 = -3.4; rz0 = 1.2;  rz1 = -0.6; sc0 = 0.985; sc1 = 1.05;  }
+        else if (preset === 'dolly_push')    { rx0 = 8.4; rx1 = 1.8; ry0 = -6.4; ry1 = 2.4;  rz0 = -1.3; rz1 = -0.4; sc0 = 0.985; sc1 = 1.075; }
+        else if (preset === 'kitchen_hold')  { rx0 = 5.4; rx1 = 1.4; ry0 = -5.2; ry1 = 2.8;  rz0 = -0.8; rz1 = 0.4;  sc0 = 0.99;  sc1 = 1.055; }
+        else if (preset === 'fullbleed_push'){ rx0 = 1.8; rx1 = 0.0; ry0 = -2.2; ry1 = 1.6;  rz0 = -0.4; rz1 = 0.3;  sc0 = 1.055; sc1 = 1.125; }
+        else if (preset === 'fullbleed_pull'){ rx0 = 0.0; rx1 = 1.6; ry0 = 2.0;  ry1 = -1.8; rz0 = 0.3;  rz1 = -0.3; sc0 = 1.125; sc1 = 1.055; }
+        if (Array.isArray(c.rx))    [rx0, rx1] = c.rx;
+        if (Array.isArray(c.ry))    [ry0, ry1] = c.ry;
+        if (Array.isArray(c.rz))    [rz0, rz1] = c.rz;
+        if (Array.isArray(c.scale)) [sc0, sc1] = c.scale;
+        if (Array.isArray(c.dx))    [dx0, dx1] = c.dx;
+        if (Array.isArray(c.dy))    [dy0, dy1] = c.dy;
+        const isFull = preset.startsWith('fullbleed');
+        const rx = rx0 + (rx1 - rx0) * sm + (isFull ? 0 : 2.8 * (1 - inP));
+        const ry = ry0 + (ry1 - ry0) * sm;
+        const rz = rz0 + (rz1 - rz0) * sm;
+        const sc = sc0 + (sc1 - sc0) * sm - (isFull ? 0 : 0.025 * (1 - inP));
+        const tx = dx0 + (dx1 - dx0) * sm;
+        const ty = dy0 + (dy1 - dy0) * sm + (isFull ? 0 : 22 * (1 - inP));
+        o.box.style.transformOrigin = '50% 50%';
+        o.box.style.transform = `perspective(${Number(c.perspective || 1320)}px) translate3d(${tx.toFixed(2)}px,${ty.toFixed(2)}px,0px) rotateX(${rx.toFixed(3)}deg) rotateY(${ry.toFixed(3)}deg) rotateZ(${rz.toFixed(3)}deg) scale(${sc.toFixed(5)})`;
+        o.box.style.filter = m.filter || 'none';
       } else { o.box.style.transform = 'none'; o.box.style.filter = m.filter || 'none'; }
     }
   }

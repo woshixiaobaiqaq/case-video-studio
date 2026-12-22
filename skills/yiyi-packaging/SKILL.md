@@ -1,9 +1,9 @@
 ---
 name: yiyi-packaging
-description: 一亿包装版：横屏（1920×1080）中文案例口播视频的主力包装 Skill，下面是一亿风格矩阵（银河玻璃默认、深色玻璃、白底科技测试，另有雾蓝实体和两个竖版备用风格），input.json 的 style 字段选风格。公共底座：80 个库内 3D/动效按口播语义叠在实拍、产品演示、真实截图上；0–7 秒开头钩子；PR 动效层（3424 个转场/文字进出关键帧预设、发光涂鸦、现成媒体、录像带/胶片/标注等图层）；截图卡片和垫底；代码直接渲染出 MP4。在 case-explainer 主流程的风格选择卡里选了“一亿包装版”或一亿矩阵里的风格，或用户点名 yiyi-packaging、一亿包装、一亿风格矩阵时使用。
+description: 一亿包装版：横竖双画幅中文案例口播视频的主力包装 Skill，下面是一亿风格矩阵（银河玻璃默认、深色玻璃、玻璃大厅、黑白金高定活剪、白底科技测试，另有雾蓝实体和两个竖版备用风格），input.json 的 style 字段选风格。公共底座：80 个库内 3D/动效按口播语义叠在实拍、产品演示、真实截图上，支持证据页 2.5D 空间运镜（cam25d）与滚轮数字读数；0–7 秒开头钩子；PR 动效层（3424 个转场/文字进出关键帧预设、发光涂鸦、现成媒体、录像带/胶片/标注等图层）；截图卡片和垫底；独立黑白金高定活剪导演引擎（pro-monochrome-gold）；代码直接渲染出 MP4。在 case-explainer 主流程的风格选择卡里选了“一亿包装版”或一亿矩阵里的风格，或用户点名 yiyi-packaging、一亿包装、一亿风格矩阵、黑白金高定活剪时使用。
 ---
 
-# 一亿包装版 yiyi-packaging 2.9.0
+# 一亿包装版 yiyi-packaging 2.10.0
 
 真实素材打底，按口播和操作从效果库挑效果，叠加、垫底、分屏、吃素材或转场；开头 7 秒做冲击开头；PR 动效层管包装感。代码逐帧渲染，任意帧正反 seek 结果一致，直接出 MP4。
 
@@ -24,6 +24,7 @@ cd ${CLAUDE_PLUGIN_ROOT}/skills/yiyi-packaging
 | `yiyi-galaxy-glass` | 一亿·银河玻璃：黑色动态点阵 + 雾蓝→薄荷 + 苹果玻璃拟态 3D（字身里流动的真实银河） | 常用（默认） |
 | `yiyi-dark-glass` | 一亿·深色玻璃：深色受光 3D 方块阵动态底 + 真玻璃卡（边缘折射、轻色散、左上亮边） | 常用 |
 | `yiyi-glass-hall` | 一亿·玻璃大厅：three.js 圆形大厅空间版（低机位、视差、景深、厚玻璃细透边），走 `glass-hall/` 拍引擎，见 [glass-hall/README.md](glass-hall/README.md) | 常用 |
+| `yiyi-monochrome-gold` | 一亿·黑白金高定活剪：深炭电影演播厅 + 暖白棉纸手账桌双中性世界 + 物理 SDF 3D 金属字 + 2.5D 运镜 + 物理垂直滚轮数字（横竖双画幅），走 `pro-monochrome-gold/` 活剪导演引擎，见 [pro-monochrome-gold/README.md](pro-monochrome-gold/README.md) | 常用 |
 | `yiyi-white-tech` | 一亿·白底科技：白底电路网格动态底 + 单一橙渐变 + 圆角卡科技描边 | 测试 |
 | `yiyi-misty-solid` | 一亿·雾蓝实体：同银河玻璃，但 3D 是哑光实体材质 | 备用 |
 | `yiyi-champagne` | 一亿·香槟金：同银河玻璃，构建时整套换香槟金配色 | 备用 |
@@ -196,6 +197,8 @@ cd ${CLAUDE_PLUGIN_ROOT}/skills/yiyi-packaging
 
 - **深色玻璃**：配方、参数、硬规则见 [references/glass-variant.md](references/glass-variant.md)。动态底 `assets/glass/ground.html` + `render_ground.mjs`（Playwright 逐帧）；玻璃件 `assets/glass/glass.tsx` 是 Remotion 组件。本 Skill 成片层（字幕/角标）按深色底默认白字。
 - **白底科技**：配方和做法见 [references/white-tech-variant.md](references/white-tech-variant.md)。白底镜头写 `"bg": "white", "light": true`（字幕改近黑无描边、来源角标深灰、不出底部压暗渐变；PR 层文字和下划线改近黑 + 橙），截图卡写 `"tech": true` 出科技描边（发丝边 → 入场橙光沿边走一圈 → 落定橙渐变细边 + 底边橙光）。动态底用插件里的手绘引擎渲染；Shotcraft 段的白底主题在 `assets/white-tech/`。
+- **黑白金高定活剪（`pro-monochrome-gold/`）**：全片收敛到至多 2 套中性实景世界（深炭电影演播厅 / 双阶石墨影棚 + 暖白棉纸手账工作台），核心大字用 `metal3d_text.py` 预烘物理 SDF 3D 倒角拉丝金属汉字 PNG，动效原语由 `pro_runtime.js` 提供（连续 2.5D 透视运镜、物理垂直 0–9 滚轮翻页箱、270° 环形刻度仪表盘、双轨声学冲击波脉冲仪、双层光学光环），`render_pro.mjs` 负责先抽关键帧审校再双路渲染 MP4。做法与硬规则见 [pro-monochrome-gold/README.md](pro-monochrome-gold/README.md) 与 [styles/yiyi-monochrome-gold.md](styles/yiyi-monochrome-gold.md)。
+- **公共运行时 2.2.0 升级（所有风格共用）**：`assets/runtime/engine.js` 的 `media` 项新增可选 `"cam25d": true | "<preset>" | { ... }`，给截图、网页、证据页赋予平滑连续的 2.5D 空间透视推拉运镜；`assets/runtime/fx/readout.js` 升级 PR 阻尼平滑上升、30 帧数字滚动（支持 `a→b` 区间过渡与自动隐去的打字机光标）、非数字短语逐字错峰显影与可选 `rule: true` 渐进细线。
 
 ## 四类效果计划（设计卡里每镜都写，不用就写 none + 理由）
 
@@ -249,6 +252,7 @@ cd ${CLAUDE_PLUGIN_ROOT}/skills/yiyi-packaging
 | `scripts/opening_hook.py`、`references/opening-hooks.md`、`examples/opening-hook/` | 开头钩子：拍点表 → 开头视频 |
 | `assets/glass/`、`references/glass-variant.md` | 深色玻璃：动态底、玻璃公共件 |
 | `assets/white-tech/`、`references/white-tech-variant.md` | 白底科技：动态底 spec、Shotcraft 白底主题、描边参考 |
+| `pro-monochrome-gold/` | 黑白金高定活剪引擎：`metal3d_text.py`（物理 3D 金属字）、`pro_runtime.js`（2.5D 运镜 / 滚轮数字 / 仪表盘 / 声学脉冲仪）、`pro_styles.css`、`render_pro.mjs` |
 | `assets/fonts/` | 优设标题黑、思源黑 Medium / Heavy；许可见 `assets/fonts/LICENSES/` |
 | `examples/fx/`、`examples/fx_portrait/` | 每个效果的最小示例（横版 / 竖版） |
 | `examples/landscape-demo/input.json`、`examples/pr-motion/demo_input.json` | 横版完整演示；PR 层每种写法 |
@@ -259,6 +263,6 @@ cd ${CLAUDE_PLUGIN_ROOT}/skills/yiyi-packaging
 | `scripts/fx_usage.py` | 效果轮换统计和检查 |
 | `scripts/fx_gallery.py`、`fx_register.py`、`fx_catalog.py`、`fx_params.py`、`fx_frame_convention.py` | 效果预览与正反 seek 校验、登记、生成目录和参数手册 |
 
-依赖：`python3`（Pillow、numpy）、`ffmpeg`、Node 18+、Playwright（插件根目录 `npm install` 自动装）、Chromium（`npx playwright install chromium`，或设 `YIYI_PACKAGING_BROWSER` 指向本机 Chrome）。
+依赖：`python3`（Pillow、numpy；使用 `pro-monochrome-gold/metal3d_text.py` 物理 3D 金属字时另需 `opencv-python-headless`）、`ffmpeg`、Node 18+、Playwright（插件根目录 `npm install` 自动装）、Chromium（`npx playwright install chromium`，或设 `YIYI_PACKAGING_BROWSER` 指向本机 Chrome）。
 
-分享版 2.1.0，来自内部 2.9.0（另带玻璃大厅拍引擎、香槟金配色开关）。
+分享版 2.2.0（新增 `yiyi-monochrome-gold` 黑白金高定活剪引擎，公共运行时同步 `cam25d` 2.5D 空间运镜与滚轮 `readout`）。

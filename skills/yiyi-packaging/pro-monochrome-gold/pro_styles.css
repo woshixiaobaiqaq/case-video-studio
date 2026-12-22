@@ -1,0 +1,72 @@
+/* 一亿·黑白金高定活剪共享样式 (pro_styles.css) */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+.layer { position: absolute; inset: 0; pointer-events: none; }
+.abs   { position: absolute; }
+.full-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* 物理级垂直 0-9 滚轮机械翻页盒 */
+.xl-flip {
+  display: inline-flex; align-items: center; gap: 7px;
+  background: #0F1116; border: 1.5px solid rgba(255,255,255,0.24);
+  border-radius: 10px; padding: 9px 16px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.48);
+}
+.xl-flip-d {
+  display: inline-block; overflow: hidden;
+  width: 44px; height: 60px; border-radius: 5px;
+  background: linear-gradient(180deg, #2D3340 0%, #1E222C 49%, #0D0F14 50%, #222733 100%);
+  position: relative;
+}
+.xl-flip-d::after {
+  content: ''; position: absolute; left: 0; right: 0; top: 50%;
+  height: 1.5px; background: rgba(0,0,0,0.75); z-index: 4; pointer-events: none;
+}
+.xl-drum { display: flex; flex-direction: column; will-change: transform; }
+.xl-drum-cell {
+  width: 44px; height: 60px; flex: 0 0 60px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'DINCond', monospace; font-size: 50px; line-height: 60px;
+}
+.ro-caret {
+  display: inline-block; width: 3.5px; height: 42px; margin-left: 6px;
+  border-radius: 2px; background: #FFF2A6; vertical-align: middle;
+}
+
+/* 真实拍摄拍立得相纸 */
+.real-polaroid {
+  background: #FBFBF8; padding: 14px 14px 38px 14px; border-radius: 3px;
+  box-shadow: 0 22px 44px rgba(10,14,22,0.38), 0 4px 12px rgba(10,14,22,0.20);
+}
+.real-polaroid img { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* 底部柔光空气暗角 */
+#air-scrim {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 420px;
+  background: linear-gradient(to top, rgba(6,8,12,0.80) 0%, rgba(6,8,12,0.35) 52%, rgba(6,8,12,0) 100%);
+  pointer-events: none; z-index: 80;
+}
+
+/* 严格单行、零底框、零黑糊影字幕 */
+#caption-wrap {
+  position: absolute; left: 36px; right: 36px; top: 1665px; height: 86px;
+  display: flex; align-items: center; justify-content: center;
+  z-index: 90; pointer-events: none;
+}
+#caption-txt {
+  font-family: 'SHHeavy', sans-serif; font-size: 48px; line-height: 1.15; letter-spacing: 0.6px;
+  white-space: nowrap; text-align: center; color: #FFFFFF;
+}
+#caption-txt.outline-mode { color: #FFFFFF; -webkit-text-stroke: 2px rgba(0,0,0,0.52); paint-order: stroke fill; }
+#caption-txt.light-mode   { color: #1A1D24; }
+
+/* 底部极简星点进度条（禁顶部进度条） */
+#progress-wrap {
+  position: absolute; left: 96px; right: 96px; top: 1780px; height: 14px;
+  display: flex; align-items: center; z-index: 92; pointer-events: none;
+}
+#progress-track { position: relative; width: 100%; height: 2.5px; border-radius: 99px; background: rgba(255,255,255,0.20); }
+#progress-fill  { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 99px; background: linear-gradient(90deg, #E8C547, #FFF4B8); }
+#progress-dot   { position: absolute; top: 50%; width: 9px; height: 9px; border-radius: 50%; background: #FFF8CE; transform: translate(-50%, -50%); }
+.light-progress #progress-track { background: rgba(20,24,30,0.18); }
+.light-progress #progress-fill  { background: linear-gradient(90deg, #B8860B, #E5B928); }
+.light-progress #progress-dot   { background: #1A1D24; }
